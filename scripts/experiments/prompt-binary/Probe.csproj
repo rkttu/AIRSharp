@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <AssemblyName>AirStudyProbe</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../../src/AIRSharp.Encoding.Json/AIRSharp.Encoding.Json.csproj" />
+    <ProjectReference Include="../../../src/AIRSharp.Interpreter/AIRSharp.Interpreter.csproj" />
+  </ItemGroup>
+</Project>

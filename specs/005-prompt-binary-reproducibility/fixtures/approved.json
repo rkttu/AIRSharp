@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "0.1",
+  "moduleId": "order_study",
+  "functions": [
+    {
+      "id": "order_total",
+      "name": "OrderTotal",
+      "parameters": [
+        {
+          "id": "amount",
+          "type": "i32"
+        },
+        {
+          "id": "member",
+          "type": "bool"
+        },
+        {
+          "id": "coupon",
+          "type": "bool"
+        }
+      ],
+      "returns": "i32",
+      "effects": [],
+      "allowedFailures": [
+        "overflow"
+      ]
+    }
+  ]
+}

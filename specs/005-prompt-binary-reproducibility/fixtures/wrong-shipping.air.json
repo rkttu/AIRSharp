@@ -1,0 +1,663 @@
+{
+  "schemaVersion": "0.1",
+  "moduleId": "order_study",
+  "functions": [
+    {
+      "id": "order_total",
+      "name": "OrderTotal",
+      "parameters": [
+        {
+          "id": "amount",
+          "type": "i32"
+        },
+        {
+          "id": "member",
+          "type": "bool"
+        },
+        {
+          "id": "coupon",
+          "type": "bool"
+        }
+      ],
+      "returns": "i32",
+      "effects": [],
+      "failures": [
+        "overflow"
+      ],
+      "body": {
+        "id": "n127",
+        "op": "if",
+        "condition": {
+          "id": "n3",
+          "op": "lt",
+          "left": {
+            "id": "n1",
+            "op": "arg",
+            "parameter": "amount"
+          },
+          "right": {
+            "id": "n2",
+            "op": "const",
+            "type": "i32",
+            "value": 1
+          }
+        },
+        "then": {
+          "id": "n4",
+          "op": "const",
+          "type": "i32",
+          "value": 0
+        },
+        "else": {
+          "id": "n126",
+          "op": "if",
+          "condition": {
+            "id": "n45",
+            "op": "lt",
+            "left": {
+              "id": "n43",
+              "op": "sub",
+              "left": {
+                "id": "n25",
+                "op": "sub",
+                "left": {
+                  "id": "n5",
+                  "op": "arg",
+                  "parameter": "amount"
+                },
+                "right": {
+                  "id": "n24",
+                  "op": "if",
+                  "condition": {
+                    "id": "n6",
+                    "op": "arg",
+                    "parameter": "member"
+                  },
+                  "then": {
+                    "id": "n17",
+                    "op": "if",
+                    "condition": {
+                      "id": "n9",
+                      "op": "lt",
+                      "left": {
+                        "id": "n7",
+                        "op": "arg",
+                        "parameter": "amount"
+                      },
+                      "right": {
+                        "id": "n8",
+                        "op": "const",
+                        "type": "i32",
+                        "value": 60000
+                      }
+                    },
+                    "then": {
+                      "id": "n10",
+                      "op": "const",
+                      "type": "i32",
+                      "value": 0
+                    },
+                    "else": {
+                      "id": "n16",
+                      "op": "if",
+                      "condition": {
+                        "id": "n13",
+                        "op": "lt",
+                        "left": {
+                          "id": "n11",
+                          "op": "arg",
+                          "parameter": "amount"
+                        },
+                        "right": {
+                          "id": "n12",
+                          "op": "const",
+                          "type": "i32",
+                          "value": 100000
+                        }
+                      },
+                      "then": {
+                        "id": "n14",
+                        "op": "const",
+                        "type": "i32",
+                        "value": 6000
+                      },
+                      "else": {
+                        "id": "n15",
+                        "op": "const",
+                        "type": "i32",
+                        "value": 12000
+                      }
+                    }
+                  },
+                  "else": {
+                    "id": "n23",
+                    "op": "if",
+                    "condition": {
+                      "id": "n20",
+                      "op": "lt",
+                      "left": {
+                        "id": "n18",
+                        "op": "arg",
+                        "parameter": "amount"
+                      },
+                      "right": {
+                        "id": "n19",
+                        "op": "const",
+                        "type": "i32",
+                        "value": 100000
+                      }
+                    },
+                    "then": {
+                      "id": "n21",
+                      "op": "const",
+                      "type": "i32",
+                      "value": 0
+                    },
+                    "else": {
+                      "id": "n22",
+                      "op": "const",
+                      "type": "i32",
+                      "value": 4000
+                    }
+                  }
+                }
+              },
+              "right": {
+                "id": "n42",
+                "op": "if",
+                "condition": {
+                  "id": "n26",
+                  "op": "arg",
+                  "parameter": "coupon"
+                },
+                "then": {
+                  "id": "n40",
+                  "op": "if",
+                  "condition": {
+                    "id": "n29",
+                    "op": "lt",
+                    "left": {
+                      "id": "n27",
+                      "op": "arg",
+                      "parameter": "amount"
+                    },
+                    "right": {
+                      "id": "n28",
+                      "op": "const",
+                      "type": "i32",
+                      "value": 75000
+                    }
+                  },
+                  "then": {
+                    "id": "n30",
+                    "op": "const",
+                    "type": "i32",
+                    "value": 0
+                  },
+                  "else": {
+                    "id": "n39",
+                    "op": "if",
+                    "condition": {
+                      "id": "n31",
+                      "op": "arg",
+                      "parameter": "member"
+                    },
+                    "then": {
+                      "id": "n37",
+                      "op": "if",
+                      "condition": {
+                        "id": "n34",
+                        "op": "lt",
+                        "left": {
+                          "id": "n32",
+                          "op": "arg",
+                          "parameter": "amount"
+                        },
+                        "right": {
+                          "id": "n33",
+                          "op": "const",
+                          "type": "i32",
+                          "value": 100000
+                        }
+                      },
+                      "then": {
+                        "id": "n35",
+                        "op": "const",
+                        "type": "i32",
+                        "value": 0
+                      },
+                      "else": {
+                        "id": "n36",
+                        "op": "const",
+                        "type": "i32",
+                        "value": 3000
+                      }
+                    },
+                    "else": {
+                      "id": "n38",
+                      "op": "const",
+                      "type": "i32",
+                      "value": 3000
+                    }
+                  }
+                },
+                "else": {
+                  "id": "n41",
+                  "op": "const",
+                  "type": "i32",
+                  "value": 0
+                }
+              }
+            },
+            "right": {
+              "id": "n44",
+              "op": "const",
+              "type": "i32",
+              "value": 55000
+            }
+          },
+          "then": {
+            "id": "n86",
+            "op": "add",
+            "left": {
+              "id": "n84",
+              "op": "sub",
+              "left": {
+                "id": "n66",
+                "op": "sub",
+                "left": {
+                  "id": "n46",
+                  "op": "arg",
+                  "parameter": "amount"
+                },
+                "right": {
+                  "id": "n65",
+                  "op": "if",
+                  "condition": {
+                    "id": "n47",
+                    "op": "arg",
+                    "parameter": "member"
+                  },
+                  "then": {
+                    "id": "n58",
+                    "op": "if",
+                    "condition": {
+                      "id": "n50",
+                      "op": "lt",
+                      "left": {
+                        "id": "n48",
+                        "op": "arg",
+                        "parameter": "amount"
+                      },
+                      "right": {
+                        "id": "n49",
+                        "op": "const",
+                        "type": "i32",
+                        "value": 60000
+                      }
+                    },
+                    "then": {
+                      "id": "n51",
+                      "op": "const",
+                      "type": "i32",
+                      "value": 0
+                    },
+                    "else": {
+                      "id": "n57",
+                      "op": "if",
+                      "condition": {
+                        "id": "n54",
+                        "op": "lt",
+                        "left": {
+                          "id": "n52",
+                          "op": "arg",
+                          "parameter": "amount"
+                        },
+                        "right": {
+                          "id": "n53",
+                          "op": "const",
+                          "type": "i32",
+                          "value": 100000
+                        }
+                      },
+                      "then": {
+                        "id": "n55",
+                        "op": "const",
+                        "type": "i32",
+                        "value": 6000
+                      },
+                      "else": {
+                        "id": "n56",
+                        "op": "const",
+                        "type": "i32",
+                        "value": 12000
+                      }
+                    }
+                  },
+                  "else": {
+                    "id": "n64",
+                    "op": "if",
+                    "condition": {
+                      "id": "n61",
+                      "op": "lt",
+                      "left": {
+                        "id": "n59",
+                        "op": "arg",
+                        "parameter": "amount"
+                      },
+                      "right": {
+                        "id": "n60",
+                        "op": "const",
+                        "type": "i32",
+                        "value": 100000
+                      }
+                    },
+                    "then": {
+                      "id": "n62",
+                      "op": "const",
+                      "type": "i32",
+                      "value": 0
+                    },
+                    "else": {
+                      "id": "n63",
+                      "op": "const",
+                      "type": "i32",
+                      "value": 4000
+                    }
+                  }
+                }
+              },
+              "right": {
+                "id": "n83",
+                "op": "if",
+                "condition": {
+                  "id": "n67",
+                  "op": "arg",
+                  "parameter": "coupon"
+                },
+                "then": {
+                  "id": "n81",
+                  "op": "if",
+                  "condition": {
+                    "id": "n70",
+                    "op": "lt",
+                    "left": {
+                      "id": "n68",
+                      "op": "arg",
+                      "parameter": "amount"
+                    },
+                    "right": {
+                      "id": "n69",
+                      "op": "const",
+                      "type": "i32",
+                      "value": 75000
+                    }
+                  },
+                  "then": {
+                    "id": "n71",
+                    "op": "const",
+                    "type": "i32",
+                    "value": 0
+                  },
+                  "else": {
+                    "id": "n80",
+                    "op": "if",
+                    "condition": {
+                      "id": "n72",
+                      "op": "arg",
+                      "parameter": "member"
+                    },
+                    "then": {
+                      "id": "n78",
+                      "op": "if",
+                      "condition": {
+                        "id": "n75",
+                        "op": "lt",
+                        "left": {
+                          "id": "n73",
+                          "op": "arg",
+                          "parameter": "amount"
+                        },
+                        "right": {
+                          "id": "n74",
+                          "op": "const",
+                          "type": "i32",
+                          "value": 100000
+                        }
+                      },
+                      "then": {
+                        "id": "n76",
+                        "op": "const",
+                        "type": "i32",
+                        "value": 0
+                      },
+                      "else": {
+                        "id": "n77",
+                        "op": "const",
+                        "type": "i32",
+                        "value": 3000
+                      }
+                    },
+                    "else": {
+                      "id": "n79",
+                      "op": "const",
+                      "type": "i32",
+                      "value": 3000
+                    }
+                  }
+                },
+                "else": {
+                  "id": "n82",
+                  "op": "const",
+                  "type": "i32",
+                  "value": 0
+                }
+              }
+            },
+            "right": {
+              "id": "n85",
+              "op": "const",
+              "type": "i32",
+              "value": 2501
+            }
+          },
+          "else": {
+            "id": "n125",
+            "op": "sub",
+            "left": {
+              "id": "n107",
+              "op": "sub",
+              "left": {
+                "id": "n87",
+                "op": "arg",
+                "parameter": "amount"
+              },
+              "right": {
+                "id": "n106",
+                "op": "if",
+                "condition": {
+                  "id": "n88",
+                  "op": "arg",
+                  "parameter": "member"
+                },
+                "then": {
+                  "id": "n99",
+                  "op": "if",
+                  "condition": {
+                    "id": "n91",
+                    "op": "lt",
+                    "left": {
+                      "id": "n89",
+                      "op": "arg",
+                      "parameter": "amount"
+                    },
+                    "right": {
+                      "id": "n90",
+                      "op": "const",
+                      "type": "i32",
+                      "value": 60000
+                    }
+                  },
+                  "then": {
+                    "id": "n92",
+                    "op": "const",
+                    "type": "i32",
+                    "value": 0
+                  },
+                  "else": {
+                    "id": "n98",
+                    "op": "if",
+                    "condition": {
+                      "id": "n95",
+                      "op": "lt",
+                      "left": {
+                        "id": "n93",
+                        "op": "arg",
+                        "parameter": "amount"
+                      },
+                      "right": {
+                        "id": "n94",
+                        "op": "const",
+                        "type": "i32",
+                        "value": 100000
+                      }
+                    },
+                    "then": {
+                      "id": "n96",
+                      "op": "const",
+                      "type": "i32",
+                      "value": 6000
+                    },
+                    "else": {
+                      "id": "n97",
+                      "op": "const",
+                      "type": "i32",
+                      "value": 12000
+                    }
+                  }
+                },
+                "else": {
+                  "id": "n105",
+                  "op": "if",
+                  "condition": {
+                    "id": "n102",
+                    "op": "lt",
+                    "left": {
+                      "id": "n100",
+                      "op": "arg",
+                      "parameter": "amount"
+                    },
+                    "right": {
+                      "id": "n101",
+                      "op": "const",
+                      "type": "i32",
+                      "value": 100000
+                    }
+                  },
+                  "then": {
+                    "id": "n103",
+                    "op": "const",
+                    "type": "i32",
+                    "value": 0
+                  },
+                  "else": {
+                    "id": "n104",
+                    "op": "const",
+                    "type": "i32",
+                    "value": 4000
+                  }
+                }
+              }
+            },
+            "right": {
+              "id": "n124",
+              "op": "if",
+              "condition": {
+                "id": "n108",
+                "op": "arg",
+                "parameter": "coupon"
+              },
+              "then": {
+                "id": "n122",
+                "op": "if",
+                "condition": {
+                  "id": "n111",
+                  "op": "lt",
+                  "left": {
+                    "id": "n109",
+                    "op": "arg",
+                    "parameter": "amount"
+                  },
+                  "right": {
+                    "id": "n110",
+                    "op": "const",
+                    "type": "i32",
+                    "value": 75000
+                  }
+                },
+                "then": {
+                  "id": "n112",
+                  "op": "const",
+                  "type": "i32",
+                  "value": 0
+                },
+                "else": {
+                  "id": "n121",
+                  "op": "if",
+                  "condition": {
+                    "id": "n113",
+                    "op": "arg",
+                    "parameter": "member"
+                  },
+                  "then": {
+                    "id": "n119",
+                    "op": "if",
+                    "condition": {
+                      "id": "n116",
+                      "op": "lt",
+                      "left": {
+                        "id": "n114",
+                        "op": "arg",
+                        "parameter": "amount"
+                      },
+                      "right": {
+                        "id": "n115",
+                        "op": "const",
+                        "type": "i32",
+                        "value": 100000
+                      }
+                    },
+                    "then": {
+                      "id": "n117",
+                      "op": "const",
+                      "type": "i32",
+                      "value": 0
+                    },
+                    "else": {
+                      "id": "n118",
+                      "op": "const",
+                      "type": "i32",
+                      "value": 3000
+                    }
+                  },
+                  "else": {
+                    "id": "n120",
+                    "op": "const",
+                    "type": "i32",
+                    "value": 3000
+                  }
+                }
+              },
+              "else": {
+                "id": "n123",
+                "op": "const",
+                "type": "i32",
+                "value": 0
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}
