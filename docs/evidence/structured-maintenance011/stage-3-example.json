@@ -1,0 +1,58 @@
+{
+  "proposal": {
+    "operations": [
+      {
+        "op": "InsertBranch",
+        "function": "coupon",
+        "node": "n30",
+        "id": "maintenance_coupon_branch",
+        "condition": {
+          "id": "maintenance_coupon_eligible",
+          "op": "le",
+          "left": {
+            "id": "maintenance_coupon_cut",
+            "op": "const",
+            "type": "i32",
+            "value": 100000
+          },
+          "right": {
+            "id": "maintenance_coupon_amount",
+            "op": "arg",
+            "parameter": "amount"
+          }
+        },
+        "then": {
+          "id": "maintenance_coupon_award",
+          "op": "const",
+          "type": "i32",
+          "value": 5000
+        }
+      }
+    ]
+  },
+  "authority": {
+    "version": 1,
+    "sourceSha256": "cbb76e2677cade57a3421384ad252a576323a6365830faea7e8f0dea889b7c5f",
+    "contractSha256": "e7b2911e5c353ec2055d958a1b504a48e903f34c36d99413ca9a7dc47f471639",
+    "grants": [
+      {
+        "op": "InsertBranch",
+        "function": "coupon",
+        "node": "n30",
+        "targetSha256": "58e87775113fb1e6430e36c8401fa8ed1d6684d7796edc9cdf6e4ac6f11fab05"
+      }
+    ],
+    "externalSha256": null,
+    "nextContractSha256": null
+  },
+  "receipt": {
+    "status": "ok",
+    "sourceSha256": "cbb76e2677cade57a3421384ad252a576323a6365830faea7e8f0dea889b7c5f",
+    "candidateSha256": "c76d1d2f19f43328fed67f0f75a8f0ac60c493b102edc8cf8d2de2bdaf29dea2",
+    "contractSha256": "e7b2911e5c353ec2055d958a1b504a48e903f34c36d99413ca9a7dc47f471639",
+    "approvalSha256": "2a80f823ac97f0223f6c14c59fc16f5d5e26d4f34a6943db8926b65cb276d4b2",
+    "proposalSha256": "a50cb97d8f5f73afeff24aead0e4c508cd2a271459addbc835e30dcca0bed0ed",
+    "casesSha256": "e39a49beac2b37b77b76d65feb4647f977c6cfc40216996c70748c194f4ff9af",
+    "acceptance": "pass"
+  }
+}

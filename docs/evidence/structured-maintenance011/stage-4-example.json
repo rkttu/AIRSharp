@@ -1,0 +1,49 @@
+{
+  "proposal": {
+    "operations": [
+      {
+        "op": "ReplaceFunction",
+        "function": "vat_numerator",
+        "body": {
+          "id": "maintenance_vat",
+          "op": "mul",
+          "left": {
+            "id": "maintenance_vat_amount",
+            "op": "arg",
+            "parameter": "amount"
+          },
+          "right": {
+            "id": "maintenance_vat_rate",
+            "op": "const",
+            "type": "i32",
+            "value": 10
+          }
+        }
+      }
+    ]
+  },
+  "authority": {
+    "version": 1,
+    "sourceSha256": "c76d1d2f19f43328fed67f0f75a8f0ac60c493b102edc8cf8d2de2bdaf29dea2",
+    "contractSha256": "e7b2911e5c353ec2055d958a1b504a48e903f34c36d99413ca9a7dc47f471639",
+    "grants": [
+      {
+        "op": "ReplaceFunction",
+        "function": "vat_numerator",
+        "targetSha256": "882578796be6710490b216780b4995b0992071f640aff219dfbd495d58fcf1e2"
+      }
+    ],
+    "externalSha256": null,
+    "nextContractSha256": null
+  },
+  "receipt": {
+    "status": "ok",
+    "sourceSha256": "c76d1d2f19f43328fed67f0f75a8f0ac60c493b102edc8cf8d2de2bdaf29dea2",
+    "candidateSha256": "b28e1930330183894a6cdd23e7f9405b37c1789dd0250a7166eec6f080cae826",
+    "contractSha256": "e7b2911e5c353ec2055d958a1b504a48e903f34c36d99413ca9a7dc47f471639",
+    "approvalSha256": "1b2c5da2b11f2b3415594c2a008e9e21657a43421dca476221f0a1c3a7fcfd3b",
+    "proposalSha256": "7ae7b1c1bba95c8584c8871657cd3a2222f941c635627b0497750cf95c1c9be0",
+    "casesSha256": "5796a261c47ead4950b8ea579ba6b82258db12a9ba7413c1877727525b37f9a2",
+    "acceptance": "pass"
+  }
+}

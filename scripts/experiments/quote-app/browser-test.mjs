@@ -5,9 +5,10 @@ import { createServer } from "node:net";
 import path from "node:path";
 import assert from "node:assert/strict";
 
-const [firstApp, nextApp, destination, policy] = process.argv.slice(2).map((v, i) => i < 3 ? path.resolve(v) : Number(v));
-const expected = JSON.parse(readFileSync(new URL("../../../specs/009-quote-app-study/oracle.json", import.meta.url), "utf8"));
-assert([1, 2].includes(policy));
+const [firstApp, nextApp, destination, policy, scenario] = process.argv.slice(2).map((v, i) => i === 3 ? Number(v) : path.resolve(v));
+const expected = JSON.parse(readFileSync(scenario ?? new URL("../../../specs/009-quote-app-study/oracle.json", import.meta.url), "utf8"));
+const originalPolicy = expected.originalPolicy ?? 1;
+assert([1, 2, 3].includes(policy));
 mkdirSync(destination);
 const checks = [];
 const errors = [];
@@ -158,9 +159,8 @@ async function print(name) {
     checks.push({id:"printed-"+name,passed:true});
 }
 
-try {
-    await startHost(firstApp);
-    for (const sample of expected.positive) {
+async function verifyCases(rows) {
+    for (const sample of rows) {
         const {item, ...changes}=sample.changes;
         const input={...expected.sample,...changes};
         if(item) input.items=[{description:"검증 품목",unitPrice:item,quantity:1}];
@@ -168,12 +168,20 @@ try {
         assert.deepEqual(observed,sample.expected,sample.id);
         checks.push({id:"api-"+sample.id,passed:true,observed});
     }
+}
+const oldCases = expected.positive.filter(row => !scenario || row.expected.policy <= originalPolicy);
+const nextCases = expected.positive.filter(row => scenario && row.expected.policy > originalPolicy);
+try {
+    await startHost(firstApp);
+    await verifyCases(oldCases);
     for (const [index, changes] of expected.negative.entries()) {
         const observed=await request("/api/quotes",{...expected.sample,...changes},400);
         assert(observed.error);
         checks.push({id:"api-reject-"+(index+1),passed:true,error:observed.error});
     }
     assert.equal((await request("/api/quotes")).length,0);
+    const historical = expected.previousVersion ? await request("/api/quotes",expected.previousVersion.input) : null;
+    if(historical) assert.deepEqual(historical.amounts,expected.previousVersion.expected);
     cdp=await protocol();
     await ready();
     await click("sample");
@@ -185,17 +193,17 @@ try {
     await field("#rows .qrow:last-child .unit-price","1000");
     await field("#rows .qrow:last-child .quantity","2");
     await click("calculate");
-    await readAmounts({subtotal:152000,discount:15200,couponDiscount:3000,shipping:0,vat:13380,total:147180,policy:1},"UI added item");
+    await readAmounts(expected.addedExpected ?? {subtotal:152000,discount:15200,couponDiscount:3000,shipping:0,vat:13380,total:147180,policy:1},"UI added item");
     await js("document.querySelector('#rows .qrow:last-child .remove').click()");
     await until("remove item",()=>js("document.querySelectorAll('#rows .qrow').length===2"));
     await field("#rows .qrow:last-child .quantity","0");
     await click("save");
     await sleep(400);
-    assert.equal((await request("/api/quotes")).length,0,"invalid quantity must not save");
+    assert.equal((await request("/api/quotes")).length,historical ? 1 : 0,"invalid quantity must not save");
     checks.push({id:"invalid UI quantity",passed:true});
     await field("#rows .qrow:last-child .quantity","2");
     await click("calculate");
-    const old=expected.positive.find(c=>c.id==="sample_v1").expected;
+    const old=expected.positive.find(c=>c.id===("sample_v"+originalPolicy)).expected;
     const current=expected.positive.find(c=>c.id===("sample_v"+policy)).expected;
     await readAmounts(old,"original calculation");
     await click("save");
@@ -210,7 +218,13 @@ try {
     await until("host stopped by button",async()=>host.exitCode!==null,7000);
     checks.push({id:"host stopped by UI",passed:true});
     await startHost(nextApp);
+    await verifyCases(nextCases);
     await ready();
+    if(historical) {
+        await open(historical.id);
+        await readAmounts(expected.previousVersion.expected,"restore older policy 1");
+        assert.deepEqual(await request("/api/quotes/"+historical.id),historical);
+    }
     await open(originalId);
     await readAmounts(old,"restore price snapshot after restart");
     assert.deepEqual(await request("/api/quotes/"+originalId),original);

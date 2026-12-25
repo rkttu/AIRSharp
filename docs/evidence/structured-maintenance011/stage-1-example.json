@@ -1,0 +1,37 @@
+{
+  "proposal": {
+    "operations": [
+      {
+        "op": "SetConstant",
+        "function": "rate",
+        "node": "n10",
+        "value": 18
+      }
+    ]
+  },
+  "authority": {
+    "version": 1,
+    "sourceSha256": "d5886c4e9d16228499aef8acf558f470527a89064b5894c2769a0c420eaa343c",
+    "contractSha256": "e7b2911e5c353ec2055d958a1b504a48e903f34c36d99413ca9a7dc47f471639",
+    "grants": [
+      {
+        "op": "SetConstant",
+        "function": "rate",
+        "node": "n10",
+        "targetSha256": "a3e428d7d59138cae0b91c12920537e5ac5a2cd619d81f9e0634a06ae17efb60"
+      }
+    ],
+    "externalSha256": null,
+    "nextContractSha256": null
+  },
+  "receipt": {
+    "status": "ok",
+    "sourceSha256": "d5886c4e9d16228499aef8acf558f470527a89064b5894c2769a0c420eaa343c",
+    "candidateSha256": "1d001f6a0701f26e5de663ab086aea0ae361250938838ad0d2144cf8dd7120c2",
+    "contractSha256": "e7b2911e5c353ec2055d958a1b504a48e903f34c36d99413ca9a7dc47f471639",
+    "approvalSha256": "c363ec8787348e37397ba1d6ff6bec1b04ce4d9d3bce243695cd0e977edab078",
+    "proposalSha256": "5e3dd11b86ea7d694333dccb5d91143abbd59e78f05e5fd030dc16557b263a7a",
+    "casesSha256": "e2b55477afebf19d8f9bb45848d212376e4aeca248e0413e92d2f8ce7484a323",
+    "acceptance": "pass"
+  }
+}

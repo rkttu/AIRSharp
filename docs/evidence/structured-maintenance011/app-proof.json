@@ -1,0 +1,2407 @@
+{
+  "policyStages": [
+    {
+      "status": "ok",
+      "sourceSha256": "d5886c4e9d16228499aef8acf558f470527a89064b5894c2769a0c420eaa343c",
+      "candidateSha256": "1d001f6a0701f26e5de663ab086aea0ae361250938838ad0d2144cf8dd7120c2",
+      "contractSha256": "e7b2911e5c353ec2055d958a1b504a48e903f34c36d99413ca9a7dc47f471639",
+      "approvalSha256": "c363ec8787348e37397ba1d6ff6bec1b04ce4d9d3bce243695cd0e977edab078",
+      "proposalSha256": "5e3dd11b86ea7d694333dccb5d91143abbd59e78f05e5fd030dc16557b263a7a",
+      "casesSha256": "e2b55477afebf19d8f9bb45848d212376e4aeca248e0413e92d2f8ce7484a323",
+      "acceptance": "pass"
+    },
+    {
+      "status": "ok",
+      "sourceSha256": "1d001f6a0701f26e5de663ab086aea0ae361250938838ad0d2144cf8dd7120c2",
+      "candidateSha256": "cbb76e2677cade57a3421384ad252a576323a6365830faea7e8f0dea889b7c5f",
+      "contractSha256": "e7b2911e5c353ec2055d958a1b504a48e903f34c36d99413ca9a7dc47f471639",
+      "approvalSha256": "0e58a7760878caec37389289c0020e7150dea426e4a24ce2150c92c24a50ee79",
+      "proposalSha256": "fccc4c0232a7478ea95097811b80e1533b35350544c3bcb238598f021086faa2",
+      "casesSha256": "32e1da4446e17a957b8d041286448b1d6a4af95491cbdebb22b490fb29c36d44",
+      "acceptance": "pass"
+    },
+    {
+      "status": "ok",
+      "sourceSha256": "cbb76e2677cade57a3421384ad252a576323a6365830faea7e8f0dea889b7c5f",
+      "candidateSha256": "c76d1d2f19f43328fed67f0f75a8f0ac60c493b102edc8cf8d2de2bdaf29dea2",
+      "contractSha256": "e7b2911e5c353ec2055d958a1b504a48e903f34c36d99413ca9a7dc47f471639",
+      "approvalSha256": "2a80f823ac97f0223f6c14c59fc16f5d5e26d4f34a6943db8926b65cb276d4b2",
+      "proposalSha256": "a50cb97d8f5f73afeff24aead0e4c508cd2a271459addbc835e30dcca0bed0ed",
+      "casesSha256": "e39a49beac2b37b77b76d65feb4647f977c6cfc40216996c70748c194f4ff9af",
+      "acceptance": "pass"
+    },
+    {
+      "status": "ok",
+      "sourceSha256": "c76d1d2f19f43328fed67f0f75a8f0ac60c493b102edc8cf8d2de2bdaf29dea2",
+      "candidateSha256": "b28e1930330183894a6cdd23e7f9405b37c1789dd0250a7166eec6f080cae826",
+      "contractSha256": "e7b2911e5c353ec2055d958a1b504a48e903f34c36d99413ca9a7dc47f471639",
+      "approvalSha256": "1b2c5da2b11f2b3415594c2a008e9e21657a43421dca476221f0a1c3a7fcfd3b",
+      "proposalSha256": "7ae7b1c1bba95c8584c8871657cd3a2222f941c635627b0497750cf95c1c9be0",
+      "casesSha256": "5796a261c47ead4950b8ea579ba6b82258db12a9ba7413c1877727525b37f9a2",
+      "acceptance": "pass"
+    }
+  ],
+  "build": {
+    "receiptVersion": "0.1",
+    "backend": "cil",
+    "targetFramework": "net10.0",
+    "toolVersions": {
+      "air": "0.1.0-prototype",
+      "sdk": "10.0.405",
+      "ilVerify": "10.0.16"
+    },
+    "ir": {
+      "rawSha256": "b28e1930330183894a6cdd23e7f9405b37c1789dd0250a7166eec6f080cae826",
+      "canonicalSha256": "2daefc1efab0dfb3aaa8d15e4359991ef78fc40dec4dedf5d2102a2a24903e63",
+      "bodies": {
+        "line": "1aae811cbae951343d70048a6277af13699af80e061d34ecacf5ada25587501d",
+        "accumulate": "b691e8e52543f6e9c187b1be603df40bbbb1d10bbe9de414b80f881fc429ea6d",
+        "rate": "169f1a2fae46ceb1a5c2a46c5d05758a90b5bc8379cb798b9215da8287c75954",
+        "discount_numerator": "972018dc0611ef222cc05de0d4cee8fd8f9c95fa3e11f9d91b7f2d3457bf123d",
+        "subtract": "8eab97e1b25760b0b4b9a1739f0784a21f599b9150e854c58e8d1883c8f5e90e",
+        "coupon": "94512a4913c773cfdc5e67591e60ea6fe0f51593db89d809a8335cf0a25d054d",
+        "shipping": "ba5c3ff1c7bed8d343e2aefa2610232cc79388046ea4bee524045bed5e77e568",
+        "vat_numerator": "afe47fbbd98109a461897b0eac9b4f43e0414b571c8005a71ef4f1b9aefc4da4",
+        "total": "9c9b5b51dda5b504e7e4d0f97ac52efcd039435d4d10e323ec17728cbb24d698"
+      }
+    },
+    "contract": {
+      "contractRawSha256": "e7b2911e5c353ec2055d958a1b504a48e903f34c36d99413ca9a7dc47f471639",
+      "contractCanonicalSha256": "b522ff490d5756894c9126c9a4df70cb53fba447d9ba80202fb2e5c1d5334fdb",
+      "expectedSha256": "e7b2911e5c353ec2055d958a1b504a48e903f34c36d99413ca9a7dc47f471639"
+    },
+    "phases": {
+      "validation": "pass",
+      "generation": "pass",
+      "metadata": "pass",
+      "ilVerify": "pass",
+      "conformance": "not-run"
+    },
+    "diagnostics": [],
+    "artifacts": [
+      {
+        "path": "module.dll",
+        "sha256": "d18d6e0f5bc9abfcc2c38bf297809ef8b83ada591997ba1330b0292117145dd3"
+      }
+    ],
+    "corpusSha256": null
+  },
+  "qa": {
+    "conversation": {
+      "qa": {
+        "passed": true,
+        "seconds": 9.605283799999999,
+        "port": 9222,
+        "browser": {
+          "protocolVersion": "1.3",
+          "product": "Edg/159.0.4402.78",
+          "revision": "@61046c966d521af1a09faa023fb22cbcbb7fe70e",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+          "jsVersion": "15.9.17.7"
+        },
+        "expectedPolicy": 3,
+        "checks": [
+          {
+            "id": "api-sample_v1",
+            "passed": true,
+            "observed": {
+              "lines": [
+                120000,
+                30000
+              ],
+              "subtotal": 150000,
+              "rate": 10,
+              "discount": 15000,
+              "couponDiscount": 3000,
+              "net": 132000,
+              "shipping": 0,
+              "vat": 13200,
+              "total": 145200,
+              "policy": 1
+            }
+          },
+          {
+            "id": "api-sample_v2",
+            "passed": true,
+            "observed": {
+              "lines": [
+                120000,
+                30000
+              ],
+              "subtotal": 150000,
+              "rate": 15,
+              "discount": 22500,
+              "couponDiscount": 3000,
+              "net": 124500,
+              "shipping": 0,
+              "vat": 12450,
+              "total": 136950,
+              "policy": 2
+            }
+          },
+          {
+            "id": "api-reject-1",
+            "passed": true,
+            "error": "유효기간은 발행일 이후 날짜로 입력해 주세요."
+          },
+          {
+            "id": "api-reject-2",
+            "passed": true,
+            "error": "공급자, 거래처와 견적번호를 입력해 주세요."
+          },
+          {
+            "id": "api-reject-3",
+            "passed": true,
+            "error": "품목명과 단가, 1에서 1,000 사이의 수량을 확인해 주세요."
+          },
+          {
+            "id": "api-reject-4",
+            "passed": true,
+            "error": "품목명과 단가, 1에서 1,000 사이의 수량을 확인해 주세요."
+          },
+          {
+            "id": "api-reject-5",
+            "passed": true,
+            "error": "품목명과 단가, 1에서 1,000 사이의 수량을 확인해 주세요."
+          },
+          {
+            "id": "api-reject-6",
+            "passed": true,
+            "error": "견적 품목의 합계는 1억 원까지 입력할 수 있습니다."
+          },
+          {
+            "id": "UI added item",
+            "passed": true,
+            "observed": {
+              "subtotal": 152000,
+              "discount": 22800,
+              "couponDiscount": 3000,
+              "shipping": 0,
+              "vat": 12620,
+              "total": 138820,
+              "policy": 2
+            },
+            "expected": {
+              "subtotal": 152000,
+              "discount": 22800,
+              "couponDiscount": 3000,
+              "shipping": 0,
+              "vat": 12620,
+              "total": 138820,
+              "policy": 2
+            }
+          },
+          {
+            "id": "invalid UI quantity",
+            "passed": true
+          },
+          {
+            "id": "original calculation",
+            "passed": true,
+            "observed": {
+              "subtotal": 150000,
+              "discount": 22500,
+              "couponDiscount": 3000,
+              "shipping": 0,
+              "vat": 12450,
+              "total": 136950,
+              "policy": 2
+            },
+            "expected": {
+              "subtotal": 150000,
+              "discount": 22500,
+              "couponDiscount": 3000,
+              "shipping": 0,
+              "vat": 12450,
+              "total": 136950,
+              "policy": 2
+            }
+          },
+          {
+            "id": "original saved",
+            "passed": true,
+            "quoteId": "8dad5a0f-c8d7-43e5-9e86-40ecdb71fe49"
+          },
+          {
+            "id": "printed-original-quote",
+            "passed": true
+          },
+          {
+            "id": "host stopped by UI",
+            "passed": true
+          },
+          {
+            "id": "api-tier_0_coupon_0_49999",
+            "passed": true,
+            "observed": {
+              "lines": [
+                49999
+              ],
+              "subtotal": 49999,
+              "rate": 0,
+              "discount": 0,
+              "couponDiscount": 0,
+              "net": 49999,
+              "shipping": 3000,
+              "vat": 5000,
+              "total": 57999,
+              "policy": 3
+            }
+          },
+          {
+            "id": "api-tier_0_coupon_0_50000",
+            "passed": true,
+            "observed": {
+              "lines": [
+                50000
+              ],
+              "subtotal": 50000,
+              "rate": 0,
+              "discount": 0,
+              "couponDiscount": 0,
+              "net": 50000,
+              "shipping": 3000,
+              "vat": 5000,
+              "total": 58000,
+              "policy": 3
+            }
+          },
+          {
+            "id": "api-tier_0_coupon_0_99999",
+            "passed": true,
+            "observed": {
+              "lines": [
+                99999
+              ],
+              "subtotal": 99999,
+              "rate": 0,
+              "discount": 0,
+              "couponDiscount": 0,
+              "net": 99999,
+              "shipping": 3000,
+              "vat": 10000,
+              "total": 112999,
+              "policy": 3
+            }
+          },
+          {
+            "id": "api-tier_0_coupon_0_100000",
+            "passed": true,
+            "observed": {
+              "lines": [
+                100000
+              ],
+              "subtotal": 100000,
+              "rate": 0,
+              "discount": 0,
+              "couponDiscount": 0,
+              "net": 100000,
+              "shipping": 3000,
+              "vat": 10000,
+              "total": 113000,
+              "policy": 3
+            }
+          },
+          {
+            "id": "api-tier_0_coupon_0_119999",
+            "passed": true,
+            "observed": {
+              "lines": [
+                119999
+              ],
+              "subtotal": 119999,
+              "rate": 0,
+              "discount": 0,
+              "couponDiscount": 0,
+              "net": 119999,
+              "shipping": 3000,
+              "vat": 12000,
+              "total": 134999,
+              "policy": 3
+            }
+          },
+          {
+            "id": "api-tier_0_coupon_0_120000",
+            "passed": true,
+            "observed": {
+              "lines": [
+                120000
+              ],
+              "subtotal": 120000,
+              "rate": 0,
+              "discount": 0,
+              "couponDiscount": 0,
+              "net": 120000,
+              "shipping": 0,
+              "vat": 12000,
+              "total": 132000,
+              "policy": 3
+            }
+          },
+          {
+            "id": "api-tier_0_coupon_0_124999",
+            "passed": true,
+            "observed": {
+              "lines": [
+                124999
+              ],
+              "subtotal": 124999,
+              "rate": 0,
+              "discount": 0,
+              "couponDiscount": 0,
+              "net": 124999,
+              "shipping": 0,
+              "vat": 12500,
+              "total": 137499,
+              "policy": 3
+            }
+          },
+          {
+            "id": "api-tier_0_coupon_0_125000",
+            "passed": true,
+            "observed": {
+              "lines": [
+                125000
+              ],
+              "subtotal": 125000,
+              "rate": 0,
+              "discount": 0,
+              "couponDiscount": 0,
+              "net": 125000,
+              "shipping": 0,
+              "vat": 12500,
+              "total": 137500,
+              "policy": 3
+            }
+          },
+          {
+            "id": "api-tier_0_coupon_1_49999",
+            "passed": true,
+            "observed": {
+              "lines": [
+                49999
+              ],
+              "subtotal": 49999,
+              "rate": 0,
+              "discount": 0,
+              "couponDiscount": 0,
+              "net": 49999,
+              "shipping": 3000,
+              "vat": 5000,
+              "total": 57999,
+              "policy": 3
+            }
+          },
+          {
+            "id": "api-tier_0_coupon_1_50000",
+            "passed": true,
+            "observed": {
+              "lines": [
+                50000
+              ],
+              "subtotal": 50000,
+              "rate": 0,
+              "discount": 0,
+              "couponDiscount": 3000,
+              "net": 47000,
+              "shipping": 3000,
+              "vat": 4700,
+              "total": 54700,
+              "policy": 3
+            }
+          },
+          {
+            "id": "api-tier_0_coupon_1_99999",
+            "passed": true,
+            "observed": {
+              "lines": [
+                99999
+              ],
+              "subtotal": 99999,
+              "rate": 0,
+              "discount": 0,
+              "couponDiscount": 3000,
+              "net": 96999,
+              "shipping": 3000,
+              "vat": 9700,
+              "total": 109699,
+              "policy": 3
+            }
+          },
+          {
+            "id": "api-tier_0_coupon_1_100000",
+            "passed": true,
+            "observed": {
+              "lines": [
+                100000
+              ],
+              "subtotal": 100000,
+              "rate": 0,
+              "discount": 0,
+              "couponDiscount": 5000,
+              "net": 95000,
+              "shipping": 3000,
+              "vat": 9500,
+              "total": 107500,
+              "policy": 3
+            }
+          },
+          {
+            "id": "api-tier_0_coupon_1_119999",
+            "passed": true,
+            "observed": {
+              "lines": [
+                119999
+              ],
+              "subtotal": 119999,
+              "rate": 0,
+              "discount": 0,
+              "couponDiscount": 5000,
+              "net": 114999,
+              "shipping": 3000,
+              "vat": 11500,
+              "total": 129499,
+              "policy": 3
+            }
+          },
+          {
+            "id": "api-tier_0_coupon_1_120000",
+            "passed": true,
+            "observed": {
+              "lines": [
+                120000
+              ],
+              "subtotal": 120000,
+              "rate": 0,
+              "discount": 0,
+              "couponDiscount": 5000,
+              "net": 115000,
+              "shipping": 3000,
+              "vat": 11500,
+              "total": 129500,
+              "policy": 3
+            }
+          },
+          {
+            "id": "api-tier_0_coupon_1_124999",
+            "passed": true,
+            "observed": {
+              "lines": [
+                124999
+              ],
+              "subtotal": 124999,
+              "rate": 0,
+              "discount": 0,
+              "couponDiscount": 5000,
+              "net": 119999,
+              "shipping": 3000,
+              "vat": 12000,
+              "total": 134999,
+              "policy": 3
+            }
+          },
+          {
+            "id": "api-tier_0_coupon_1_125000",
+            "passed": true,
+            "observed": {
+              "lines": [
+                125000
+              ],
+              "subtotal": 125000,
+              "rate": 0,
+              "discount": 0,
+              "couponDiscount": 5000,
+              "net": 120000,
+              "shipping": 0,
+              "vat": 12000,
+              "total": 132000,
+              "policy": 3
+            }
+          },
+          {
+            "id": "api-tier_1_coupon_1_49999",
+            "passed": true,
+            "observed": {
+              "lines": [
+                49999
+              ],
+              "subtotal": 49999,
+              "rate": 5,
+              "discount": 2500,
+              "couponDiscount": 0,
+              "net": 47499,
+              "shipping": 3000,
+              "vat": 4750,
+              "total": 55249,
+              "policy": 3
+            }
+          },
+          {
+            "id": "api-tier_1_coupon_1_50000",
+            "passed": true,
+            "observed": {
+              "lines": [
+                50000
+              ],
+              "subtotal": 50000,
+              "rate": 5,
+              "discount": 2500,
+              "couponDiscount": 0,
+              "net": 47500,
+              "shipping": 3000,
+              "vat": 4750,
+              "total": 55250,
+              "policy": 3
+            }
+          },
+          {
+            "id": "api-tier_1_coupon_1_99999",
+            "passed": true,
+            "observed": {
+              "lines": [
+                99999
+              ],
+              "subtotal": 99999,
+              "rate": 5,
+              "discount": 5000,
+              "couponDiscount": 3000,
+              "net": 91999,
+              "shipping": 3000,
+              "vat": 9200,
+              "total": 104199,
+              "policy": 3
+            }
+          },
+          {
+            "id": "api-tier_1_coupon_1_100000",
+            "passed": true,
+            "observed": {
+              "lines": [
+                100000
+              ],
+              "subtotal": 100000,
+              "rate": 5,
+              "discount": 5000,
+              "couponDiscount": 3000,
+              "net": 92000,
+              "shipping": 3000,
+              "vat": 9200,
+              "total": 104200,
+              "policy": 3
+            }
+          },
+          {
+            "id": "api-tier_1_coupon_1_119999",
+            "passed": true,
+            "observed": {
+              "lines": [
+                119999
+              ],
+              "subtotal": 119999,
+              "rate": 5,
+              "discount": 6000,
+              "couponDiscount": 5000,
+              "net": 108999,
+              "shipping": 3000,
+              "vat": 10900,
+              "total": 122899,
+              "policy": 3
+            }
+          },
+          {
+            "id": "api-tier_1_coupon_1_120000",
+            "passed": true,
+            "observed": {
+              "lines": [
+                120000
+              ],
+              "subtotal": 120000,
+              "rate": 5,
+              "discount": 6000,
+              "couponDiscount": 5000,
+              "net": 109000,
+              "shipping": 3000,
+              "vat": 10900,
+              "total": 122900,
+              "policy": 3
+            }
+          },
+          {
+            "id": "api-tier_1_coupon_1_124999",
+            "passed": true,
+            "observed": {
+              "lines": [
+                124999
+              ],
+              "subtotal": 124999,
+              "rate": 5,
+              "discount": 6250,
+              "couponDiscount": 5000,
+              "net": 113749,
+              "shipping": 3000,
+              "vat": 11375,
+              "total": 128124,
+              "policy": 3
+            }
+          },
+          {
+            "id": "api-tier_1_coupon_1_125000",
+            "passed": true,
+            "observed": {
+              "lines": [
+                125000
+              ],
+              "subtotal": 125000,
+              "rate": 5,
+              "discount": 6250,
+              "couponDiscount": 5000,
+              "net": 113750,
+              "shipping": 3000,
+              "vat": 11375,
+              "total": 128125,
+              "policy": 3
+            }
+          },
+          {
+            "id": "api-tier_2_coupon_0_49999",
+            "passed": true,
+            "observed": {
+              "lines": [
+                49999
+              ],
+              "subtotal": 49999,
+              "rate": 18,
+              "discount": 9000,
+              "couponDiscount": 0,
+              "net": 40999,
+              "shipping": 3000,
+              "vat": 4100,
+              "total": 48099,
+              "policy": 3
+            }
+          },
+          {
+            "id": "api-tier_2_coupon_0_50000",
+            "passed": true,
+            "observed": {
+              "lines": [
+                50000
+              ],
+              "subtotal": 50000,
+              "rate": 18,
+              "discount": 9000,
+              "couponDiscount": 0,
+              "net": 41000,
+              "shipping": 3000,
+              "vat": 4100,
+              "total": 48100,
+              "policy": 3
+            }
+          },
+          {
+            "id": "api-tier_2_coupon_0_99999",
+            "passed": true,
+            "observed": {
+              "lines": [
+                99999
+              ],
+              "subtotal": 99999,
+              "rate": 18,
+              "discount": 18000,
+              "couponDiscount": 0,
+              "net": 81999,
+              "shipping": 3000,
+              "vat": 8200,
+              "total": 93199,
+              "policy": 3
+            }
+          },
+          {
+            "id": "api-tier_2_coupon_0_100000",
+            "passed": true,
+            "observed": {
+              "lines": [
+                100000
+              ],
+              "subtotal": 100000,
+              "rate": 18,
+              "discount": 18000,
+              "couponDiscount": 0,
+              "net": 82000,
+              "shipping": 3000,
+              "vat": 8200,
+              "total": 93200,
+              "policy": 3
+            }
+          },
+          {
+            "id": "api-tier_2_coupon_0_119999",
+            "passed": true,
+            "observed": {
+              "lines": [
+                119999
+              ],
+              "subtotal": 119999,
+              "rate": 18,
+              "discount": 21600,
+              "couponDiscount": 0,
+              "net": 98399,
+              "shipping": 3000,
+              "vat": 9840,
+              "total": 111239,
+              "policy": 3
+            }
+          },
+          {
+            "id": "api-tier_2_coupon_0_120000",
+            "passed": true,
+            "observed": {
+              "lines": [
+                120000
+              ],
+              "subtotal": 120000,
+              "rate": 18,
+              "discount": 21600,
+              "couponDiscount": 0,
+              "net": 98400,
+              "shipping": 3000,
+              "vat": 9840,
+              "total": 111240,
+              "policy": 3
+            }
+          },
+          {
+            "id": "api-tier_2_coupon_0_124999",
+            "passed": true,
+            "observed": {
+              "lines": [
+                124999
+              ],
+              "subtotal": 124999,
+              "rate": 18,
+              "discount": 22500,
+              "couponDiscount": 0,
+              "net": 102499,
+              "shipping": 3000,
+              "vat": 10250,
+              "total": 115749,
+              "policy": 3
+            }
+          },
+          {
+            "id": "api-tier_2_coupon_0_125000",
+            "passed": true,
+            "observed": {
+              "lines": [
+                125000
+              ],
+              "subtotal": 125000,
+              "rate": 18,
+              "discount": 22500,
+              "couponDiscount": 0,
+              "net": 102500,
+              "shipping": 3000,
+              "vat": 10250,
+              "total": 115750,
+              "policy": 3
+            }
+          },
+          {
+            "id": "api-tier_2_coupon_1_49999",
+            "passed": true,
+            "observed": {
+              "lines": [
+                49999
+              ],
+              "subtotal": 49999,
+              "rate": 18,
+              "discount": 9000,
+              "couponDiscount": 0,
+              "net": 40999,
+              "shipping": 3000,
+              "vat": 4100,
+              "total": 48099,
+              "policy": 3
+            }
+          },
+          {
+            "id": "api-tier_2_coupon_1_50000",
+            "passed": true,
+            "observed": {
+              "lines": [
+                50000
+              ],
+              "subtotal": 50000,
+              "rate": 18,
+              "discount": 9000,
+              "couponDiscount": 0,
+              "net": 41000,
+              "shipping": 3000,
+              "vat": 4100,
+              "total": 48100,
+              "policy": 3
+            }
+          },
+          {
+            "id": "api-tier_2_coupon_1_99999",
+            "passed": true,
+            "observed": {
+              "lines": [
+                99999
+              ],
+              "subtotal": 99999,
+              "rate": 18,
+              "discount": 18000,
+              "couponDiscount": 3000,
+              "net": 78999,
+              "shipping": 3000,
+              "vat": 7900,
+              "total": 89899,
+              "policy": 3
+            }
+          },
+          {
+            "id": "api-tier_2_coupon_1_100000",
+            "passed": true,
+            "observed": {
+              "lines": [
+                100000
+              ],
+              "subtotal": 100000,
+              "rate": 18,
+              "discount": 18000,
+              "couponDiscount": 3000,
+              "net": 79000,
+              "shipping": 3000,
+              "vat": 7900,
+              "total": 89900,
+              "policy": 3
+            }
+          },
+          {
+            "id": "api-tier_2_coupon_1_119999",
+            "passed": true,
+            "observed": {
+              "lines": [
+                119999
+              ],
+              "subtotal": 119999,
+              "rate": 18,
+              "discount": 21600,
+              "couponDiscount": 3000,
+              "net": 95399,
+              "shipping": 3000,
+              "vat": 9540,
+              "total": 107939,
+              "policy": 3
+            }
+          },
+          {
+            "id": "api-tier_2_coupon_1_120000",
+            "passed": true,
+            "observed": {
+              "lines": [
+                120000
+              ],
+              "subtotal": 120000,
+              "rate": 18,
+              "discount": 21600,
+              "couponDiscount": 3000,
+              "net": 95400,
+              "shipping": 3000,
+              "vat": 9540,
+              "total": 107940,
+              "policy": 3
+            }
+          },
+          {
+            "id": "api-tier_2_coupon_1_124999",
+            "passed": true,
+            "observed": {
+              "lines": [
+                124999
+              ],
+              "subtotal": 124999,
+              "rate": 18,
+              "discount": 22500,
+              "couponDiscount": 5000,
+              "net": 97499,
+              "shipping": 3000,
+              "vat": 9750,
+              "total": 110249,
+              "policy": 3
+            }
+          },
+          {
+            "id": "api-tier_2_coupon_1_125000",
+            "passed": true,
+            "observed": {
+              "lines": [
+                125000
+              ],
+              "subtotal": 125000,
+              "rate": 18,
+              "discount": 22500,
+              "couponDiscount": 5000,
+              "net": 97500,
+              "shipping": 3000,
+              "vat": 9750,
+              "total": 110250,
+              "policy": 3
+            }
+          },
+          {
+            "id": "api-sample_v3",
+            "passed": true,
+            "observed": {
+              "lines": [
+                120000,
+                30000
+              ],
+              "subtotal": 150000,
+              "rate": 18,
+              "discount": 27000,
+              "couponDiscount": 5000,
+              "net": 118000,
+              "shipping": 3000,
+              "vat": 11800,
+              "total": 132800,
+              "policy": 3
+            }
+          },
+          {
+            "id": "restore older policy 1",
+            "passed": true,
+            "observed": {
+              "subtotal": 150000,
+              "discount": 15000,
+              "couponDiscount": 3000,
+              "shipping": 0,
+              "vat": 13200,
+              "total": 145200,
+              "policy": 1
+            },
+            "expected": {
+              "subtotal": 150000,
+              "discount": 15000,
+              "couponDiscount": 3000,
+              "shipping": 0,
+              "vat": 13200,
+              "total": 145200,
+              "policy": 1
+            }
+          },
+          {
+            "id": "restore price snapshot after restart",
+            "passed": true,
+            "observed": {
+              "subtotal": 150000,
+              "discount": 22500,
+              "couponDiscount": 3000,
+              "shipping": 0,
+              "vat": 12450,
+              "total": 136950,
+              "policy": 2
+            },
+            "expected": {
+              "subtotal": 150000,
+              "discount": 22500,
+              "couponDiscount": 3000,
+              "shipping": 0,
+              "vat": 12450,
+              "total": 136950,
+              "policy": 2
+            }
+          },
+          {
+            "id": "clone uses current policy",
+            "passed": true,
+            "observed": {
+              "subtotal": 150000,
+              "discount": 27000,
+              "couponDiscount": 5000,
+              "shipping": 3000,
+              "vat": 11800,
+              "total": 132800,
+              "policy": 3
+            },
+            "expected": {
+              "subtotal": 150000,
+              "discount": 27000,
+              "couponDiscount": 5000,
+              "shipping": 3000,
+              "vat": 11800,
+              "total": 132800,
+              "policy": 3
+            }
+          },
+          {
+            "id": "clone saved",
+            "passed": true,
+            "quoteId": "80317c65-e03b-4a79-8053-3756fab9e191"
+          },
+          {
+            "id": "edited revision uses current policy",
+            "passed": true,
+            "observed": {
+              "subtotal": 150000,
+              "discount": 27000,
+              "couponDiscount": 5000,
+              "shipping": 3000,
+              "vat": 11800,
+              "total": 132800,
+              "policy": 3
+            },
+            "expected": {
+              "subtotal": 150000,
+              "discount": 27000,
+              "couponDiscount": 5000,
+              "shipping": 3000,
+              "vat": 11800,
+              "total": 132800,
+              "policy": 3
+            }
+          },
+          {
+            "id": "revision saved",
+            "passed": true,
+            "quoteId": "8e1a781d-e11f-460b-b172-715420ef487b"
+          },
+          {
+            "id": "printed-revision-quote",
+            "passed": true
+          },
+          {
+            "id": "original snapshot unchanged",
+            "passed": true,
+            "originalId": "8dad5a0f-c8d7-43e5-9e86-40ecdb71fe49",
+            "revisionId": "8e1a781d-e11f-460b-b172-715420ef487b"
+          },
+          {
+            "id": "new draft uses current policy",
+            "passed": true,
+            "observed": {
+              "subtotal": 150000,
+              "discount": 27000,
+              "couponDiscount": 5000,
+              "shipping": 3000,
+              "vat": 11800,
+              "total": 132800,
+              "policy": 3
+            },
+            "expected": {
+              "subtotal": 150000,
+              "discount": 27000,
+              "couponDiscount": 5000,
+              "shipping": 3000,
+              "vat": 11800,
+              "total": 132800,
+              "policy": 3
+            }
+          }
+        ],
+        "original": {
+          "id": "8dad5a0f-c8d7-43e5-9e86-40ecdb71fe49",
+          "revision": 1,
+          "savedAt": "2026-12-25T14:40:51.9948357+00:00",
+          "input": {
+            "supplier": "가온테크",
+            "customer": "모아컴퍼니",
+            "number": "Q-2026-001",
+            "issuedOn": "2026-12-25",
+            "validUntil": "2027-01-24",
+            "tier": 2,
+            "coupon": true,
+            "policy": 2,
+            "items": [
+              {
+                "description": "장비 구축",
+                "unitPrice": 120000,
+                "quantity": 1
+              },
+              {
+                "description": "기술 지원",
+                "unitPrice": 15000,
+                "quantity": 2
+              }
+            ],
+            "parentId": null
+          },
+          "amounts": {
+            "lines": [
+              120000,
+              30000
+            ],
+            "subtotal": 150000,
+            "rate": 15,
+            "discount": 22500,
+            "couponDiscount": 3000,
+            "net": 124500,
+            "shipping": 0,
+            "vat": 12450,
+            "total": 136950,
+            "policy": 2
+          }
+        },
+        "clone": {
+          "id": "80317c65-e03b-4a79-8053-3756fab9e191",
+          "revision": 1,
+          "savedAt": "2026-12-25T14:40:56.4881609+00:00",
+          "input": {
+            "supplier": "가온테크",
+            "customer": "모아컴퍼니",
+            "number": "Q-2026-001-복제",
+            "issuedOn": "2026-12-25",
+            "validUntil": "2027-01-24",
+            "tier": 2,
+            "coupon": true,
+            "policy": 3,
+            "items": [
+              {
+                "description": "장비 구축",
+                "unitPrice": 120000,
+                "quantity": 1
+              },
+              {
+                "description": "기술 지원",
+                "unitPrice": 15000,
+                "quantity": 2
+              }
+            ],
+            "parentId": null
+          },
+          "amounts": {
+            "lines": [
+              120000,
+              30000
+            ],
+            "subtotal": 150000,
+            "rate": 18,
+            "discount": 27000,
+            "couponDiscount": 5000,
+            "net": 118000,
+            "shipping": 3000,
+            "vat": 11800,
+            "total": 132800,
+            "policy": 3
+          }
+        },
+        "changed": {
+          "id": "8e1a781d-e11f-460b-b172-715420ef487b",
+          "revision": 2,
+          "savedAt": "2026-12-25T14:40:56.9219237+00:00",
+          "input": {
+            "supplier": "가온테크",
+            "customer": "모아컴퍼니",
+            "number": "Q-2026-001",
+            "issuedOn": "2026-12-25",
+            "validUntil": "2027-01-24",
+            "tier": 2,
+            "coupon": true,
+            "policy": 3,
+            "items": [
+              {
+                "description": "장비 구축",
+                "unitPrice": 120000,
+                "quantity": 1
+              },
+              {
+                "description": "기술 지원",
+                "unitPrice": 15000,
+                "quantity": 2
+              }
+            ],
+            "parentId": "8dad5a0f-c8d7-43e5-9e86-40ecdb71fe49"
+          },
+          "amounts": {
+            "lines": [
+              120000,
+              30000
+            ],
+            "subtotal": 150000,
+            "rate": 18,
+            "discount": 27000,
+            "couponDiscount": 5000,
+            "net": 118000,
+            "shipping": 3000,
+            "vat": 11800,
+            "total": 132800,
+            "policy": 3
+          }
+        }
+      },
+      "pdf": [
+        {
+          "file": "original-quote.pdf",
+          "pages": 1,
+          "total": "136,950",
+          "missing": []
+        },
+        {
+          "file": "revision-quote.pdf",
+          "pages": 1,
+          "total": "132,800",
+          "missing": []
+        }
+      ]
+    },
+    "speckit": {
+      "qa": {
+        "passed": true,
+        "seconds": 9.2580522,
+        "port": 9227,
+        "browser": {
+          "protocolVersion": "1.3",
+          "product": "Edg/159.0.4402.78",
+          "revision": "@61046c966d521af1a09faa023fb22cbcbb7fe70e",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+          "jsVersion": "15.9.17.7"
+        },
+        "expectedPolicy": 3,
+        "checks": [
+          {
+            "id": "api-sample_v1",
+            "passed": true,
+            "observed": {
+              "lines": [
+                120000,
+                30000
+              ],
+              "subtotal": 150000,
+              "rate": 10,
+              "discount": 15000,
+              "couponDiscount": 3000,
+              "net": 132000,
+              "shipping": 0,
+              "vat": 13200,
+              "total": 145200,
+              "policy": 1
+            }
+          },
+          {
+            "id": "api-sample_v2",
+            "passed": true,
+            "observed": {
+              "lines": [
+                120000,
+                30000
+              ],
+              "subtotal": 150000,
+              "rate": 15,
+              "discount": 22500,
+              "couponDiscount": 3000,
+              "net": 124500,
+              "shipping": 0,
+              "vat": 12450,
+              "total": 136950,
+              "policy": 2
+            }
+          },
+          {
+            "id": "api-reject-1",
+            "passed": true,
+            "error": "유효기간은 발행일 이후 날짜로 입력해 주세요."
+          },
+          {
+            "id": "api-reject-2",
+            "passed": true,
+            "error": "공급자, 거래처와 견적번호를 입력해 주세요."
+          },
+          {
+            "id": "api-reject-3",
+            "passed": true,
+            "error": "품목명과 단가, 1에서 1,000 사이의 수량을 확인해 주세요."
+          },
+          {
+            "id": "api-reject-4",
+            "passed": true,
+            "error": "품목명과 단가, 1에서 1,000 사이의 수량을 확인해 주세요."
+          },
+          {
+            "id": "api-reject-5",
+            "passed": true,
+            "error": "품목명과 단가, 1에서 1,000 사이의 수량을 확인해 주세요."
+          },
+          {
+            "id": "api-reject-6",
+            "passed": true,
+            "error": "견적 품목의 합계는 1억 원까지 입력할 수 있습니다."
+          },
+          {
+            "id": "UI added item",
+            "passed": true,
+            "observed": {
+              "subtotal": 152000,
+              "discount": 22800,
+              "couponDiscount": 3000,
+              "shipping": 0,
+              "vat": 12620,
+              "total": 138820,
+              "policy": 2
+            },
+            "expected": {
+              "subtotal": 152000,
+              "discount": 22800,
+              "couponDiscount": 3000,
+              "shipping": 0,
+              "vat": 12620,
+              "total": 138820,
+              "policy": 2
+            }
+          },
+          {
+            "id": "invalid UI quantity",
+            "passed": true
+          },
+          {
+            "id": "original calculation",
+            "passed": true,
+            "observed": {
+              "subtotal": 150000,
+              "discount": 22500,
+              "couponDiscount": 3000,
+              "shipping": 0,
+              "vat": 12450,
+              "total": 136950,
+              "policy": 2
+            },
+            "expected": {
+              "subtotal": 150000,
+              "discount": 22500,
+              "couponDiscount": 3000,
+              "shipping": 0,
+              "vat": 12450,
+              "total": 136950,
+              "policy": 2
+            }
+          },
+          {
+            "id": "original saved",
+            "passed": true,
+            "quoteId": "03470672-bf2f-4497-88be-a5f1d052bdbe"
+          },
+          {
+            "id": "printed-original-quote",
+            "passed": true
+          },
+          {
+            "id": "host stopped by UI",
+            "passed": true
+          },
+          {
+            "id": "api-tier_0_coupon_0_49999",
+            "passed": true,
+            "observed": {
+              "lines": [
+                49999
+              ],
+              "subtotal": 49999,
+              "rate": 0,
+              "discount": 0,
+              "couponDiscount": 0,
+              "net": 49999,
+              "shipping": 3000,
+              "vat": 5000,
+              "total": 57999,
+              "policy": 3
+            }
+          },
+          {
+            "id": "api-tier_0_coupon_0_50000",
+            "passed": true,
+            "observed": {
+              "lines": [
+                50000
+              ],
+              "subtotal": 50000,
+              "rate": 0,
+              "discount": 0,
+              "couponDiscount": 0,
+              "net": 50000,
+              "shipping": 3000,
+              "vat": 5000,
+              "total": 58000,
+              "policy": 3
+            }
+          },
+          {
+            "id": "api-tier_0_coupon_0_99999",
+            "passed": true,
+            "observed": {
+              "lines": [
+                99999
+              ],
+              "subtotal": 99999,
+              "rate": 0,
+              "discount": 0,
+              "couponDiscount": 0,
+              "net": 99999,
+              "shipping": 3000,
+              "vat": 10000,
+              "total": 112999,
+              "policy": 3
+            }
+          },
+          {
+            "id": "api-tier_0_coupon_0_100000",
+            "passed": true,
+            "observed": {
+              "lines": [
+                100000
+              ],
+              "subtotal": 100000,
+              "rate": 0,
+              "discount": 0,
+              "couponDiscount": 0,
+              "net": 100000,
+              "shipping": 3000,
+              "vat": 10000,
+              "total": 113000,
+              "policy": 3
+            }
+          },
+          {
+            "id": "api-tier_0_coupon_0_119999",
+            "passed": true,
+            "observed": {
+              "lines": [
+                119999
+              ],
+              "subtotal": 119999,
+              "rate": 0,
+              "discount": 0,
+              "couponDiscount": 0,
+              "net": 119999,
+              "shipping": 3000,
+              "vat": 12000,
+              "total": 134999,
+              "policy": 3
+            }
+          },
+          {
+            "id": "api-tier_0_coupon_0_120000",
+            "passed": true,
+            "observed": {
+              "lines": [
+                120000
+              ],
+              "subtotal": 120000,
+              "rate": 0,
+              "discount": 0,
+              "couponDiscount": 0,
+              "net": 120000,
+              "shipping": 0,
+              "vat": 12000,
+              "total": 132000,
+              "policy": 3
+            }
+          },
+          {
+            "id": "api-tier_0_coupon_0_124999",
+            "passed": true,
+            "observed": {
+              "lines": [
+                124999
+              ],
+              "subtotal": 124999,
+              "rate": 0,
+              "discount": 0,
+              "couponDiscount": 0,
+              "net": 124999,
+              "shipping": 0,
+              "vat": 12500,
+              "total": 137499,
+              "policy": 3
+            }
+          },
+          {
+            "id": "api-tier_0_coupon_0_125000",
+            "passed": true,
+            "observed": {
+              "lines": [
+                125000
+              ],
+              "subtotal": 125000,
+              "rate": 0,
+              "discount": 0,
+              "couponDiscount": 0,
+              "net": 125000,
+              "shipping": 0,
+              "vat": 12500,
+              "total": 137500,
+              "policy": 3
+            }
+          },
+          {
+            "id": "api-tier_0_coupon_1_49999",
+            "passed": true,
+            "observed": {
+              "lines": [
+                49999
+              ],
+              "subtotal": 49999,
+              "rate": 0,
+              "discount": 0,
+              "couponDiscount": 0,
+              "net": 49999,
+              "shipping": 3000,
+              "vat": 5000,
+              "total": 57999,
+              "policy": 3
+            }
+          },
+          {
+            "id": "api-tier_0_coupon_1_50000",
+            "passed": true,
+            "observed": {
+              "lines": [
+                50000
+              ],
+              "subtotal": 50000,
+              "rate": 0,
+              "discount": 0,
+              "couponDiscount": 3000,
+              "net": 47000,
+              "shipping": 3000,
+              "vat": 4700,
+              "total": 54700,
+              "policy": 3
+            }
+          },
+          {
+            "id": "api-tier_0_coupon_1_99999",
+            "passed": true,
+            "observed": {
+              "lines": [
+                99999
+              ],
+              "subtotal": 99999,
+              "rate": 0,
+              "discount": 0,
+              "couponDiscount": 3000,
+              "net": 96999,
+              "shipping": 3000,
+              "vat": 9700,
+              "total": 109699,
+              "policy": 3
+            }
+          },
+          {
+            "id": "api-tier_0_coupon_1_100000",
+            "passed": true,
+            "observed": {
+              "lines": [
+                100000
+              ],
+              "subtotal": 100000,
+              "rate": 0,
+              "discount": 0,
+              "couponDiscount": 5000,
+              "net": 95000,
+              "shipping": 3000,
+              "vat": 9500,
+              "total": 107500,
+              "policy": 3
+            }
+          },
+          {
+            "id": "api-tier_0_coupon_1_119999",
+            "passed": true,
+            "observed": {
+              "lines": [
+                119999
+              ],
+              "subtotal": 119999,
+              "rate": 0,
+              "discount": 0,
+              "couponDiscount": 5000,
+              "net": 114999,
+              "shipping": 3000,
+              "vat": 11500,
+              "total": 129499,
+              "policy": 3
+            }
+          },
+          {
+            "id": "api-tier_0_coupon_1_120000",
+            "passed": true,
+            "observed": {
+              "lines": [
+                120000
+              ],
+              "subtotal": 120000,
+              "rate": 0,
+              "discount": 0,
+              "couponDiscount": 5000,
+              "net": 115000,
+              "shipping": 3000,
+              "vat": 11500,
+              "total": 129500,
+              "policy": 3
+            }
+          },
+          {
+            "id": "api-tier_0_coupon_1_124999",
+            "passed": true,
+            "observed": {
+              "lines": [
+                124999
+              ],
+              "subtotal": 124999,
+              "rate": 0,
+              "discount": 0,
+              "couponDiscount": 5000,
+              "net": 119999,
+              "shipping": 3000,
+              "vat": 12000,
+              "total": 134999,
+              "policy": 3
+            }
+          },
+          {
+            "id": "api-tier_0_coupon_1_125000",
+            "passed": true,
+            "observed": {
+              "lines": [
+                125000
+              ],
+              "subtotal": 125000,
+              "rate": 0,
+              "discount": 0,
+              "couponDiscount": 5000,
+              "net": 120000,
+              "shipping": 0,
+              "vat": 12000,
+              "total": 132000,
+              "policy": 3
+            }
+          },
+          {
+            "id": "api-tier_1_coupon_1_49999",
+            "passed": true,
+            "observed": {
+              "lines": [
+                49999
+              ],
+              "subtotal": 49999,
+              "rate": 5,
+              "discount": 2500,
+              "couponDiscount": 0,
+              "net": 47499,
+              "shipping": 3000,
+              "vat": 4750,
+              "total": 55249,
+              "policy": 3
+            }
+          },
+          {
+            "id": "api-tier_1_coupon_1_50000",
+            "passed": true,
+            "observed": {
+              "lines": [
+                50000
+              ],
+              "subtotal": 50000,
+              "rate": 5,
+              "discount": 2500,
+              "couponDiscount": 0,
+              "net": 47500,
+              "shipping": 3000,
+              "vat": 4750,
+              "total": 55250,
+              "policy": 3
+            }
+          },
+          {
+            "id": "api-tier_1_coupon_1_99999",
+            "passed": true,
+            "observed": {
+              "lines": [
+                99999
+              ],
+              "subtotal": 99999,
+              "rate": 5,
+              "discount": 5000,
+              "couponDiscount": 3000,
+              "net": 91999,
+              "shipping": 3000,
+              "vat": 9200,
+              "total": 104199,
+              "policy": 3
+            }
+          },
+          {
+            "id": "api-tier_1_coupon_1_100000",
+            "passed": true,
+            "observed": {
+              "lines": [
+                100000
+              ],
+              "subtotal": 100000,
+              "rate": 5,
+              "discount": 5000,
+              "couponDiscount": 3000,
+              "net": 92000,
+              "shipping": 3000,
+              "vat": 9200,
+              "total": 104200,
+              "policy": 3
+            }
+          },
+          {
+            "id": "api-tier_1_coupon_1_119999",
+            "passed": true,
+            "observed": {
+              "lines": [
+                119999
+              ],
+              "subtotal": 119999,
+              "rate": 5,
+              "discount": 6000,
+              "couponDiscount": 5000,
+              "net": 108999,
+              "shipping": 3000,
+              "vat": 10900,
+              "total": 122899,
+              "policy": 3
+            }
+          },
+          {
+            "id": "api-tier_1_coupon_1_120000",
+            "passed": true,
+            "observed": {
+              "lines": [
+                120000
+              ],
+              "subtotal": 120000,
+              "rate": 5,
+              "discount": 6000,
+              "couponDiscount": 5000,
+              "net": 109000,
+              "shipping": 3000,
+              "vat": 10900,
+              "total": 122900,
+              "policy": 3
+            }
+          },
+          {
+            "id": "api-tier_1_coupon_1_124999",
+            "passed": true,
+            "observed": {
+              "lines": [
+                124999
+              ],
+              "subtotal": 124999,
+              "rate": 5,
+              "discount": 6250,
+              "couponDiscount": 5000,
+              "net": 113749,
+              "shipping": 3000,
+              "vat": 11375,
+              "total": 128124,
+              "policy": 3
+            }
+          },
+          {
+            "id": "api-tier_1_coupon_1_125000",
+            "passed": true,
+            "observed": {
+              "lines": [
+                125000
+              ],
+              "subtotal": 125000,
+              "rate": 5,
+              "discount": 6250,
+              "couponDiscount": 5000,
+              "net": 113750,
+              "shipping": 3000,
+              "vat": 11375,
+              "total": 128125,
+              "policy": 3
+            }
+          },
+          {
+            "id": "api-tier_2_coupon_0_49999",
+            "passed": true,
+            "observed": {
+              "lines": [
+                49999
+              ],
+              "subtotal": 49999,
+              "rate": 18,
+              "discount": 9000,
+              "couponDiscount": 0,
+              "net": 40999,
+              "shipping": 3000,
+              "vat": 4100,
+              "total": 48099,
+              "policy": 3
+            }
+          },
+          {
+            "id": "api-tier_2_coupon_0_50000",
+            "passed": true,
+            "observed": {
+              "lines": [
+                50000
+              ],
+              "subtotal": 50000,
+              "rate": 18,
+              "discount": 9000,
+              "couponDiscount": 0,
+              "net": 41000,
+              "shipping": 3000,
+              "vat": 4100,
+              "total": 48100,
+              "policy": 3
+            }
+          },
+          {
+            "id": "api-tier_2_coupon_0_99999",
+            "passed": true,
+            "observed": {
+              "lines": [
+                99999
+              ],
+              "subtotal": 99999,
+              "rate": 18,
+              "discount": 18000,
+              "couponDiscount": 0,
+              "net": 81999,
+              "shipping": 3000,
+              "vat": 8200,
+              "total": 93199,
+              "policy": 3
+            }
+          },
+          {
+            "id": "api-tier_2_coupon_0_100000",
+            "passed": true,
+            "observed": {
+              "lines": [
+                100000
+              ],
+              "subtotal": 100000,
+              "rate": 18,
+              "discount": 18000,
+              "couponDiscount": 0,
+              "net": 82000,
+              "shipping": 3000,
+              "vat": 8200,
+              "total": 93200,
+              "policy": 3
+            }
+          },
+          {
+            "id": "api-tier_2_coupon_0_119999",
+            "passed": true,
+            "observed": {
+              "lines": [
+                119999
+              ],
+              "subtotal": 119999,
+              "rate": 18,
+              "discount": 21600,
+              "couponDiscount": 0,
+              "net": 98399,
+              "shipping": 3000,
+              "vat": 9840,
+              "total": 111239,
+              "policy": 3
+            }
+          },
+          {
+            "id": "api-tier_2_coupon_0_120000",
+            "passed": true,
+            "observed": {
+              "lines": [
+                120000
+              ],
+              "subtotal": 120000,
+              "rate": 18,
+              "discount": 21600,
+              "couponDiscount": 0,
+              "net": 98400,
+              "shipping": 3000,
+              "vat": 9840,
+              "total": 111240,
+              "policy": 3
+            }
+          },
+          {
+            "id": "api-tier_2_coupon_0_124999",
+            "passed": true,
+            "observed": {
+              "lines": [
+                124999
+              ],
+              "subtotal": 124999,
+              "rate": 18,
+              "discount": 22500,
+              "couponDiscount": 0,
+              "net": 102499,
+              "shipping": 3000,
+              "vat": 10250,
+              "total": 115749,
+              "policy": 3
+            }
+          },
+          {
+            "id": "api-tier_2_coupon_0_125000",
+            "passed": true,
+            "observed": {
+              "lines": [
+                125000
+              ],
+              "subtotal": 125000,
+              "rate": 18,
+              "discount": 22500,
+              "couponDiscount": 0,
+              "net": 102500,
+              "shipping": 3000,
+              "vat": 10250,
+              "total": 115750,
+              "policy": 3
+            }
+          },
+          {
+            "id": "api-tier_2_coupon_1_49999",
+            "passed": true,
+            "observed": {
+              "lines": [
+                49999
+              ],
+              "subtotal": 49999,
+              "rate": 18,
+              "discount": 9000,
+              "couponDiscount": 0,
+              "net": 40999,
+              "shipping": 3000,
+              "vat": 4100,
+              "total": 48099,
+              "policy": 3
+            }
+          },
+          {
+            "id": "api-tier_2_coupon_1_50000",
+            "passed": true,
+            "observed": {
+              "lines": [
+                50000
+              ],
+              "subtotal": 50000,
+              "rate": 18,
+              "discount": 9000,
+              "couponDiscount": 0,
+              "net": 41000,
+              "shipping": 3000,
+              "vat": 4100,
+              "total": 48100,
+              "policy": 3
+            }
+          },
+          {
+            "id": "api-tier_2_coupon_1_99999",
+            "passed": true,
+            "observed": {
+              "lines": [
+                99999
+              ],
+              "subtotal": 99999,
+              "rate": 18,
+              "discount": 18000,
+              "couponDiscount": 3000,
+              "net": 78999,
+              "shipping": 3000,
+              "vat": 7900,
+              "total": 89899,
+              "policy": 3
+            }
+          },
+          {
+            "id": "api-tier_2_coupon_1_100000",
+            "passed": true,
+            "observed": {
+              "lines": [
+                100000
+              ],
+              "subtotal": 100000,
+              "rate": 18,
+              "discount": 18000,
+              "couponDiscount": 3000,
+              "net": 79000,
+              "shipping": 3000,
+              "vat": 7900,
+              "total": 89900,
+              "policy": 3
+            }
+          },
+          {
+            "id": "api-tier_2_coupon_1_119999",
+            "passed": true,
+            "observed": {
+              "lines": [
+                119999
+              ],
+              "subtotal": 119999,
+              "rate": 18,
+              "discount": 21600,
+              "couponDiscount": 3000,
+              "net": 95399,
+              "shipping": 3000,
+              "vat": 9540,
+              "total": 107939,
+              "policy": 3
+            }
+          },
+          {
+            "id": "api-tier_2_coupon_1_120000",
+            "passed": true,
+            "observed": {
+              "lines": [
+                120000
+              ],
+              "subtotal": 120000,
+              "rate": 18,
+              "discount": 21600,
+              "couponDiscount": 3000,
+              "net": 95400,
+              "shipping": 3000,
+              "vat": 9540,
+              "total": 107940,
+              "policy": 3
+            }
+          },
+          {
+            "id": "api-tier_2_coupon_1_124999",
+            "passed": true,
+            "observed": {
+              "lines": [
+                124999
+              ],
+              "subtotal": 124999,
+              "rate": 18,
+              "discount": 22500,
+              "couponDiscount": 5000,
+              "net": 97499,
+              "shipping": 3000,
+              "vat": 9750,
+              "total": 110249,
+              "policy": 3
+            }
+          },
+          {
+            "id": "api-tier_2_coupon_1_125000",
+            "passed": true,
+            "observed": {
+              "lines": [
+                125000
+              ],
+              "subtotal": 125000,
+              "rate": 18,
+              "discount": 22500,
+              "couponDiscount": 5000,
+              "net": 97500,
+              "shipping": 3000,
+              "vat": 9750,
+              "total": 110250,
+              "policy": 3
+            }
+          },
+          {
+            "id": "api-sample_v3",
+            "passed": true,
+            "observed": {
+              "lines": [
+                120000,
+                30000
+              ],
+              "subtotal": 150000,
+              "rate": 18,
+              "discount": 27000,
+              "couponDiscount": 5000,
+              "net": 118000,
+              "shipping": 3000,
+              "vat": 11800,
+              "total": 132800,
+              "policy": 3
+            }
+          },
+          {
+            "id": "restore older policy 1",
+            "passed": true,
+            "observed": {
+              "subtotal": 150000,
+              "discount": 15000,
+              "couponDiscount": 3000,
+              "shipping": 0,
+              "vat": 13200,
+              "total": 145200,
+              "policy": 1
+            },
+            "expected": {
+              "subtotal": 150000,
+              "discount": 15000,
+              "couponDiscount": 3000,
+              "shipping": 0,
+              "vat": 13200,
+              "total": 145200,
+              "policy": 1
+            }
+          },
+          {
+            "id": "restore price snapshot after restart",
+            "passed": true,
+            "observed": {
+              "subtotal": 150000,
+              "discount": 22500,
+              "couponDiscount": 3000,
+              "shipping": 0,
+              "vat": 12450,
+              "total": 136950,
+              "policy": 2
+            },
+            "expected": {
+              "subtotal": 150000,
+              "discount": 22500,
+              "couponDiscount": 3000,
+              "shipping": 0,
+              "vat": 12450,
+              "total": 136950,
+              "policy": 2
+            }
+          },
+          {
+            "id": "clone uses current policy",
+            "passed": true,
+            "observed": {
+              "subtotal": 150000,
+              "discount": 27000,
+              "couponDiscount": 5000,
+              "shipping": 3000,
+              "vat": 11800,
+              "total": 132800,
+              "policy": 3
+            },
+            "expected": {
+              "subtotal": 150000,
+              "discount": 27000,
+              "couponDiscount": 5000,
+              "shipping": 3000,
+              "vat": 11800,
+              "total": 132800,
+              "policy": 3
+            }
+          },
+          {
+            "id": "clone saved",
+            "passed": true,
+            "quoteId": "9431a16e-488b-4de0-8906-84b896f7dc56"
+          },
+          {
+            "id": "edited revision uses current policy",
+            "passed": true,
+            "observed": {
+              "subtotal": 150000,
+              "discount": 27000,
+              "couponDiscount": 5000,
+              "shipping": 3000,
+              "vat": 11800,
+              "total": 132800,
+              "policy": 3
+            },
+            "expected": {
+              "subtotal": 150000,
+              "discount": 27000,
+              "couponDiscount": 5000,
+              "shipping": 3000,
+              "vat": 11800,
+              "total": 132800,
+              "policy": 3
+            }
+          },
+          {
+            "id": "revision saved",
+            "passed": true,
+            "quoteId": "11197773-ae8c-455c-9e2f-bab48e32b11d"
+          },
+          {
+            "id": "printed-revision-quote",
+            "passed": true
+          },
+          {
+            "id": "original snapshot unchanged",
+            "passed": true,
+            "originalId": "03470672-bf2f-4497-88be-a5f1d052bdbe",
+            "revisionId": "11197773-ae8c-455c-9e2f-bab48e32b11d"
+          },
+          {
+            "id": "new draft uses current policy",
+            "passed": true,
+            "observed": {
+              "subtotal": 150000,
+              "discount": 27000,
+              "couponDiscount": 5000,
+              "shipping": 3000,
+              "vat": 11800,
+              "total": 132800,
+              "policy": 3
+            },
+            "expected": {
+              "subtotal": 150000,
+              "discount": 27000,
+              "couponDiscount": 5000,
+              "shipping": 3000,
+              "vat": 11800,
+              "total": 132800,
+              "policy": 3
+            }
+          }
+        ],
+        "original": {
+          "id": "03470672-bf2f-4497-88be-a5f1d052bdbe",
+          "revision": 1,
+          "savedAt": "2026-12-25T14:40:51.9571393+00:00",
+          "input": {
+            "supplier": "가온테크",
+            "customer": "모아컴퍼니",
+            "number": "Q-2026-001",
+            "issuedOn": "2026-12-25",
+            "validUntil": "2027-01-24",
+            "tier": 2,
+            "coupon": true,
+            "policy": 2,
+            "items": [
+              {
+                "description": "장비 구축",
+                "unitPrice": 120000,
+                "quantity": 1
+              },
+              {
+                "description": "기술 지원",
+                "unitPrice": 15000,
+                "quantity": 2
+              }
+            ],
+            "parentId": null
+          },
+          "amounts": {
+            "lines": [
+              120000,
+              30000
+            ],
+            "subtotal": 150000,
+            "rate": 15,
+            "discount": 22500,
+            "couponDiscount": 3000,
+            "net": 124500,
+            "shipping": 0,
+            "vat": 12450,
+            "total": 136950,
+            "policy": 2
+          }
+        },
+        "clone": {
+          "id": "9431a16e-488b-4de0-8906-84b896f7dc56",
+          "revision": 1,
+          "savedAt": "2026-12-25T14:40:56.5031141+00:00",
+          "input": {
+            "supplier": "가온테크",
+            "customer": "모아컴퍼니",
+            "number": "Q-2026-001-복제",
+            "issuedOn": "2026-12-25",
+            "validUntil": "2027-01-24",
+            "tier": 2,
+            "coupon": true,
+            "policy": 3,
+            "items": [
+              {
+                "description": "장비 구축",
+                "unitPrice": 120000,
+                "quantity": 1
+              },
+              {
+                "description": "기술 지원",
+                "unitPrice": 15000,
+                "quantity": 2
+              }
+            ],
+            "parentId": null
+          },
+          "amounts": {
+            "lines": [
+              120000,
+              30000
+            ],
+            "subtotal": 150000,
+            "rate": 18,
+            "discount": 27000,
+            "couponDiscount": 5000,
+            "net": 118000,
+            "shipping": 3000,
+            "vat": 11800,
+            "total": 132800,
+            "policy": 3
+          }
+        },
+        "changed": {
+          "id": "11197773-ae8c-455c-9e2f-bab48e32b11d",
+          "revision": 2,
+          "savedAt": "2026-12-25T14:40:56.9499428+00:00",
+          "input": {
+            "supplier": "가온테크",
+            "customer": "모아컴퍼니",
+            "number": "Q-2026-001",
+            "issuedOn": "2026-12-25",
+            "validUntil": "2027-01-24",
+            "tier": 2,
+            "coupon": true,
+            "policy": 3,
+            "items": [
+              {
+                "description": "장비 구축",
+                "unitPrice": 120000,
+                "quantity": 1
+              },
+              {
+                "description": "기술 지원",
+                "unitPrice": 15000,
+                "quantity": 2
+              }
+            ],
+            "parentId": "03470672-bf2f-4497-88be-a5f1d052bdbe"
+          },
+          "amounts": {
+            "lines": [
+              120000,
+              30000
+            ],
+            "subtotal": 150000,
+            "rate": 18,
+            "discount": 27000,
+            "couponDiscount": 5000,
+            "net": 118000,
+            "shipping": 3000,
+            "vat": 11800,
+            "total": 132800,
+            "policy": 3
+          }
+        }
+      },
+      "pdf": [
+        {
+          "file": "original-quote.pdf",
+          "pages": 1,
+          "total": "136,950",
+          "missing": []
+        },
+        {
+          "file": "revision-quote.pdf",
+          "pages": 1,
+          "total": "132,800",
+          "missing": []
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,3423 @@
+{
+  "stages": {
+    "full": {
+      "1": {
+        "assigned": 4,
+        "first": 4,
+        "accepted": 4,
+        "attempts": 4,
+        "missingUsage": 0,
+        "phaseTokenTotals": {
+          "input_tokens": 94136,
+          "cached_input_tokens": 72960,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 104,
+          "reasoning_output_tokens": 0
+        },
+        "tokensPerAccepted": 23560.0,
+        "costPerAccepted": {
+          "observed": 0.012672,
+          "equalCached": 0.0035520000000000005,
+          "noCache": 0.047328,
+          "doubleOutput": 0.012932
+        },
+        "meanPromptBytes": 602,
+        "meanResponseBytes": 40,
+        "inferenceSeconds": 19.727542299980996,
+        "verificationSeconds": 24.140102100005606,
+        "secondsPerAccepted": 10.96691109999665,
+        "elapsedSeconds": 43.8676443999866,
+        "costStdev": 0.01823866676413968,
+        "secondsStdev": 1.7199969540988946,
+        "secondsRange": [
+          9.34904239999014,
+          13.292107400018722
+        ],
+        "hostCases": 172,
+        "hostMatches": 172,
+        "isolatedCases": 24,
+        "failures": {}
+      },
+      "2": {
+        "assigned": 4,
+        "first": 4,
+        "accepted": 4,
+        "attempts": 4,
+        "missingUsage": 0,
+        "phaseTokenTotals": {
+          "input_tokens": 94128,
+          "cached_input_tokens": 92160,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 88,
+          "reasoning_output_tokens": 14
+        },
+        "tokensPerAccepted": 23554.0,
+        "costPerAccepted": {
+          "observed": 0.003508,
+          "equalCached": 0.003508,
+          "noCache": 0.04728400000000001,
+          "doubleOutput": 0.003728
+        },
+        "meanPromptBytes": 629,
+        "meanResponseBytes": 30,
+        "inferenceSeconds": 17.502591300028143,
+        "verificationSeconds": 28.254367499961518,
+        "secondsPerAccepted": 11.439239699997415,
+        "elapsedSeconds": 45.75695879998966,
+        "costStdev": 7.868926229162397e-05,
+        "secondsStdev": 4.420833373824401,
+        "secondsRange": [
+          8.897073500003899,
+          18.037426399998367
+        ],
+        "hostCases": 172,
+        "hostMatches": 172,
+        "isolatedCases": 28,
+        "failures": {}
+      },
+      "3": {
+        "assigned": 4,
+        "first": 4,
+        "accepted": 4,
+        "attempts": 4,
+        "missingUsage": 0,
+        "phaseTokenTotals": {
+          "input_tokens": 94252,
+          "cached_input_tokens": 72960,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 247,
+          "reasoning_output_tokens": 97
+        },
+        "tokensPerAccepted": 23624.75,
+        "costPerAccepted": {
+          "observed": 0.0130875,
+          "equalCached": 0.0039675,
+          "noCache": 0.0477435,
+          "doubleOutput": 0.013705
+        },
+        "meanPromptBytes": 735,
+        "meanResponseBytes": 72,
+        "inferenceSeconds": 22.080910399992717,
+        "verificationSeconds": 30.752972300047986,
+        "secondsPerAccepted": 13.208470675010176,
+        "elapsedSeconds": 52.833882700040704,
+        "costStdev": 0.01857112406398708,
+        "secondsStdev": 2.0420935366273123,
+        "secondsRange": [
+          11.12607329999446,
+          15.779812400025548
+        ],
+        "hostCases": 172,
+        "hostMatches": 172,
+        "isolatedCases": 56,
+        "failures": {}
+      },
+      "4": {
+        "assigned": 4,
+        "first": 4,
+        "accepted": 4,
+        "attempts": 4,
+        "missingUsage": 0,
+        "phaseTokenTotals": {
+          "input_tokens": 94204,
+          "cached_input_tokens": 69120,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 40,
+          "reasoning_output_tokens": 0
+        },
+        "tokensPerAccepted": 23561.0,
+        "costPerAccepted": {
+          "observed": 0.01437,
+          "equalCached": 0.0034260000000000002,
+          "noCache": 0.047202,
+          "doubleOutput": 0.01447
+        },
+        "meanPromptBytes": 726,
+        "meanResponseBytes": 15,
+        "inferenceSeconds": 18.068990300002042,
+        "verificationSeconds": 17.465783799998462,
+        "secondsPerAccepted": 8.883693525000126,
+        "elapsedSeconds": 35.534774100000504,
+        "costStdev": 0.02188933341454996,
+        "secondsStdev": 0.7234447991057501,
+        "secondsRange": [
+          8.315499300020747,
+          9.853926900017541
+        ],
+        "hostCases": 172,
+        "hostMatches": 172,
+        "isolatedCases": 32,
+        "failures": {}
+      }
+    },
+    "structured": {
+      "1": {
+        "assigned": 4,
+        "first": 4,
+        "accepted": 4,
+        "attempts": 4,
+        "missingUsage": 0,
+        "phaseTokenTotals": {
+          "input_tokens": 94162,
+          "cached_input_tokens": 40960,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 36,
+          "reasoning_output_tokens": 0
+        },
+        "tokensPerAccepted": 23549.5,
+        "costPerAccepted": {
+          "observed": 0.027714999999999997,
+          "equalCached": 0.0033949999999999996,
+          "noCache": 0.047171,
+          "doubleOutput": 0.027805
+        },
+        "meanPromptBytes": 587,
+        "meanResponseBytes": 12,
+        "inferenceSeconds": 16.86446910002269,
+        "verificationSeconds": 25.92281879996881,
+        "secondsPerAccepted": 10.696821974997874,
+        "elapsedSeconds": 42.7872878999915,
+        "costStdev": 0.017197779817949368,
+        "secondsStdev": 1.7627063802110208,
+        "secondsRange": [
+          9.424853999982588,
+          13.281456900003832
+        ],
+        "hostCases": 172,
+        "hostMatches": 172,
+        "isolatedCases": 24,
+        "failures": {}
+      },
+      "2": {
+        "assigned": 4,
+        "first": 4,
+        "accepted": 4,
+        "attempts": 4,
+        "missingUsage": 0,
+        "phaseTokenTotals": {
+          "input_tokens": 94168,
+          "cached_input_tokens": 92160,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 124,
+          "reasoning_output_tokens": 62
+        },
+        "tokensPerAccepted": 23573.0,
+        "costPerAccepted": {
+          "observed": 0.0036179999999999997,
+          "equalCached": 0.0036179999999999997,
+          "noCache": 0.047394,
+          "doubleOutput": 0.003928
+        },
+        "meanPromptBytes": 635,
+        "meanResponseBytes": 34,
+        "inferenceSeconds": 18.336888000019826,
+        "verificationSeconds": 28.47521279999637,
+        "secondsPerAccepted": 11.703025200004049,
+        "elapsedSeconds": 46.812100800016196,
+        "costStdev": 0.0003200499960943603,
+        "secondsStdev": 4.28505334116336,
+        "secondsRange": [
+          8.925427999987733,
+          18.05205689999275
+        ],
+        "hostCases": 172,
+        "hostMatches": 172,
+        "isolatedCases": 28,
+        "failures": {}
+      },
+      "3": {
+        "assigned": 4,
+        "first": 4,
+        "accepted": 4,
+        "attempts": 4,
+        "missingUsage": 0,
+        "phaseTokenTotals": {
+          "input_tokens": 94322,
+          "cached_input_tokens": 92160,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 370,
+          "reasoning_output_tokens": 263
+        },
+        "tokensPerAccepted": 23673.0,
+        "costPerAccepted": {
+          "observed": 0.0043100000000000005,
+          "equalCached": 0.0043100000000000005,
+          "noCache": 0.048086,
+          "doubleOutput": 0.005235
+        },
+        "meanPromptBytes": 794,
+        "meanResponseBytes": 58.5,
+        "inferenceSeconds": 23.50080439998419,
+        "verificationSeconds": 31.62123750001774,
+        "secondsPerAccepted": 13.780510475000483,
+        "elapsedSeconds": 55.12204190000193,
+        "costStdev": 0.0006786908967514839,
+        "secondsStdev": 2.672714327176067,
+        "secondsRange": [
+          11.49455420000595,
+          17.562650899984874
+        ],
+        "hostCases": 172,
+        "hostMatches": 172,
+        "isolatedCases": 56,
+        "failures": {}
+      },
+      "4": {
+        "assigned": 4,
+        "first": 4,
+        "accepted": 4,
+        "attempts": 4,
+        "missingUsage": 0,
+        "phaseTokenTotals": {
+          "input_tokens": 94246,
+          "cached_input_tokens": 49920,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 56,
+          "reasoning_output_tokens": 0
+        },
+        "tokensPerAccepted": 23575.5,
+        "costPerAccepted": {
+          "observed": 0.023551,
+          "equalCached": 0.003487,
+          "noCache": 0.047263,
+          "doubleOutput": 0.023691
+        },
+        "meanPromptBytes": 743,
+        "meanResponseBytes": 26,
+        "inferenceSeconds": 20.708207599964226,
+        "verificationSeconds": 18.46336169994902,
+        "secondsPerAccepted": 9.792892324978311,
+        "elapsedSeconds": 39.171569299913244,
+        "costStdev": 0.023359742549951188,
+        "secondsStdev": 1.0913643237704223,
+        "secondsRange": [
+          8.986730299977353,
+          11.39216249997844
+        ],
+        "hostCases": 172,
+        "hostMatches": 172,
+        "isolatedCases": 32,
+        "failures": {}
+      }
+    },
+    "legacy": {
+      "1": {
+        "assigned": 4,
+        "first": 4,
+        "accepted": 4,
+        "attempts": 4,
+        "missingUsage": 0,
+        "phaseTokenTotals": {
+          "input_tokens": 94212,
+          "cached_input_tokens": 69120,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 48,
+          "reasoning_output_tokens": 0
+        },
+        "tokensPerAccepted": 23565.0,
+        "costPerAccepted": {
+          "observed": 0.014394,
+          "equalCached": 0.00345,
+          "noCache": 0.047226,
+          "doubleOutput": 0.014513999999999997
+        },
+        "meanPromptBytes": 646,
+        "meanResponseBytes": 23,
+        "inferenceSeconds": 18.10314739999012,
+        "verificationSeconds": 28.24638840003172,
+        "secondsPerAccepted": 11.58738395000546,
+        "elapsedSeconds": 46.34953580002184,
+        "costStdev": 0.021887999999999998,
+        "secondsStdev": 1.2073638326240692,
+        "secondsRange": [
+          10.427306400000816,
+          13.272430199984228
+        ],
+        "hostCases": 172,
+        "hostMatches": 172,
+        "isolatedCases": 24,
+        "failures": {}
+      }
+    }
+  },
+  "chains": {
+    "full": {
+      "assigned": 4,
+      "first": 4,
+      "accepted": 4,
+      "attempts": 16,
+      "missingUsage": 0,
+      "phaseTokenTotals": {
+        "input_tokens": 376720,
+        "cached_input_tokens": 307200,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 479,
+        "reasoning_output_tokens": 111
+      },
+      "tokensPerAccepted": 94299.75,
+      "costPerAccepted": {
+        "observed": 0.0436375,
+        "equalCached": 0.014453499999999996,
+        "noCache": 0.1895575,
+        "doubleOutput": 0.044834999999999986
+      },
+      "meanPromptBytes": 673,
+      "meanResponseBytes": 39.25,
+      "inferenceSeconds": 77.3800343000039,
+      "verificationSeconds": 100.61322570001357,
+      "secondsPerAccepted": 44.49831500000437,
+      "elapsedSeconds": 177.99326000001747,
+      "costStdev": 0.019921937681862175,
+      "secondsStdev": 4.6797745177988,
+      "secondsRange": [
+        42.02708240001812,
+        51.51346899999771
+      ],
+      "hostCases": 688,
+      "hostMatches": 688,
+      "isolatedCases": 140,
+      "failures": {}
+    },
+    "structured": {
+      "assigned": 4,
+      "first": 4,
+      "accepted": 4,
+      "attempts": 16,
+      "missingUsage": 0,
+      "phaseTokenTotals": {
+        "input_tokens": 376898,
+        "cached_input_tokens": 275200,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 586,
+        "reasoning_output_tokens": 325
+      },
+      "tokensPerAccepted": 94371.0,
+      "costPerAccepted": {
+        "observed": 0.05919399999999999,
+        "equalCached": 0.014809999999999999,
+        "noCache": 0.189914,
+        "doubleOutput": 0.060659
+      },
+      "meanPromptBytes": 689.75,
+      "meanResponseBytes": 32.625,
+      "inferenceSeconds": 79.41036909999093,
+      "verificationSeconds": 104.48263079993194,
+      "secondsPerAccepted": 45.97324997498072,
+      "elapsedSeconds": 183.89299989992287,
+      "costStdev": 0.011358842077136791,
+      "secondsStdev": 5.849747048977722,
+      "secondsRange": [
+        41.57527269993443,
+        54.595830799953546
+      ],
+      "hostCases": 688,
+      "hostMatches": 688,
+      "isolatedCases": 140,
+      "failures": {}
+    }
+  },
+  "orderedPairs": [
+    {
+      "stage": 1,
+      "block": 1,
+      "plannedFirst": "full",
+      "startedFirst": "full"
+    },
+    {
+      "stage": 1,
+      "block": 2,
+      "plannedFirst": "structured",
+      "startedFirst": "full"
+    },
+    {
+      "stage": 1,
+      "block": 3,
+      "plannedFirst": "structured",
+      "startedFirst": "structured"
+    },
+    {
+      "stage": 1,
+      "block": 4,
+      "plannedFirst": "full",
+      "startedFirst": "full"
+    },
+    {
+      "stage": 2,
+      "block": 1,
+      "plannedFirst": "full",
+      "startedFirst": "full"
+    },
+    {
+      "stage": 2,
+      "block": 2,
+      "plannedFirst": "structured",
+      "startedFirst": "full"
+    },
+    {
+      "stage": 2,
+      "block": 3,
+      "plannedFirst": "structured",
+      "startedFirst": "full"
+    },
+    {
+      "stage": 2,
+      "block": 4,
+      "plannedFirst": "full",
+      "startedFirst": "structured"
+    },
+    {
+      "stage": 3,
+      "block": 1,
+      "plannedFirst": "full",
+      "startedFirst": "structured"
+    },
+    {
+      "stage": 3,
+      "block": 2,
+      "plannedFirst": "structured",
+      "startedFirst": "full"
+    },
+    {
+      "stage": 3,
+      "block": 3,
+      "plannedFirst": "structured",
+      "startedFirst": "structured"
+    },
+    {
+      "stage": 3,
+      "block": 4,
+      "plannedFirst": "full",
+      "startedFirst": "full"
+    },
+    {
+      "stage": 4,
+      "block": 1,
+      "plannedFirst": "full",
+      "startedFirst": "structured"
+    },
+    {
+      "stage": 4,
+      "block": 2,
+      "plannedFirst": "structured",
+      "startedFirst": "structured"
+    },
+    {
+      "stage": 4,
+      "block": 3,
+      "plannedFirst": "structured",
+      "startedFirst": "full"
+    },
+    {
+      "stage": 4,
+      "block": 4,
+      "plannedFirst": "full",
+      "startedFirst": "structured"
+    }
+  ],
+  "distinctThreads": 36,
+  "benchmarkWallSeconds": 189.29955379999592,
+  "cases": [
+    {
+      "id": "wrong-type",
+      "exit": 2,
+      "status": {
+        "status": "error",
+        "code": "EDIT2003",
+        "message": "SetConstant requires the original scalar type."
+      },
+      "seconds": 0.40578619998996146
+    },
+    {
+      "id": "same-node-conflict",
+      "exit": 2,
+      "status": {
+        "status": "error",
+        "code": "EDIT2005",
+        "message": "Overlapping expression or function edits."
+      },
+      "seconds": 0.3341089000168722
+    },
+    {
+      "id": "ancestor-conflict",
+      "exit": 2,
+      "status": {
+        "status": "error",
+        "code": "EDIT2005",
+        "message": "Overlapping expression or function edits."
+      },
+      "seconds": 0.34842439999920316
+    },
+    {
+      "id": "unapproved-target",
+      "exit": 2,
+      "status": {
+        "status": "error",
+        "code": "EDIT2001",
+        "message": "Operation target does not match the grant."
+      },
+      "seconds": 0.2788142999925185
+    },
+    {
+      "id": "stale-source",
+      "exit": 2,
+      "status": {
+        "status": "error",
+        "code": "EDIT2001",
+        "message": "Approval is stale for the source or contract."
+      },
+      "seconds": 0.3263753000064753
+    },
+    {
+      "id": "stale-target",
+      "exit": 2,
+      "status": {
+        "status": "error",
+        "code": "EDIT2001",
+        "message": "The approved target has changed."
+      },
+      "seconds": 0.28882590000284836
+    },
+    {
+      "id": "failed-gate",
+      "exit": 2,
+      "status": {
+        "status": "error",
+        "code": "AIR5001",
+        "message": "WebAssembly conformance differed from the supplied expectation."
+      },
+      "seconds": 8.072635999997146
+    },
+    {
+      "id": "recover-with-approved-oracle",
+      "exit": 0,
+      "status": {
+        "status": "ok",
+        "sourceSha256": "d5886c4e9d16228499aef8acf558f470527a89064b5894c2769a0c420eaa343c",
+        "candidateSha256": "1d001f6a0701f26e5de663ab086aea0ae361250938838ad0d2144cf8dd7120c2",
+        "contractSha256": "e7b2911e5c353ec2055d958a1b504a48e903f34c36d99413ca9a7dc47f471639",
+        "approvalSha256": "c363ec8787348e37397ba1d6ff6bec1b04ce4d9d3bce243695cd0e977edab078",
+        "proposalSha256": "5e3dd11b86ea7d694333dccb5d91143abbd59e78f05e5fd030dc16557b263a7a",
+        "casesSha256": "e2b55477afebf19d8f9bb45848d212376e4aeca248e0413e92d2f8ce7484a323",
+        "acceptance": "pass"
+      },
+      "seconds": 3.563996999990195,
+      "receipt": {
+        "status": "ok",
+        "sourceSha256": "d5886c4e9d16228499aef8acf558f470527a89064b5894c2769a0c420eaa343c",
+        "candidateSha256": "1d001f6a0701f26e5de663ab086aea0ae361250938838ad0d2144cf8dd7120c2",
+        "contractSha256": "e7b2911e5c353ec2055d958a1b504a48e903f34c36d99413ca9a7dc47f471639",
+        "approvalSha256": "c363ec8787348e37397ba1d6ff6bec1b04ce4d9d3bce243695cd0e977edab078",
+        "proposalSha256": "5e3dd11b86ea7d694333dccb5d91143abbd59e78f05e5fd030dc16557b263a7a",
+        "casesSha256": "e2b55477afebf19d8f9bb45848d212376e4aeca248e0413e92d2f8ce7484a323",
+        "acceptance": "pass"
+      },
+      "cases": 6
+    },
+    {
+      "id": "no-overwrite",
+      "exit": 2,
+      "status": {
+        "status": "error",
+        "code": "EDIT2006",
+        "message": "Output already exists."
+      },
+      "seconds": 0.3022922000091057
+    },
+    {
+      "id": "replace-expression",
+      "exit": 0,
+      "status": {
+        "status": "ok",
+        "sourceSha256": "d5886c4e9d16228499aef8acf558f470527a89064b5894c2769a0c420eaa343c",
+        "candidateSha256": "c8bf0c3abd97ecf6b769d51083a3df4a6e8f69ba9a3dfaabab946ea6b640bd7b",
+        "contractSha256": "e7b2911e5c353ec2055d958a1b504a48e903f34c36d99413ca9a7dc47f471639",
+        "approvalSha256": "8c13c53aa8705bb70442320172f44922e23f73dc0dc8c705f9953ccc62e2bd86",
+        "proposalSha256": "25b1e4dc549651824f0c71fbe2417651806d7063ee1ee487bab62c6529970478",
+        "casesSha256": "aaad9264414c928ef3f01825834c24dd41bcd7268b828fe8fcad524bfc5b797c",
+        "acceptance": "pass"
+      },
+      "seconds": 2.2312756999745034,
+      "receipt": {
+        "status": "ok",
+        "sourceSha256": "d5886c4e9d16228499aef8acf558f470527a89064b5894c2769a0c420eaa343c",
+        "candidateSha256": "c8bf0c3abd97ecf6b769d51083a3df4a6e8f69ba9a3dfaabab946ea6b640bd7b",
+        "contractSha256": "e7b2911e5c353ec2055d958a1b504a48e903f34c36d99413ca9a7dc47f471639",
+        "approvalSha256": "8c13c53aa8705bb70442320172f44922e23f73dc0dc8c705f9953ccc62e2bd86",
+        "proposalSha256": "25b1e4dc549651824f0c71fbe2417651806d7063ee1ee487bab62c6529970478",
+        "casesSha256": "aaad9264414c928ef3f01825834c24dd41bcd7268b828fe8fcad524bfc5b797c",
+        "acceptance": "pass"
+      },
+      "cases": 2
+    },
+    {
+      "id": "update-contract",
+      "exit": 0,
+      "status": {
+        "status": "ok",
+        "sourceSha256": "d5886c4e9d16228499aef8acf558f470527a89064b5894c2769a0c420eaa343c",
+        "candidateSha256": "d5886c4e9d16228499aef8acf558f470527a89064b5894c2769a0c420eaa343c",
+        "contractSha256": "e7b2911e5c353ec2055d958a1b504a48e903f34c36d99413ca9a7dc47f471639",
+        "approvalSha256": "b42811d89002296a310a0f6b7afb3fcf177ab7f64116bb829e20217f1de4ff75",
+        "proposalSha256": "070ec8b08cfc63f736f50fa6e9001f246a9f6852bd5025a5950856e402930b91",
+        "casesSha256": null,
+        "acceptance": "not-run"
+      },
+      "seconds": 0.4363156000035815,
+      "receipt": {
+        "status": "ok",
+        "sourceSha256": "d5886c4e9d16228499aef8acf558f470527a89064b5894c2769a0c420eaa343c",
+        "candidateSha256": "d5886c4e9d16228499aef8acf558f470527a89064b5894c2769a0c420eaa343c",
+        "contractSha256": "e7b2911e5c353ec2055d958a1b504a48e903f34c36d99413ca9a7dc47f471639",
+        "approvalSha256": "b42811d89002296a310a0f6b7afb3fcf177ab7f64116bb829e20217f1de4ff75",
+        "proposalSha256": "070ec8b08cfc63f736f50fa6e9001f246a9f6852bd5025a5950856e402930b91",
+        "casesSha256": null,
+        "acceptance": "not-run"
+      },
+      "cases": 0
+    },
+    {
+      "id": "rejected-contract-expansion",
+      "exit": 2,
+      "status": {
+        "status": "error",
+        "code": "EDIT2004",
+        "message": "The next contract changes the public ABI, effects or widens allowed failures."
+      },
+      "seconds": 0.24526540000806563
+    },
+    {
+      "id": "rejected-contract-abi-change",
+      "exit": 2,
+      "status": {
+        "status": "error",
+        "code": "EDIT2004",
+        "message": "The next contract changes the public ABI, effects or widens allowed failures."
+      },
+      "seconds": 0.2286794999963604
+    },
+    {
+      "id": "unapproved-dependency",
+      "exit": 2,
+      "status": {
+        "status": "error",
+        "code": "EDIT2004",
+        "message": "Dependency must be new and already granted by the external approval."
+      },
+      "seconds": 0.24477430002298206
+    },
+    {
+      "id": "registered-external-call",
+      "exit": 0,
+      "status": {
+        "status": "ok",
+        "sourceSha256": "931bdd69e23ba67cc718b6851d1b17717fe28492fa1d3f4d7f4c9299f350591c",
+        "candidateSha256": "d117fd7614b8affbc5b368acf858ea598e2309fa1793c3568020566c966ac364",
+        "contractSha256": "d8dc75de03a13555d623f712d5e1750be4b13e6c291d7028113e638294304804",
+        "approvalSha256": "7cd879ee940e4415eb80c08b2c1d94fbac102a2b960bca266a9bf24538b8f0e5",
+        "proposalSha256": "418377629621a35b210cee7d40649471ff97edeeb64a12709f5aced0bbd63d8b",
+        "casesSha256": "f329df9c246b723d8f7133bccbb494b3a330795bedcf21e622451d1ca804ba4d",
+        "acceptance": "pass"
+      },
+      "seconds": 8.883787099999608,
+      "receipt": {
+        "status": "ok",
+        "sourceSha256": "931bdd69e23ba67cc718b6851d1b17717fe28492fa1d3f4d7f4c9299f350591c",
+        "candidateSha256": "d117fd7614b8affbc5b368acf858ea598e2309fa1793c3568020566c966ac364",
+        "contractSha256": "d8dc75de03a13555d623f712d5e1750be4b13e6c291d7028113e638294304804",
+        "approvalSha256": "7cd879ee940e4415eb80c08b2c1d94fbac102a2b960bca266a9bf24538b8f0e5",
+        "proposalSha256": "418377629621a35b210cee7d40649471ff97edeeb64a12709f5aced0bbd63d8b",
+        "casesSha256": "f329df9c246b723d8f7133bccbb494b3a330795bedcf21e622451d1ca804ba4d",
+        "acceptance": "pass"
+      },
+      "cases": 5
+    },
+    {
+      "id": "registered-nuget-external-call",
+      "exit": 0,
+      "status": {
+        "status": "ok",
+        "sourceSha256": "931bdd69e23ba67cc718b6851d1b17717fe28492fa1d3f4d7f4c9299f350591c",
+        "candidateSha256": "d117fd7614b8affbc5b368acf858ea598e2309fa1793c3568020566c966ac364",
+        "contractSha256": "d8dc75de03a13555d623f712d5e1750be4b13e6c291d7028113e638294304804",
+        "approvalSha256": "b95ccd4bb66f46209fe75d82c2f529ebf81a610b41e1ef4357f84923bafe01f3",
+        "proposalSha256": "418377629621a35b210cee7d40649471ff97edeeb64a12709f5aced0bbd63d8b",
+        "casesSha256": "f329df9c246b723d8f7133bccbb494b3a330795bedcf21e622451d1ca804ba4d",
+        "acceptance": "pass"
+      },
+      "seconds": 9.189480700006243,
+      "receipt": {
+        "status": "ok",
+        "sourceSha256": "931bdd69e23ba67cc718b6851d1b17717fe28492fa1d3f4d7f4c9299f350591c",
+        "candidateSha256": "d117fd7614b8affbc5b368acf858ea598e2309fa1793c3568020566c966ac364",
+        "contractSha256": "d8dc75de03a13555d623f712d5e1750be4b13e6c291d7028113e638294304804",
+        "approvalSha256": "b95ccd4bb66f46209fe75d82c2f529ebf81a610b41e1ef4357f84923bafe01f3",
+        "proposalSha256": "418377629621a35b210cee7d40649471ff97edeeb64a12709f5aced0bbd63d8b",
+        "casesSha256": "f329df9c246b723d8f7133bccbb494b3a330795bedcf21e622451d1ca804ba4d",
+        "acceptance": "pass"
+      },
+      "cases": 5
+    },
+    {
+      "id": "tampered-asset",
+      "exit": 2,
+      "status": {
+        "status": "error",
+        "code": "AIR3001",
+        "message": "The trusted SHA-256 is missing, malformed, or does not match."
+      },
+      "seconds": 0.4859522999904584
+    }
+  ],
+  "measuredPreflightSeconds": 35.86679080000613,
+  "elapsedEditorSetupWindowSeconds": 232.0,
+  "sensitivity": [
+    {
+      "group": "four-changes",
+      "scenario": "observed",
+      "dollarsPerHour": 40,
+      "additionalSetupMinutes": 0,
+      "waitingFraction": 0,
+      "fixedUsd": 0.3985198977778459,
+      "variableSaving": -0.015556499999999987,
+      "breakEven": null
+    },
+    {
+      "group": "four-changes",
+      "scenario": "observed",
+      "dollarsPerHour": 40,
+      "additionalSetupMinutes": 0,
+      "waitingFraction": 0.25,
+      "fixedUsd": 0.3985198977778459,
+      "variableSaving": -0.019653541597156515,
+      "breakEven": null
+    },
+    {
+      "group": "four-changes",
+      "scenario": "observed",
+      "dollarsPerHour": 40,
+      "additionalSetupMinutes": 0,
+      "waitingFraction": 1,
+      "fixedUsd": 0.3985198977778459,
+      "variableSaving": -0.03194466638862609,
+      "breakEven": null
+    },
+    {
+      "group": "four-changes",
+      "scenario": "observed",
+      "dollarsPerHour": 40,
+      "additionalSetupMinutes": 15,
+      "waitingFraction": 0,
+      "fixedUsd": 10.398519897777847,
+      "variableSaving": -0.015556499999999987,
+      "breakEven": null
+    },
+    {
+      "group": "four-changes",
+      "scenario": "observed",
+      "dollarsPerHour": 40,
+      "additionalSetupMinutes": 15,
+      "waitingFraction": 0.25,
+      "fixedUsd": 10.398519897777847,
+      "variableSaving": -0.019653541597156515,
+      "breakEven": null
+    },
+    {
+      "group": "four-changes",
+      "scenario": "observed",
+      "dollarsPerHour": 40,
+      "additionalSetupMinutes": 15,
+      "waitingFraction": 1,
+      "fixedUsd": 10.398519897777847,
+      "variableSaving": -0.03194466638862609,
+      "breakEven": null
+    },
+    {
+      "group": "four-changes",
+      "scenario": "observed",
+      "dollarsPerHour": 40,
+      "additionalSetupMinutes": 60,
+      "waitingFraction": 0,
+      "fixedUsd": 40.398519897777845,
+      "variableSaving": -0.015556499999999987,
+      "breakEven": null
+    },
+    {
+      "group": "four-changes",
+      "scenario": "observed",
+      "dollarsPerHour": 40,
+      "additionalSetupMinutes": 60,
+      "waitingFraction": 0.25,
+      "fixedUsd": 40.398519897777845,
+      "variableSaving": -0.019653541597156515,
+      "breakEven": null
+    },
+    {
+      "group": "four-changes",
+      "scenario": "observed",
+      "dollarsPerHour": 40,
+      "additionalSetupMinutes": 60,
+      "waitingFraction": 1,
+      "fixedUsd": 40.398519897777845,
+      "variableSaving": -0.03194466638862609,
+      "breakEven": null
+    },
+    {
+      "group": "four-changes",
+      "scenario": "observed",
+      "dollarsPerHour": 100,
+      "additionalSetupMinutes": 0,
+      "waitingFraction": 0,
+      "fixedUsd": 0.9962997444446148,
+      "variableSaving": -0.015556499999999987,
+      "breakEven": null
+    },
+    {
+      "group": "four-changes",
+      "scenario": "observed",
+      "dollarsPerHour": 100,
+      "additionalSetupMinutes": 0,
+      "waitingFraction": 0.25,
+      "fixedUsd": 0.9962997444446148,
+      "variableSaving": -0.025799103992891304,
+      "breakEven": null
+    },
+    {
+      "group": "four-changes",
+      "scenario": "observed",
+      "dollarsPerHour": 100,
+      "additionalSetupMinutes": 0,
+      "waitingFraction": 1,
+      "fixedUsd": 0.9962997444446148,
+      "variableSaving": -0.056526915971565256,
+      "breakEven": null
+    },
+    {
+      "group": "four-changes",
+      "scenario": "observed",
+      "dollarsPerHour": 100,
+      "additionalSetupMinutes": 15,
+      "waitingFraction": 0,
+      "fixedUsd": 25.996299744444617,
+      "variableSaving": -0.015556499999999987,
+      "breakEven": null
+    },
+    {
+      "group": "four-changes",
+      "scenario": "observed",
+      "dollarsPerHour": 100,
+      "additionalSetupMinutes": 15,
+      "waitingFraction": 0.25,
+      "fixedUsd": 25.996299744444617,
+      "variableSaving": -0.025799103992891304,
+      "breakEven": null
+    },
+    {
+      "group": "four-changes",
+      "scenario": "observed",
+      "dollarsPerHour": 100,
+      "additionalSetupMinutes": 15,
+      "waitingFraction": 1,
+      "fixedUsd": 25.996299744444617,
+      "variableSaving": -0.056526915971565256,
+      "breakEven": null
+    },
+    {
+      "group": "four-changes",
+      "scenario": "observed",
+      "dollarsPerHour": 100,
+      "additionalSetupMinutes": 60,
+      "waitingFraction": 0,
+      "fixedUsd": 100.99629974444461,
+      "variableSaving": -0.015556499999999987,
+      "breakEven": null
+    },
+    {
+      "group": "four-changes",
+      "scenario": "observed",
+      "dollarsPerHour": 100,
+      "additionalSetupMinutes": 60,
+      "waitingFraction": 0.25,
+      "fixedUsd": 100.99629974444461,
+      "variableSaving": -0.025799103992891304,
+      "breakEven": null
+    },
+    {
+      "group": "four-changes",
+      "scenario": "observed",
+      "dollarsPerHour": 100,
+      "additionalSetupMinutes": 60,
+      "waitingFraction": 1,
+      "fixedUsd": 100.99629974444461,
+      "variableSaving": -0.056526915971565256,
+      "breakEven": null
+    },
+    {
+      "group": "four-changes",
+      "scenario": "equalCached",
+      "dollarsPerHour": 40,
+      "additionalSetupMinutes": 0,
+      "waitingFraction": 0,
+      "fixedUsd": 0.3985198977778459,
+      "variableSaving": -0.00035650000000000265,
+      "breakEven": null
+    },
+    {
+      "group": "four-changes",
+      "scenario": "equalCached",
+      "dollarsPerHour": 40,
+      "additionalSetupMinutes": 0,
+      "waitingFraction": 0.25,
+      "fixedUsd": 0.3985198977778459,
+      "variableSaving": -0.004453541597156529,
+      "breakEven": null
+    },
+    {
+      "group": "four-changes",
+      "scenario": "equalCached",
+      "dollarsPerHour": 40,
+      "additionalSetupMinutes": 0,
+      "waitingFraction": 1,
+      "fixedUsd": 0.3985198977778459,
+      "variableSaving": -0.01674466638862611,
+      "breakEven": null
+    },
+    {
+      "group": "four-changes",
+      "scenario": "equalCached",
+      "dollarsPerHour": 40,
+      "additionalSetupMinutes": 15,
+      "waitingFraction": 0,
+      "fixedUsd": 10.398519897777847,
+      "variableSaving": -0.00035650000000000265,
+      "breakEven": null
+    },
+    {
+      "group": "four-changes",
+      "scenario": "equalCached",
+      "dollarsPerHour": 40,
+      "additionalSetupMinutes": 15,
+      "waitingFraction": 0.25,
+      "fixedUsd": 10.398519897777847,
+      "variableSaving": -0.004453541597156529,
+      "breakEven": null
+    },
+    {
+      "group": "four-changes",
+      "scenario": "equalCached",
+      "dollarsPerHour": 40,
+      "additionalSetupMinutes": 15,
+      "waitingFraction": 1,
+      "fixedUsd": 10.398519897777847,
+      "variableSaving": -0.01674466638862611,
+      "breakEven": null
+    },
+    {
+      "group": "four-changes",
+      "scenario": "equalCached",
+      "dollarsPerHour": 40,
+      "additionalSetupMinutes": 60,
+      "waitingFraction": 0,
+      "fixedUsd": 40.398519897777845,
+      "variableSaving": -0.00035650000000000265,
+      "breakEven": null
+    },
+    {
+      "group": "four-changes",
+      "scenario": "equalCached",
+      "dollarsPerHour": 40,
+      "additionalSetupMinutes": 60,
+      "waitingFraction": 0.25,
+      "fixedUsd": 40.398519897777845,
+      "variableSaving": -0.004453541597156529,
+      "breakEven": null
+    },
+    {
+      "group": "four-changes",
+      "scenario": "equalCached",
+      "dollarsPerHour": 40,
+      "additionalSetupMinutes": 60,
+      "waitingFraction": 1,
+      "fixedUsd": 40.398519897777845,
+      "variableSaving": -0.01674466638862611,
+      "breakEven": null
+    },
+    {
+      "group": "four-changes",
+      "scenario": "equalCached",
+      "dollarsPerHour": 100,
+      "additionalSetupMinutes": 0,
+      "waitingFraction": 0,
+      "fixedUsd": 0.9962997444446148,
+      "variableSaving": -0.00035650000000000265,
+      "breakEven": null
+    },
+    {
+      "group": "four-changes",
+      "scenario": "equalCached",
+      "dollarsPerHour": 100,
+      "additionalSetupMinutes": 0,
+      "waitingFraction": 0.25,
+      "fixedUsd": 0.9962997444446148,
+      "variableSaving": -0.01059910399289132,
+      "breakEven": null
+    },
+    {
+      "group": "four-changes",
+      "scenario": "equalCached",
+      "dollarsPerHour": 100,
+      "additionalSetupMinutes": 0,
+      "waitingFraction": 1,
+      "fixedUsd": 0.9962997444446148,
+      "variableSaving": -0.04132691597156527,
+      "breakEven": null
+    },
+    {
+      "group": "four-changes",
+      "scenario": "equalCached",
+      "dollarsPerHour": 100,
+      "additionalSetupMinutes": 15,
+      "waitingFraction": 0,
+      "fixedUsd": 25.996299744444617,
+      "variableSaving": -0.00035650000000000265,
+      "breakEven": null
+    },
+    {
+      "group": "four-changes",
+      "scenario": "equalCached",
+      "dollarsPerHour": 100,
+      "additionalSetupMinutes": 15,
+      "waitingFraction": 0.25,
+      "fixedUsd": 25.996299744444617,
+      "variableSaving": -0.01059910399289132,
+      "breakEven": null
+    },
+    {
+      "group": "four-changes",
+      "scenario": "equalCached",
+      "dollarsPerHour": 100,
+      "additionalSetupMinutes": 15,
+      "waitingFraction": 1,
+      "fixedUsd": 25.996299744444617,
+      "variableSaving": -0.04132691597156527,
+      "breakEven": null
+    },
+    {
+      "group": "four-changes",
+      "scenario": "equalCached",
+      "dollarsPerHour": 100,
+      "additionalSetupMinutes": 60,
+      "waitingFraction": 0,
+      "fixedUsd": 100.99629974444461,
+      "variableSaving": -0.00035650000000000265,
+      "breakEven": null
+    },
+    {
+      "group": "four-changes",
+      "scenario": "equalCached",
+      "dollarsPerHour": 100,
+      "additionalSetupMinutes": 60,
+      "waitingFraction": 0.25,
+      "fixedUsd": 100.99629974444461,
+      "variableSaving": -0.01059910399289132,
+      "breakEven": null
+    },
+    {
+      "group": "four-changes",
+      "scenario": "equalCached",
+      "dollarsPerHour": 100,
+      "additionalSetupMinutes": 60,
+      "waitingFraction": 1,
+      "fixedUsd": 100.99629974444461,
+      "variableSaving": -0.04132691597156527,
+      "breakEven": null
+    },
+    {
+      "group": "four-changes",
+      "scenario": "noCache",
+      "dollarsPerHour": 40,
+      "additionalSetupMinutes": 0,
+      "waitingFraction": 0,
+      "fixedUsd": 0.3985198977778459,
+      "variableSaving": -0.0003565000000000096,
+      "breakEven": null
+    },
+    {
+      "group": "four-changes",
+      "scenario": "noCache",
+      "dollarsPerHour": 40,
+      "additionalSetupMinutes": 0,
+      "waitingFraction": 0.25,
+      "fixedUsd": 0.3985198977778459,
+      "variableSaving": -0.004453541597156536,
+      "breakEven": null
+    },
+    {
+      "group": "four-changes",
+      "scenario": "noCache",
+      "dollarsPerHour": 40,
+      "additionalSetupMinutes": 0,
+      "waitingFraction": 1,
+      "fixedUsd": 0.3985198977778459,
+      "variableSaving": -0.016744666388626116,
+      "breakEven": null
+    },
+    {
+      "group": "four-changes",
+      "scenario": "noCache",
+      "dollarsPerHour": 40,
+      "additionalSetupMinutes": 15,
+      "waitingFraction": 0,
+      "fixedUsd": 10.398519897777847,
+      "variableSaving": -0.0003565000000000096,
+      "breakEven": null
+    },
+    {
+      "group": "four-changes",
+      "scenario": "noCache",
+      "dollarsPerHour": 40,
+      "additionalSetupMinutes": 15,
+      "waitingFraction": 0.25,
+      "fixedUsd": 10.398519897777847,
+      "variableSaving": -0.004453541597156536,
+      "breakEven": null
+    },
+    {
+      "group": "four-changes",
+      "scenario": "noCache",
+      "dollarsPerHour": 40,
+      "additionalSetupMinutes": 15,
+      "waitingFraction": 1,
+      "fixedUsd": 10.398519897777847,
+      "variableSaving": -0.016744666388626116,
+      "breakEven": null
+    },
+    {
+      "group": "four-changes",
+      "scenario": "noCache",
+      "dollarsPerHour": 40,
+      "additionalSetupMinutes": 60,
+      "waitingFraction": 0,
+      "fixedUsd": 40.398519897777845,
+      "variableSaving": -0.0003565000000000096,
+      "breakEven": null
+    },
+    {
+      "group": "four-changes",
+      "scenario": "noCache",
+      "dollarsPerHour": 40,
+      "additionalSetupMinutes": 60,
+      "waitingFraction": 0.25,
+      "fixedUsd": 40.398519897777845,
+      "variableSaving": -0.004453541597156536,
+      "breakEven": null
+    },
+    {
+      "group": "four-changes",
+      "scenario": "noCache",
+      "dollarsPerHour": 40,
+      "additionalSetupMinutes": 60,
+      "waitingFraction": 1,
+      "fixedUsd": 40.398519897777845,
+      "variableSaving": -0.016744666388626116,
+      "breakEven": null
+    },
+    {
+      "group": "four-changes",
+      "scenario": "noCache",
+      "dollarsPerHour": 100,
+      "additionalSetupMinutes": 0,
+      "waitingFraction": 0,
+      "fixedUsd": 0.9962997444446148,
+      "variableSaving": -0.0003565000000000096,
+      "breakEven": null
+    },
+    {
+      "group": "four-changes",
+      "scenario": "noCache",
+      "dollarsPerHour": 100,
+      "additionalSetupMinutes": 0,
+      "waitingFraction": 0.25,
+      "fixedUsd": 0.9962997444446148,
+      "variableSaving": -0.010599103992891327,
+      "breakEven": null
+    },
+    {
+      "group": "four-changes",
+      "scenario": "noCache",
+      "dollarsPerHour": 100,
+      "additionalSetupMinutes": 0,
+      "waitingFraction": 1,
+      "fixedUsd": 0.9962997444446148,
+      "variableSaving": -0.04132691597156528,
+      "breakEven": null
+    },
+    {
+      "group": "four-changes",
+      "scenario": "noCache",
+      "dollarsPerHour": 100,
+      "additionalSetupMinutes": 15,
+      "waitingFraction": 0,
+      "fixedUsd": 25.996299744444617,
+      "variableSaving": -0.0003565000000000096,
+      "breakEven": null
+    },
+    {
+      "group": "four-changes",
+      "scenario": "noCache",
+      "dollarsPerHour": 100,
+      "additionalSetupMinutes": 15,
+      "waitingFraction": 0.25,
+      "fixedUsd": 25.996299744444617,
+      "variableSaving": -0.010599103992891327,
+      "breakEven": null
+    },
+    {
+      "group": "four-changes",
+      "scenario": "noCache",
+      "dollarsPerHour": 100,
+      "additionalSetupMinutes": 15,
+      "waitingFraction": 1,
+      "fixedUsd": 25.996299744444617,
+      "variableSaving": -0.04132691597156528,
+      "breakEven": null
+    },
+    {
+      "group": "four-changes",
+      "scenario": "noCache",
+      "dollarsPerHour": 100,
+      "additionalSetupMinutes": 60,
+      "waitingFraction": 0,
+      "fixedUsd": 100.99629974444461,
+      "variableSaving": -0.0003565000000000096,
+      "breakEven": null
+    },
+    {
+      "group": "four-changes",
+      "scenario": "noCache",
+      "dollarsPerHour": 100,
+      "additionalSetupMinutes": 60,
+      "waitingFraction": 0.25,
+      "fixedUsd": 100.99629974444461,
+      "variableSaving": -0.010599103992891327,
+      "breakEven": null
+    },
+    {
+      "group": "four-changes",
+      "scenario": "noCache",
+      "dollarsPerHour": 100,
+      "additionalSetupMinutes": 60,
+      "waitingFraction": 1,
+      "fixedUsd": 100.99629974444461,
+      "variableSaving": -0.04132691597156528,
+      "breakEven": null
+    },
+    {
+      "group": "four-changes",
+      "scenario": "doubleOutput",
+      "dollarsPerHour": 40,
+      "additionalSetupMinutes": 0,
+      "waitingFraction": 0,
+      "fixedUsd": 0.3985198977778459,
+      "variableSaving": -0.01582400000000001,
+      "breakEven": null
+    },
+    {
+      "group": "four-changes",
+      "scenario": "doubleOutput",
+      "dollarsPerHour": 40,
+      "additionalSetupMinutes": 0,
+      "waitingFraction": 0.25,
+      "fixedUsd": 0.3985198977778459,
+      "variableSaving": -0.01992104159715654,
+      "breakEven": null
+    },
+    {
+      "group": "four-changes",
+      "scenario": "doubleOutput",
+      "dollarsPerHour": 40,
+      "additionalSetupMinutes": 0,
+      "waitingFraction": 1,
+      "fixedUsd": 0.3985198977778459,
+      "variableSaving": -0.03221216638862612,
+      "breakEven": null
+    },
+    {
+      "group": "four-changes",
+      "scenario": "doubleOutput",
+      "dollarsPerHour": 40,
+      "additionalSetupMinutes": 15,
+      "waitingFraction": 0,
+      "fixedUsd": 10.398519897777847,
+      "variableSaving": -0.01582400000000001,
+      "breakEven": null
+    },
+    {
+      "group": "four-changes",
+      "scenario": "doubleOutput",
+      "dollarsPerHour": 40,
+      "additionalSetupMinutes": 15,
+      "waitingFraction": 0.25,
+      "fixedUsd": 10.398519897777847,
+      "variableSaving": -0.01992104159715654,
+      "breakEven": null
+    },
+    {
+      "group": "four-changes",
+      "scenario": "doubleOutput",
+      "dollarsPerHour": 40,
+      "additionalSetupMinutes": 15,
+      "waitingFraction": 1,
+      "fixedUsd": 10.398519897777847,
+      "variableSaving": -0.03221216638862612,
+      "breakEven": null
+    },
+    {
+      "group": "four-changes",
+      "scenario": "doubleOutput",
+      "dollarsPerHour": 40,
+      "additionalSetupMinutes": 60,
+      "waitingFraction": 0,
+      "fixedUsd": 40.398519897777845,
+      "variableSaving": -0.01582400000000001,
+      "breakEven": null
+    },
+    {
+      "group": "four-changes",
+      "scenario": "doubleOutput",
+      "dollarsPerHour": 40,
+      "additionalSetupMinutes": 60,
+      "waitingFraction": 0.25,
+      "fixedUsd": 40.398519897777845,
+      "variableSaving": -0.01992104159715654,
+      "breakEven": null
+    },
+    {
+      "group": "four-changes",
+      "scenario": "doubleOutput",
+      "dollarsPerHour": 40,
+      "additionalSetupMinutes": 60,
+      "waitingFraction": 1,
+      "fixedUsd": 40.398519897777845,
+      "variableSaving": -0.03221216638862612,
+      "breakEven": null
+    },
+    {
+      "group": "four-changes",
+      "scenario": "doubleOutput",
+      "dollarsPerHour": 100,
+      "additionalSetupMinutes": 0,
+      "waitingFraction": 0,
+      "fixedUsd": 0.9962997444446148,
+      "variableSaving": -0.01582400000000001,
+      "breakEven": null
+    },
+    {
+      "group": "four-changes",
+      "scenario": "doubleOutput",
+      "dollarsPerHour": 100,
+      "additionalSetupMinutes": 0,
+      "waitingFraction": 0.25,
+      "fixedUsd": 0.9962997444446148,
+      "variableSaving": -0.02606660399289133,
+      "breakEven": null
+    },
+    {
+      "group": "four-changes",
+      "scenario": "doubleOutput",
+      "dollarsPerHour": 100,
+      "additionalSetupMinutes": 0,
+      "waitingFraction": 1,
+      "fixedUsd": 0.9962997444446148,
+      "variableSaving": -0.05679441597156528,
+      "breakEven": null
+    },
+    {
+      "group": "four-changes",
+      "scenario": "doubleOutput",
+      "dollarsPerHour": 100,
+      "additionalSetupMinutes": 15,
+      "waitingFraction": 0,
+      "fixedUsd": 25.996299744444617,
+      "variableSaving": -0.01582400000000001,
+      "breakEven": null
+    },
+    {
+      "group": "four-changes",
+      "scenario": "doubleOutput",
+      "dollarsPerHour": 100,
+      "additionalSetupMinutes": 15,
+      "waitingFraction": 0.25,
+      "fixedUsd": 25.996299744444617,
+      "variableSaving": -0.02606660399289133,
+      "breakEven": null
+    },
+    {
+      "group": "four-changes",
+      "scenario": "doubleOutput",
+      "dollarsPerHour": 100,
+      "additionalSetupMinutes": 15,
+      "waitingFraction": 1,
+      "fixedUsd": 25.996299744444617,
+      "variableSaving": -0.05679441597156528,
+      "breakEven": null
+    },
+    {
+      "group": "four-changes",
+      "scenario": "doubleOutput",
+      "dollarsPerHour": 100,
+      "additionalSetupMinutes": 60,
+      "waitingFraction": 0,
+      "fixedUsd": 100.99629974444461,
+      "variableSaving": -0.01582400000000001,
+      "breakEven": null
+    },
+    {
+      "group": "four-changes",
+      "scenario": "doubleOutput",
+      "dollarsPerHour": 100,
+      "additionalSetupMinutes": 60,
+      "waitingFraction": 0.25,
+      "fixedUsd": 100.99629974444461,
+      "variableSaving": -0.02606660399289133,
+      "breakEven": null
+    },
+    {
+      "group": "four-changes",
+      "scenario": "doubleOutput",
+      "dollarsPerHour": 100,
+      "additionalSetupMinutes": 60,
+      "waitingFraction": 1,
+      "fixedUsd": 100.99629974444461,
+      "variableSaving": -0.05679441597156528,
+      "breakEven": null
+    }
+  ],
+  "protocol": {
+    "revision": "0ce77bf1650085a568711b9b8fa4d518212c5deb",
+    "frozenAt": "2026-12-25T14:39:48.750684+00:00",
+    "model": "gpt-6.2-sol",
+    "flags": [
+      "exec",
+      "--model",
+      "gpt-6.2-sol",
+      "-c",
+      "forced_login_method=\"chatgpt\"",
+      "-c",
+      "model_provider=\"openai\"",
+      "-c",
+      "model_reasoning_effort=\"low\"",
+      "-c",
+      "web_search=\"disabled\"",
+      "-c",
+      "hide_agent_reasoning=true",
+      "-c",
+      "project_doc_max_bytes=0",
+      "--disable",
+      "memories",
+      "--disable",
+      "shell_tool",
+      "--disable",
+      "plugins",
+      "--disable",
+      "multi_agent_v2",
+      "--ephemeral",
+      "--sandbox",
+      "read-only",
+      "--ignore-user-config",
+      "--ignore-rules",
+      "--skip-git-repo-check",
+      "--color",
+      "never",
+      "--json"
+    ],
+    "schedule": [
+      {
+        "id": "s1-r1-full",
+        "stage": 1,
+        "block": 1,
+        "position": 1,
+        "mode": "full"
+      },
+      {
+        "id": "s1-r1-structured",
+        "stage": 1,
+        "block": 1,
+        "position": 2,
+        "mode": "structured"
+      },
+      {
+        "id": "s1-r1-legacy",
+        "stage": 1,
+        "block": 1,
+        "position": 3,
+        "mode": "legacy"
+      },
+      {
+        "id": "s1-r2-legacy",
+        "stage": 1,
+        "block": 2,
+        "position": 1,
+        "mode": "legacy"
+      },
+      {
+        "id": "s1-r2-structured",
+        "stage": 1,
+        "block": 2,
+        "position": 2,
+        "mode": "structured"
+      },
+      {
+        "id": "s1-r2-full",
+        "stage": 1,
+        "block": 2,
+        "position": 3,
+        "mode": "full"
+      },
+      {
+        "id": "s1-r3-structured",
+        "stage": 1,
+        "block": 3,
+        "position": 1,
+        "mode": "structured"
+      },
+      {
+        "id": "s1-r3-full",
+        "stage": 1,
+        "block": 3,
+        "position": 2,
+        "mode": "full"
+      },
+      {
+        "id": "s1-r3-legacy",
+        "stage": 1,
+        "block": 3,
+        "position": 3,
+        "mode": "legacy"
+      },
+      {
+        "id": "s1-r4-legacy",
+        "stage": 1,
+        "block": 4,
+        "position": 1,
+        "mode": "legacy"
+      },
+      {
+        "id": "s1-r4-full",
+        "stage": 1,
+        "block": 4,
+        "position": 2,
+        "mode": "full"
+      },
+      {
+        "id": "s1-r4-structured",
+        "stage": 1,
+        "block": 4,
+        "position": 3,
+        "mode": "structured"
+      },
+      {
+        "id": "s2-r1-full",
+        "stage": 2,
+        "block": 1,
+        "position": 1,
+        "mode": "full"
+      },
+      {
+        "id": "s2-r1-structured",
+        "stage": 2,
+        "block": 1,
+        "position": 2,
+        "mode": "structured"
+      },
+      {
+        "id": "s2-r2-structured",
+        "stage": 2,
+        "block": 2,
+        "position": 1,
+        "mode": "structured"
+      },
+      {
+        "id": "s2-r2-full",
+        "stage": 2,
+        "block": 2,
+        "position": 2,
+        "mode": "full"
+      },
+      {
+        "id": "s2-r3-structured",
+        "stage": 2,
+        "block": 3,
+        "position": 1,
+        "mode": "structured"
+      },
+      {
+        "id": "s2-r3-full",
+        "stage": 2,
+        "block": 3,
+        "position": 2,
+        "mode": "full"
+      },
+      {
+        "id": "s2-r4-full",
+        "stage": 2,
+        "block": 4,
+        "position": 1,
+        "mode": "full"
+      },
+      {
+        "id": "s2-r4-structured",
+        "stage": 2,
+        "block": 4,
+        "position": 2,
+        "mode": "structured"
+      },
+      {
+        "id": "s3-r1-full",
+        "stage": 3,
+        "block": 1,
+        "position": 1,
+        "mode": "full"
+      },
+      {
+        "id": "s3-r1-structured",
+        "stage": 3,
+        "block": 1,
+        "position": 2,
+        "mode": "structured"
+      },
+      {
+        "id": "s3-r2-structured",
+        "stage": 3,
+        "block": 2,
+        "position": 1,
+        "mode": "structured"
+      },
+      {
+        "id": "s3-r2-full",
+        "stage": 3,
+        "block": 2,
+        "position": 2,
+        "mode": "full"
+      },
+      {
+        "id": "s3-r3-structured",
+        "stage": 3,
+        "block": 3,
+        "position": 1,
+        "mode": "structured"
+      },
+      {
+        "id": "s3-r3-full",
+        "stage": 3,
+        "block": 3,
+        "position": 2,
+        "mode": "full"
+      },
+      {
+        "id": "s3-r4-full",
+        "stage": 3,
+        "block": 4,
+        "position": 1,
+        "mode": "full"
+      },
+      {
+        "id": "s3-r4-structured",
+        "stage": 3,
+        "block": 4,
+        "position": 2,
+        "mode": "structured"
+      },
+      {
+        "id": "s4-r1-full",
+        "stage": 4,
+        "block": 1,
+        "position": 1,
+        "mode": "full"
+      },
+      {
+        "id": "s4-r1-structured",
+        "stage": 4,
+        "block": 1,
+        "position": 2,
+        "mode": "structured"
+      },
+      {
+        "id": "s4-r2-structured",
+        "stage": 4,
+        "block": 2,
+        "position": 1,
+        "mode": "structured"
+      },
+      {
+        "id": "s4-r2-full",
+        "stage": 4,
+        "block": 2,
+        "position": 2,
+        "mode": "full"
+      },
+      {
+        "id": "s4-r3-structured",
+        "stage": 4,
+        "block": 3,
+        "position": 1,
+        "mode": "structured"
+      },
+      {
+        "id": "s4-r3-full",
+        "stage": 4,
+        "block": 3,
+        "position": 2,
+        "mode": "full"
+      },
+      {
+        "id": "s4-r4-full",
+        "stage": 4,
+        "block": 4,
+        "position": 1,
+        "mode": "full"
+      },
+      {
+        "id": "s4-r4-structured",
+        "stage": 4,
+        "block": 4,
+        "position": 2,
+        "mode": "structured"
+      }
+    ],
+    "locks": {
+      "specs/011-structured-air-maintenance/fixtures/baseline.contract.json": "e7b2911e5c353ec2055d958a1b504a48e903f34c36d99413ca9a7dc47f471639",
+      "specs/011-structured-air-maintenance/spec.md": "354576fe16066c93fe1742e8fab877ffbf67bfe5a60dd06cb013fa5ed5b59128",
+      "scripts/air_edit.py": "5ae66179faae7f8657861554e59fd7a667a0ef084494130e1459115b5e46d721",
+      "scripts/air_policy.py": "1b5b84abb049d04c13848fce86395f0d974ee5c747e92589078e6eff1927cb9d",
+      "scripts/experiments/structured-maintenance/benchmark.py": "36171992603aab54e014a1fcdab77a7d576fae078c4c0f01aa898cb34dfe825e",
+      "scripts/experiments/structured-maintenance/quote.py": "b13b4f3b2a6a28f6cf44b90295e3f21a8665357257a0246c42b07cdab34bef63",
+      "scripts/experiments/structured-maintenance/prepare.py": "fce68695b45a867e7ebd5e2f9729e83401fede20bbd6e3e4ac7aac107f55f461",
+      "src/AIRSharp.Cli/bin/Release/net10.0/air.exe": "ec1e514a0f4b7b6fb79fa7be57a85c07bd098c4cb1fd99dee25d6c2c085e9904",
+      "src/AIRSharp.Cli/bin/Release/net10.0/AIRSharp.Backend.Cil.dll": "790579c5861186d93d2042ae5ac4754aa151b851e06ad1754f434681a619fbb3",
+      "src/AIRSharp.Cli/bin/Release/net10.0/AIRSharp.Backend.CSharp.dll": "acf6b5676393912755c5b2f36e5e30600d0138ab254da276c5844c652c343d2f",
+      "src/AIRSharp.Cli/bin/Release/net10.0/AIRSharp.Backend.Wasm.dll": "9b98604b86b9da309889ab3939a0d9ddd9203dd17bf61033924aa71a772c35db",
+      "src/AIRSharp.Cli/bin/Release/net10.0/AIRSharp.Core.dll": "ef57dcba7cdbf03e05661e5723d1bdbaddf8862d7ba4df2f366ed8fcf665aec4",
+      "src/AIRSharp.Cli/bin/Release/net10.0/AIRSharp.Encoding.Json.dll": "51147ff08a2df6967b2b81e760292cfe02879db9ac570ac6840be68eb4be2d68",
+      "src/AIRSharp.Cli/bin/Release/net10.0/AIRSharp.Interpreter.dll": "35dfb709b6d79fa1bd04cc2fcc6fcf4edc6b2ce10ab3be531ca42043492b4e5d",
+      "src/AIRSharp.Cli/bin/Release/net10.0/AIRSharp.Validation.dll": "d6b4012c3e3d68e30aaf5dd6d89f9f5844aaac8f3cce5f570469f65b7c0dfe6f",
+      "src/AIRSharp.Cli/bin/Release/net10.0/AIRSharp.Verification.dll": "bd5a32a6aa14404035494463ee3dd7957867761ba1f0f9aa63d74257d644782c",
+      "scripts/run-isolated.sh": "01889f2fec708fcab3c5de6c437774cbfeb28ac5280d306044eca9b147ae2836",
+      "scripts/run-wasm-isolated.sh": "f516f7d4e114894ed2bd1e4c5132fb75523519c3e31c7489f6275600bf4413b4",
+      "artifacts/structured-maintenance-011-host/QuoteDesk.deps.json": "8ded4c2081a6a8347959423777e1f7aa1e6ea15ac80626a4bc33639d0f30efcb",
+      "artifacts/structured-maintenance-011-host/QuoteDesk.dll": "66a1be4059d278f71c500e151e38013616234beee3d13aff4763e1fbae3b9398",
+      "artifacts/structured-maintenance-011-host/QuoteDesk.exe": "2cddf212729a30d97cd7751727ee8f1a0f76233aee7f096c79be5630ab86f816",
+      "artifacts/structured-maintenance-011-host/QuoteDesk.pdb": "002af432fa94feb7005983003bf40079372b528ef2ed8d9ffa03b57ca91ec47b",
+      "artifacts/structured-maintenance-011-host/QuoteDesk.runtimeconfig.json": "41442586a8262bc96a1c80f82f4d9384c03bfd465d221cbf01fb3563170f9e65",
+      "artifacts/structured-maintenance-011-host/QuoteDesk.staticwebassets.endpoints.json": "cb5ce7380aee6cb150e0ca1e23c10f74f5dfdccbea25952ba3618197471e14f6",
+      "artifacts/structured-maintenance-011-host/web.config": "6cbb2c259676be1b877ebcec0db6b740ca2f0ae66349a0f87c2a992340770ec8",
+      "artifacts/quote-app-009/pricing/v1/compiled/module.dll": "10c2322cd5b1b988884d7917d39de064a071333cb2496228118569da7705c903",
+      "artifacts/quote-app-009/pricing/v2/compiled/module.dll": "b1f5f501351ce39f24b2014a36ca7d8c30421a30ef6bd8ee9b4e9320d6cce337",
+      "artifacts/structured-maintenance-011/stage-1/function-cases.json": "e2b55477afebf19d8f9bb45848d212376e4aeca248e0413e92d2f8ce7484a323",
+      "artifacts/structured-maintenance-011/stage-1/host-cases.json": "22737d1202a86a68797105d031f06b0504e3d607a8f72b0fa349b3cb8878c45e",
+      "artifacts/structured-maintenance-011/stage-2/function-cases.json": "32e1da4446e17a957b8d041286448b1d6a4af95491cbdebb22b490fb29c36d44",
+      "artifacts/structured-maintenance-011/stage-2/host-cases.json": "f8825f913ca3abee8bb865ed56a36747611df6408650d4bb6c489de619fcf9f6",
+      "artifacts/structured-maintenance-011/stage-3/function-cases.json": "e39a49beac2b37b77b76d65feb4647f977c6cfc40216996c70748c194f4ff9af",
+      "artifacts/structured-maintenance-011/stage-3/host-cases.json": "a53a7c55943b0d21d2176dd9193e764215747079e5e834e0dc40a3b931248842",
+      "artifacts/structured-maintenance-011/stage-4/function-cases.json": "5796a261c47ead4950b8ea579ba6b82258db12a9ba7413c1877727525b37f9a2",
+      "artifacts/structured-maintenance-011/stage-4/host-cases.json": "9d367707c8fa57f44364300134f59e650de0864e5d72fdf4db80bd7372eb721b",
+      "artifacts/structured-maintenance-011/stage-1/before.air.json": "d5886c4e9d16228499aef8acf558f470527a89064b5894c2769a0c420eaa343c",
+      "artifacts/structured-maintenance-011/stage-2/before.air.json": "1d001f6a0701f26e5de663ab086aea0ae361250938838ad0d2144cf8dd7120c2",
+      "artifacts/structured-maintenance-011/stage-3/before.air.json": "cbb76e2677cade57a3421384ad252a576323a6365830faea7e8f0dea889b7c5f",
+      "artifacts/structured-maintenance-011/stage-4/before.air.json": "c76d1d2f19f43328fed67f0f75a8f0ac60c493b102edc8cf8d2de2bdaf29dea2",
+      "artifacts/structured-maintenance-011/stage-1/proposal.json": "5e3dd11b86ea7d694333dccb5d91143abbd59e78f05e5fd030dc16557b263a7a",
+      "artifacts/structured-maintenance-011/stage-2/proposal.json": "fccc4c0232a7478ea95097811b80e1533b35350544c3bcb238598f021086faa2",
+      "artifacts/structured-maintenance-011/stage-3/proposal.json": "a50cb97d8f5f73afeff24aead0e4c508cd2a271459addbc835e30dcca0bed0ed",
+      "artifacts/structured-maintenance-011/stage-4/proposal.json": "7ae7b1c1bba95c8584c8871657cd3a2222f941c635627b0497750cf95c1c9be0",
+      "artifacts/structured-maintenance-011/stage-1/authorization.json": "c363ec8787348e37397ba1d6ff6bec1b04ce4d9d3bce243695cd0e977edab078",
+      "artifacts/structured-maintenance-011/stage-2/authorization.json": "0e58a7760878caec37389289c0020e7150dea426e4a24ce2150c92c24a50ee79",
+      "artifacts/structured-maintenance-011/stage-3/authorization.json": "2a80f823ac97f0223f6c14c59fc16f5d5e26d4f34a6943db8926b65cb276d4b2",
+      "artifacts/structured-maintenance-011/stage-4/authorization.json": "1b2c5da2b11f2b3415594c2a008e9e21657a43421dca476221f0a1c3a7fcfd3b",
+      "artifacts/structured-maintenance-011/prompt-lock/s1-r1-full.txt": "6c9fb57fd0f8aa82b0aee3e09b300847a70cb515b5a97ccc459fcd6adbfcf5cb",
+      "artifacts/structured-maintenance-011/prompt-lock/s1-r1-structured.txt": "bf2b34649ba42af3062896f9b65e193ee899da5ce98fd34daa156521506584df",
+      "artifacts/structured-maintenance-011/prompt-lock/s1-r1-legacy.txt": "be5f7d761e04c3540f31171e9b1dfbe551760d5186cca50cef27f307d47aaef2",
+      "artifacts/structured-maintenance-011/prompt-lock/s1-r2-legacy.txt": "be5f7d761e04c3540f31171e9b1dfbe551760d5186cca50cef27f307d47aaef2",
+      "artifacts/structured-maintenance-011/prompt-lock/s1-r2-structured.txt": "bf2b34649ba42af3062896f9b65e193ee899da5ce98fd34daa156521506584df",
+      "artifacts/structured-maintenance-011/prompt-lock/s1-r2-full.txt": "6c9fb57fd0f8aa82b0aee3e09b300847a70cb515b5a97ccc459fcd6adbfcf5cb",
+      "artifacts/structured-maintenance-011/prompt-lock/s1-r3-structured.txt": "bf2b34649ba42af3062896f9b65e193ee899da5ce98fd34daa156521506584df",
+      "artifacts/structured-maintenance-011/prompt-lock/s1-r3-full.txt": "6c9fb57fd0f8aa82b0aee3e09b300847a70cb515b5a97ccc459fcd6adbfcf5cb",
+      "artifacts/structured-maintenance-011/prompt-lock/s1-r3-legacy.txt": "be5f7d761e04c3540f31171e9b1dfbe551760d5186cca50cef27f307d47aaef2",
+      "artifacts/structured-maintenance-011/prompt-lock/s1-r4-legacy.txt": "be5f7d761e04c3540f31171e9b1dfbe551760d5186cca50cef27f307d47aaef2",
+      "artifacts/structured-maintenance-011/prompt-lock/s1-r4-full.txt": "6c9fb57fd0f8aa82b0aee3e09b300847a70cb515b5a97ccc459fcd6adbfcf5cb",
+      "artifacts/structured-maintenance-011/prompt-lock/s1-r4-structured.txt": "bf2b34649ba42af3062896f9b65e193ee899da5ce98fd34daa156521506584df",
+      "artifacts/structured-maintenance-011/prompt-lock/s2-r1-full.txt": "a0d8136d8babc60e4bb0a82397038961774ec921d3d7d33d1d4195c2aa93fbb6",
+      "artifacts/structured-maintenance-011/prompt-lock/s2-r1-structured.txt": "d736a34616083ac34053de44c32d9beeb01fc57f9ad70c4eba3adfcbbd711f8c",
+      "artifacts/structured-maintenance-011/prompt-lock/s2-r2-structured.txt": "d736a34616083ac34053de44c32d9beeb01fc57f9ad70c4eba3adfcbbd711f8c",
+      "artifacts/structured-maintenance-011/prompt-lock/s2-r2-full.txt": "a0d8136d8babc60e4bb0a82397038961774ec921d3d7d33d1d4195c2aa93fbb6",
+      "artifacts/structured-maintenance-011/prompt-lock/s2-r3-structured.txt": "d736a34616083ac34053de44c32d9beeb01fc57f9ad70c4eba3adfcbbd711f8c",
+      "artifacts/structured-maintenance-011/prompt-lock/s2-r3-full.txt": "a0d8136d8babc60e4bb0a82397038961774ec921d3d7d33d1d4195c2aa93fbb6",
+      "artifacts/structured-maintenance-011/prompt-lock/s2-r4-full.txt": "a0d8136d8babc60e4bb0a82397038961774ec921d3d7d33d1d4195c2aa93fbb6",
+      "artifacts/structured-maintenance-011/prompt-lock/s2-r4-structured.txt": "d736a34616083ac34053de44c32d9beeb01fc57f9ad70c4eba3adfcbbd711f8c",
+      "artifacts/structured-maintenance-011/prompt-lock/s3-r1-full.txt": "0f2d12ff13f0bea47e22c28af34a0c97295f392d147b55a131aa03537e3f92d4",
+      "artifacts/structured-maintenance-011/prompt-lock/s3-r1-structured.txt": "3bcbe14d47375629f98919e7c0ab17fc16b4b8c7415ee917aafa7a4dc8f088f4",
+      "artifacts/structured-maintenance-011/prompt-lock/s3-r2-structured.txt": "3bcbe14d47375629f98919e7c0ab17fc16b4b8c7415ee917aafa7a4dc8f088f4",
+      "artifacts/structured-maintenance-011/prompt-lock/s3-r2-full.txt": "0f2d12ff13f0bea47e22c28af34a0c97295f392d147b55a131aa03537e3f92d4",
+      "artifacts/structured-maintenance-011/prompt-lock/s3-r3-structured.txt": "3bcbe14d47375629f98919e7c0ab17fc16b4b8c7415ee917aafa7a4dc8f088f4",
+      "artifacts/structured-maintenance-011/prompt-lock/s3-r3-full.txt": "0f2d12ff13f0bea47e22c28af34a0c97295f392d147b55a131aa03537e3f92d4",
+      "artifacts/structured-maintenance-011/prompt-lock/s3-r4-full.txt": "0f2d12ff13f0bea47e22c28af34a0c97295f392d147b55a131aa03537e3f92d4",
+      "artifacts/structured-maintenance-011/prompt-lock/s3-r4-structured.txt": "3bcbe14d47375629f98919e7c0ab17fc16b4b8c7415ee917aafa7a4dc8f088f4",
+      "artifacts/structured-maintenance-011/prompt-lock/s4-r1-full.txt": "cb82abf6611b6c2b69c05409f2a829fec81f7bf662680106010c765514b6a366",
+      "artifacts/structured-maintenance-011/prompt-lock/s4-r1-structured.txt": "556b8c133ec2201be7ad49007351c1178384fda82b8eeaa9d65d8620c18faa6f",
+      "artifacts/structured-maintenance-011/prompt-lock/s4-r2-structured.txt": "556b8c133ec2201be7ad49007351c1178384fda82b8eeaa9d65d8620c18faa6f",
+      "artifacts/structured-maintenance-011/prompt-lock/s4-r2-full.txt": "cb82abf6611b6c2b69c05409f2a829fec81f7bf662680106010c765514b6a366",
+      "artifacts/structured-maintenance-011/prompt-lock/s4-r3-structured.txt": "556b8c133ec2201be7ad49007351c1178384fda82b8eeaa9d65d8620c18faa6f",
+      "artifacts/structured-maintenance-011/prompt-lock/s4-r3-full.txt": "cb82abf6611b6c2b69c05409f2a829fec81f7bf662680106010c765514b6a366",
+      "artifacts/structured-maintenance-011/prompt-lock/s4-r4-full.txt": "cb82abf6611b6c2b69c05409f2a829fec81f7bf662680106010c765514b6a366",
+      "artifacts/structured-maintenance-011/prompt-lock/s4-r4-structured.txt": "556b8c133ec2201be7ad49007351c1178384fda82b8eeaa9d65d8620c18faa6f"
+    }
+  },
+  "attempts": [
+    {
+      "id": "s1-r1-full",
+      "stage": 1,
+      "block": 1,
+      "position": 1,
+      "mode": "full",
+      "attempts": [
+        {
+          "number": 1,
+          "inference": {
+            "model": "gpt-6.2-sol",
+            "reasoningEffort": "low",
+            "exit": 0,
+            "threadId": "01a2ada4-d075-7c83-86d9-6d25178071af",
+            "usage": {
+              "input_tokens": 23535,
+              "cached_input_tokens": 23040,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 26,
+              "reasoning_output_tokens": 0
+            },
+            "startedAt": "2026-12-25T14:39:49.034628+00:00",
+            "seconds": 5.154729400004726,
+            "messages": 1,
+            "unexpectedTools": [],
+            "promptSha256": "6c9fb57fd0f8aa82b0aee3e09b300847a70cb515b5a97ccc459fcd6adbfcf5cb",
+            "responseSha256": "fd669533a259d5ddb3e03bbb2dde1b9ef280cc7c464691ea3bb39e64fed94753",
+            "accountStop": false
+          },
+          "verification": {
+            "passed": true,
+            "hostCases": 43,
+            "hostMatches": 43,
+            "isolatedCases": 6,
+            "seconds": 8.137378000013996
+          },
+          "path": "artifacts/structured-maintenance-011/trials/s1-r1-full/try-1",
+          "promptBytes": 602,
+          "responseBytes": 40
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "s1-r1-structured",
+      "stage": 1,
+      "block": 1,
+      "position": 2,
+      "mode": "structured",
+      "attempts": [
+        {
+          "number": 1,
+          "inference": {
+            "model": "gpt-6.2-sol",
+            "reasoningEffort": "low",
+            "exit": 0,
+            "threadId": "01a2ada4-d076-7b00-a360-46d0a8bb98a2",
+            "usage": {
+              "input_tokens": 23542,
+              "cached_input_tokens": 3840,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 9,
+              "reasoning_output_tokens": 0
+            },
+            "startedAt": "2026-12-25T14:39:49.035158+00:00",
+            "seconds": 4.152832200023113,
+            "messages": 1,
+            "unexpectedTools": [],
+            "promptSha256": "bf2b34649ba42af3062896f9b65e193ee899da5ce98fd34daa156521506584df",
+            "responseSha256": "50b00dbcab9eaf36b2e9f42fd8f36f79f74601d9cdc4b549999543482dada142",
+            "accountStop": false
+          },
+          "verification": {
+            "passed": true,
+            "hostCases": 43,
+            "hostMatches": 43,
+            "isolatedCases": 6,
+            "seconds": 9.128624699980719
+          },
+          "path": "artifacts/structured-maintenance-011/trials/s1-r1-structured/try-1",
+          "promptBytes": 587,
+          "responseBytes": 12
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "s1-r1-legacy",
+      "stage": 1,
+      "block": 1,
+      "position": 3,
+      "mode": "legacy",
+      "attempts": [
+        {
+          "number": 1,
+          "inference": {
+            "model": "gpt-6.2-sol",
+            "reasoningEffort": "low",
+            "exit": 0,
+            "threadId": "01a2ada4-d084-7d02-b85e-7d90dbbe4197",
+            "usage": {
+              "input_tokens": 23553,
+              "cached_input_tokens": 23040,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 12,
+              "reasoning_output_tokens": 0
+            },
+            "startedAt": "2026-12-25T14:39:49.035079+00:00",
+            "seconds": 4.509113299980527,
+            "messages": 1,
+            "unexpectedTools": [],
+            "promptSha256": "be5f7d761e04c3540f31171e9b1dfbe551760d5186cca50cef27f307d47aaef2",
+            "responseSha256": "386523636d2c04c3518a7434f82dbb81df4016f5bd2ad4f0e79b32f64d9f153f",
+            "accountStop": false
+          },
+          "verification": {
+            "passed": true,
+            "hostCases": 43,
+            "hostMatches": 43,
+            "isolatedCases": 6,
+            "seconds": 8.763316900003701
+          },
+          "path": "artifacts/structured-maintenance-011/trials/s1-r1-legacy/try-1",
+          "promptBytes": 646,
+          "responseBytes": 23
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "s1-r2-legacy",
+      "stage": 1,
+      "block": 2,
+      "position": 1,
+      "mode": "legacy",
+      "attempts": [
+        {
+          "number": 1,
+          "inference": {
+            "model": "gpt-6.2-sol",
+            "reasoningEffort": "low",
+            "exit": 0,
+            "threadId": "01a2ada5-0443-73d0-85ba-90151c77fc27",
+            "usage": {
+              "input_tokens": 23553,
+              "cached_input_tokens": 0,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 12,
+              "reasoning_output_tokens": 0
+            },
+            "startedAt": "2026-12-25T14:40:02.331973+00:00",
+            "seconds": 3.969407800002955,
+            "messages": 1,
+            "unexpectedTools": [],
+            "promptSha256": "be5f7d761e04c3540f31171e9b1dfbe551760d5186cca50cef27f307d47aaef2",
+            "responseSha256": "386523636d2c04c3518a7434f82dbb81df4016f5bd2ad4f0e79b32f64d9f153f",
+            "accountStop": false
+          },
+          "verification": {
+            "passed": true,
+            "hostCases": 43,
+            "hostMatches": 43,
+            "isolatedCases": 6,
+            "seconds": 6.457898599997861
+          },
+          "path": "artifacts/structured-maintenance-011/trials/s1-r2-legacy/try-1",
+          "promptBytes": 646,
+          "responseBytes": 23
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "s1-r2-structured",
+      "stage": 1,
+      "block": 2,
+      "position": 2,
+      "mode": "structured",
+      "attempts": [
+        {
+          "number": 1,
+          "inference": {
+            "model": "gpt-6.2-sol",
+            "reasoningEffort": "low",
+            "exit": 0,
+            "threadId": "01a2ada5-044d-7c31-8eb2-1299cb58dae2",
+            "usage": {
+              "input_tokens": 23540,
+              "cached_input_tokens": 3840,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 9,
+              "reasoning_output_tokens": 0
+            },
+            "startedAt": "2026-12-25T14:40:02.332189+00:00",
+            "seconds": 4.192654799990123,
+            "messages": 1,
+            "unexpectedTools": [],
+            "promptSha256": "bf2b34649ba42af3062896f9b65e193ee899da5ce98fd34daa156521506584df",
+            "responseSha256": "50b00dbcab9eaf36b2e9f42fd8f36f79f74601d9cdc4b549999543482dada142",
+            "accountStop": false
+          },
+          "verification": {
+            "passed": true,
+            "hostCases": 43,
+            "hostMatches": 43,
+            "isolatedCases": 6,
+            "seconds": 5.232199199992465
+          },
+          "path": "artifacts/structured-maintenance-011/trials/s1-r2-structured/try-1",
+          "promptBytes": 587,
+          "responseBytes": 12
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "s1-r2-full",
+      "stage": 1,
+      "block": 2,
+      "position": 3,
+      "mode": "full",
+      "attempts": [
+        {
+          "number": 1,
+          "inference": {
+            "model": "gpt-6.2-sol",
+            "reasoningEffort": "low",
+            "exit": 0,
+            "threadId": "01a2ada5-044a-7133-92d0-ad99f2786a95",
+            "usage": {
+              "input_tokens": 23535,
+              "cached_input_tokens": 23040,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 26,
+              "reasoning_output_tokens": 0
+            },
+            "startedAt": "2026-12-25T14:40:02.332102+00:00",
+            "seconds": 4.53194319998147,
+            "messages": 1,
+            "unexpectedTools": [],
+            "promptSha256": "6c9fb57fd0f8aa82b0aee3e09b300847a70cb515b5a97ccc459fcd6adbfcf5cb",
+            "responseSha256": "fd669533a259d5ddb3e03bbb2dde1b9ef280cc7c464691ea3bb39e64fed94753",
+            "accountStop": false
+          },
+          "verification": {
+            "passed": true,
+            "hostCases": 43,
+            "hostMatches": 43,
+            "isolatedCases": 6,
+            "seconds": 4.81709920000867
+          },
+          "path": "artifacts/structured-maintenance-011/trials/s1-r2-full/try-1",
+          "promptBytes": 602,
+          "responseBytes": 40
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "s1-r3-structured",
+      "stage": 1,
+      "block": 3,
+      "position": 1,
+      "mode": "structured",
+      "attempts": [
+        {
+          "number": 1,
+          "inference": {
+            "model": "gpt-6.2-sol",
+            "reasoningEffort": "low",
+            "exit": 0,
+            "threadId": "01a2ada5-2d22-7f52-acf6-9f18b08ff874",
+            "usage": {
+              "input_tokens": 23540,
+              "cached_input_tokens": 23040,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 9,
+              "reasoning_output_tokens": 0
+            },
+            "startedAt": "2026-12-25T14:40:12.763454+00:00",
+            "seconds": 4.156110600015381,
+            "messages": 1,
+            "unexpectedTools": [],
+            "promptSha256": "bf2b34649ba42af3062896f9b65e193ee899da5ce98fd34daa156521506584df",
+            "responseSha256": "50b00dbcab9eaf36b2e9f42fd8f36f79f74601d9cdc4b549999543482dada142",
+            "accountStop": false
+          },
+          "verification": {
+            "passed": true,
+            "hostCases": 43,
+            "hostMatches": 43,
+            "isolatedCases": 6,
+            "seconds": 5.6001122999878135
+          },
+          "path": "artifacts/structured-maintenance-011/trials/s1-r3-structured/try-1",
+          "promptBytes": 587,
+          "responseBytes": 12
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "s1-r3-full",
+      "stage": 1,
+      "block": 3,
+      "position": 2,
+      "mode": "full",
+      "attempts": [
+        {
+          "number": 1,
+          "inference": {
+            "model": "gpt-6.2-sol",
+            "reasoningEffort": "low",
+            "exit": 0,
+            "threadId": "01a2ada5-2d4e-7903-9d12-4a9d01975484",
+            "usage": {
+              "input_tokens": 23533,
+              "cached_input_tokens": 3840,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 26,
+              "reasoning_output_tokens": 0
+            },
+            "startedAt": "2026-12-25T14:40:12.763795+00:00",
+            "seconds": 4.747270699997898,
+            "messages": 1,
+            "unexpectedTools": [],
+            "promptSha256": "6c9fb57fd0f8aa82b0aee3e09b300847a70cb515b5a97ccc459fcd6adbfcf5cb",
+            "responseSha256": "fd669533a259d5ddb3e03bbb2dde1b9ef280cc7c464691ea3bb39e64fed94753",
+            "accountStop": false
+          },
+          "verification": {
+            "passed": true,
+            "hostCases": 43,
+            "hostMatches": 43,
+            "isolatedCases": 6,
+            "seconds": 5.317809000000125
+          },
+          "path": "artifacts/structured-maintenance-011/trials/s1-r3-full/try-1",
+          "promptBytes": 602,
+          "responseBytes": 40
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "s1-r3-legacy",
+      "stage": 1,
+      "block": 3,
+      "position": 3,
+      "mode": "legacy",
+      "attempts": [
+        {
+          "number": 1,
+          "inference": {
+            "model": "gpt-6.2-sol",
+            "reasoningEffort": "low",
+            "exit": 0,
+            "threadId": "01a2ada5-2d51-7b33-9659-5733d832cb92",
+            "usage": {
+              "input_tokens": 23553,
+              "cached_input_tokens": 23040,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 12,
+              "reasoning_output_tokens": 0
+            },
+            "startedAt": "2026-12-25T14:40:12.763885+00:00",
+            "seconds": 5.414610800013179,
+            "messages": 1,
+            "unexpectedTools": [],
+            "promptSha256": "be5f7d761e04c3540f31171e9b1dfbe551760d5186cca50cef27f307d47aaef2",
+            "responseSha256": "386523636d2c04c3518a7434f82dbb81df4016f5bd2ad4f0e79b32f64d9f153f",
+            "accountStop": false
+          },
+          "verification": {
+            "passed": true,
+            "hostCases": 43,
+            "hostMatches": 43,
+            "isolatedCases": 6,
+            "seconds": 6.068758700013859
+          },
+          "path": "artifacts/structured-maintenance-011/trials/s1-r3-legacy/try-1",
+          "promptBytes": 646,
+          "responseBytes": 23
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "s1-r4-legacy",
+      "stage": 1,
+      "block": 4,
+      "position": 1,
+      "mode": "legacy",
+      "attempts": [
+        {
+          "number": 1,
+          "inference": {
+            "model": "gpt-6.2-sol",
+            "reasoningEffort": "low",
+            "exit": 0,
+            "threadId": "01a2ada5-5a1e-7090-befc-a2655b2d8fdd",
+            "usage": {
+              "input_tokens": 23553,
+              "cached_input_tokens": 23040,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 12,
+              "reasoning_output_tokens": 0
+            },
+            "startedAt": "2026-12-25T14:40:24.251161+00:00",
+            "seconds": 4.21001549999346,
+            "messages": 1,
+            "unexpectedTools": [],
+            "promptSha256": "be5f7d761e04c3540f31171e9b1dfbe551760d5186cca50cef27f307d47aaef2",
+            "responseSha256": "386523636d2c04c3518a7434f82dbb81df4016f5bd2ad4f0e79b32f64d9f153f",
+            "accountStop": false
+          },
+          "verification": {
+            "passed": true,
+            "hostCases": 43,
+            "hostMatches": 43,
+            "isolatedCases": 6,
+            "seconds": 6.956414200016297
+          },
+          "path": "artifacts/structured-maintenance-011/trials/s1-r4-legacy/try-1",
+          "promptBytes": 646,
+          "responseBytes": 23
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "s1-r4-full",
+      "stage": 1,
+      "block": 4,
+      "position": 2,
+      "mode": "full",
+      "attempts": [
+        {
+          "number": 1,
+          "inference": {
+            "model": "gpt-6.2-sol",
+            "reasoningEffort": "low",
+            "exit": 0,
+            "threadId": "01a2ada5-59f0-7d91-9a01-010af1392eea",
+            "usage": {
+              "input_tokens": 23533,
+              "cached_input_tokens": 23040,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 26,
+              "reasoning_output_tokens": 0
+            },
+            "startedAt": "2026-12-25T14:40:24.251392+00:00",
+            "seconds": 5.293598999996902,
+            "messages": 1,
+            "unexpectedTools": [],
+            "promptSha256": "6c9fb57fd0f8aa82b0aee3e09b300847a70cb515b5a97ccc459fcd6adbfcf5cb",
+            "responseSha256": "fd669533a259d5ddb3e03bbb2dde1b9ef280cc7c464691ea3bb39e64fed94753",
+            "accountStop": false
+          },
+          "verification": {
+            "passed": true,
+            "hostCases": 43,
+            "hostMatches": 43,
+            "isolatedCases": 6,
+            "seconds": 5.867815899982816
+          },
+          "path": "artifacts/structured-maintenance-011/trials/s1-r4-full/try-1",
+          "promptBytes": 602,
+          "responseBytes": 40
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "s1-r4-structured",
+      "stage": 1,
+      "block": 4,
+      "position": 3,
+      "mode": "structured",
+      "attempts": [
+        {
+          "number": 1,
+          "inference": {
+            "model": "gpt-6.2-sol",
+            "reasoningEffort": "low",
+            "exit": 0,
+            "threadId": "01a2ada5-5a1e-74b1-af97-f7da8463c9aa",
+            "usage": {
+              "input_tokens": 23540,
+              "cached_input_tokens": 10240,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 9,
+              "reasoning_output_tokens": 0
+            },
+            "startedAt": "2026-12-25T14:40:24.251493+00:00",
+            "seconds": 4.362871499994071,
+            "messages": 1,
+            "unexpectedTools": [],
+            "promptSha256": "bf2b34649ba42af3062896f9b65e193ee899da5ce98fd34daa156521506584df",
+            "responseSha256": "50b00dbcab9eaf36b2e9f42fd8f36f79f74601d9cdc4b549999543482dada142",
+            "accountStop": false
+          },
+          "verification": {
+            "passed": true,
+            "hostCases": 43,
+            "hostMatches": 43,
+            "isolatedCases": 6,
+            "seconds": 5.961882600007812
+          },
+          "path": "artifacts/structured-maintenance-011/trials/s1-r4-structured/try-1",
+          "promptBytes": 587,
+          "responseBytes": 12
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "s2-r1-full",
+      "stage": 2,
+      "block": 1,
+      "position": 1,
+      "mode": "full",
+      "attempts": [
+        {
+          "number": 1,
+          "inference": {
+            "model": "gpt-6.2-sol",
+            "reasoningEffort": "low",
+            "exit": 0,
+            "threadId": "01a2ada5-8586-7090-a9d1-c5aaf64570fa",
+            "usage": {
+              "input_tokens": 23533,
+              "cached_input_tokens": 23040,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 18,
+              "reasoning_output_tokens": 0
+            },
+            "startedAt": "2026-12-25T14:40:35.421442+00:00",
+            "seconds": 4.129084799991688,
+            "messages": 1,
+            "unexpectedTools": [],
+            "promptSha256": "a0d8136d8babc60e4bb0a82397038961774ec921d3d7d33d1d4195c2aa93fbb6",
+            "responseSha256": "99848fba77650255d2e5665ba6dfaa6aebd15cbfd55afe8ba891b43575e8f89e",
+            "accountStop": false
+          },
+          "verification": {
+            "passed": true,
+            "hostCases": 43,
+            "hostMatches": 43,
+            "isolatedCases": 7,
+            "seconds": 4.8310485999973025
+          },
+          "path": "artifacts/structured-maintenance-011/trials/s2-r1-full/try-1",
+          "promptBytes": 629,
+          "responseBytes": 30
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "s2-r1-structured",
+      "stage": 2,
+      "block": 1,
+      "position": 2,
+      "mode": "structured",
+      "attempts": [
+        {
+          "number": 1,
+          "inference": {
+            "model": "gpt-6.2-sol",
+            "reasoningEffort": "low",
+            "exit": 0,
+            "threadId": "01a2ada5-8582-7813-95ed-e8d29f17e5bd",
+            "usage": {
+              "input_tokens": 23546,
+              "cached_input_tokens": 23040,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 15,
+              "reasoning_output_tokens": 0
+            },
+            "startedAt": "2026-12-25T14:40:35.421564+00:00",
+            "seconds": 4.491572500002803,
+            "messages": 1,
+            "unexpectedTools": [],
+            "promptSha256": "d736a34616083ac34053de44c32d9beeb01fc57f9ad70c4eba3adfcbbd711f8c",
+            "responseSha256": "354377cbf7ed84135dc25fb8e407dbe6ca1cad380dc296e3f5172d53665a3300",
+            "accountStop": false
+          },
+          "verification": {
+            "passed": true,
+            "hostCases": 43,
+            "hostMatches": 43,
+            "isolatedCases": 7,
+            "seconds": 4.841687300009653
+          },
+          "path": "artifacts/structured-maintenance-011/trials/s2-r1-structured/try-1",
+          "promptBytes": 635,
+          "responseBytes": 34
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "s2-r2-structured",
+      "stage": 2,
+      "block": 2,
+      "position": 1,
+      "mode": "structured",
+      "attempts": [
+        {
+          "number": 1,
+          "inference": {
+            "model": "gpt-6.2-sol",
+            "reasoningEffort": "low",
+            "exit": 0,
+            "threadId": "01a2ada5-aa06-78e2-acae-66d842fb4078",
+            "usage": {
+              "input_tokens": 23540,
+              "cached_input_tokens": 23040,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 15,
+              "reasoning_output_tokens": 0
+            },
+            "startedAt": "2026-12-25T14:40:44.758621+00:00",
+            "seconds": 4.272042700002203,
+            "messages": 1,
+            "unexpectedTools": [],
+            "promptSha256": "d736a34616083ac34053de44c32d9beeb01fc57f9ad70c4eba3adfcbbd711f8c",
+            "responseSha256": "354377cbf7ed84135dc25fb8e407dbe6ca1cad380dc296e3f5172d53665a3300",
+            "accountStop": false
+          },
+          "verification": {
+            "passed": true,
+            "hostCases": 43,
+            "hostMatches": 43,
+            "isolatedCases": 7,
+            "seconds": 13.780014199990546
+          },
+          "path": "artifacts/structured-maintenance-011/trials/s2-r2-structured/try-1",
+          "promptBytes": 635,
+          "responseBytes": 34
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "s2-r2-full",
+      "stage": 2,
+      "block": 2,
+      "position": 2,
+      "mode": "full",
+      "attempts": [
+        {
+          "number": 1,
+          "inference": {
+            "model": "gpt-6.2-sol",
+            "reasoningEffort": "low",
+            "exit": 0,
+            "threadId": "01a2ada5-aa03-74d0-8124-36f6191ca268",
+            "usage": {
+              "input_tokens": 23533,
+              "cached_input_tokens": 23040,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 18,
+              "reasoning_output_tokens": 0
+            },
+            "startedAt": "2026-12-25T14:40:44.758490+00:00",
+            "seconds": 4.087541600019904,
+            "messages": 1,
+            "unexpectedTools": [],
+            "promptSha256": "a0d8136d8babc60e4bb0a82397038961774ec921d3d7d33d1d4195c2aa93fbb6",
+            "responseSha256": "99848fba77650255d2e5665ba6dfaa6aebd15cbfd55afe8ba891b43575e8f89e",
+            "accountStop": false
+          },
+          "verification": {
+            "passed": true,
+            "hostCases": 43,
+            "hostMatches": 43,
+            "isolatedCases": 7,
+            "seconds": 13.949884799978463
+          },
+          "path": "artifacts/structured-maintenance-011/trials/s2-r2-full/try-1",
+          "promptBytes": 629,
+          "responseBytes": 30
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "s2-r3-structured",
+      "stage": 2,
+      "block": 3,
+      "position": 1,
+      "mode": "structured",
+      "attempts": [
+        {
+          "number": 1,
+          "inference": {
+            "model": "gpt-6.2-sol",
+            "reasoningEffort": "low",
+            "exit": 0,
+            "threadId": "01a2ada5-f125-79d2-98af-d5cdce0fb8c5",
+            "usage": {
+              "input_tokens": 23540,
+              "cached_input_tokens": 23040,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 15,
+              "reasoning_output_tokens": 0
+            },
+            "startedAt": "2026-12-25T14:41:02.819371+00:00",
+            "seconds": 3.90959369999473,
+            "messages": 1,
+            "unexpectedTools": [],
+            "promptSha256": "d736a34616083ac34053de44c32d9beeb01fc57f9ad70c4eba3adfcbbd711f8c",
+            "responseSha256": "354377cbf7ed84135dc25fb8e407dbe6ca1cad380dc296e3f5172d53665a3300",
+            "accountStop": false
+          },
+          "verification": {
+            "passed": true,
+            "hostCases": 43,
+            "hostMatches": 43,
+            "isolatedCases": 7,
+            "seconds": 5.015834299993003
+          },
+          "path": "artifacts/structured-maintenance-011/trials/s2-r3-structured/try-1",
+          "promptBytes": 635,
+          "responseBytes": 34
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "s2-r3-full",
+      "stage": 2,
+      "block": 3,
+      "position": 2,
+      "mode": "full",
+      "attempts": [
+        {
+          "number": 1,
+          "inference": {
+            "model": "gpt-6.2-sol",
+            "reasoningEffort": "low",
+            "exit": 0,
+            "threadId": "01a2ada5-f121-7650-a426-60a68dccf00d",
+            "usage": {
+              "input_tokens": 23531,
+              "cached_input_tokens": 23040,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 34,
+              "reasoning_output_tokens": 14
+            },
+            "startedAt": "2026-12-25T14:41:02.819028+00:00",
+            "seconds": 4.8545597000047565,
+            "messages": 1,
+            "unexpectedTools": [],
+            "promptSha256": "a0d8136d8babc60e4bb0a82397038961774ec921d3d7d33d1d4195c2aa93fbb6",
+            "responseSha256": "99848fba77650255d2e5665ba6dfaa6aebd15cbfd55afe8ba891b43575e8f89e",
+            "accountStop": false
+          },
+          "verification": {
+            "passed": true,
+            "hostCases": 43,
+            "hostMatches": 43,
+            "isolatedCases": 7,
+            "seconds": 5.007765799993649
+          },
+          "path": "artifacts/structured-maintenance-011/trials/s2-r3-full/try-1",
+          "promptBytes": 629,
+          "responseBytes": 30
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "s2-r4-full",
+      "stage": 2,
+      "block": 4,
+      "position": 1,
+      "mode": "full",
+      "attempts": [
+        {
+          "number": 1,
+          "inference": {
+            "model": "gpt-6.2-sol",
+            "reasoningEffort": "low",
+            "exit": 0,
+            "threadId": "01a2ada6-1702-7d71-a165-2ddf054a9117",
+            "usage": {
+              "input_tokens": 23531,
+              "cached_input_tokens": 23040,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 18,
+              "reasoning_output_tokens": 0
+            },
+            "startedAt": "2026-12-25T14:41:12.685963+00:00",
+            "seconds": 4.431405200011795,
+            "messages": 1,
+            "unexpectedTools": [],
+            "promptSha256": "a0d8136d8babc60e4bb0a82397038961774ec921d3d7d33d1d4195c2aa93fbb6",
+            "responseSha256": "99848fba77650255d2e5665ba6dfaa6aebd15cbfd55afe8ba891b43575e8f89e",
+            "accountStop": false
+          },
+          "verification": {
+            "passed": true,
+            "hostCases": 43,
+            "hostMatches": 43,
+            "isolatedCases": 7,
+            "seconds": 4.465668299992103
+          },
+          "path": "artifacts/structured-maintenance-011/trials/s2-r4-full/try-1",
+          "promptBytes": 629,
+          "responseBytes": 30
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "s2-r4-structured",
+      "stage": 2,
+      "block": 4,
+      "position": 2,
+      "mode": "structured",
+      "attempts": [
+        {
+          "number": 1,
+          "inference": {
+            "model": "gpt-6.2-sol",
+            "reasoningEffort": "low",
+            "exit": 0,
+            "threadId": "01a2ada6-1704-7d41-a82a-021375b3c346",
+            "usage": {
+              "input_tokens": 23542,
+              "cached_input_tokens": 23040,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 79,
+              "reasoning_output_tokens": 62
+            },
+            "startedAt": "2026-12-25T14:41:12.685816+00:00",
+            "seconds": 5.66367910002009,
+            "messages": 1,
+            "unexpectedTools": [],
+            "promptSha256": "d736a34616083ac34053de44c32d9beeb01fc57f9ad70c4eba3adfcbbd711f8c",
+            "responseSha256": "354377cbf7ed84135dc25fb8e407dbe6ca1cad380dc296e3f5172d53665a3300",
+            "accountStop": false
+          },
+          "verification": {
+            "passed": true,
+            "hostCases": 43,
+            "hostMatches": 43,
+            "isolatedCases": 7,
+            "seconds": 4.837677000003168
+          },
+          "path": "artifacts/structured-maintenance-011/trials/s2-r4-structured/try-1",
+          "promptBytes": 635,
+          "responseBytes": 34
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "s3-r1-full",
+      "stage": 3,
+      "block": 1,
+      "position": 1,
+      "mode": "full",
+      "attempts": [
+        {
+          "number": 1,
+          "inference": {
+            "model": "gpt-6.2-sol",
+            "reasoningEffort": "low",
+            "exit": 0,
+            "threadId": "01a2ada6-4031-7420-ae25-97d267b602fd",
+            "usage": {
+              "input_tokens": 23561,
+              "cached_input_tokens": 23040,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 36,
+              "reasoning_output_tokens": 0
+            },
+            "startedAt": "2026-12-25T14:41:23.192222+00:00",
+            "seconds": 4.876056699984474,
+            "messages": 1,
+            "unexpectedTools": [],
+            "promptSha256": "0f2d12ff13f0bea47e22c28af34a0c97295f392d147b55a131aa03537e3f92d4",
+            "responseSha256": "3b53f44bc99f324886101e6bd5922d95d3a59c0c9e7b033d512d5626f66d9fab",
+            "accountStop": false
+          },
+          "verification": {
+            "passed": true,
+            "hostCases": 43,
+            "hostMatches": 43,
+            "isolatedCases": 14,
+            "seconds": 6.250016600009985
+          },
+          "path": "artifacts/structured-maintenance-011/trials/s3-r1-full/try-1",
+          "promptBytes": 735,
+          "responseBytes": 72
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "s3-r1-structured",
+      "stage": 3,
+      "block": 1,
+      "position": 2,
+      "mode": "structured",
+      "attempts": [
+        {
+          "number": 1,
+          "inference": {
+            "model": "gpt-6.2-sol",
+            "reasoningEffort": "low",
+            "exit": 0,
+            "threadId": "01a2ada6-403e-75a1-a7f5-312c7d130a84",
+            "usage": {
+              "input_tokens": 23582,
+              "cached_input_tokens": 23040,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 89,
+              "reasoning_output_tokens": 67
+            },
+            "startedAt": "2026-12-25T14:41:23.191801+00:00",
+            "seconds": 5.895405200019013,
+            "messages": 1,
+            "unexpectedTools": [],
+            "promptSha256": "3bcbe14d47375629f98919e7c0ab17fc16b4b8c7415ee917aafa7a4dc8f088f4",
+            "responseSha256": "d94a4603b404ab73b98425882285e603b83b33cea14301b1b4e121e73e08160f",
+            "accountStop": false
+          },
+          "verification": {
+            "passed": true,
+            "hostCases": 43,
+            "hostMatches": 43,
+            "isolatedCases": 14,
+            "seconds": 6.512217300012708
+          },
+          "path": "artifacts/structured-maintenance-011/trials/s3-r1-structured/try-1",
+          "promptBytes": 794,
+          "responseBytes": 48
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "s3-r2-structured",
+      "stage": 3,
+      "block": 2,
+      "position": 1,
+      "mode": "structured",
+      "attempts": [
+        {
+          "number": 1,
+          "inference": {
+            "model": "gpt-6.2-sol",
+            "reasoningEffort": "low",
+            "exit": 0,
+            "threadId": "01a2ada6-7067-7232-aa5d-8f3893fa9e63",
+            "usage": {
+              "input_tokens": 23578,
+              "cached_input_tokens": 23040,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 190,
+              "reasoning_output_tokens": 149
+            },
+            "startedAt": "2026-12-25T14:41:35.602971+00:00",
+            "seconds": 7.229495899984613,
+            "messages": 1,
+            "unexpectedTools": [],
+            "promptSha256": "3bcbe14d47375629f98919e7c0ab17fc16b4b8c7415ee917aafa7a4dc8f088f4",
+            "responseSha256": "bb5d2b47b5cf5fb12c80526e08c68330360de6b228d34d8c782306553d961ae3",
+            "accountStop": false
+          },
+          "verification": {
+            "passed": true,
+            "hostCases": 43,
+            "hostMatches": 43,
+            "isolatedCases": 14,
+            "seconds": 10.33315500000026
+          },
+          "path": "artifacts/structured-maintenance-011/trials/s3-r2-structured/try-1",
+          "promptBytes": 794,
+          "responseBytes": 90
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "s3-r2-full",
+      "stage": 3,
+      "block": 2,
+      "position": 2,
+      "mode": "full",
+      "attempts": [
+        {
+          "number": 1,
+          "inference": {
+            "model": "gpt-6.2-sol",
+            "reasoningEffort": "low",
+            "exit": 0,
+            "threadId": "01a2ada6-7067-7502-91ba-5b56badc1895",
+            "usage": {
+              "input_tokens": 23565,
+              "cached_input_tokens": 3840,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 111,
+              "reasoning_output_tokens": 73
+            },
+            "startedAt": "2026-12-25T14:41:35.602829+00:00",
+            "seconds": 5.99375650001457,
+            "messages": 1,
+            "unexpectedTools": [],
+            "promptSha256": "0f2d12ff13f0bea47e22c28af34a0c97295f392d147b55a131aa03537e3f92d4",
+            "responseSha256": "3b53f44bc99f324886101e6bd5922d95d3a59c0c9e7b033d512d5626f66d9fab",
+            "accountStop": false
+          },
+          "verification": {
+            "passed": true,
+            "hostCases": 43,
+            "hostMatches": 43,
+            "isolatedCases": 14,
+            "seconds": 9.786055900010979
+          },
+          "path": "artifacts/structured-maintenance-011/trials/s3-r2-full/try-1",
+          "promptBytes": 735,
+          "responseBytes": 72
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "s3-r3-structured",
+      "stage": 3,
+      "block": 3,
+      "position": 1,
+      "mode": "structured",
+      "attempts": [
+        {
+          "number": 1,
+          "inference": {
+            "model": "gpt-6.2-sol",
+            "reasoningEffort": "low",
+            "exit": 0,
+            "threadId": "01a2ada6-b58b-7662-9d2e-eb840271f4d2",
+            "usage": {
+              "input_tokens": 23580,
+              "cached_input_tokens": 23040,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 46,
+              "reasoning_output_tokens": 24
+            },
+            "startedAt": "2026-12-25T14:41:53.170465+00:00",
+            "seconds": 5.493875299987849,
+            "messages": 1,
+            "unexpectedTools": [],
+            "promptSha256": "3bcbe14d47375629f98919e7c0ab17fc16b4b8c7415ee917aafa7a4dc8f088f4",
+            "responseSha256": "d94a4603b404ab73b98425882285e603b83b33cea14301b1b4e121e73e08160f",
+            "accountStop": false
+          },
+          "verification": {
+            "passed": true,
+            "hostCases": 43,
+            "hostMatches": 43,
+            "isolatedCases": 14,
+            "seconds": 8.163338999991538
+          },
+          "path": "artifacts/structured-maintenance-011/trials/s3-r3-structured/try-1",
+          "promptBytes": 794,
+          "responseBytes": 48
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "s3-r3-full",
+      "stage": 3,
+      "block": 3,
+      "position": 2,
+      "mode": "full",
+      "attempts": [
+        {
+          "number": 1,
+          "inference": {
+            "model": "gpt-6.2-sol",
+            "reasoningEffort": "low",
+            "exit": 0,
+            "threadId": "01a2ada6-b57a-7121-993c-ffbea60163aa",
+            "usage": {
+              "input_tokens": 23563,
+              "cached_input_tokens": 23040,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 50,
+              "reasoning_output_tokens": 12
+            },
+            "startedAt": "2026-12-25T14:41:53.170897+00:00",
+            "seconds": 5.68878009999753,
+            "messages": 1,
+            "unexpectedTools": [],
+            "promptSha256": "0f2d12ff13f0bea47e22c28af34a0c97295f392d147b55a131aa03537e3f92d4",
+            "responseSha256": "3b53f44bc99f324886101e6bd5922d95d3a59c0c9e7b033d512d5626f66d9fab",
+            "accountStop": false
+          },
+          "verification": {
+            "passed": true,
+            "hostCases": 43,
+            "hostMatches": 43,
+            "isolatedCases": 14,
+            "seconds": 8.124549800006207
+          },
+          "path": "artifacts/structured-maintenance-011/trials/s3-r3-full/try-1",
+          "promptBytes": 735,
+          "responseBytes": 72
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "s3-r4-full",
+      "stage": 3,
+      "block": 4,
+      "position": 1,
+      "mode": "full",
+      "attempts": [
+        {
+          "number": 1,
+          "inference": {
+            "model": "gpt-6.2-sol",
+            "reasoningEffort": "low",
+            "exit": 0,
+            "threadId": "01a2ada6-eb4d-75c2-9d2d-0f1e98a703fc",
+            "usage": {
+              "input_tokens": 23563,
+              "cached_input_tokens": 23040,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 50,
+              "reasoning_output_tokens": 12
+            },
+            "startedAt": "2026-12-25T14:42:06.988405+00:00",
+            "seconds": 5.522317099996144,
+            "messages": 1,
+            "unexpectedTools": [],
+            "promptSha256": "0f2d12ff13f0bea47e22c28af34a0c97295f392d147b55a131aa03537e3f92d4",
+            "responseSha256": "3b53f44bc99f324886101e6bd5922d95d3a59c0c9e7b033d512d5626f66d9fab",
+            "accountStop": false
+          },
+          "verification": {
+            "passed": true,
+            "hostCases": 43,
+            "hostMatches": 43,
+            "isolatedCases": 14,
+            "seconds": 6.592350000020815
+          },
+          "path": "artifacts/structured-maintenance-011/trials/s3-r4-full/try-1",
+          "promptBytes": 735,
+          "responseBytes": 72
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "s3-r4-structured",
+      "stage": 3,
+      "block": 4,
+      "position": 2,
+      "mode": "structured",
+      "attempts": [
+        {
+          "number": 1,
+          "inference": {
+            "model": "gpt-6.2-sol",
+            "reasoningEffort": "low",
+            "exit": 0,
+            "threadId": "01a2ada6-eb4b-7f22-8335-ad133c717b95",
+            "usage": {
+              "input_tokens": 23582,
+              "cached_input_tokens": 23040,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 45,
+              "reasoning_output_tokens": 23
+            },
+            "startedAt": "2026-12-25T14:42:06.988706+00:00",
+            "seconds": 4.882027999992715,
+            "messages": 1,
+            "unexpectedTools": [],
+            "promptSha256": "3bcbe14d47375629f98919e7c0ab17fc16b4b8c7415ee917aafa7a4dc8f088f4",
+            "responseSha256": "d94a4603b404ab73b98425882285e603b83b33cea14301b1b4e121e73e08160f",
+            "accountStop": false
+          },
+          "verification": {
+            "passed": true,
+            "hostCases": 43,
+            "hostMatches": 43,
+            "isolatedCases": 14,
+            "seconds": 6.612526200013235
+          },
+          "path": "artifacts/structured-maintenance-011/trials/s3-r4-structured/try-1",
+          "promptBytes": 794,
+          "responseBytes": 48
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "s4-r1-full",
+      "stage": 4,
+      "block": 1,
+      "position": 1,
+      "mode": "full",
+      "attempts": [
+        {
+          "number": 1,
+          "inference": {
+            "model": "gpt-6.2-sol",
+            "reasoningEffort": "low",
+            "exit": 0,
+            "threadId": "01a2ada7-1a57-7101-abbe-5244f9f4fa77",
+            "usage": {
+              "input_tokens": 23552,
+              "cached_input_tokens": 23040,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 10,
+              "reasoning_output_tokens": 0
+            },
+            "startedAt": "2026-12-25T14:42:19.107032+00:00",
+            "seconds": 4.4691848999937065,
+            "messages": 1,
+            "unexpectedTools": [],
+            "promptSha256": "cb82abf6611b6c2b69c05409f2a829fec81f7bf662680106010c765514b6a366",
+            "responseSha256": "e04bd4131da4fd5ad6cb755449201d8ca9081967ad1a0dbc70d68cda942f8525",
+            "accountStop": false
+          },
+          "verification": {
+            "passed": true,
+            "hostCases": 43,
+            "hostMatches": 43,
+            "isolatedCases": 8,
+            "seconds": 4.548975199984852
+          },
+          "path": "artifacts/structured-maintenance-011/trials/s4-r1-full/try-1",
+          "promptBytes": 726,
+          "responseBytes": 15
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "s4-r1-structured",
+      "stage": 4,
+      "block": 1,
+      "position": 2,
+      "mode": "structured",
+      "attempts": [
+        {
+          "number": 1,
+          "inference": {
+            "model": "gpt-6.2-sol",
+            "reasoningEffort": "low",
+            "exit": 0,
+            "threadId": "01a2ada7-1a56-7111-aa9a-7d7f08cc428d",
+            "usage": {
+              "input_tokens": 23562,
+              "cached_input_tokens": 23040,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 14,
+              "reasoning_output_tokens": 0
+            },
+            "startedAt": "2026-12-25T14:42:19.106711+00:00",
+            "seconds": 4.189518299972406,
+            "messages": 1,
+            "unexpectedTools": [],
+            "promptSha256": "556b8c133ec2201be7ad49007351c1178384fda82b8eeaa9d65d8620c18faa6f",
+            "responseSha256": "1837cb317d6c5a40c1f01f182ad5452e04437582af653547ec7bd55ffd865a1e",
+            "accountStop": false
+          },
+          "verification": {
+            "passed": true,
+            "hostCases": 43,
+            "hostMatches": 43,
+            "isolatedCases": 8,
+            "seconds": 4.797212000004947
+          },
+          "path": "artifacts/structured-maintenance-011/trials/s4-r1-structured/try-1",
+          "promptBytes": 743,
+          "responseBytes": 26
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "s4-r2-structured",
+      "stage": 4,
+      "block": 2,
+      "position": 1,
+      "mode": "structured",
+      "attempts": [
+        {
+          "number": 1,
+          "inference": {
+            "model": "gpt-6.2-sol",
+            "reasoningEffort": "low",
+            "exit": 0,
+            "threadId": "01a2ada7-3d97-71c0-ac4c-2e427e8069d8",
+            "usage": {
+              "input_tokens": 23560,
+              "cached_input_tokens": 23040,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 14,
+              "reasoning_output_tokens": 0
+            },
+            "startedAt": "2026-12-25T14:42:28.128623+00:00",
+            "seconds": 4.735866500006523,
+            "messages": 1,
+            "unexpectedTools": [],
+            "promptSha256": "556b8c133ec2201be7ad49007351c1178384fda82b8eeaa9d65d8620c18faa6f",
+            "responseSha256": "1837cb317d6c5a40c1f01f182ad5452e04437582af653547ec7bd55ffd865a1e",
+            "accountStop": false
+          },
+          "verification": {
+            "passed": true,
+            "hostCases": 43,
+            "hostMatches": 43,
+            "isolatedCases": 8,
+            "seconds": 4.8204024999868125
+          },
+          "path": "artifacts/structured-maintenance-011/trials/s4-r2-structured/try-1",
+          "promptBytes": 743,
+          "responseBytes": 26
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "s4-r2-full",
+      "stage": 4,
+      "block": 2,
+      "position": 2,
+      "mode": "full",
+      "attempts": [
+        {
+          "number": 1,
+          "inference": {
+            "model": "gpt-6.2-sol",
+            "reasoningEffort": "low",
+            "exit": 0,
+            "threadId": "01a2ada7-3d95-7821-aed9-8d56c5247355",
+            "usage": {
+              "input_tokens": 23550,
+              "cached_input_tokens": 23040,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 10,
+              "reasoning_output_tokens": 0
+            },
+            "startedAt": "2026-12-25T14:42:28.128885+00:00",
+            "seconds": 3.9424406999896746,
+            "messages": 1,
+            "unexpectedTools": [],
+            "promptSha256": "cb82abf6611b6c2b69c05409f2a829fec81f7bf662680106010c765514b6a366",
+            "responseSha256": "e04bd4131da4fd5ad6cb755449201d8ca9081967ad1a0dbc70d68cda942f8525",
+            "accountStop": false
+          },
+          "verification": {
+            "passed": true,
+            "hostCases": 43,
+            "hostMatches": 43,
+            "isolatedCases": 8,
+            "seconds": 4.404747099993983
+          },
+          "path": "artifacts/structured-maintenance-011/trials/s4-r2-full/try-1",
+          "promptBytes": 726,
+          "responseBytes": 15
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "s4-r3-structured",
+      "stage": 4,
+      "block": 3,
+      "position": 1,
+      "mode": "structured",
+      "attempts": [
+        {
+          "number": 1,
+          "inference": {
+            "model": "gpt-6.2-sol",
+            "reasoningEffort": "low",
+            "exit": 0,
+            "threadId": "01a2ada7-62eb-7370-95c2-ac9aab04b5f8",
+            "usage": {
+              "input_tokens": 23562,
+              "cached_input_tokens": 0,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 14,
+              "reasoning_output_tokens": 0
+            },
+            "startedAt": "2026-12-25T14:42:37.688882+00:00",
+            "seconds": 4.778905099985423,
+            "messages": 1,
+            "unexpectedTools": [],
+            "promptSha256": "556b8c133ec2201be7ad49007351c1178384fda82b8eeaa9d65d8620c18faa6f",
+            "responseSha256": "1837cb317d6c5a40c1f01f182ad5452e04437582af653547ec7bd55ffd865a1e",
+            "accountStop": false
+          },
+          "verification": {
+            "passed": true,
+            "hostCases": 43,
+            "hostMatches": 43,
+            "isolatedCases": 8,
+            "seconds": 4.457502399978694
+          },
+          "path": "artifacts/structured-maintenance-011/trials/s4-r3-structured/try-1",
+          "promptBytes": 743,
+          "responseBytes": 26
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "s4-r3-full",
+      "stage": 4,
+      "block": 3,
+      "position": 2,
+      "mode": "full",
+      "attempts": [
+        {
+          "number": 1,
+          "inference": {
+            "model": "gpt-6.2-sol",
+            "reasoningEffort": "low",
+            "exit": 0,
+            "threadId": "01a2ada7-62e8-75b2-9c15-c1c5f9e6cb17",
+            "usage": {
+              "input_tokens": 23550,
+              "cached_input_tokens": 23040,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 10,
+              "reasoning_output_tokens": 0
+            },
+            "startedAt": "2026-12-25T14:42:37.688724+00:00",
+            "seconds": 4.140629000001354,
+            "messages": 1,
+            "unexpectedTools": [],
+            "promptSha256": "cb82abf6611b6c2b69c05409f2a829fec81f7bf662680106010c765514b6a366",
+            "responseSha256": "e04bd4131da4fd5ad6cb755449201d8ca9081967ad1a0dbc70d68cda942f8525",
+            "accountStop": false
+          },
+          "verification": {
+            "passed": true,
+            "hostCases": 43,
+            "hostMatches": 43,
+            "isolatedCases": 8,
+            "seconds": 4.174870300019393
+          },
+          "path": "artifacts/structured-maintenance-011/trials/s4-r3-full/try-1",
+          "promptBytes": 726,
+          "responseBytes": 15
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "s4-r4-full",
+      "stage": 4,
+      "block": 4,
+      "position": 1,
+      "mode": "full",
+      "attempts": [
+        {
+          "number": 1,
+          "inference": {
+            "model": "gpt-6.2-sol",
+            "reasoningEffort": "low",
+            "exit": 0,
+            "threadId": "01a2ada7-8713-7781-bc39-e919b40f2763",
+            "usage": {
+              "input_tokens": 23552,
+              "cached_input_tokens": 0,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 10,
+              "reasoning_output_tokens": 0
+            },
+            "startedAt": "2026-12-25T14:42:46.929160+00:00",
+            "seconds": 5.516735700017307,
+            "messages": 1,
+            "unexpectedTools": [],
+            "promptSha256": "cb82abf6611b6c2b69c05409f2a829fec81f7bf662680106010c765514b6a366",
+            "responseSha256": "e04bd4131da4fd5ad6cb755449201d8ca9081967ad1a0dbc70d68cda942f8525",
+            "accountStop": false
+          },
+          "verification": {
+            "passed": true,
+            "hostCases": 43,
+            "hostMatches": 43,
+            "isolatedCases": 8,
+            "seconds": 4.337191200000234
+          },
+          "path": "artifacts/structured-maintenance-011/trials/s4-r4-full/try-1",
+          "promptBytes": 726,
+          "responseBytes": 15
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "s4-r4-structured",
+      "stage": 4,
+      "block": 4,
+      "position": 2,
+      "mode": "structured",
+      "attempts": [
+        {
+          "number": 1,
+          "inference": {
+            "model": "gpt-6.2-sol",
+            "reasoningEffort": "low",
+            "exit": 0,
+            "threadId": "01a2ada7-8716-7953-822c-f110eee05c11",
+            "usage": {
+              "input_tokens": 23562,
+              "cached_input_tokens": 3840,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 14,
+              "reasoning_output_tokens": 0
+            },
+            "startedAt": "2026-12-25T14:42:46.929026+00:00",
+            "seconds": 7.0039176999998745,
+            "messages": 1,
+            "unexpectedTools": [],
+            "promptSha256": "556b8c133ec2201be7ad49007351c1178384fda82b8eeaa9d65d8620c18faa6f",
+            "responseSha256": "1837cb317d6c5a40c1f01f182ad5452e04437582af653547ec7bd55ffd865a1e",
+            "accountStop": false
+          },
+          "verification": {
+            "passed": true,
+            "hostCases": 43,
+            "hostMatches": 43,
+            "isolatedCases": 8,
+            "seconds": 4.388244799978565
+          },
+          "path": "artifacts/structured-maintenance-011/trials/s4-r4-structured/try-1",
+          "promptBytes": 743,
+          "responseBytes": 26
+        }
+      ],
+      "passed": true
+    }
+  ]
+}

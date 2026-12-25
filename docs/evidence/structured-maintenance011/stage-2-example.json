@@ -1,0 +1,51 @@
+{
+  "proposal": {
+    "operations": [
+      {
+        "op": "ReplaceCondition",
+        "function": "shipping",
+        "node": "n38",
+        "condition": {
+          "id": "n35",
+          "op": "lt",
+          "left": {
+            "id": "maintenance_ship_amount",
+            "op": "arg",
+            "parameter": "amount"
+          },
+          "right": {
+            "id": "maintenance_ship_cut",
+            "op": "const",
+            "type": "i32",
+            "value": 120000
+          }
+        }
+      }
+    ]
+  },
+  "authority": {
+    "version": 1,
+    "sourceSha256": "1d001f6a0701f26e5de663ab086aea0ae361250938838ad0d2144cf8dd7120c2",
+    "contractSha256": "e7b2911e5c353ec2055d958a1b504a48e903f34c36d99413ca9a7dc47f471639",
+    "grants": [
+      {
+        "op": "ReplaceCondition",
+        "function": "shipping",
+        "node": "n38",
+        "targetSha256": "6a1c2a2968ef88bef189c49c6c452bb6084d8498df5b95fe3d78f389bb864196"
+      }
+    ],
+    "externalSha256": null,
+    "nextContractSha256": null
+  },
+  "receipt": {
+    "status": "ok",
+    "sourceSha256": "1d001f6a0701f26e5de663ab086aea0ae361250938838ad0d2144cf8dd7120c2",
+    "candidateSha256": "cbb76e2677cade57a3421384ad252a576323a6365830faea7e8f0dea889b7c5f",
+    "contractSha256": "e7b2911e5c353ec2055d958a1b504a48e903f34c36d99413ca9a7dc47f471639",
+    "approvalSha256": "0e58a7760878caec37389289c0020e7150dea426e4a24ce2150c92c24a50ee79",
+    "proposalSha256": "fccc4c0232a7478ea95097811b80e1533b35350544c3bcb238598f021086faa2",
+    "casesSha256": "32e1da4446e17a957b8d041286448b1d6a4af95491cbdebb22b490fb29c36d44",
+    "acceptance": "pass"
+  }
+}
