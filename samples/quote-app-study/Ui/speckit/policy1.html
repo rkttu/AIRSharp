@@ -1,0 +1,702 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AIRSharp 견적서</title>
+<style>
+  :root {
+    color-scheme: light;
+    font-family: "맑은 고딕", "Malgun Gothic", "Apple SD Gothic Neo", sans-serif;
+    color: #182b26;
+    background: #edf1ee;
+    --paper: #fff;
+    --ink: #182b26;
+    --muted: #50635c;
+    --line: #d4dfd9;
+    --accent: #155845;
+    --cream: #f7faf8;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; }
+  button, input, select { font: inherit; }
+  button {
+    min-height: 2.55rem;
+    padding: .5rem .85rem;
+    border: 1px solid var(--line);
+    border-radius: .35rem;
+    background: var(--paper);
+    color: var(--ink);
+    cursor: pointer;
+  }
+  button:hover:not(:disabled) { background: #eaf3ee; }
+  button.primary { border-color: var(--accent); background: var(--accent); color: white; }
+  button.primary:hover:not(:disabled) { background: #104536; }
+  button:disabled { opacity: .55; cursor: default; }
+  :focus-visible { outline: 3px solid #297e65; outline-offset: 2px; }
+  .shell { width: min(100% - 2rem, 76rem); margin: 0 auto; padding: 2rem 0 3rem; }
+  .masthead, .section-head, .actionbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: .75rem;
+  }
+  .masthead { margin-bottom: 1.25rem; }
+  .brand { margin: 0 0 .3rem; color: var(--accent); font-size: .82rem; font-weight: 700; }
+  h1, h2, p { margin-top: 0; }
+  h1 { margin-bottom: 0; font-size: clamp(1.65rem, 4vw, 2.5rem); letter-spacing: -.05em; }
+  h2 { margin-bottom: 0; font-size: 1.05rem; }
+  .actions { display: flex; flex-wrap: wrap; gap: .45rem; }
+  .layout { display: grid; grid-template-columns: minmax(0, 1fr) 16rem; align-items: start; gap: 1rem; }
+  .paper, .archive { background: var(--paper); border: 1px solid var(--line); border-radius: .55rem; }
+  .paper { overflow: hidden; }
+  .section { padding: 1.25rem; }
+  .section + .section { border-top: 1px solid var(--line); }
+  .section-head { margin-bottom: .85rem; }
+  #documentState { margin: 0; color: var(--muted); font-size: .85rem; }
+  .fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .85rem 1rem; }
+  label { min-width: 0; }
+  .field { display: grid; gap: .32rem; font-size: .87rem; font-weight: 700; }
+  input:not([type="checkbox"]), select {
+    width: 100%;
+    min-width: 0;
+    min-height: 2.55rem;
+    padding: .45rem .55rem;
+    border: 1px solid #aebfb6;
+    border-radius: .3rem;
+    background: white;
+    color: var(--ink);
+  }
+  input:read-only, input:disabled, select:disabled { background: var(--cream); opacity: 1; }
+  .coupon-field { display: flex; align-items: center; gap: .5rem; align-self: end; min-height: 2.55rem; }
+  .coupon-field input { width: 1.1rem; height: 1.1rem; accent-color: var(--accent); }
+  .table-wrap { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; }
+  .items { min-width: 34rem; }
+  th, td { padding: .55rem .45rem; text-align: left; vertical-align: middle; border-bottom: 1px solid var(--line); }
+  th { background: var(--cream); font-size: .8rem; color: var(--muted); }
+  .items th:nth-child(2) { width: 7.3rem; }
+  .items th:nth-child(3) { width: 6.4rem; }
+  .items th:nth-child(4) { width: 7.4rem; }
+  .items th:last-child { width: 4rem; }
+  .numeric, .line-amount { text-align: right; font-variant-numeric: tabular-nums; }
+  .remove { min-height: 2.15rem; padding: .3rem .5rem; font-size: .8rem; }
+  .summary { display: grid; grid-template-columns: minmax(0, 1fr) minmax(14rem, 23rem); gap: 1rem; background: var(--cream); }
+  .summary h2 { margin-bottom: .45rem; }
+  .policy-note { color: var(--muted); font-size: .85rem; margin-bottom: 0; }
+  .amounts { margin: 0; font-size: .9rem; }
+  .amounts > div { display: flex; justify-content: space-between; gap: 1rem; padding: .3rem 0; }
+  .amounts dd { margin: 0; font-weight: 700; text-align: right; font-variant-numeric: tabular-nums; }
+  .amounts .grand { margin-top: .45rem; padding-top: .65rem; border-top: 1px solid var(--line); font-size: 1.18rem; color: var(--accent); }
+  .actionbar { justify-content: flex-end; }
+  #status { margin: 0; flex: 1 1 15rem; color: var(--muted); font-size: .88rem; overflow-wrap: anywhere; }
+  #status[data-kind="error"] { color: #a12424; }
+  .archive { padding: 1rem; }
+  .archive h2 { margin-bottom: .8rem; }
+  #history { display: grid; gap: .45rem; }
+  #history button { width: 100%; text-align: left; overflow-wrap: anywhere; }
+  #history button[aria-current="true"] { border-color: var(--accent); background: #eaf3ee; }
+  #history p { margin: 0; color: var(--muted); font-size: .85rem; }
+  .print-document { display: none; }
+  @media (max-width: 53rem) {
+    .layout { grid-template-columns: minmax(0, 1fr); }
+  }
+  @media (max-width: 34rem) {
+    .shell { width: calc(100% - 1rem); padding-top: 1rem; }
+    .section { padding: .85rem; }
+    .fields, .summary { grid-template-columns: minmax(0, 1fr); }
+  }
+  @page { size: A4; margin: 16mm; }
+  @media print {
+    :root { background: white; color: black; }
+    .shell { display: none; }
+    .print-document.ready { display: block; font-size: 10pt; }
+    .print-document h1 { font-size: 22pt; margin: 0 0 7mm; }
+    .print-document h2 { margin: 6mm 0 2mm; }
+    .print-document .fields { grid-template-columns: repeat(2, minmax(0, 1fr)); margin: 0 0 6mm; }
+    .print-document dt { font-weight: 700; }
+    .print-document dd { margin: 1mm 0 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+    .print-document th, .print-document td { border-color: #a5aca8; }
+    .print-document td:first-child { white-space: pre-wrap; overflow-wrap: anywhere; }
+    .print-document table { table-layout: fixed; }
+    .print-document th:first-child { width: 43%; }
+    .print-document thead { display: table-header-group; }
+    .print-document tr, .print-document .print-totals { break-inside: avoid; }
+    .print-totals { width: 76mm; max-width: 100%; margin: 5mm 0 0 auto; }
+    .print-totals .policy-note { margin-top: 2mm; }
+  }
+</style>
+</head>
+<body>
+<div class="shell">
+  <header class="masthead">
+    <div>
+      <p class="brand">AIRSharp</p>
+      <h1>견적서</h1>
+    </div>
+    <div class="actions">
+      <button id="newQuote" type="button">신규 견적</button>
+      <button id="sample" type="button">예제 불러오기</button>
+      <button id="printQuote" type="button">인쇄 / PDF</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <form id="quoteForm" class="paper" novalidate>
+      <section class="section" aria-labelledby="detailsHeading">
+        <div class="section-head">
+          <h2 id="detailsHeading">견적 정보</h2>
+          <p id="documentState">신규 작성</p>
+        </div>
+        <div class="fields">
+          <label class="field" for="supplier">공급자<input id="supplier" type="text" required></label>
+          <label class="field" for="customer">거래처<input id="customer" type="text" required></label>
+          <label class="field" for="number">견적번호<input id="number" type="text" required></label>
+          <label class="field" for="tier">거래처 등급
+            <select id="tier">
+              <option value="0">일반</option>
+              <option value="1">우수</option>
+              <option value="2">VIP</option>
+            </select>
+          </label>
+          <label class="field" for="issuedOn">발행일<input id="issuedOn" type="date" required></label>
+          <label class="field" for="validUntil">유효일<input id="validUntil" type="date" required></label>
+          <label class="coupon-field" for="coupon"><input id="coupon" type="checkbox">쿠폰 적용</label>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="itemsHeading">
+        <div class="section-head">
+          <h2 id="itemsHeading">견적 품목</h2>
+          <button id="addLine" type="button">품목 추가</button>
+        </div>
+        <div class="table-wrap">
+          <table class="items" aria-label="견적 품목">
+            <thead>
+              <tr>
+                <th scope="col">품목명</th>
+                <th scope="col" class="numeric">단가 (원)</th>
+                <th scope="col" class="numeric">수량</th>
+                <th scope="col" class="numeric">금액 (원)</th>
+                <th scope="col">관리</th>
+              </tr>
+            </thead>
+            <tbody id="rows"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="section summary" aria-labelledby="amountHeading">
+        <div>
+          <h2 id="amountHeading">견적 금액</h2>
+          <p class="policy-note">할인 정책 <output id="policy" data-value="1">1</output></p>
+        </div>
+        <dl class="amounts">
+          <div><dt>품목 합계</dt><dd><output id="subtotal">미계산</output></dd></div>
+          <div><dt>등급 할인<span id="rate"></span></dt><dd><output id="discount">미계산</output></dd></div>
+          <div><dt>쿠폰 할인</dt><dd><output id="couponDiscount">미계산</output></dd></div>
+          <div><dt>할인 후 순액</dt><dd><output id="net">미계산</output></dd></div>
+          <div><dt>배송비</dt><dd><output id="shipping">미계산</output></dd></div>
+          <div><dt>부가세</dt><dd><output id="vat">미계산</output></dd></div>
+          <div class="grand"><dt>총액</dt><dd><output id="total">미계산</output></dd></div>
+        </dl>
+      </section>
+
+      <footer class="section actionbar">
+        <p id="status" role="status" aria-live="polite"></p>
+        <div class="actions">
+          <button id="clone" type="button">복제</button>
+          <button id="edit" type="button" disabled>수정본 작성</button>
+          <button id="calculate" type="submit">계산</button>
+          <button id="save" class="primary" type="button">발행 및 저장</button>
+        </div>
+      </footer>
+    </form>
+
+    <aside class="archive" aria-labelledby="historyHeading">
+      <h2 id="historyHeading">발행 내역</h2>
+      <div id="history"></div>
+    </aside>
+  </main>
+</div>
+
+<article id="printDocument" class="print-document" aria-label="인쇄용 견적서"></article>
+
+<script>
+  "use strict";
+
+  const NEW_POLICY = 1;
+  const INT_MAX = 2147483647;
+  const $ = id => document.getElementById(id);
+  const form = $("quoteForm");
+  const rows = $("rows");
+  const status = $("status");
+  const historyList = $("history");
+  const printDocument = $("printDocument");
+  const formatter = new Intl.NumberFormat("ko-KR");
+  const documentFields = ["supplier", "customer", "number", "issuedOn", "validUntil"];
+  const amountLabels = [
+    ["subtotal", "품목 합계"],
+    ["discount", "등급 할인"],
+    ["couponDiscount", "쿠폰 할인"],
+    ["net", "할인 후 순액"],
+    ["shipping", "배송비"],
+    ["vat", "부가세"],
+    ["total", "총액"]
+  ];
+
+  let published = null;
+  let parentId = null;
+  let draftMode = "신규 작성";
+  let currentAmounts = null;
+  let busy = false;
+
+  function element(tag, value, className) {
+    const node = document.createElement(tag);
+    if (value !== undefined) node.textContent = String(value);
+    if (className) node.className = className;
+    return node;
+  }
+
+  function won(value) {
+    return formatter.format(value) + "원";
+  }
+
+  function announce(message, kind = "success", detail = {}) {
+    status.textContent = message;
+    status.dataset.kind = kind;
+    delete status.dataset.savedId;
+    delete status.dataset.loadedId;
+    if (detail.savedId !== undefined) status.dataset.savedId = detail.savedId;
+    if (detail.loadedId !== undefined) status.dataset.loadedId = detail.loadedId;
+  }
+
+  async function request(path, input) {
+    const options = { cache: "no-store" };
+    if (input !== undefined) {
+      options.method = "POST";
+      options.headers = { "Content-Type": "application/json" };
+      options.body = JSON.stringify(input);
+    }
+    let response;
+    try {
+      response = await fetch("./api/" + path, options);
+    } catch {
+      throw new Error("견적 서버에 연결할 수 없습니다.");
+    }
+    if (response.status === 404) throw new Error("요청한 견적을 찾을 수 없습니다.");
+    const body = await response.json().catch(() => null);
+    if (!response.ok) {
+      if (response.status === 400 && typeof body?.error === "string" && body.error) {
+        throw new Error(body.error);
+      }
+      throw new Error(response.status === 400
+        ? "서버가 입력값을 거부했습니다."
+        : "서버에서 요청을 처리하지 못했습니다.");
+    }
+    if (body === null) throw new Error("서버 응답을 읽을 수 없습니다.");
+    return body;
+  }
+
+  function updateControls() {
+    const locked = published !== null;
+    for (const id of [...documentFields, "tier", "coupon"]) $(id).disabled = busy || locked;
+    for (const input of rows.querySelectorAll("input, button")) input.disabled = busy || locked;
+    for (const id of ["newQuote", "sample", "clone", "printQuote"]) $(id).disabled = busy;
+    for (const id of ["addLine", "calculate", "save"]) $(id).disabled = busy || locked;
+    $("edit").disabled = busy || !locked;
+    for (const button of historyList.querySelectorAll("button")) {
+      button.disabled = busy;
+      if (locked && button.dataset.quoteId === published.id) {
+        button.setAttribute("aria-current", "true");
+      } else {
+        button.removeAttribute("aria-current");
+      }
+    }
+  }
+
+  async function perform(action) {
+    if (busy) return;
+    busy = true;
+    updateControls();
+    try {
+      await action();
+    } catch (error) {
+      announce(error.message || "요청을 처리하지 못했습니다.", "error");
+    } finally {
+      busy = false;
+      updateControls();
+    }
+  }
+
+  function labelRows() {
+    Array.from(rows.rows).forEach((row, index) => {
+      const prefix = `${index + 1}번 품목`;
+      row.querySelector(".item-name").setAttribute("aria-label", `${prefix} 이름`);
+      row.querySelector(".unit-price").setAttribute("aria-label", `${prefix} 단가`);
+      row.querySelector(".quantity").setAttribute("aria-label", `${prefix} 수량`);
+      row.querySelector(".remove").setAttribute("aria-label", `${prefix} 삭제`);
+    });
+  }
+
+  function addItem(item = {}, focus = false) {
+    const row = element("tr", undefined, "qrow");
+    const fields = [
+      ["item-name", "text", item.description ?? "", null],
+      ["unit-price", "number", item.unitPrice ?? "", 0],
+      ["quantity", "number", item.quantity ?? "", 1]
+    ];
+    for (const [className, type, value, minimum] of fields) {
+      const input = element("input", undefined, className);
+      input.type = type;
+      input.required = true;
+      input.value = value;
+      if (minimum !== null) {
+        input.min = minimum;
+        input.max = INT_MAX;
+        input.step = "1";
+        input.classList.add("numeric");
+      }
+      const cell = element("td");
+      cell.append(input);
+      row.append(cell);
+    }
+    const amount = element("td", "미계산", "line-amount");
+    const remove = element("button", "삭제", "remove");
+    remove.type = "button";
+    remove.addEventListener("click", () => {
+      if (busy || published) return;
+      row.remove();
+      if (!rows.rows.length) addItem({}, true);
+      labelRows();
+      clearCalculation(true);
+    });
+    const action = element("td");
+    action.append(remove);
+    row.append(amount, action);
+    rows.append(row);
+    if (focus) {
+      labelRows();
+      row.querySelector(".item-name").focus();
+    }
+  }
+
+  function renderAmounts(amounts = null, input = null) {
+    currentAmounts = amounts;
+    const policy = input?.policy ?? NEW_POLICY;
+    $("policy").value = String(policy);
+    $("policy").dataset.value = String(policy);
+    $("rate").textContent = amounts ? ` (${amounts.rate}%)` : "";
+    for (const [key] of amountLabels) {
+      const output = $(key);
+      if (amounts) {
+        output.value = won(amounts[key]);
+        output.dataset.value = String(amounts[key]);
+      } else {
+        output.value = "미계산";
+        delete output.dataset.value;
+      }
+    }
+    Array.from(rows.rows).forEach((row, index) => {
+      const cell = row.querySelector(".line-amount");
+      const amount = amounts?.lines[index];
+      cell.textContent = amount === undefined ? "미계산" : formatter.format(amount);
+      if (amount === undefined) delete cell.dataset.value;
+      else cell.dataset.value = String(amount);
+    });
+    if (amounts && input) renderPrint(input, amounts);
+    else {
+      printDocument.classList.remove("ready");
+      printDocument.replaceChildren();
+    }
+  }
+
+  function clearCalculation(userChange) {
+    const hadCalculation = currentAmounts !== null;
+    renderAmounts();
+    if (hadCalculation && userChange) announce("입력값을 변경했습니다. 금액을 다시 계산할 수 있습니다.");
+    else if (userChange && status.dataset.kind === "error") announce("");
+  }
+
+  function populate(input = {}) {
+    for (const id of documentFields) $(id).value = input[id] ?? "";
+    $("tier").value = String(input.tier ?? 0);
+    $("coupon").checked = input.coupon === true;
+    rows.replaceChildren();
+    for (const item of input.items ?? []) addItem(item);
+    if (!rows.rows.length) addItem();
+    labelRows();
+  }
+
+  function startDraft(input, mode, revisionParent = null) {
+    published = null;
+    parentId = revisionParent;
+    draftMode = mode;
+    populate(input);
+    $("documentState").textContent = draftMode;
+    $("number").readOnly = parentId !== null;
+    renderAmounts();
+    updateControls();
+  }
+
+  function showPublished(quote) {
+    published = quote;
+    parentId = null;
+    populate(quote.input);
+    $("number").readOnly = true;
+    $("documentState").textContent = `발행본 · 리비전 ${quote.revision}`.replace(" · ", " / ");
+    renderAmounts(quote.amounts, quote.input);
+    updateControls();
+  }
+
+  function readDraft() {
+    return {
+      supplier: $("supplier").value,
+      customer: $("customer").value,
+      number: $("number").value,
+      issuedOn: $("issuedOn").value,
+      validUntil: $("validUntil").value,
+      tier: Number($("tier").value),
+      coupon: $("coupon").checked,
+      policy: NEW_POLICY,
+      items: Array.from(rows.rows, row => ({
+        description: row.querySelector(".item-name").value,
+        unitPrice: row.querySelector(".unit-price").valueAsNumber,
+        quantity: row.querySelector(".quantity").valueAsNumber
+      })),
+      parentId
+    };
+  }
+
+  function rejectField(control, message) {
+    announce(message, "error");
+    control.focus();
+    return null;
+  }
+
+  function validatedInput() {
+    const input = readDraft();
+    const requiredText = [
+      ["supplier", "공급자를 입력해 주세요."],
+      ["customer", "거래처를 입력해 주세요."],
+      ["number", "견적번호를 입력해 주세요."]
+    ];
+    for (const [id, message] of requiredText) {
+      if (!input[id].trim()) return rejectField($(id), message);
+    }
+    const dateFormat = /^\d{4}-\d{2}-\d{2}$/;
+    for (const [id, label] of [["issuedOn", "발행일"], ["validUntil", "유효일"]]) {
+      if (!dateFormat.test(input[id]) || !$(id).validity.valid) {
+        return rejectField($(id), `${label}을 올바른 날짜로 입력해 주세요.`);
+      }
+    }
+    if (input.validUntil < input.issuedOn) {
+      return rejectField($("validUntil"), "유효일은 발행일과 같거나 이후 날짜로 입력해 주세요.");
+    }
+    if (!["0", "1", "2"].includes($("tier").value)) {
+      return rejectField($("tier"), "거래처 등급을 선택해 주세요.");
+    }
+    if (!input.items.length) return rejectField($("addLine"), "품목을 한 개 이상 입력해 주세요.");
+    for (const [index, item] of input.items.entries()) {
+      const row = rows.rows[index];
+      const label = `${index + 1}번 품목`;
+      if (!item.description.trim()) {
+        return rejectField(row.querySelector(".item-name"), `${label}의 이름을 입력해 주세요.`);
+      }
+      if (!Number.isInteger(item.unitPrice) || item.unitPrice < 0 || item.unitPrice > INT_MAX) {
+        return rejectField(row.querySelector(".unit-price"), `${label}의 단가를 0원 이상의 정수로 입력해 주세요. 입력 한도는 2,147,483,647원입니다.`);
+      }
+      if (!Number.isInteger(item.quantity) || item.quantity < 1 || item.quantity > INT_MAX) {
+        return rejectField(row.querySelector(".quantity"), `${label}의 수량을 1 이상 2,147,483,647 이하의 정수로 입력해 주세요.`);
+      }
+    }
+    return input;
+  }
+
+  function historyButton(quote) {
+    const button = element("button", `${quote.input.number} / 리비전 ${quote.revision}`);
+    button.type = "button";
+    button.dataset.quoteId = quote.id;
+    button.addEventListener("click", () => perform(async () => {
+      announce("발행본을 불러오는 중입니다.");
+      const saved = await request("quotes/" + encodeURIComponent(quote.id));
+      showPublished(saved);
+      announce("발행본을 불러왔습니다.", "success", { loadedId: saved.id });
+    }));
+    return button;
+  }
+
+  async function loadHistory() {
+    const quotes = await request("quotes");
+    historyList.replaceChildren(...quotes.map(historyButton));
+    if (!quotes.length) historyList.append(element("p", "저장한 견적이 없습니다."));
+    updateControls();
+  }
+
+  function renderPrint(input, amounts) {
+    const title = element("h1", "견적서");
+    const details = element("dl", undefined, "fields");
+    const tierLabels = ["일반", "우수", "VIP"];
+    const fields = [
+      ["공급자", input.supplier], ["거래처", input.customer],
+      ["견적번호", input.number], ["발행일", input.issuedOn],
+      ["유효일", input.validUntil], ["거래처 등급", tierLabels[input.tier]]
+    ];
+    for (const [label, value] of fields) {
+      const pair = element("div");
+      pair.append(element("dt", label), element("dd", value));
+      details.append(pair);
+    }
+    const table = element("table");
+    const thead = element("thead");
+    const headings = element("tr");
+    ["품목명", "단가 (원)", "수량", "금액 (원)"].forEach((label, index) => {
+      const cell = element("th", label, index ? "numeric" : undefined);
+      cell.scope = "col";
+      headings.append(cell);
+    });
+    thead.append(headings);
+    const tbody = element("tbody");
+    input.items.forEach((item, index) => {
+      const row = element("tr");
+      row.append(
+        element("td", item.description),
+        element("td", formatter.format(item.unitPrice), "numeric"),
+        element("td", formatter.format(item.quantity), "numeric"),
+        element("td", formatter.format(amounts.lines[index]), "numeric")
+      );
+      tbody.append(row);
+    });
+    table.append(thead, tbody);
+    const totals = element("section", undefined, "print-totals");
+    const list = element("dl", undefined, "amounts");
+    for (const [key, label] of amountLabels) {
+      const pair = element("div", undefined, key === "total" ? "grand" : undefined);
+      const caption = key === "discount" ? `${label} (${amounts.rate}%)` : label;
+      pair.append(element("dt", caption), element("dd", won(amounts[key])));
+      list.append(pair);
+    }
+    totals.append(list, element("p", `할인 정책 ${input.policy}`, "policy-note"));
+    printDocument.replaceChildren(title, details, element("h2", "견적 품목"), table, totals);
+    printDocument.classList.add("ready");
+  }
+
+  form.addEventListener("input", () => {
+    if (!busy && !published) clearCalculation(true);
+  });
+
+  $("addLine").addEventListener("click", () => {
+    if (busy || published) return;
+    addItem({}, true);
+    clearCalculation(true);
+  });
+
+  $("newQuote").addEventListener("click", () => {
+    if (busy) return;
+    startDraft({}, "신규 작성");
+    announce("신규 견적을 작성할 수 있습니다.");
+    $("supplier").focus();
+  });
+
+  $("sample").addEventListener("click", () => perform(async () => {
+    announce("예제를 불러오는 중입니다.");
+    const sample = await request("sample");
+    startDraft(sample, "예제 작성");
+    announce("예제를 불러왔습니다.");
+  }));
+
+  $("clone").addEventListener("click", () => {
+    if (busy) return;
+    const input = published ? published.input : readDraft();
+    if (!input.number.trim()) {
+      rejectField($("number"), "복제할 견적번호를 입력해 주세요.");
+      return;
+    }
+    const copy = {
+      ...input,
+      number: input.number + "-복제",
+      items: input.items.map(item => ({
+        ...item,
+        unitPrice: Number.isNaN(item.unitPrice) ? "" : item.unitPrice,
+        quantity: Number.isNaN(item.quantity) ? "" : item.quantity
+      }))
+    };
+    startDraft(copy, "복제본 작성");
+    announce("복제본을 작성할 수 있습니다.");
+    $("number").focus();
+  });
+
+  $("edit").addEventListener("click", () => {
+    if (busy || !published) return;
+    const source = published;
+    startDraft(source.input, `리비전 ${source.revision}의 수정본 작성`, source.id);
+    announce("수정본을 작성할 수 있습니다.");
+    $("supplier").focus();
+  });
+
+  form.addEventListener("submit", event => {
+    event.preventDefault();
+    if (busy || published) return;
+    const input = validatedInput();
+    if (!input) return;
+    void perform(async () => {
+      announce("견적 금액을 계산하는 중입니다.");
+      const amounts = await request("calculate", input);
+      renderAmounts(amounts, input);
+      announce("견적 금액을 계산했습니다.");
+    });
+  });
+
+  $("save").addEventListener("click", () => {
+    if (busy || published) return;
+    const input = validatedInput();
+    if (!input) return;
+    void perform(async () => {
+      announce("견적을 발행하는 중입니다.");
+      const quote = await request("quotes", input);
+      showPublished(quote);
+      for (const button of historyList.querySelectorAll("button")) {
+        if (button.dataset.quoteId === quote.id) button.remove();
+      }
+      historyList.querySelector("p")?.remove();
+      historyList.prepend(historyButton(quote));
+      announce("견적을 발행하고 저장했습니다.", "success", { savedId: quote.id });
+      try {
+        await loadHistory();
+      } catch {
+        announce("견적을 발행하고 저장했습니다. 발행 내역을 새로 불러오지 못했습니다.", "error", { savedId: quote.id });
+      }
+    });
+  });
+
+  $("printQuote").addEventListener("click", () => {
+    if (busy) return;
+    if (currentAmounts) {
+      window.print();
+      return;
+    }
+    const input = validatedInput();
+    if (!input) return;
+    void perform(async () => {
+      announce("인쇄할 금액을 계산하는 중입니다.");
+      const amounts = await request("calculate", input);
+      renderAmounts(amounts, input);
+      announce("인쇄용 견적서를 준비했습니다.");
+      window.print();
+    });
+  });
+
+  startDraft({}, "신규 작성");
+  historyList.append(element("p", "발행 내역을 불러오는 중입니다."));
+  void perform(async () => {
+    try {
+      await loadHistory();
+    } catch (error) {
+      historyList.replaceChildren(element("p", "발행 내역을 불러오지 못했습니다."));
+      throw error;
+    }
+  });
+</script>
+</body>
+</html>
