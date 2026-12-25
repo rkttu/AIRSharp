@@ -1,0 +1,701 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>견적서</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: "Malgun Gothic", "맑은 고딕", "Segoe UI", sans-serif;
+      color: #172431;
+      background: #f1f4f7;
+      --muted: #4f6070;
+      --line: #d5dee6;
+      --accent: #14544b;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    main { max-width: 1240px; margin: auto; padding: 32px 24px; }
+    h1, h2, p { margin: 0; }
+    h1 { font-size: 2rem; }
+    h2 { font-size: 1.125rem; }
+    header, .actions, .section-heading {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    header, .section-heading { justify-content: space-between; }
+    #documentState { margin-top: 6px; color: var(--muted); }
+    #status {
+      min-height: 1.5em;
+      margin: 16px 0;
+      color: var(--accent);
+      overflow-wrap: anywhere;
+    }
+    #status[data-kind="error"] { color: #9a2424; }
+    .layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(245px, 290px);
+      gap: 16px;
+      align-items: start;
+    }
+    .panel {
+      min-width: 0;
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 20px;
+    }
+    .sidebar { display: grid; gap: 16px; }
+    fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
+    .fields {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 16px;
+    }
+    label { display: grid; gap: 5px; font-size: .875rem; font-weight: 600; }
+    input, select, button { font: inherit; }
+    input:not([type="checkbox"]), select, button {
+      min-height: 39px;
+      border: 1px solid #a7b5c2;
+      border-radius: 5px;
+      background: #fff;
+      color: inherit;
+    }
+    input:not([type="checkbox"]), select { width: 100%; padding: 6px 8px; }
+    [aria-invalid="true"] { outline: 2px solid #9a2424; outline-offset: 1px; }
+    :focus-visible { outline: 3px solid #247b70; outline-offset: 2px; }
+    input[type="checkbox"] { width: 18px; height: 18px; accent-color: var(--accent); }
+    .checkbox { display: flex; align-items: center; align-self: end; min-height: 39px; }
+    button { padding: 6px 12px; cursor: pointer; }
+    button:hover:not(:disabled) { background: #edf5f3; }
+    button:disabled { opacity: .62; cursor: default; }
+    button.primary { color: #fff; background: var(--accent); border-color: var(--accent); }
+    button.primary:hover:not(:disabled) { background: #103e38; }
+    .items { margin-top: 24px; }
+    .table-scroll { overflow-x: auto; margin-top: 10px; }
+    table { width: 100%; border-collapse: collapse; }
+    .items table { min-width: 530px; }
+    th, td { padding: 8px 6px; border-bottom: 1px solid var(--line); text-align: left; }
+    th { font-size: .85rem; color: var(--muted); }
+    .unit-cell { width: 21%; }
+    .quantity-cell { width: 13%; }
+    .money { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .row-action { width: 1%; white-space: nowrap; }
+    .form-actions { justify-content: flex-end; margin-top: 18px; }
+    .amounts { display: grid; gap: 10px; margin: 16px 0 0; }
+    .amounts > div { display: flex; justify-content: space-between; gap: 12px; }
+    .amounts dd { margin: 0; }
+    .amounts .total { border-top: 1px solid var(--line); padding-top: 12px; font-weight: 700; }
+    #history { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 7px; }
+    #history button { display: grid; gap: 3px; width: 100%; text-align: left; overflow-wrap: anywhere; }
+    #history button[aria-current="true"] { border-color: var(--accent); background: #edf5f3; }
+    #history small, #historyState { color: var(--muted); }
+    #historyState { margin-top: 8px; overflow-wrap: anywhere; }
+    .print-only { display: none; }
+    @media (max-width: 850px) {
+      .layout { grid-template-columns: minmax(0, 1fr); }
+    }
+    @media (max-width: 560px) {
+      main { padding: 18px 12px; }
+      .panel { padding: 14px; }
+      .fields { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @page { size: A4; margin: 15mm; }
+    @media print {
+      :root { background: #fff; color: #000; }
+      .screen-only { display: none !important; }
+      .print-only { display: block; }
+      #printSheet { font-size: 10pt; }
+      #printSheet h1 { font-size: 22pt; margin-bottom: 12pt; }
+      #printSheet h2 { font-size: 12pt; margin: 16pt 0 6pt; }
+      #printSheet dt { font-weight: 700; }
+      #printSheet dd { margin: 0; overflow-wrap: anywhere; white-space: pre-wrap; }
+      #printDetails { display: grid; grid-template-columns: 30mm 1fr; gap: 5pt 10pt; }
+      #printSheet thead { display: table-header-group; }
+      #printSheet tr { break-inside: avoid; }
+      #printSheet td:first-child { overflow-wrap: anywhere; white-space: pre-wrap; }
+      #printAmounts { width: 78mm; margin-left: auto; break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <main class="screen-only">
+    <header>
+      <div>
+        <h1>견적서</h1>
+        <p id="documentState">신규 작성</p>
+      </div>
+      <div class="actions">
+        <button type="button" id="newQuote">새 견적</button>
+        <button type="button" id="sample">샘플 불러오기</button>
+        <button type="button" id="clone" disabled>복제</button>
+        <button type="button" id="edit" disabled>수정본 작성</button>
+        <button type="button" id="printQuote">인쇄 / PDF</button>
+      </div>
+    </header>
+
+    <p id="status" role="status" aria-live="polite" aria-atomic="true"></p>
+
+    <div class="layout">
+      <form id="quoteForm" class="panel" novalidate>
+        <h2>견적 정보</h2>
+        <fieldset id="quoteInputs" aria-label="견적 입력">
+          <div class="fields">
+            <label>공급자 <input id="supplier" required></label>
+            <label>거래처 <input id="customer" required></label>
+            <label>견적번호 <input id="number" required></label>
+            <label>발행일 <input id="issuedOn" type="date" required></label>
+            <label>유효일 <input id="validUntil" type="date" required></label>
+            <label>회원 등급
+              <select id="tier">
+                <option value="0">일반</option>
+                <option value="1">우수</option>
+                <option value="2">VIP</option>
+              </select>
+            </label>
+            <label class="checkbox"><input type="checkbox" id="coupon"> 쿠폰 적용</label>
+          </div>
+
+          <section class="items" aria-labelledby="itemsHeading">
+            <div class="section-heading">
+              <h2 id="itemsHeading">품목</h2>
+              <button type="button" id="addLine">품목 추가</button>
+            </div>
+            <div class="table-scroll">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">품목명</th>
+                    <th scope="col" class="unit-cell">단가(원)</th>
+                    <th scope="col" class="quantity-cell">수량</th>
+                    <th scope="col" class="money">금액</th>
+                    <th scope="col" class="row-action">삭제</th>
+                  </tr>
+                </thead>
+                <tbody id="rows"></tbody>
+              </table>
+            </div>
+          </section>
+        </fieldset>
+        <div class="actions form-actions">
+          <button type="submit" id="calculate">금액 계산</button>
+          <button type="button" id="save" class="primary">발행 저장</button>
+        </div>
+      </form>
+
+      <aside class="sidebar">
+        <section class="panel" aria-labelledby="amountsHeading">
+          <h2 id="amountsHeading">견적 금액</h2>
+          <dl class="amounts">
+            <div><dt>적용 정책</dt><dd id="policy" data-value="2">정책 2</dd></div>
+            <div><dt>품목 소계</dt><dd id="subtotal" class="money"></dd></div>
+            <div><dt id="discountLabel">회원 할인</dt><dd id="discount" class="money"></dd></div>
+            <div><dt>쿠폰 할인</dt><dd id="couponDiscount" class="money"></dd></div>
+            <div><dt>배송비</dt><dd id="shipping" class="money"></dd></div>
+            <div><dt>부가세</dt><dd id="vat" class="money"></dd></div>
+            <div class="total"><dt>최종 합계</dt><dd id="total" class="money"></dd></div>
+          </dl>
+        </section>
+
+        <section class="panel" aria-labelledby="historyHeading">
+          <div class="section-heading">
+            <h2 id="historyHeading">발행 목록</h2>
+            <button type="button" id="refreshHistory">새로 고침</button>
+          </div>
+          <p id="historyState" role="status"></p>
+          <ul id="history"></ul>
+        </section>
+      </aside>
+    </div>
+  </main>
+
+  <article class="print-only" id="printSheet" aria-label="인쇄용 견적서">
+    <h1>견적서</h1>
+    <dl id="printDetails"></dl>
+    <h2>품목</h2>
+    <table>
+      <thead>
+        <tr>
+          <th scope="col">품목명</th>
+          <th scope="col" class="money">단가</th>
+          <th scope="col" class="money">수량</th>
+          <th scope="col" class="money">금액</th>
+        </tr>
+      </thead>
+      <tbody id="printRows"></tbody>
+    </table>
+    <dl class="amounts" id="printAmounts"></dl>
+  </article>
+
+  <template id="lineTemplate">
+    <tr class="qrow">
+      <td><input class="item-name" required></td>
+      <td><input class="unit-price" type="number" inputmode="numeric" min="0" step="1" required></td>
+      <td><input class="quantity" type="number" inputmode="numeric" min="1" step="1" required></td>
+      <td class="money"><output class="line-total">-</output></td>
+      <td class="row-action"><button class="remove" type="button">삭제</button></td>
+    </tr>
+  </template>
+
+  <script>
+    "use strict";
+
+    const byId = (id) => document.getElementById(id);
+    const NEW_POLICY = 2;
+    const quoteForm = byId("quoteForm");
+    const rows = byId("rows");
+    const status = byId("status");
+    const historyList = byId("history");
+    const formatter = new Intl.NumberFormat("ko-KR");
+    const textFields = ["supplier", "customer", "number", "issuedOn", "validUntil"];
+    const names = {
+      supplier: "공급자", customer: "거래처", number: "견적번호",
+      issuedOn: "발행일", validUntil: "유효일"
+    };
+    const amountLabels = {
+      subtotal: "품목 소계", discount: "회원 할인", couponDiscount: "쿠폰 할인",
+      shipping: "배송비", vat: "부가세", total: "최종 합계"
+    };
+
+    let opened = null;
+    let parentId = null;
+    let revisionNumber = null;
+    let amounts = null;
+    let busy = false;
+    let historyRequest = 0;
+
+    function money(value) {
+      return Number.isInteger(value) ? `${formatter.format(value)}원` : "-";
+    }
+
+    function report(message = "", kind = "", ids = {}) {
+      status.textContent = message;
+      status.dataset.kind = kind;
+      delete status.dataset.savedId;
+      delete status.dataset.loadedId;
+      if (ids.savedId !== undefined) status.dataset.savedId = ids.savedId;
+      if (ids.loadedId !== undefined) status.dataset.loadedId = ids.loadedId;
+    }
+
+    async function api(path, input) {
+      let response;
+      try {
+        response = await fetch(`./api/${path}`, input === undefined ? {
+          cache: "no-store"
+        } : {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(input)
+        });
+      } catch {
+        throw new Error("견적 서버에 연결할 수 없습니다.");
+      }
+
+      if (!response.ok) {
+        const body = await response.json().catch(() => null);
+        if (response.status === 400) {
+          throw new Error(typeof body?.error === "string" && body.error.trim()
+            ? body.error
+            : "발행일과 유효일 또는 품목 입력값이 올바르지 않습니다.");
+        }
+        if (response.status === 404 && path.startsWith("quotes/")) {
+          throw new Error("발행 목록에서 해당 견적을 찾을 수 없습니다.");
+        }
+        throw new Error(`견적 서버에서 요청을 처리하지 못했습니다. (HTTP ${response.status})`);
+      }
+
+      try {
+        return await response.json();
+      } catch {
+        throw new Error("견적 서버 응답을 읽을 수 없습니다.");
+      }
+    }
+
+    function updateControls() {
+      const locked = opened !== null;
+      byId("quoteInputs").disabled = locked || busy;
+      byId("number").readOnly = parentId !== null;
+      byId("newQuote").disabled = busy;
+      byId("sample").disabled = busy;
+      byId("clone").disabled = busy || !canClone();
+      byId("edit").disabled = busy || !locked;
+      byId("calculate").disabled = busy || locked;
+      byId("save").disabled = busy || locked;
+      byId("printQuote").disabled = busy;
+      byId("save").textContent = parentId !== null ? "수정본 발행 저장" : "발행 저장";
+
+      for (const button of historyList.querySelectorAll("button")) {
+        button.disabled = busy;
+        if (locked && button.dataset.quoteId === opened.id) {
+          button.setAttribute("aria-current", "true");
+        } else {
+          button.removeAttribute("aria-current");
+        }
+      }
+    }
+
+    function canClone() {
+      return opened !== null || byId("number").value.trim() !== "";
+    }
+
+    function updateDocumentState() {
+      byId("documentState").textContent = opened
+        ? `발행본 조회 (${opened.revision}차 발행)`
+        : parentId !== null ? "수정본 작성" : "신규 작성";
+    }
+
+    async function run(message, work) {
+      if (busy) return;
+      busy = true;
+      updateControls();
+      report(message);
+      try {
+        await work();
+      } catch (error) {
+        report(error.message, "error");
+      } finally {
+        busy = false;
+        updateControls();
+      }
+    }
+
+    function labelRows() {
+      Array.from(rows.children).forEach((row, index) => {
+        const prefix = `품목 ${index + 1}`;
+        row.querySelector(".item-name").setAttribute("aria-label", `${prefix} 이름`);
+        row.querySelector(".unit-price").setAttribute("aria-label", `${prefix} 단가`);
+        row.querySelector(".quantity").setAttribute("aria-label", `${prefix} 수량`);
+        row.querySelector(".remove").setAttribute("aria-label", `${prefix} 삭제`);
+      });
+    }
+
+    function addRow(item = {}) {
+      const row = byId("lineTemplate").content.firstElementChild.cloneNode(true);
+      row.querySelector(".item-name").value = item.description ?? "";
+      row.querySelector(".unit-price").value = item.unitPrice ?? "";
+      row.querySelector(".quantity").value = item.quantity ?? 1;
+      rows.append(row);
+      return row;
+    }
+
+    function clearValidation() {
+      for (const field of quoteForm.querySelectorAll('[aria-invalid="true"]')) {
+        field.removeAttribute("aria-invalid");
+      }
+    }
+
+    function fillForm(input) {
+      clearValidation();
+      for (const id of textFields) byId(id).value = input[id] ?? "";
+      byId("tier").value = String(input.tier ?? 0);
+      byId("coupon").checked = input.coupon ?? false;
+      rows.replaceChildren();
+      const items = input.items ?? [{}];
+      for (const item of items) addRow(item);
+      labelRows();
+    }
+
+    function showDraft(input = {}, source = null) {
+      opened = null;
+      parentId = source?.id ?? null;
+      revisionNumber = source?.input.number ?? null;
+      fillForm(input);
+      showAmounts(null);
+      updateDocumentState();
+      updateControls();
+    }
+
+    function showSaved(quote) {
+      opened = quote;
+      parentId = null;
+      revisionNumber = null;
+      fillForm(quote.input);
+      showAmounts(quote.amounts);
+      updateDocumentState();
+      updateControls();
+    }
+
+    function showAmounts(result) {
+      amounts = result;
+      const policy = opened?.input.policy ?? NEW_POLICY;
+      byId("policy").textContent = `정책 ${policy}`;
+      byId("policy").dataset.value = String(policy);
+
+      byId("discountLabel").textContent = discountLabel(result);
+      for (const key of Object.keys(amountLabels)) {
+        renderMoney(byId(key), result?.[key]);
+      }
+      Array.from(rows.children).forEach((row, index) => {
+        renderMoney(row.querySelector(".line-total"), result?.lines[index]);
+      });
+    }
+
+    function discountLabel(result) {
+      return result ? `회원 할인 (${formatter.format(result.rate)}%)` : "회원 할인";
+    }
+
+    function renderMoney(element, value) {
+      element.textContent = money(value);
+      if (Number.isInteger(value)) {
+        element.dataset.value = String(value);
+      } else {
+        delete element.dataset.value;
+      }
+    }
+
+    function draftChanged() {
+      clearValidation();
+      showAmounts(null);
+      report();
+      updateControls();
+    }
+
+    function collectDraft() {
+      const input = {};
+      for (const id of textFields) input[id] = byId(id).value.trim();
+      if (parentId !== null) input.number = revisionNumber;
+      input.tier = Number(byId("tier").value);
+      input.coupon = byId("coupon").checked;
+      input.policy = NEW_POLICY;
+      input.parentId = parentId;
+      input.items = Array.from(rows.children, (row) => ({
+        description: row.querySelector(".item-name").value.trim(),
+        unitPrice: row.querySelector(".unit-price").valueAsNumber,
+        quantity: row.querySelector(".quantity").valueAsNumber
+      }));
+      return input;
+    }
+
+    function invalid(field, message) {
+      report(message, "error");
+      field.setAttribute("aria-invalid", "true");
+      field.focus();
+      return null;
+    }
+
+    function validDate(field) {
+      return /^\d{4}-\d{2}-\d{2}$/.test(field.value) && field.validity.valid;
+    }
+
+    function validateDraft() {
+      clearValidation();
+      const input = collectDraft();
+      for (const id of ["supplier", "customer", "number"]) {
+        if (!input[id].trim()) {
+          return invalid(byId(id), `${names[id]} 항목이 비어 있습니다.`);
+        }
+      }
+      for (const id of ["issuedOn", "validUntil"]) {
+        if (!validDate(byId(id))) {
+          return invalid(byId(id), `${names[id]} 항목에 올바른 날짜를 입력하면 진행할 수 있습니다.`);
+        }
+      }
+      if (input.validUntil < input.issuedOn) {
+        return invalid(byId("validUntil"), "유효일로 발행일 이전 날짜를 사용할 수 없습니다.");
+      }
+      if (input.items.length === 0) {
+        report("품목을 한 개 이상 추가하면 진행할 수 있습니다.", "error");
+        byId("addLine").focus();
+        return null;
+      }
+
+      for (const [index, item] of input.items.entries()) {
+        const row = rows.children[index];
+        const prefix = `${index + 1}번째 품목`;
+        if (!item.description) {
+          return invalid(row.querySelector(".item-name"), `${prefix}의 이름이 비어 있습니다.`);
+        }
+        if (!Number.isSafeInteger(item.unitPrice) || item.unitPrice < 0) {
+          return invalid(row.querySelector(".unit-price"), `${prefix}의 단가에는 0원 이상의 정수를 입력할 수 있습니다.`);
+        }
+        if (!Number.isSafeInteger(item.quantity) || item.quantity < 1) {
+          return invalid(row.querySelector(".quantity"), `${prefix}의 수량에는 1 이상의 정수를 입력할 수 있습니다.`);
+        }
+        if (!Number.isSafeInteger(item.unitPrice * item.quantity)) {
+          return invalid(row.querySelector(".unit-price"), `${prefix}의 금액이 계산 범위를 넘었습니다.`);
+        }
+      }
+      return input;
+    }
+
+    async function refreshHistory() {
+      const request = ++historyRequest;
+      byId("historyState").textContent = "발행 목록을 불러오는 중입니다.";
+      byId("refreshHistory").disabled = true;
+      try {
+        const quotes = await api("quotes");
+        if (request !== historyRequest) return;
+        const entries = document.createDocumentFragment();
+
+        for (const quote of quotes) {
+          const entry = document.createElement("li");
+          const button = document.createElement("button");
+          const title = document.createElement("span");
+          const detail = document.createElement("small");
+          button.type = "button";
+          button.dataset.quoteId = quote.id;
+          title.textContent = quote.input.number;
+          detail.textContent = `${quote.input.customer} / ${quote.revision}차 발행 / ${quote.input.issuedOn}`;
+          button.append(title, detail);
+          entry.append(button);
+          entries.append(entry);
+        }
+
+        historyList.replaceChildren(entries);
+        byId("historyState").textContent = quotes.length ? "" : "발행한 견적이 없습니다.";
+        updateControls();
+      } catch (error) {
+        if (request !== historyRequest) return;
+        byId("historyState").textContent = `발행 목록을 불러오지 못했습니다. ${error.message}`;
+      } finally {
+        if (request === historyRequest) byId("refreshHistory").disabled = false;
+      }
+    }
+
+    function appendDetail(list, label, value) {
+      const term = document.createElement("dt");
+      const detail = document.createElement("dd");
+      term.textContent = label;
+      detail.textContent = value;
+      list.append(term, detail);
+      return detail;
+    }
+
+    function preparePrint() {
+      const input = opened?.input ?? collectDraft();
+      const details = byId("printDetails");
+      const printRows = byId("printRows");
+      const printAmounts = byId("printAmounts");
+      details.replaceChildren();
+      printRows.replaceChildren();
+      printAmounts.replaceChildren();
+
+      for (const id of textFields) appendDetail(details, names[id], input[id] || "-");
+      appendDetail(details, "적용 정책", `정책 ${input.policy}`);
+      if (opened) appendDetail(details, "발행 차수", `${opened.revision}차`);
+
+      input.items.forEach((item, index) => {
+        const row = printRows.insertRow();
+        row.insertCell().textContent = item.description || "-";
+        for (const value of [
+          money(item.unitPrice),
+          Number.isInteger(item.quantity) ? formatter.format(item.quantity) : "-",
+          money(amounts?.lines[index])
+        ]) {
+          const cell = row.insertCell();
+          cell.className = "money";
+          cell.textContent = value;
+        }
+      });
+
+      for (const [key, label] of Object.entries(amountLabels)) {
+        const group = document.createElement("div");
+        if (key === "total") group.className = "total";
+        appendDetail(group, key === "discount" ? discountLabel(amounts) : label, money(amounts?.[key]))
+          .className = "money";
+        printAmounts.append(group);
+      }
+    }
+
+    quoteForm.addEventListener("input", () => {
+      if (!opened && !busy) draftChanged();
+    });
+
+    byId("addLine").addEventListener("click", () => {
+      const row = addRow();
+      labelRows();
+      draftChanged();
+      row.querySelector(".item-name").focus();
+    });
+
+    rows.addEventListener("click", (event) => {
+      const button = event.target.closest(".remove");
+      if (!button || opened || busy) return;
+      const row = button.closest(".qrow");
+      const neighbor = row.nextElementSibling ?? row.previousElementSibling;
+      row.remove();
+      labelRows();
+      draftChanged();
+      (neighbor?.querySelector(".item-name") ?? byId("addLine")).focus();
+    });
+
+    byId("newQuote").addEventListener("click", () => {
+      showDraft();
+      report("새 견적을 작성합니다.");
+      byId("supplier").focus();
+    });
+
+    byId("sample").addEventListener("click", () => {
+      void run("샘플을 불러오는 중입니다.", async () => {
+        showDraft(await api("sample"));
+        report("샘플을 불러왔습니다.", "success");
+      });
+    });
+
+    quoteForm.addEventListener("submit", (event) => {
+      event.preventDefault();
+      if (opened || busy) return;
+      const input = validateDraft();
+      if (!input) return;
+      void run("견적 금액을 계산하는 중입니다.", async () => {
+        showAmounts(await api("calculate", input));
+        report("견적 금액을 계산했습니다.", "success");
+      });
+    });
+
+    byId("save").addEventListener("click", () => {
+      if (opened || busy) return;
+      const input = validateDraft();
+      if (!input) return;
+      void run("견적을 발행하고 저장하는 중입니다.", async () => {
+        const quote = await api("quotes", input);
+        showSaved(quote);
+        report(`견적 ${quote.input.number}의 ${quote.revision}차 발행본을 저장했습니다.`,
+          "success", { savedId: quote.id });
+        void refreshHistory();
+      });
+    });
+
+    historyList.addEventListener("click", (event) => {
+      const button = event.target.closest("button[data-quote-id]");
+      if (!button) return;
+      void run("발행본을 불러오는 중입니다.", async () => {
+        const quote = await api(`quotes/${encodeURIComponent(button.dataset.quoteId)}`);
+        showSaved(quote);
+        report(`견적 ${quote.input.number}의 ${quote.revision}차 발행본을 열었습니다.`,
+          "success", { loadedId: quote.id });
+      });
+    });
+
+    byId("refreshHistory").addEventListener("click", () => void refreshHistory());
+
+    byId("clone").addEventListener("click", () => {
+      const input = opened?.input ?? collectDraft();
+      showDraft({ ...input, number: `${input.number}-복제` });
+      report("복제한 견적을 작성합니다.");
+      byId("number").focus();
+    });
+
+    byId("edit").addEventListener("click", () => {
+      const source = opened;
+      if (!source) return;
+      showDraft(source.input, source);
+      report("수정본을 작성합니다. 발행하면 기존 견적번호로 새 발행본을 저장합니다.");
+      byId("supplier").focus();
+    });
+
+    byId("printQuote").addEventListener("click", () => {
+      preparePrint();
+      window.print();
+    });
+    window.addEventListener("beforeprint", preparePrint);
+
+    showDraft();
+    void refreshHistory();
+  </script>
+</body>
+</html>

@@ -57,7 +57,8 @@ def compile_base(base):
 
 def package(base, mode, phase, candidate, folder=None):
     target=folder or base/"apps"/mode/phase
-    shutil.copytree(base/"host",target)
+    host=base/"host-final" if (base/"host-final/QuoteDesk.dll").is_file() else base/"host"
+    shutil.copytree(host,target)
     (target/"variant.txt").write_text(mode+"\n",encoding="utf8",newline="\n")
     write(target/"sample.json",read(FEATURE/"oracle.json")["sample"])
     for policy in ("v1","v2"):
@@ -68,7 +69,7 @@ def package(base, mode, phase, candidate, folder=None):
         shutil.copyfile(source/"module.sha256",destination/"module.sha256")
     (target/"wwwroot").mkdir(exist_ok=True)
     shutil.copyfile(candidate,target/"wwwroot/index.html")
-    write(target/"package.json",dict(mode=mode,phase=phase,htmlSha256=sha(candidate),
+    write(target/"package.json",dict(mode=mode,phase=phase,htmlSha256=sha(candidate),hostSha256=sha(target/"QuoteDesk.dll"),
          policySha256={p:sha(target/"pricing"/p/"module.dll") for p in ("v1","v2")}))
     return target
 

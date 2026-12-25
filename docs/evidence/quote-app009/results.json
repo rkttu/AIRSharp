@@ -1,0 +1,166 @@
+{
+  "rows": [
+    {
+      "mode": "conversation",
+      "stage": "new",
+      "testingSeconds": 5.324166999999999,
+      "inference": {
+        "model": "gpt-6.2-sol",
+        "reasoningEffort": "low",
+        "exit": 0,
+        "threadId": "01a2ad4d-83c8-7972-be46-09bebba2e993",
+        "usage": {
+          "input_tokens": 24560,
+          "cached_input_tokens": 23040,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 6791,
+          "reasoning_output_tokens": 85
+        },
+        "startedAt": "2026-12-25T13:04:27.771340+00:00",
+        "seconds": 139.93365729998914,
+        "messages": 1,
+        "unexpectedTools": [],
+        "promptSha256": "d21891616f12c59cece5e40b1cdfe400e74c03029c32625269f8528e1355b8b0",
+        "responseSha256": "f85531a74ee46ef55daec61a4e7feb79b42468d0f8ba4a368d56c4d4c0e48abd",
+        "accountStop": false
+      },
+      "uiPath": "samples/quote-app-study/Ui/conversation/policy1.html",
+      "package": {
+        "mode": "conversation",
+        "phase": "new",
+        "htmlSha256": "f85531a74ee46ef55daec61a4e7feb79b42468d0f8ba4a368d56c4d4c0e48abd",
+        "hostSha256": "f093f2cc3b9334c6b42acfc6dfe228ab57319174f1ee98d2f5d5e5901a5a03eb",
+        "policySha256": {
+          "v1": "10c2322cd5b1b988884d7917d39de064a071333cb2496228118569da7705c903",
+          "v2": "b1f5f501351ce39f24b2014a36ca7d8c30421a30ef6bd8ee9b4e9320d6cce337"
+        }
+      },
+      "launch": "artifacts/quote-app-009/apps/conversation/new-final/QuoteDesk.exe",
+      "checks": 28,
+      "passed": true
+    },
+    {
+      "mode": "conversation",
+      "stage": "edit",
+      "testingSeconds": 5.232076,
+      "inference": {
+        "model": "gpt-6.2-sol",
+        "reasoningEffort": "low",
+        "exit": 0,
+        "threadId": "01a2ad52-6a4b-7981-a0eb-0f8fa277ebf9",
+        "usage": {
+          "input_tokens": 31140,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 6679,
+          "reasoning_output_tokens": 0
+        },
+        "startedAt": "2026-12-25T13:09:48.993345+00:00",
+        "seconds": 137.23674120000214,
+        "messages": 1,
+        "unexpectedTools": [],
+        "promptSha256": "392b6e2dba289d333081134b5552f6e25ebf24fc605d41c0ca05eaa6aa88a053",
+        "responseSha256": "8cfa8535bc987cfe05f96aee9c220ba0861e554b4e00b5d7f787ca8b624a73e8",
+        "accountStop": false
+      },
+      "uiPath": "samples/quote-app-study/Ui/conversation/policy2.html",
+      "package": {
+        "mode": "conversation",
+        "phase": "edit",
+        "htmlSha256": "8cfa8535bc987cfe05f96aee9c220ba0861e554b4e00b5d7f787ca8b624a73e8",
+        "hostSha256": "f093f2cc3b9334c6b42acfc6dfe228ab57319174f1ee98d2f5d5e5901a5a03eb",
+        "policySha256": {
+          "v1": "10c2322cd5b1b988884d7917d39de064a071333cb2496228118569da7705c903",
+          "v2": "b1f5f501351ce39f24b2014a36ca7d8c30421a30ef6bd8ee9b4e9320d6cce337"
+        }
+      },
+      "launch": "artifacts/quote-app-009/apps/conversation/edit-final/QuoteDesk.exe",
+      "checks": 28,
+      "passed": true
+    },
+    {
+      "mode": "speckit",
+      "stage": "new",
+      "testingSeconds": 5.501072199999999,
+      "inference": {
+        "model": "gpt-6.2-sol",
+        "reasoningEffort": "low",
+        "exit": 0,
+        "threadId": "01a2ad4d-838a-7da0-a8e4-b4bba8e9e037",
+        "usage": {
+          "input_tokens": 25504,
+          "cached_input_tokens": 23040,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 7309,
+          "reasoning_output_tokens": 0
+        },
+        "startedAt": "2026-12-25T13:04:27.772040+00:00",
+        "seconds": 151.3557527999801,
+        "messages": 1,
+        "unexpectedTools": [],
+        "promptSha256": "dc27c90259a78ed660ceaa9c2f685850983b916ce9c95718935c4a7e6d4e1c54",
+        "responseSha256": "3ae76e57ab00eeedba14cb4118c39f537bb5c9b7759b8f2d1002fea252734cc5",
+        "accountStop": false
+      },
+      "uiPath": "samples/quote-app-study/Ui/speckit/policy1.html",
+      "package": {
+        "mode": "speckit",
+        "phase": "new",
+        "htmlSha256": "3ae76e57ab00eeedba14cb4118c39f537bb5c9b7759b8f2d1002fea252734cc5",
+        "hostSha256": "f093f2cc3b9334c6b42acfc6dfe228ab57319174f1ee98d2f5d5e5901a5a03eb",
+        "policySha256": {
+          "v1": "10c2322cd5b1b988884d7917d39de064a071333cb2496228118569da7705c903",
+          "v2": "b1f5f501351ce39f24b2014a36ca7d8c30421a30ef6bd8ee9b4e9320d6cce337"
+        }
+      },
+      "launch": "artifacts/quote-app-009/apps/speckit/new-final/QuoteDesk.exe",
+      "checks": 28,
+      "passed": true
+    },
+    {
+      "mode": "speckit",
+      "stage": "edit",
+      "testingSeconds": 5.037939199999999,
+      "inference": {
+        "model": "gpt-6.2-sol",
+        "reasoningEffort": "low",
+        "exit": 0,
+        "threadId": "01a2ad52-6a55-73b2-b821-964e2c865b8e",
+        "usage": {
+          "input_tokens": 32922,
+          "cached_input_tokens": 23040,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 7301,
+          "reasoning_output_tokens": 0
+        },
+        "startedAt": "2026-12-25T13:09:48.994082+00:00",
+        "seconds": 150.0232325999823,
+        "messages": 1,
+        "unexpectedTools": [],
+        "promptSha256": "c283b732aa46ab9a8099df4e7b290dd9ed52ab1bef9e4863d9860b070ac69714",
+        "responseSha256": "b219d12b0d4d454238654058f16629db69ea4811930968bc48da03638cd72cf7",
+        "accountStop": false
+      },
+      "uiPath": "samples/quote-app-study/Ui/speckit/policy2.html",
+      "package": {
+        "mode": "speckit",
+        "phase": "edit",
+        "htmlSha256": "b219d12b0d4d454238654058f16629db69ea4811930968bc48da03638cd72cf7",
+        "hostSha256": "f093f2cc3b9334c6b42acfc6dfe228ab57319174f1ee98d2f5d5e5901a5a03eb",
+        "policySha256": {
+          "v1": "10c2322cd5b1b988884d7917d39de064a071333cb2496228118569da7705c903",
+          "v2": "b1f5f501351ce39f24b2014a36ca7d8c30421a30ef6bd8ee9b4e9320d6cce337"
+        }
+      },
+      "launch": "artifacts/quote-app-009/apps/speckit/edit-final/QuoteDesk.exe",
+      "checks": 28,
+      "passed": true
+    }
+  ],
+  "commonHost": true,
+  "actualQuoteTotals": [
+    145200,
+    136950
+  ],
+  "firstRunOracleCorrection": "311a3e9"
+}

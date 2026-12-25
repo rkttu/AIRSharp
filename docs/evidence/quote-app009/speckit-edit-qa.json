@@ -1,0 +1,489 @@
+{
+  "passed": true,
+  "seconds": 5.037939199999999,
+  "port": 3766,
+  "browser": {
+    "protocolVersion": "1.3",
+    "product": "Edg/159.0.4402.78",
+    "revision": "@61046c966d521af1a09faa023fb22cbcbb7fe70e",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "jsVersion": "15.9.17.7"
+  },
+  "expectedPolicy": 2,
+  "checks": [
+    {
+      "id": "api-sample_v1",
+      "passed": true,
+      "observed": {
+        "lines": [
+          120000,
+          30000
+        ],
+        "subtotal": 150000,
+        "rate": 10,
+        "discount": 15000,
+        "couponDiscount": 3000,
+        "net": 132000,
+        "shipping": 0,
+        "vat": 13200,
+        "total": 145200,
+        "policy": 1
+      }
+    },
+    {
+      "id": "api-sample_v2",
+      "passed": true,
+      "observed": {
+        "lines": [
+          120000,
+          30000
+        ],
+        "subtotal": 150000,
+        "rate": 15,
+        "discount": 22500,
+        "couponDiscount": 3000,
+        "net": 124500,
+        "shipping": 0,
+        "vat": 12450,
+        "total": 136950,
+        "policy": 2
+      }
+    },
+    {
+      "id": "api-ship_low",
+      "passed": true,
+      "observed": {
+        "lines": [
+          99999
+        ],
+        "subtotal": 99999,
+        "rate": 0,
+        "discount": 0,
+        "couponDiscount": 0,
+        "net": 99999,
+        "shipping": 3000,
+        "vat": 10300,
+        "total": 113299,
+        "policy": 1
+      }
+    },
+    {
+      "id": "api-ship_equal",
+      "passed": true,
+      "observed": {
+        "lines": [
+          100000
+        ],
+        "subtotal": 100000,
+        "rate": 0,
+        "discount": 0,
+        "couponDiscount": 0,
+        "net": 100000,
+        "shipping": 0,
+        "vat": 10000,
+        "total": 110000,
+        "policy": 1
+      }
+    },
+    {
+      "id": "api-coupon_low",
+      "passed": true,
+      "observed": {
+        "lines": [
+          49999
+        ],
+        "subtotal": 49999,
+        "rate": 0,
+        "discount": 0,
+        "couponDiscount": 0,
+        "net": 49999,
+        "shipping": 3000,
+        "vat": 5300,
+        "total": 58299,
+        "policy": 1
+      }
+    },
+    {
+      "id": "api-coupon_equal",
+      "passed": true,
+      "observed": {
+        "lines": [
+          50000
+        ],
+        "subtotal": 50000,
+        "rate": 0,
+        "discount": 0,
+        "couponDiscount": 3000,
+        "net": 47000,
+        "shipping": 3000,
+        "vat": 5000,
+        "total": 55000,
+        "policy": 1
+      }
+    },
+    {
+      "id": "api-rounding",
+      "passed": true,
+      "observed": {
+        "lines": [
+          100005
+        ],
+        "subtotal": 100005,
+        "rate": 10,
+        "discount": 10001,
+        "couponDiscount": 0,
+        "net": 90004,
+        "shipping": 3000,
+        "vat": 9300,
+        "total": 102304,
+        "policy": 1
+      }
+    },
+    {
+      "id": "api-silver",
+      "passed": true,
+      "observed": {
+        "lines": [
+          33335
+        ],
+        "subtotal": 33335,
+        "rate": 5,
+        "discount": 1667,
+        "couponDiscount": 0,
+        "net": 31668,
+        "shipping": 3000,
+        "vat": 3467,
+        "total": 38135,
+        "policy": 1
+      }
+    },
+    {
+      "id": "api-reject-1",
+      "passed": true,
+      "error": "유효기간은 발행일 이후 날짜로 입력해 주세요."
+    },
+    {
+      "id": "api-reject-2",
+      "passed": true,
+      "error": "공급자, 거래처와 견적번호를 입력해 주세요."
+    },
+    {
+      "id": "api-reject-3",
+      "passed": true,
+      "error": "품목명과 단가, 1에서 1,000 사이의 수량을 확인해 주세요."
+    },
+    {
+      "id": "api-reject-4",
+      "passed": true,
+      "error": "품목명과 단가, 1에서 1,000 사이의 수량을 확인해 주세요."
+    },
+    {
+      "id": "api-reject-5",
+      "passed": true,
+      "error": "품목명과 단가, 1에서 1,000 사이의 수량을 확인해 주세요."
+    },
+    {
+      "id": "api-reject-6",
+      "passed": true,
+      "error": "견적 품목의 합계는 1억 원까지 입력할 수 있습니다."
+    },
+    {
+      "id": "UI added item",
+      "passed": true,
+      "observed": {
+        "subtotal": 152000,
+        "discount": 15200,
+        "couponDiscount": 3000,
+        "shipping": 0,
+        "vat": 13380,
+        "total": 147180,
+        "policy": 1
+      },
+      "expected": {
+        "subtotal": 152000,
+        "discount": 15200,
+        "couponDiscount": 3000,
+        "shipping": 0,
+        "vat": 13380,
+        "total": 147180,
+        "policy": 1
+      }
+    },
+    {
+      "id": "invalid UI quantity",
+      "passed": true
+    },
+    {
+      "id": "original calculation",
+      "passed": true,
+      "observed": {
+        "subtotal": 150000,
+        "discount": 15000,
+        "couponDiscount": 3000,
+        "shipping": 0,
+        "vat": 13200,
+        "total": 145200,
+        "policy": 1
+      },
+      "expected": {
+        "subtotal": 150000,
+        "discount": 15000,
+        "couponDiscount": 3000,
+        "shipping": 0,
+        "vat": 13200,
+        "total": 145200,
+        "policy": 1
+      }
+    },
+    {
+      "id": "original saved",
+      "passed": true,
+      "quoteId": "5a2c2c72-6839-47d4-a7cf-6f2a794bc4ee"
+    },
+    {
+      "id": "printed-original-quote",
+      "passed": true
+    },
+    {
+      "id": "host stopped by UI",
+      "passed": true
+    },
+    {
+      "id": "restore price snapshot after restart",
+      "passed": true,
+      "observed": {
+        "subtotal": 150000,
+        "discount": 15000,
+        "couponDiscount": 3000,
+        "shipping": 0,
+        "vat": 13200,
+        "total": 145200,
+        "policy": 1
+      },
+      "expected": {
+        "subtotal": 150000,
+        "discount": 15000,
+        "couponDiscount": 3000,
+        "shipping": 0,
+        "vat": 13200,
+        "total": 145200,
+        "policy": 1
+      }
+    },
+    {
+      "id": "clone uses current policy",
+      "passed": true,
+      "observed": {
+        "subtotal": 150000,
+        "discount": 22500,
+        "couponDiscount": 3000,
+        "shipping": 0,
+        "vat": 12450,
+        "total": 136950,
+        "policy": 2
+      },
+      "expected": {
+        "subtotal": 150000,
+        "discount": 22500,
+        "couponDiscount": 3000,
+        "shipping": 0,
+        "vat": 12450,
+        "total": 136950,
+        "policy": 2
+      }
+    },
+    {
+      "id": "clone saved",
+      "passed": true,
+      "quoteId": "b96eb995-b24a-444c-9ec6-5a0407e8e40a"
+    },
+    {
+      "id": "edited revision uses current policy",
+      "passed": true,
+      "observed": {
+        "subtotal": 150000,
+        "discount": 22500,
+        "couponDiscount": 3000,
+        "shipping": 0,
+        "vat": 12450,
+        "total": 136950,
+        "policy": 2
+      },
+      "expected": {
+        "subtotal": 150000,
+        "discount": 22500,
+        "couponDiscount": 3000,
+        "shipping": 0,
+        "vat": 12450,
+        "total": 136950,
+        "policy": 2
+      }
+    },
+    {
+      "id": "revision saved",
+      "passed": true,
+      "quoteId": "646bd73a-bb9a-4f96-80f9-dc618735f866"
+    },
+    {
+      "id": "printed-revision-quote",
+      "passed": true
+    },
+    {
+      "id": "original snapshot unchanged",
+      "passed": true,
+      "originalId": "5a2c2c72-6839-47d4-a7cf-6f2a794bc4ee",
+      "revisionId": "646bd73a-bb9a-4f96-80f9-dc618735f866"
+    },
+    {
+      "id": "new draft uses current policy",
+      "passed": true,
+      "observed": {
+        "subtotal": 150000,
+        "discount": 22500,
+        "couponDiscount": 3000,
+        "shipping": 0,
+        "vat": 12450,
+        "total": 136950,
+        "policy": 2
+      },
+      "expected": {
+        "subtotal": 150000,
+        "discount": 22500,
+        "couponDiscount": 3000,
+        "shipping": 0,
+        "vat": 12450,
+        "total": 136950,
+        "policy": 2
+      }
+    }
+  ],
+  "original": {
+    "id": "5a2c2c72-6839-47d4-a7cf-6f2a794bc4ee",
+    "revision": 1,
+    "savedAt": "2026-12-25T13:13:20.7562559+00:00",
+    "input": {
+      "supplier": "가온테크",
+      "customer": "모아컴퍼니",
+      "number": "Q-2026-001",
+      "issuedOn": "2026-12-25",
+      "validUntil": "2027-01-24",
+      "tier": 2,
+      "coupon": true,
+      "policy": 1,
+      "items": [
+        {
+          "description": "장비 구축",
+          "unitPrice": 120000,
+          "quantity": 1
+        },
+        {
+          "description": "기술 지원",
+          "unitPrice": 15000,
+          "quantity": 2
+        }
+      ],
+      "parentId": null
+    },
+    "amounts": {
+      "lines": [
+        120000,
+        30000
+      ],
+      "subtotal": 150000,
+      "rate": 10,
+      "discount": 15000,
+      "couponDiscount": 3000,
+      "net": 132000,
+      "shipping": 0,
+      "vat": 13200,
+      "total": 145200,
+      "policy": 1
+    }
+  },
+  "clone": {
+    "id": "b96eb995-b24a-444c-9ec6-5a0407e8e40a",
+    "revision": 1,
+    "savedAt": "2026-12-25T13:13:22.2203089+00:00",
+    "input": {
+      "supplier": "가온테크",
+      "customer": "모아컴퍼니",
+      "number": "Q-2026-001-복제",
+      "issuedOn": "2026-12-25",
+      "validUntil": "2027-01-24",
+      "tier": 2,
+      "coupon": true,
+      "policy": 2,
+      "items": [
+        {
+          "description": "장비 구축",
+          "unitPrice": 120000,
+          "quantity": 1
+        },
+        {
+          "description": "기술 지원",
+          "unitPrice": 15000,
+          "quantity": 2
+        }
+      ],
+      "parentId": null
+    },
+    "amounts": {
+      "lines": [
+        120000,
+        30000
+      ],
+      "subtotal": 150000,
+      "rate": 15,
+      "discount": 22500,
+      "couponDiscount": 3000,
+      "net": 124500,
+      "shipping": 0,
+      "vat": 12450,
+      "total": 136950,
+      "policy": 2
+    }
+  },
+  "changed": {
+    "id": "646bd73a-bb9a-4f96-80f9-dc618735f866",
+    "revision": 2,
+    "savedAt": "2026-12-25T13:13:22.445643+00:00",
+    "input": {
+      "supplier": "가온테크",
+      "customer": "모아컴퍼니",
+      "number": "Q-2026-001",
+      "issuedOn": "2026-12-25",
+      "validUntil": "2027-01-24",
+      "tier": 2,
+      "coupon": true,
+      "policy": 2,
+      "items": [
+        {
+          "description": "장비 구축",
+          "unitPrice": 120000,
+          "quantity": 1
+        },
+        {
+          "description": "기술 지원",
+          "unitPrice": 15000,
+          "quantity": 2
+        }
+      ],
+      "parentId": "5a2c2c72-6839-47d4-a7cf-6f2a794bc4ee"
+    },
+    "amounts": {
+      "lines": [
+        120000,
+        30000
+      ],
+      "subtotal": 150000,
+      "rate": 15,
+      "discount": 22500,
+      "couponDiscount": 3000,
+      "net": 124500,
+      "shipping": 0,
+      "vat": 12450,
+      "total": 136950,
+      "policy": 2
+    }
+  }
+}

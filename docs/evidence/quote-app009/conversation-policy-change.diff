@@ -1,0 +1,56 @@
+--- policy1.html
++++ policy2.html
+@@ -194 +194 @@
+-            <div><dt>적용 정책</dt><dd id="policy" data-value="1">정책 1</dd></div>
++            <div><dt>적용 정책</dt><dd id="policy" data-value="2">정책 2</dd></div>
+@@ -239 +239 @@
+-      <td class="money"><output class="line-total">—</output></td>
++      <td class="money"><output class="line-total">-</output></td>
+@@ -248 +248 @@
+-    const NEW_POLICY = 1;
++    const NEW_POLICY = 2;
+@@ -272 +272 @@
+-      return Number.isInteger(value) ? `${formatter.format(value)}원` : "—";
++      return Number.isInteger(value) ? `${formatter.format(value)}원` : "-";
+@@ -303 +303 @@
+-            : "발행일과 유효일, 품목명, 단가 및 수량을 확인해 주십시오.");
++            : "발행일과 유효일 또는 품목 입력값이 올바르지 않습니다.");
+@@ -347 +347 @@
+-        ? `발행본 조회 · ${opened.revision}차 발행`
++        ? `발행본 조회 (${opened.revision}차 발행)`
+@@ -424 +424 @@
+-      const policy = opened ? opened.input.policy : result?.policy ?? NEW_POLICY;
++      const policy = opened?.input.policy ?? NEW_POLICY;
+@@ -489 +489 @@
+-          return invalid(byId(id), `${names[id]} 항목을 입력해 주십시오.`);
++          return invalid(byId(id), `${names[id]} 항목이 비어 있습니다.`);
+@@ -494 +494 @@
+-          return invalid(byId(id), `${names[id]} 항목에 올바른 날짜를 입력해 주십시오.`);
++          return invalid(byId(id), `${names[id]} 항목에 올바른 날짜를 입력하면 진행할 수 있습니다.`);
+@@ -498 +498 @@
+-        return invalid(byId("validUntil"), "유효일은 발행일과 같거나 그 이후여야 합니다.");
++        return invalid(byId("validUntil"), "유효일로 발행일 이전 날짜를 사용할 수 없습니다.");
+@@ -501 +501 @@
+-        report("품목을 한 개 이상 추가해 주십시오.", "error");
++        report("품목을 한 개 이상 추가하면 진행할 수 있습니다.", "error");
+@@ -510 +510 @@
+-          return invalid(row.querySelector(".item-name"), `${prefix}의 이름을 입력해 주십시오.`);
++          return invalid(row.querySelector(".item-name"), `${prefix}의 이름이 비어 있습니다.`);
+@@ -513 +513 @@
+-          return invalid(row.querySelector(".unit-price"), `${prefix}의 단가는 0원 이상의 정수로 입력해 주십시오.`);
++          return invalid(row.querySelector(".unit-price"), `${prefix}의 단가에는 0원 이상의 정수를 입력할 수 있습니다.`);
+@@ -516 +516 @@
+-          return invalid(row.querySelector(".quantity"), `${prefix}의 수량은 1 이상의 정수로 입력해 주십시오.`);
++          return invalid(row.querySelector(".quantity"), `${prefix}의 수량에는 1 이상의 정수를 입력할 수 있습니다.`);
+@@ -519 +519 @@
+-          return invalid(row.querySelector(".unit-price"), `${prefix}의 금액이 너무 큽니다. 단가나 수량을 줄여 주십시오.`);
++          return invalid(row.querySelector(".unit-price"), `${prefix}의 금액이 계산 범위를 넘었습니다.`);
+@@ -577 +577 @@
+-      for (const id of textFields) appendDetail(details, names[id], input[id] || "—");
++      for (const id of textFields) appendDetail(details, names[id], input[id] || "-");
+@@ -583 +583 @@
+-        row.insertCell().textContent = item.description || "—";
++        row.insertCell().textContent = item.description || "-";
+@@ -586 +586 @@
+-          Number.isInteger(item.quantity) ? formatter.format(item.quantity) : "—",
++          Number.isInteger(item.quantity) ? formatter.format(item.quantity) : "-",

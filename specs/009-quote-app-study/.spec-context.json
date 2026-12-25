@@ -1,9 +1,9 @@
 {
-  "workflow": "speckit",
+  "workflow": "companion",
   "specName": "기능 009. AIRSharp 견적서 앱과 두 제작 흐름의 관측 비교",
   "branch": "009-quote-app-study",
   "currentStep": "implement",
-  "status": "implementing",
+  "status": "implemented",
   "history": [
     {
       "step": "specify",
@@ -53,6 +53,76 @@
       "kind": "start",
       "by": "extension",
       "at": "2026-12-25T13:03:57.330Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T001",
+      "kind": "complete",
+      "by": "extension",
+      "at": "2026-12-25T13:16:06.151Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T002",
+      "kind": "complete",
+      "by": "extension",
+      "at": "2026-12-25T13:16:06.496Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T003",
+      "kind": "complete",
+      "by": "extension",
+      "at": "2026-12-25T13:16:06.816Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T004",
+      "kind": "complete",
+      "by": "extension",
+      "at": "2026-12-25T13:16:07.180Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T005",
+      "kind": "complete",
+      "by": "extension",
+      "at": "2026-12-25T13:16:07.467Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "kind": "complete",
+      "by": "extension",
+      "at": "2026-12-25T13:16:07.542Z"
+    }
+  ],
+  "currentTask": "T005",
+  "task_summaries": {
+    "T001": {
+      "status": "DONE"
+    },
+    "T002": {
+      "status": "DONE"
+    },
+    "T003": {
+      "status": "DONE"
+    },
+    "T004": {
+      "status": "DONE"
+    },
+    "T005": {
+      "status": "DONE"
+    }
+  },
+  "verified": [
+    {
+      "what": "CIL approved policy DLLs and final common Windows Release host; 4 independent Codex threads; 112 Edge checks on V1 and V2; 4 one-page Korean PDFs rendered and inspected; old 145200 and current 136950 verified"
     }
   ]
 }

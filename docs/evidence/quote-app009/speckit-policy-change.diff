@@ -1,0 +1,11 @@
+--- policy1.html
++++ policy2.html
+@@ -193 +193 @@
+-          <p class="policy-note">할인 정책 <output id="policy" data-value="1">1</output></p>
++          <p class="policy-note">할인 정책 <output id="policy" data-value="2">2</output></p>
+@@ -229 +229 @@
+-  const NEW_POLICY = 1;
++  const NEW_POLICY = 2;
+@@ -448 +448 @@
+-    $("documentState").textContent = `발행본 · 리비전 ${quote.revision}`.replace(" · ", " / ");
++    $("documentState").textContent = `발행본 / 리비전 ${quote.revision}`;

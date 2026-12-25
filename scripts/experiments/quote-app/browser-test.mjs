@@ -206,7 +206,9 @@ try {
     await screenshot("original-ui");
     await print("original-quote");
 
-    await stopHost();
+    await click("quoteHostStop");
+    await until("host stopped by button",async()=>host.exitCode!==null,7000);
+    checks.push({id:"host stopped by UI",passed:true});
     await startHost(nextApp);
     await ready();
     await open(originalId);
@@ -237,6 +239,11 @@ try {
     await screenshot("revision-ui");
     await print("revision-quote");
     checks.push({id:"original snapshot unchanged",passed:true,originalId,revisionId});
+    await click("newQuote");
+    await click("sample");
+    await until("fresh sample uses two parts",()=>js("document.querySelectorAll('#rows .qrow').length===2"));
+    await click("calculate");
+    await readAmounts(current,"new draft uses current policy");
     assert.deepEqual(errors,[]);
     writeFileSync(path.join(destination,"result.json"),JSON.stringify({passed:true,seconds:(performance.now()-start)/1000,
         port:ports[0],browser:await cdp.call("Browser.getVersion"),expectedPolicy:policy,checks,original,clone,changed},null,2)+"\n");

@@ -1,0 +1,14 @@
+[
+  {
+    "document": "original-quote.pdf",
+    "pages": 1,
+    "total": "145,200",
+    "missing": []
+  },
+  {
+    "document": "revision-quote.pdf",
+    "pages": 1,
+    "total": "136,950",
+    "missing": []
+  }
+]

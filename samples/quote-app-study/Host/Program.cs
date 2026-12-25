@@ -45,8 +45,25 @@ app.Use(async (context, next) =>
         await context.Response.WriteAsJsonAsync(new { error = "계산 금액이 허용 범위를 초과했습니다." });
     }
 });
-app.UseDefaultFiles();
 app.UseStaticFiles();
+app.MapGet("/", () =>
+{
+    string html = File.ReadAllText(Path.Combine(directory, "wwwroot", "index.html"));
+    int bottom = html.LastIndexOf("</body>", StringComparison.OrdinalIgnoreCase);
+    const string controls = "<script src=\"/host-controls.js\" defer></script>";
+    return Results.Content(bottom >= 0 ? html.Insert(bottom, controls) : html + controls, "text/html; charset=utf-8");
+});
+app.MapPost("/api/stop", (HttpContext context) =>
+{
+    if (context.Request.Headers["X-Quote-Host"].ToString() != "request-stop")
+        return Results.StatusCode(StatusCodes.Status403Forbidden);
+    context.Response.OnCompleted(() =>
+    {
+        app.Lifetime.StopApplication();
+        return Task.CompletedTask;
+    });
+    return Results.Ok(new { closed = true });
+});
 app.MapGet("/api/sample", () => sample);
 app.MapPost("/api/calculate", (QuoteInput input) => calculation.Calculate(input));
 app.MapGet("/api/quotes", () => store.List());
