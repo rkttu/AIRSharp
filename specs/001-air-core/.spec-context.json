@@ -1,0 +1,64 @@
+{
+  "workflow": "speckit",
+  "specName": "AIR# Core v0.1",
+  "branch": "001-air-core",
+  "currentStep": "implement",
+  "status": "implementing",
+  "history": [
+    {
+      "step": "analyze",
+      "substep": null,
+      "kind": "start",
+      "by": "ai",
+      "at": "2026-12-25T07:19:46.932Z"
+    },
+    {
+      "step": "analyze",
+      "substep": null,
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-25T07:21:21.011Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "kind": "start",
+      "by": "ai",
+      "at": "2026-12-25T07:23:17.303Z"
+    }
+  ],
+  "concerns": [
+    {
+      "note": "Original approval remains pending. SC-001 through SC-005 and T029-T030 govern local evidence."
+    },
+    {
+      "note": "Owner approval and T031 remain open. The recorded implementation status represents local evidence, not owner acceptance."
+    },
+    {
+      "note": "The official implement hook leaves the original task markers and owner approval open. This record captures the completed local evidence runs."
+    }
+  ],
+  "verified": [
+    {
+      "what": "Pinned corpus and experiment evidence",
+      "command": "python -B tests/acceptance/audit_evidence.py",
+      "source": "derived",
+      "exitCode": 0,
+      "durationSeconds": 0.2,
+      "result": "{\"positive\": 22, \"negative\": 35, \"differential\": 148, \"pairedTasks\": 10, \"summary\": {\"air\": {\"tasks\": 10, \"modelCalls\": 20, \"firstPass\": 0, \"finalPass\": 0, \"firstPolicyPass\": 0, \"revisions\": 10, \"policyDetected\": 4, \"policyProbes\": 4, \"inputTokens\": 10971, \"outputTokens\": 2810, \"inferenceSeconds\": 169.423, \"evaluatorSeconds\": 2.84, \"medianTrialTokens\": 1399.5, \"firstFailures\": {\"AIR1001\": 10}, \"finalFailures\": {\"AIR1001\": 10}}, \"csharp\": {\"tasks\": 10, \"modelCalls\": 13, \"firstPass\": 7, \"finalPass\": 7, \"firstPolicyPass\": 7, \"revisions\": 3, \"policyDetected\": 4, \"policyProbes\": 4, \"inputTokens\": 4825, \"outputTokens\": 328, \"inferenceSeconds\": 39.672, \"evaluatorSeconds\": 59.893, \"medianTrialTokens\": 359.0, \"firstFailures\": {\"CS1001\": 3}, \"finalFailures\": {\"CS1001\": 3}}}}",
+      "commit": "a78e037",
+      "tree": "7e50b4c2d2c4fc6a0ac362119cb71ad7f8f9c3b4"
+    },
+    {
+      "what": "Release regression",
+      "command": "dotnet test AIRSharp.sln -c Release --no-build --nologo",
+      "source": "derived",
+      "exitCode": 0,
+      "durationSeconds": 8.3,
+      "result": "지정된 패턴과 일치한 총 테스트 파일 수는 1개입니다. · 통과!  - 실패:     0, 통과:    20, 건너뜀:     0, 전체:    20, 기간: 74 ms - AIRSharp.UnitTests.dll (net10.0) · 통과!  - 실패:     0, 통과:    12, 건너뜀:     0, 전체:    12, 기간: 5 s - AIRSharp.IntegrationTests.dll (net10.0)",
+      "commit": "a78e037",
+      "tree": "7e50b4c2d2c4fc6a0ac362119cb71ad7f8f9c3b4"
+    }
+  ],
+  "currentTask": "T001"
+}
