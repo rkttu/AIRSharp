@@ -1,0 +1,234 @@
+{
+  "sample": {
+    "supplier": "가온테크",
+    "customer": "모아컴퍼니",
+    "number": "Q-2026-001",
+    "issuedOn": "2026-12-25",
+    "validUntil": "2027-01-24",
+    "tier": 2,
+    "coupon": true,
+    "policy": 1,
+    "items": [
+      {
+        "description": "장비 구축",
+        "unitPrice": 120000,
+        "quantity": 1
+      },
+      {
+        "description": "기술 지원",
+        "unitPrice": 15000,
+        "quantity": 2
+      }
+    ],
+    "parentId": null
+  },
+  "positive": [
+    {
+      "id": "sample_v1",
+      "changes": {},
+      "expected": {
+        "lines": [
+          120000,
+          30000
+        ],
+        "subtotal": 150000,
+        "rate": 10,
+        "discount": 15000,
+        "couponDiscount": 3000,
+        "net": 132000,
+        "shipping": 0,
+        "vat": 13200,
+        "total": 145200,
+        "policy": 1
+      }
+    },
+    {
+      "id": "sample_v2",
+      "changes": {
+        "policy": 2
+      },
+      "expected": {
+        "lines": [
+          120000,
+          30000
+        ],
+        "subtotal": 150000,
+        "rate": 15,
+        "discount": 22500,
+        "couponDiscount": 3000,
+        "net": 124500,
+        "shipping": 0,
+        "vat": 12450,
+        "total": 136950,
+        "policy": 1
+      }
+    },
+    {
+      "id": "ship_low",
+      "changes": {
+        "tier": 0,
+        "coupon": false,
+        "item": 99999
+      },
+      "expected": {
+        "lines": [
+          99999
+        ],
+        "subtotal": 99999,
+        "rate": 0,
+        "discount": 0,
+        "couponDiscount": 0,
+        "net": 99999,
+        "shipping": 3000,
+        "vat": 10300,
+        "total": 113299,
+        "policy": 1
+      }
+    },
+    {
+      "id": "ship_equal",
+      "changes": {
+        "tier": 0,
+        "coupon": false,
+        "item": 100000
+      },
+      "expected": {
+        "lines": [
+          100000
+        ],
+        "subtotal": 100000,
+        "rate": 0,
+        "discount": 0,
+        "couponDiscount": 0,
+        "net": 100000,
+        "shipping": 0,
+        "vat": 10000,
+        "total": 110000,
+        "policy": 1
+      }
+    },
+    {
+      "id": "coupon_low",
+      "changes": {
+        "tier": 0,
+        "item": 49999
+      },
+      "expected": {
+        "lines": [
+          49999
+        ],
+        "subtotal": 49999,
+        "rate": 0,
+        "discount": 0,
+        "couponDiscount": 0,
+        "net": 49999,
+        "shipping": 3000,
+        "vat": 5300,
+        "total": 58299,
+        "policy": 1
+      }
+    },
+    {
+      "id": "coupon_equal",
+      "changes": {
+        "tier": 0,
+        "item": 50000
+      },
+      "expected": {
+        "lines": [
+          50000
+        ],
+        "subtotal": 50000,
+        "rate": 0,
+        "discount": 0,
+        "couponDiscount": 3000,
+        "net": 47000,
+        "shipping": 3000,
+        "vat": 5000,
+        "total": 55000,
+        "policy": 1
+      }
+    },
+    {
+      "id": "rounding",
+      "changes": {
+        "coupon": false,
+        "item": 100005
+      },
+      "expected": {
+        "lines": [
+          100005
+        ],
+        "subtotal": 100005,
+        "rate": 10,
+        "discount": 10001,
+        "couponDiscount": 0,
+        "net": 90004,
+        "shipping": 3000,
+        "vat": 9300,
+        "total": 102304,
+        "policy": 1
+      }
+    },
+    {
+      "id": "silver",
+      "changes": {
+        "tier": 1,
+        "coupon": false,
+        "item": 33335
+      },
+      "expected": {
+        "lines": [
+          33335
+        ],
+        "subtotal": 33335,
+        "rate": 5,
+        "discount": 1667,
+        "couponDiscount": 0,
+        "net": 31668,
+        "shipping": 3000,
+        "vat": 3467,
+        "total": 38135,
+        "policy": 1
+      }
+    }
+  ],
+  "negative": [
+    {
+      "validUntil": "2026-12-24"
+    },
+    {
+      "supplier": ""
+    },
+    {
+      "items": []
+    },
+    {
+      "items": [
+        {
+          "description": "음수",
+          "unitPrice": -1,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "items": [
+        {
+          "description": "수량 오류",
+          "unitPrice": 1,
+          "quantity": 0
+        }
+      ]
+    },
+    {
+      "items": [
+        {
+          "description": "금액 초과",
+          "unitPrice": 100000000,
+          "quantity": 2
+        }
+      ]
+    }
+  ]
+}
