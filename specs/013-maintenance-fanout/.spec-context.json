@@ -1,0 +1,59 @@
+{
+  "workflow": "speckit",
+  "specName": "기능 013. QuoteDesk 소비 모듈의 변경 파급 범위와 유지보수 비용",
+  "branch": "013-maintenance-fanout",
+  "currentStep": "implement",
+  "status": "implementing",
+  "history": [
+    {
+      "step": "specify",
+      "substep": null,
+      "kind": "start",
+      "by": "extension",
+      "at": "2026-12-25T17:33:57.202Z"
+    },
+    {
+      "step": "specify",
+      "substep": null,
+      "kind": "complete",
+      "by": "extension",
+      "at": "2026-12-25T17:34:26.138Z"
+    },
+    {
+      "step": "plan",
+      "substep": null,
+      "kind": "start",
+      "by": "extension",
+      "at": "2026-12-25T17:34:26.487Z"
+    },
+    {
+      "step": "plan",
+      "substep": null,
+      "kind": "complete",
+      "by": "extension",
+      "at": "2026-12-25T17:34:41.625Z"
+    },
+    {
+      "step": "tasks",
+      "substep": null,
+      "kind": "start",
+      "by": "extension",
+      "at": "2026-12-25T17:34:41.980Z"
+    },
+    {
+      "step": "tasks",
+      "substep": null,
+      "kind": "complete",
+      "by": "extension",
+      "at": "2026-12-25T17:34:54.891Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "kind": "start",
+      "by": "extension",
+      "at": "2026-12-25T17:34:55.203Z"
+    }
+  ],
+  "telemetryInstanceId": "9517bdf7-fc2a-4a0e-9c28-bfb43acfb454"
+}
