@@ -1,0 +1,22 @@
+{
+  "status": "preregistered-draft",
+  "scope": "001-air-core SC-001 through SC-005",
+  "tasks": 10,
+  "arms": ["csharp", "air"],
+  "model": {
+    "repository": "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF",
+    "revision": "f86cb2c1fa58255f8052cc32aeede1b7482d4361",
+    "file": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+    "sha256": "cc324af070c2ecbfd324a30884d2f951a7ff756aba85cb811a6ec436933bb046"
+  },
+  "schedule_seed": 20261226,
+  "inference_seed": 20261225,
+  "temperature": 0,
+  "context_tokens": 4096,
+  "max_output_tokens_per_attempt": 640,
+  "max_revisions": 1,
+  "visible_vectors_per_task": 2,
+  "evaluation": "Both arms use the exact same contract, all pinned cases and isolated C# assembly executor. AIR uses its validator and C# generator; direct C# uses a documented closed syntax subset, the pinned compiler, the same metadata verifier and ILVerify. CIL is evaluated independently in SC-002 and SC-003.",
+  "policy_probes": ["export drift", "parameter type drift", "external call", "missing checked arithmetic"],
+  "token_accounting": "Model-native input and output counts for each call, including complete retry prompts. Local evaluator does not call any model."
+}

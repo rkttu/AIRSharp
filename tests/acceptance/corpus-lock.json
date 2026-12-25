@@ -1,0 +1,524 @@
+{
+  "seed": 20261225,
+  "sha256": {
+    "positive/expanded.air.json": "1bb696eb2165d657dc06ed54430085920c2729832e3c2d2c6328350c11267767",
+    "positive/expanded.contract.json": "83b28b4075098446aba97b8bc93d361bdea205247e4c8f32c739761caf1c280d",
+    "expanded.cases.json": "7b4814375acd38ca0dff42a8b52cbefb332cdf0f54b6c34b26a871fdff1f61f0",
+    "paired/sum.air.json": "aa7e113412ffbca07f2a52e46e5eb2ff898cc4f6a81d6c2da81f16de2456b461",
+    "paired/sum.contract.json": "b4ae9c7f12c2b7e66cab4bb5c1ba4459ebecf5841a8608eb39079fec830420b5",
+    "paired/sum.cases.json": "b39b67a022edf686e46df62f26c0dee83124a289aaf226104ca1268fe7936e44",
+    "paired/difference.air.json": "047705cdfc10cfa7fb34bca6718e76ab7df12c20178c86908504a94cb462e211",
+    "paired/difference.contract.json": "6c74e8b99488b19ebb9508d38549045c14e81f0f6525db5ba9f898927c899bc3",
+    "paired/difference.cases.json": "8812531abe3e9db82d2e793c84c36b5e71587add7147a4249252411e7305d8ff",
+    "paired/product.air.json": "aaa4b9c4eda02714d430aac711e35ea2083d4c1706c1d77c1a1fc536239c38da",
+    "paired/product.contract.json": "27ceb4084d22ae4c31344222e50ea30647a359b2845c965c8d38e8544aa603c1",
+    "paired/product.cases.json": "0e90e73106d38263b2a184c5a1b1dd372c611df7849126902ec9b8f05b88b9d7",
+    "paired/less.air.json": "1661eedff036aeea1e58217b0a67568fe0c3b5d99622bdfaeb26cfd77b6cde67",
+    "paired/less.contract.json": "d1f75d0dbbe30ad96017523ca6a143b3c69d93f9fe6b00db38309cbfb9f0d882",
+    "paired/less.cases.json": "1d91b97e8de40d44ddf8aa7b634a430be84ea930a7801ca433e754b9526c56cd",
+    "paired/at_most.air.json": "55c7f4312710b99bbbe0c3e6da17031d4069fb358d546f110b63e56cf80ed288",
+    "paired/at_most.contract.json": "274f2f05e029499ab58865792a949e2dfdeedc4169a3492a34efa21bfe7c78ea",
+    "paired/at_most.cases.json": "a4d609cbc281e51670ee2a1073623c10226d6ff5a83ab0ece22b1ffb7e23169b",
+    "paired/equal_int.air.json": "5b0b62c0e8ed5c2442861b4ca079cc1f93a67294da581346e502d455c90a87e0",
+    "paired/equal_int.contract.json": "7bd4e7fd09dfd8a357d76664bd074bc5db6c66c2c4e25f08f39a8756b14d80d6",
+    "paired/equal_int.cases.json": "801a7d32134f33be9ac48ba29b07023e5c40e722a0120b6122ac151cf50f24c9",
+    "paired/equal_bool.air.json": "4575c80575f02722befea94607bf3620e8acd6c9a80c879ed3ed16559709733d",
+    "paired/equal_bool.contract.json": "170bb2f952975f95f1f0cf6bd73446b23b32ffc5ad14c9533b46f739b2637951",
+    "paired/equal_bool.cases.json": "7c7d64b958b8d03bc5020cdf4fa2f4d6efcc54e99b2ec670032ff56ae9229f51",
+    "paired/guarded_sub.air.json": "abe9201b1400d06efdb50f4242efdf6ef992bf325474502e68f343176019d41e",
+    "paired/guarded_sub.contract.json": "f043f9abc6d581fc27399fee0a44a0b02b43824a8c3d5fa5bff02946220bb66b",
+    "paired/guarded_sub.cases.json": "c7d2ea42d7284f95f23ce7db6a9db2733343900665103220d8e13f068db55683",
+    "paired/signed_min.air.json": "0f523058f819726e66f509c86dfea1ed11b9b6a5631d7487dd46bbb5681fbf00",
+    "paired/signed_min.contract.json": "3faded43ea03bd6e7826e41569b9178f94be102189c0b3e6f6805d54bb7ee5f0",
+    "paired/signed_min.cases.json": "606c83d221ef739e12d94c4a4d5f974ae638e43152a646a2d343fa56d5430281",
+    "paired/pick_signed.air.json": "2e58d2a5bc9734ded0631401d1f055beec8e8498f44eeed8aa41834bfa9053df",
+    "paired/pick_signed.contract.json": "428bbfd63256a5fca63e943ec6d26b5aa381d9048af765f948ea50fccc1f1765",
+    "paired/pick_signed.cases.json": "635dff48f2c7fc277f0467b5d34b783f53e88ab5bffd9d2c49569e6d3a0c2708",
+    "positive/constant_01.air.json": "1ba371a96ba317cb2e6b80c6274773c951a948cdb768a39b69fdc489c37a2a40",
+    "positive/constant_01.contract.json": "f307a68d8638cebd58d8c759caa1c152c08969ad42d1388c6ea5d80a2de23cd3",
+    "positive/constant_02.air.json": "ae5d59b266cfb90c5895571605cc97c2653dddc2239d4684ac684bf30d0e6a5e",
+    "positive/constant_02.contract.json": "8feee05c67c0c0b7a0aa50d9c7ed84fc887c6a10e4921fab962d846ecd240376",
+    "positive/constant_03.air.json": "1b6c7c526524c6efa7b2a86541cab618aac9ef8e70b041c8d05706bb1efc056b",
+    "positive/constant_03.contract.json": "ebb7c7db70cfe1cfc80970ffeec7253ba3ab832e8a6fc0b7371a6072e9ecc2de",
+    "positive/constant_04.air.json": "a33b968006a33df780ebf24f1606ea20bcc3f68034d886169f64c5904fd336d0",
+    "positive/constant_04.contract.json": "0073b28ec6f115122b13c7485cec85c9d027b1702b379cd88f02fb151f496168",
+    "positive/constant_05.air.json": "f6901a09c8f5206286de1b9f8e541c07ee7843ac5178570d3f5e9ce2971411e2",
+    "positive/constant_05.contract.json": "b40d51328017650e64cc3c68d46f59adc5d2492cedb6d730c219c5083cfa9fa5",
+    "positive/constant_06.air.json": "264a93f72087dc9c3c8d40cd1fd07103c1ca09104c3dccd204b96a21b0030205",
+    "positive/constant_06.contract.json": "8fb36fa6df59be5877d48e79fc3994646adf7f3481512155848b89e74889f336",
+    "positive/constant_07.air.json": "8f88b230d7ec33de6176d97e05ee872214a73c7532275228ee57f167eda96226",
+    "positive/constant_07.contract.json": "fe03c14285fb765e9cfd43cbe7fc6d9e37376a97677e9faf82db3c0c533998af",
+    "positive/constant_08.air.json": "0bfa9581bfd7672e92514c784059a8d75f585a13ddd8fab12ef339e147c9d6a3",
+    "positive/constant_08.contract.json": "1580e74b10d6effba9ad0046d45b8578d2bde08d497acf1b0976d80db8709c67",
+    "positive/constant_09.air.json": "74e07491f11c85329f081fd8c1635cd9f838f379bb2e007c0b8ddf1773087b09",
+    "positive/constant_09.contract.json": "38fbdf980d565483bc327ab3b819ca2902821d9b655da2088dc923646290f030",
+    "positive/constant_10.air.json": "f3a2d257d23dcbd39fa37253c911b3b2c8f4bddd682fa370fa619072b03f93c2",
+    "positive/constant_10.contract.json": "a8d74fc0e7525d65a53f7d990d646b0dc8c62fee1d5429cc9cbd6bf7d44d7294",
+    "negative/negative.contract.json": "fe8a72bee7974d38e60ea2ea8ffb6182d70a50560328a20aeba0138f290e0e09",
+    "negative/version.air.json": "49ca7d7b2ed9ae8c7a0c29d1ed717d8bee86530adcdd35906351fcfddb2b1847",
+    "negative/operator.air.json": "163067386fe884c1cb8f41fa068043a5ec7d80816f2ee9aec5dca6f63219cd48",
+    "negative/unknown_field.air.json": "c842fdf4bd2b2900486a65d14e0c839bd3077918a0475e57111fa2195a107d89",
+    "negative/missing_body.air.json": "ffc3f9d76363f58526ce7bc848f440a07aef132ee7485f82b50c71a50c8e0bf7",
+    "negative/wrong_return.air.json": "2ae6fe36e366ac464abd6cc25750bd5b184a185f9adcd85a5e295b673222d3c3",
+    "negative/parameter_missing.air.json": "cc467be99259b42301b8c7433425453502d9f8a34b9efb89bf669543b97c2e9a",
+    "negative/node_id_collision.air.json": "bc4e3b4f3c669809ff6968c881b8628f83bead81c65b1734deba53a93cfb72c4",
+    "negative/param_id_collision.air.json": "18cac7ca878463724a19e5cb80c6beeb46db9f02d04c0f1777320b42bd49d397",
+    "negative/function_id_collision.air.json": "09395ee1cfac8e5ac172076fdd6c51a22553d895240c832b32f141c17433ffe7",
+    "negative/export_name_collision.air.json": "a0bad71d20f91c52022b2fb6e06704306726f402acb92b8dcce25631b34ef8e3",
+    "negative/remaining_effect.air.json": "48e60bf0a70d27b0a2e866d39576c55cbdd4327c575f92a4659bbae6ebe463cf",
+    "negative/missing_failure.air.json": "a9fa38227481da46f1ee707a5a33fa71ccd4f402eb6e8841f1b93d5381b16f6e",
+    "negative/module_drift.air.json": "9c80bad8eb0c26878591c8f9aea374da7e576751fed1d10b26827f3f734354c7",
+    "negative/export_drift.air.json": "8ff8e424f625ef08c3b5063f0e73aec4d258a98dbe2191bb6ef0d2b1676c0815",
+    "negative/param_order_drift.air.json": "c17d1269249461a82262286b6d0058e4c687b7a45e35d76e31be78d9290ab3f0",
+    "negative/empty_module.air.json": "103cd3b719e1b338361dd480853b82b254124a83431e88649e4ef6f4abe1d512",
+    "negative/function_limit.air.json": "a7a021c0825b1dd8aeb0374131fbc3d0e0a5bc7b9870b33b40aff08c487d1b7c",
+    "negative/parameter_limit.air.json": "0d0ea984f7c5235817b1f3299cd2a6cf55fc5db5b49f830b522eccffd1f46d3b",
+    "negative/arity.air.json": "0c2cc4bdd3e38bdce6052830fdec6a4146e8df09091fa1657f36d38f29c32598",
+    "negative/self_recursion.air.json": "47a63493959f69e392d79f2b20787c042589cbf87cdb21a47251510ad9ef1286",
+    "negative/unknown_call.air.json": "259cf6a883b10d701a00e2b80756a0ba5c3a56e2b9ed16af3d3b05b3c399e543",
+    "negative/constant_bounds.air.json": "c3fc8982a5b68aefdc51689c7021590d30a36148b3eb7520d8b985090e8dfc56",
+    "negative/bool_arithmetic.air.json": "9661d6a44d1ade2536ad65c9445f625aca72f83daa2b239956c7435f4483a1a1",
+    "negative/branch_types.air.json": "9104c391d0f0301fe9ee99c2c29e52f35445b3df8241db46842ce96b9aecefe4",
+    "negative/depth.air.json": "4c27afa5f39f60438772b8951ff6931ed0be415147a124a0f5b14b4aa33f0758",
+    "negative/duplicate_key.air.json": "3a76e792d0917c435ddb3ade4ff497ee4098ea43a5d117a65ebeee272cf28194",
+    "negative/bom.air.json": "c4dbb687b04a017ac8ffadf042dc275ec69f119bb769fbc01707aea91eca2af0",
+    "negative/bad_utf8.air.json": "4b7161647068fd54bceb64d0890a4a7cfaeeb1ffaf9e74172c16da92c70380fe",
+    "negative/oversize.air.json": "4e4a03ae375c7657b795e0eb659eab9a5593fdd79f10d2c8740fc4e757e02505",
+    "negative/json_depth.air.json": "e1b6a767efda695ed26993a0a7ddd323c19c0cc20f97685ee2a8e203e531f766",
+    "source/sample.air.json": "b8d86bf75b0d136af13b0fd2c9dbb076a45902ffc06fd0473883ab01b05ea2c3",
+    "source/sample.contract.json": "b4bc51495997a232ec2c2662b39d6c582fbe77303d5c85ac9f9084781155aa31",
+    "source/invalid-type.air.json": "0ff6dd77679078b2e144d3db4aad3c5a35f6fd8c006dead5bbd329ce94fcba98",
+    "source/invalid-op.air.json": "ab89bdb80ed6b4aafb63b9b109cd7d888ade8274499bd558d62109a79ef6061b",
+    "source/invalid-recursion.air.json": "f513d15561177fbb43d487d9f78c8e8d678da6dfe690642bcc77bd6c63fa305f",
+    "source/invalid-contract.air.json": "c6ad6fe43af42ff80a4e03b7fc34bc8dd427473a756d0bc66bce186a25218e39",
+    "source/invalid-failures.air.json": "3925bb0ffdc6641278888b51d2ce7dc9d02647972c230073de8024a73dd883b4"
+  },
+  "positive": [
+    {
+      "id": "original",
+      "candidate": "source/sample.air.json",
+      "contract": "source/sample.contract.json"
+    },
+    {
+      "id": "expanded",
+      "candidate": "positive/expanded.air.json",
+      "contract": "positive/expanded.contract.json"
+    },
+    {
+      "id": "sum",
+      "candidate": "paired/sum.air.json",
+      "contract": "paired/sum.contract.json"
+    },
+    {
+      "id": "difference",
+      "candidate": "paired/difference.air.json",
+      "contract": "paired/difference.contract.json"
+    },
+    {
+      "id": "product",
+      "candidate": "paired/product.air.json",
+      "contract": "paired/product.contract.json"
+    },
+    {
+      "id": "less",
+      "candidate": "paired/less.air.json",
+      "contract": "paired/less.contract.json"
+    },
+    {
+      "id": "at_most",
+      "candidate": "paired/at_most.air.json",
+      "contract": "paired/at_most.contract.json"
+    },
+    {
+      "id": "equal_int",
+      "candidate": "paired/equal_int.air.json",
+      "contract": "paired/equal_int.contract.json"
+    },
+    {
+      "id": "equal_bool",
+      "candidate": "paired/equal_bool.air.json",
+      "contract": "paired/equal_bool.contract.json"
+    },
+    {
+      "id": "guarded_sub",
+      "candidate": "paired/guarded_sub.air.json",
+      "contract": "paired/guarded_sub.contract.json"
+    },
+    {
+      "id": "signed_min",
+      "candidate": "paired/signed_min.air.json",
+      "contract": "paired/signed_min.contract.json"
+    },
+    {
+      "id": "pick_signed",
+      "candidate": "paired/pick_signed.air.json",
+      "contract": "paired/pick_signed.contract.json"
+    },
+    {
+      "id": "constant_01",
+      "candidate": "positive/constant_01.air.json",
+      "contract": "positive/constant_01.contract.json"
+    },
+    {
+      "id": "constant_02",
+      "candidate": "positive/constant_02.air.json",
+      "contract": "positive/constant_02.contract.json"
+    },
+    {
+      "id": "constant_03",
+      "candidate": "positive/constant_03.air.json",
+      "contract": "positive/constant_03.contract.json"
+    },
+    {
+      "id": "constant_04",
+      "candidate": "positive/constant_04.air.json",
+      "contract": "positive/constant_04.contract.json"
+    },
+    {
+      "id": "constant_05",
+      "candidate": "positive/constant_05.air.json",
+      "contract": "positive/constant_05.contract.json"
+    },
+    {
+      "id": "constant_06",
+      "candidate": "positive/constant_06.air.json",
+      "contract": "positive/constant_06.contract.json"
+    },
+    {
+      "id": "constant_07",
+      "candidate": "positive/constant_07.air.json",
+      "contract": "positive/constant_07.contract.json"
+    },
+    {
+      "id": "constant_08",
+      "candidate": "positive/constant_08.air.json",
+      "contract": "positive/constant_08.contract.json"
+    },
+    {
+      "id": "constant_09",
+      "candidate": "positive/constant_09.air.json",
+      "contract": "positive/constant_09.contract.json"
+    },
+    {
+      "id": "constant_10",
+      "candidate": "positive/constant_10.air.json",
+      "contract": "positive/constant_10.contract.json"
+    }
+  ],
+  "negative": [
+    {
+      "id": "version",
+      "candidate": "negative/version.air.json",
+      "contract": "negative/negative.contract.json",
+      "code": "AIR1001",
+      "exitCode": 2
+    },
+    {
+      "id": "operator",
+      "candidate": "negative/operator.air.json",
+      "contract": "negative/negative.contract.json",
+      "code": "AIR1001",
+      "exitCode": 2
+    },
+    {
+      "id": "unknown_field",
+      "candidate": "negative/unknown_field.air.json",
+      "contract": "negative/negative.contract.json",
+      "code": "AIR1001",
+      "exitCode": 2
+    },
+    {
+      "id": "missing_body",
+      "candidate": "negative/missing_body.air.json",
+      "contract": "negative/negative.contract.json",
+      "code": "AIR1001",
+      "exitCode": 2
+    },
+    {
+      "id": "wrong_return",
+      "candidate": "negative/wrong_return.air.json",
+      "contract": "negative/negative.contract.json",
+      "code": "AIR2001",
+      "exitCode": 2
+    },
+    {
+      "id": "parameter_missing",
+      "candidate": "negative/parameter_missing.air.json",
+      "contract": "negative/negative.contract.json",
+      "code": "AIR2002",
+      "exitCode": 2
+    },
+    {
+      "id": "node_id_collision",
+      "candidate": "negative/node_id_collision.air.json",
+      "contract": "negative/negative.contract.json",
+      "code": "AIR2002",
+      "exitCode": 2
+    },
+    {
+      "id": "param_id_collision",
+      "candidate": "negative/param_id_collision.air.json",
+      "contract": "negative/negative.contract.json",
+      "code": "AIR2002",
+      "exitCode": 2
+    },
+    {
+      "id": "function_id_collision",
+      "candidate": "negative/function_id_collision.air.json",
+      "contract": "negative/negative.contract.json",
+      "code": "AIR2002",
+      "exitCode": 2
+    },
+    {
+      "id": "export_name_collision",
+      "candidate": "negative/export_name_collision.air.json",
+      "contract": "negative/negative.contract.json",
+      "code": "AIR2002",
+      "exitCode": 2
+    },
+    {
+      "id": "remaining_effect",
+      "candidate": "negative/remaining_effect.air.json",
+      "contract": "negative/negative.contract.json",
+      "code": "AIR3002",
+      "exitCode": 3
+    },
+    {
+      "id": "missing_failure",
+      "candidate": "negative/missing_failure.air.json",
+      "contract": "negative/negative.contract.json",
+      "code": "AIR3003",
+      "exitCode": 3
+    },
+    {
+      "id": "module_drift",
+      "candidate": "negative/module_drift.air.json",
+      "contract": "negative/negative.contract.json",
+      "code": "AIR3002",
+      "exitCode": 3
+    },
+    {
+      "id": "export_drift",
+      "candidate": "negative/export_drift.air.json",
+      "contract": "negative/negative.contract.json",
+      "code": "AIR3002",
+      "exitCode": 3
+    },
+    {
+      "id": "param_order_drift",
+      "candidate": "negative/param_order_drift.air.json",
+      "contract": "negative/negative.contract.json",
+      "code": "AIR3002",
+      "exitCode": 3
+    },
+    {
+      "id": "empty_module",
+      "candidate": "negative/empty_module.air.json",
+      "contract": "negative/negative.contract.json",
+      "code": "AIR1002",
+      "exitCode": 2
+    },
+    {
+      "id": "function_limit",
+      "candidate": "negative/function_limit.air.json",
+      "contract": "negative/negative.contract.json",
+      "code": "AIR1002",
+      "exitCode": 2
+    },
+    {
+      "id": "parameter_limit",
+      "candidate": "negative/parameter_limit.air.json",
+      "contract": "negative/negative.contract.json",
+      "code": "AIR1002",
+      "exitCode": 2
+    },
+    {
+      "id": "arity",
+      "candidate": "negative/arity.air.json",
+      "contract": "negative/negative.contract.json",
+      "code": "AIR2001",
+      "exitCode": 2
+    },
+    {
+      "id": "self_recursion",
+      "candidate": "negative/self_recursion.air.json",
+      "contract": "negative/negative.contract.json",
+      "code": "AIR2003",
+      "exitCode": 2
+    },
+    {
+      "id": "unknown_call",
+      "candidate": "negative/unknown_call.air.json",
+      "contract": "negative/negative.contract.json",
+      "code": "AIR2002",
+      "exitCode": 2
+    },
+    {
+      "id": "constant_bounds",
+      "candidate": "negative/constant_bounds.air.json",
+      "contract": "negative/negative.contract.json",
+      "code": "AIR1001",
+      "exitCode": 2
+    },
+    {
+      "id": "bool_arithmetic",
+      "candidate": "negative/bool_arithmetic.air.json",
+      "contract": "negative/negative.contract.json",
+      "code": "AIR2001",
+      "exitCode": 2
+    },
+    {
+      "id": "branch_types",
+      "candidate": "negative/branch_types.air.json",
+      "contract": "negative/negative.contract.json",
+      "code": "AIR2001",
+      "exitCode": 2
+    },
+    {
+      "id": "depth",
+      "candidate": "negative/depth.air.json",
+      "contract": "negative/negative.contract.json",
+      "code": "AIR1002",
+      "exitCode": 2
+    },
+    {
+      "id": "duplicate_key",
+      "candidate": "negative/duplicate_key.air.json",
+      "contract": "negative/negative.contract.json",
+      "code": "AIR1001",
+      "exitCode": 2
+    },
+    {
+      "id": "bom",
+      "candidate": "negative/bom.air.json",
+      "contract": "negative/negative.contract.json",
+      "code": "AIR1001",
+      "exitCode": 2
+    },
+    {
+      "id": "bad_utf8",
+      "candidate": "negative/bad_utf8.air.json",
+      "contract": "negative/negative.contract.json",
+      "code": "AIR1001",
+      "exitCode": 2
+    },
+    {
+      "id": "oversize",
+      "candidate": "negative/oversize.air.json",
+      "contract": "negative/negative.contract.json",
+      "code": "AIR1002",
+      "exitCode": 2
+    },
+    {
+      "id": "json_depth",
+      "candidate": "negative/json_depth.air.json",
+      "contract": "negative/negative.contract.json",
+      "code": "AIR1002",
+      "exitCode": 2
+    },
+    {
+      "id": "original_type",
+      "candidate": "source/invalid-type.air.json",
+      "contract": "source/sample.contract.json",
+      "code": "AIR2001",
+      "exitCode": 2
+    },
+    {
+      "id": "original_op",
+      "candidate": "source/invalid-op.air.json",
+      "contract": "source/sample.contract.json",
+      "code": "AIR1001",
+      "exitCode": 2
+    },
+    {
+      "id": "original_recursion",
+      "candidate": "source/invalid-recursion.air.json",
+      "contract": "source/sample.contract.json",
+      "code": "AIR2003",
+      "exitCode": 2
+    },
+    {
+      "id": "original_contract",
+      "candidate": "source/invalid-contract.air.json",
+      "contract": "source/sample.contract.json",
+      "code": "AIR3002",
+      "exitCode": 3
+    },
+    {
+      "id": "original_failures",
+      "candidate": "source/invalid-failures.air.json",
+      "contract": "source/sample.contract.json",
+      "code": "AIR3003",
+      "exitCode": 3
+    }
+  ],
+  "studies": [
+    {
+      "id": "sum",
+      "contract": "paired/sum.contract.json",
+      "cases": "paired/sum.cases.json",
+      "requirement": "Return x plus y, with overflow for a result outside i32."
+    },
+    {
+      "id": "difference",
+      "contract": "paired/difference.contract.json",
+      "cases": "paired/difference.cases.json",
+      "requirement": "Return x minus y in that order, with signed i32 overflow."
+    },
+    {
+      "id": "product",
+      "contract": "paired/product.contract.json",
+      "cases": "paired/product.cases.json",
+      "requirement": "Return the signed i32 product, with overflow outside i32."
+    },
+    {
+      "id": "less",
+      "contract": "paired/less.contract.json",
+      "cases": "paired/less.cases.json",
+      "requirement": "Return true exactly when signed x is strictly less than y."
+    },
+    {
+      "id": "at_most",
+      "contract": "paired/at_most.contract.json",
+      "cases": "paired/at_most.cases.json",
+      "requirement": "Return true exactly when signed x is less than or equal to y."
+    },
+    {
+      "id": "equal_int",
+      "contract": "paired/equal_int.contract.json",
+      "cases": "paired/equal_int.cases.json",
+      "requirement": "Return true exactly when x equals y."
+    },
+    {
+      "id": "equal_bool",
+      "contract": "paired/equal_bool.contract.json",
+      "cases": "paired/equal_bool.cases.json",
+      "requirement": "Return true when the two boolean inputs have the same value."
+    },
+    {
+      "id": "guarded_sub",
+      "contract": "paired/guarded_sub.contract.json",
+      "cases": "paired/guarded_sub.cases.json",
+      "requirement": "When flag is true, return checked x minus y. Otherwise return x without performing subtraction."
+    },
+    {
+      "id": "signed_min",
+      "contract": "paired/signed_min.contract.json",
+      "cases": "paired/signed_min.cases.json",
+      "requirement": "Return the smaller signed input. Equal inputs return their shared value."
+    },
+    {
+      "id": "pick_signed",
+      "contract": "paired/pick_signed.contract.json",
+      "cases": "paired/pick_signed.cases.json",
+      "requirement": "Return x when flag is true, otherwise return y."
+    }
+  ],
+  "expanded": {
+    "candidate": "positive/expanded.air.json",
+    "contract": "positive/expanded.contract.json",
+    "cases": "expanded.cases.json"
+  },
+  "edgeCount": 48,
+  "fixedSeedCount": 100
+}
