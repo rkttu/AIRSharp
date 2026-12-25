@@ -1,0 +1,90 @@
+{
+  "command": "python -B tests/acceptance/acceptance.py --phase all --output artifacts/core001-with-003",
+  "phases": {
+    "gates": {
+      "checks": 102,
+      "failures": 0
+    },
+    "diff": {
+      "checks": 1,
+      "failures": 0,
+      "details": [
+        {
+          "id": "expanded_conformance",
+          "exitCode": 0,
+          "expectedExitCode": 0,
+          "code": null,
+          "expectedCode": null,
+          "seconds": 114.594,
+          "passed": true,
+          "cases": 148,
+          "mismatches": []
+        }
+      ]
+    },
+    "repro": {
+      "checks": 1,
+      "failures": 0,
+      "details": [
+        {
+          "id": "three_rebuilds",
+          "observations": [
+            {
+              "ir": "81e46a30fa7e342b94a95beb3076bb0e976c8548e5d9fa3361bf27b93ae80889",
+              "source": "121d0ff205a3d7bd045f933cf83c16602c83be9b7f2cff1151badc3401519d6e"
+            },
+            {
+              "ir": "81e46a30fa7e342b94a95beb3076bb0e976c8548e5d9fa3361bf27b93ae80889",
+              "source": "121d0ff205a3d7bd045f933cf83c16602c83be9b7f2cff1151badc3401519d6e"
+            },
+            {
+              "ir": "81e46a30fa7e342b94a95beb3076bb0e976c8548e5d9fa3361bf27b93ae80889",
+              "source": "121d0ff205a3d7bd045f933cf83c16602c83be9b7f2cff1151badc3401519d6e"
+            }
+          ],
+          "passed": true
+        }
+      ]
+    },
+    "faults": {
+      "checks": 2,
+      "failures": 0,
+      "details": [
+        {
+          "id": "missing_ilverify",
+          "exitCode": 4,
+          "expectedExitCode": 4,
+          "code": "AIR4002",
+          "expectedCode": "AIR4002",
+          "seconds": 0.578,
+          "passed": true,
+          "diagnostic": {
+            "code": "AIR4002",
+            "message": "ILVerify failed or was unavailable. Restore the pinned local .NET tool.",
+            "path": "",
+            "severity": "error"
+          },
+          "published": false
+        },
+        {
+          "id": "isolated_timeout",
+          "exitCode": 5,
+          "expectedExitCode": 5,
+          "code": "AIR5002",
+          "expectedCode": "AIR5002",
+          "seconds": 4.297,
+          "passed": true,
+          "diagnostic": {
+            "code": "AIR5002",
+            "message": "The isolated runner failed its checks or execution (exit 1).",
+            "path": "/executionEnvironment",
+            "severity": "error"
+          },
+          "enteredBoundedUnit": true,
+          "completedDelay": false,
+          "published": false
+        }
+      ]
+    }
+  }
+}

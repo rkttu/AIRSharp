@@ -20,7 +20,14 @@ public static class CanonicalJson
         }
         writer.WriteEndArray();
         writer.WriteString("moduleId", module.Id);
-        writer.WriteString("schemaVersion", AirFormat.Version);
+        if (!module.References.IsEmpty)
+        {
+            writer.WriteStartArray("references");
+            foreach (var reference in module.References.Order(StringComparer.Ordinal))
+                writer.WriteStringValue(reference);
+            writer.WriteEndArray();
+        }
+        writer.WriteString("schemaVersion", module.References.IsEmpty ? AirFormat.Version : "0.2");
         writer.WriteEndObject();
     });
 
@@ -88,6 +95,16 @@ public static class CanonicalJson
         writer.WriteStartObject();
         switch (expression)
         {
+            case ExternalCall external:
+                writer.WriteString("api", external.Api);
+                writer.WriteStartArray("args");
+                foreach (var operand in external.Arguments)
+                    WriteExpression(writer, operand);
+                writer.WriteEndArray();
+                writer.WriteString("id", external.Id);
+                writer.WriteString("op", "call_external");
+                writer.WriteString("reference", external.Reference);
+                break;
             case Constant constant:
                 writer.WriteString("id", constant.Id);
                 writer.WriteString("op", "const");

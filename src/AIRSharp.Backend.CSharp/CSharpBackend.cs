@@ -62,6 +62,10 @@ public static class CSharpBackend
                     var arguments = call.Arguments.Select(Emit).ToArray();
                     string name = module.Functions[call.FunctionId].Signature.Name;
                     return Local(expression, $"{name}({string.Join(", ", arguments)})");
+                case ExternalCall call:
+                    var target = module.ExternalMethods[(call.Reference, call.Api)];
+                    string type = string.Join(".", target.Type.Split('.').Select(part => "@" + part));
+                    return Local(expression, $"global::{type}.@{target.Member}({string.Join(", ", call.Arguments.Select(Emit))})");
                 case Conditional conditional:
                     string condition = Emit(conditional.Condition);
                     string result = Local(conditional);

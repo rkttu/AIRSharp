@@ -1,0 +1,54 @@
+[
+  {
+    "caseId": "fee_below",
+    "function": "total",
+    "arguments": [
+      49999
+    ],
+    "expected": {
+      "value": 51499
+    }
+  },
+  {
+    "caseId": "fee_boundary",
+    "function": "total",
+    "arguments": [
+      50000
+    ],
+    "expected": {
+      "value": 50000
+    }
+  },
+  {
+    "caseId": "boolean_false",
+    "function": "waived",
+    "arguments": [
+      false,
+      50000
+    ],
+    "expected": {
+      "value": false
+    }
+  },
+  {
+    "caseId": "boolean_true",
+    "function": "waived",
+    "arguments": [
+      true,
+      50000
+    ],
+    "expected": {
+      "value": true
+    }
+  },
+  {
+    "caseId": "approved_overflow",
+    "function": "overflow_check",
+    "arguments": [
+      2147483647
+    ],
+    "expected": {
+      "failure": "overflow"
+    }
+  }
+]

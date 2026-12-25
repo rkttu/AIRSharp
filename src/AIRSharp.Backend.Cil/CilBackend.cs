@@ -5,15 +5,20 @@ namespace AIRSharp;
 
 public static class CilBackend
 {
-    public static void Emit(ApprovedModule approved, string assemblyPath)
+    public static void Emit(ApprovedModule approved, string assemblyPath,
+        Func<ExternalMethod, MethodInfo>? resolveExternal = null, Assembly? targetCoreAssembly = null)
     {
         var module = approved.Validated;
-        var assembly = new PersistedAssemblyBuilder(new AssemblyName("module"), typeof(object).Assembly);
+        var core = targetCoreAssembly ?? typeof(object).Assembly;
+        var assembly = new PersistedAssemblyBuilder(new AssemblyName("module"), core);
+        Type ClrType(AirType type) => core.GetType(type == AirType.I32 ? "System.Int32" : "System.Boolean", throwOnError: true)!;
         var exports = assembly.DefineDynamicModule("module.dll").DefineType(
             $"{AirFormat.ExportNamespace}.{AirFormat.ExportType}",
             TypeAttributes.Public | TypeAttributes.Abstract | TypeAttributes.Sealed);
 
         var methods = new Dictionary<string, MethodBuilder>(StringComparer.Ordinal);
+        var external = module.ExternalMethods.ToDictionary(pair => pair.Key, pair =>
+            resolveExternal?.Invoke(pair.Value) ?? throw new InvalidOperationException("Missing external metadata resolver."));
         foreach (var function in module.Module.Functions)
         {
             var sig = function.Signature;
@@ -27,7 +32,7 @@ public static class CilBackend
             var parameters = function.Signature.Parameters.Select((parameter, index) => (parameter.Id, index))
                 .ToDictionary(parameter => parameter.Id, parameter => parameter.index, StringComparer.Ordinal);
             var il = methods[function.Signature.Id].GetILGenerator();
-            EmitExpression(function.Body, il, parameters, methods);
+            EmitExpression(function.Body, il, parameters, methods, external);
             il.Emit(OpCodes.Ret);
         }
 
@@ -35,10 +40,8 @@ public static class CilBackend
         assembly.Save(assemblyPath);
     }
 
-    private static Type ClrType(AirType type) => type == AirType.I32 ? typeof(int) : typeof(bool);
-
     private static void EmitExpression(Expression expression, ILGenerator il, Dictionary<string, int> parameters,
-        Dictionary<string, MethodBuilder> methods)
+        Dictionary<string, MethodBuilder> methods, Dictionary<(string, string), MethodInfo> external)
     {
         switch (expression)
         {
@@ -50,25 +53,30 @@ public static class CilBackend
                 il.Emit(OpCodes.Ldarg, (short)parameters[argument.ParameterId]);
                 break;
             case Binary binary:
-                EmitExpression(binary.Left, il, parameters, methods);
-                EmitExpression(binary.Right, il, parameters, methods);
+                EmitExpression(binary.Left, il, parameters, methods, external);
+                EmitExpression(binary.Right, il, parameters, methods, external);
                 EmitBinaryOperator(binary.Operator, il);
                 break;
             case Conditional conditional:
                 var otherwise = il.DefineLabel();
                 var end = il.DefineLabel();
-                EmitExpression(conditional.Condition, il, parameters, methods);
+                EmitExpression(conditional.Condition, il, parameters, methods, external);
                 il.Emit(OpCodes.Brfalse, otherwise);
-                EmitExpression(conditional.Then, il, parameters, methods);
+                EmitExpression(conditional.Then, il, parameters, methods, external);
                 il.Emit(OpCodes.Br, end);
                 il.MarkLabel(otherwise);
-                EmitExpression(conditional.Else, il, parameters, methods);
+                EmitExpression(conditional.Else, il, parameters, methods, external);
                 il.MarkLabel(end);
                 break;
             case Call call:
                 foreach (var argument in call.Arguments)
-                    EmitExpression(argument, il, parameters, methods);
+                    EmitExpression(argument, il, parameters, methods, external);
                 il.Emit(OpCodes.Call, methods[call.FunctionId]);
+                break;
+            case ExternalCall call:
+                foreach (var argument in call.Arguments)
+                    EmitExpression(argument, il, parameters, methods, external);
+                il.Emit(OpCodes.Call, external[(call.Reference, call.Api)]);
                 break;
             default:
                 throw new InvalidOperationException("Unknown AIR expression.");

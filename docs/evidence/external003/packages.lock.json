@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "dependencies": {
+    "net10.0": {
+      "Company.Billing.Fees": {
+        "type": "Direct",
+        "requested": "[1.2.3, 1.2.3]",
+        "resolved": "1.2.3",
+        "contentHash": "H3TppccYVnNDSZF4oOeJDw0Qg+IDxKnQjyZC43raAhOuUgIjrTyglQDnbGIVz2ahJFl3a2K18+OzPRtZyAdDGg==",
+        "dependencies": {
+          "Company.Billing.Rates": "[2.1.0]"
+        }
+      },
+      "Company.Billing.Rates": {
+        "type": "Transitive",
+        "resolved": "2.1.0",
+        "contentHash": "WDpMa9Zz1GzwggjPNIqntXb7RfKgw5t6aZ6Vh5jWypu0CfrmEEeU+yxS6F8dilfQUWeL0yAoa6xgzK5ORd5JNA=="
+      }
+    }
+  }
+}

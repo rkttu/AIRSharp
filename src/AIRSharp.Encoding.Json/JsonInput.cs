@@ -46,10 +46,14 @@ public static class JsonInput
         }
     }
 
-    public static AirModule ReadModule(ReadOnlyMemory<byte> bytes)
+    public static AirModule ReadModule(ReadOnlyMemory<byte> bytes, bool external = false)
     {
         using var document = ReadDocument(bytes);
-        var root = ReadRoot(document.RootElement);
+        var root = ReadRoot(document.RootElement, external);
+        var references = external
+            ? Array(root["references"], "/references", 1, 32)
+                .Select(item => Identifier(item.Element, item.Path)).ToImmutableArray()
+            : [];
         var functions = ImmutableArray.CreateBuilder<AirFunction>();
         int moduleNodes = 0;
         foreach (var (element, path) in Array(root["functions"], "/functions", 1, AirFormat.MaxFunctions))
@@ -58,13 +62,13 @@ public static class JsonInput
             fields.Require("id", "name", "parameters", "returns", "effects", "failures", "body");
             var signature = ReadSignature(fields, path);
             var counts = new NodeCounts();
-            var body = ReadExpression(fields["body"], path + "/body", 1, counts);
+            var body = ReadExpression(fields["body"], path + "/body", 1, counts, external);
             moduleNodes += counts.Nodes;
             if (moduleNodes > AirFormat.MaxModuleNodes)
                 throw Limit(path + "/body", "Module expression node limit exceeded.");
             functions.Add(new(signature, ReadFailures(fields["failures"], path + "/failures"), body));
         }
-        return new(Identifier(root["moduleId"], "/moduleId"), functions.ToImmutable());
+        return new(Identifier(root["moduleId"], "/moduleId"), functions.ToImmutable()) { References = references };
     }
 
     public static ApprovedContract ReadContract(ReadOnlyMemory<byte> bytes)
@@ -82,12 +86,13 @@ public static class JsonInput
         return new(Identifier(root["moduleId"], "/moduleId"), functions.ToImmutable());
     }
 
-    private static Fields ReadRoot(JsonElement element)
+    private static Fields ReadRoot(JsonElement element, bool external = false)
     {
         var root = new Fields(element, "");
-        root.Require("schemaVersion", "moduleId", "functions");
-        if (String(root["schemaVersion"], "/schemaVersion") != AirFormat.Version)
-            throw Invalid("/schemaVersion", "Only AIR 0.1 is supported.");
+        root.Require(external ? ["schemaVersion", "moduleId", "functions", "references"] : ["schemaVersion", "moduleId", "functions"]);
+        string version = external ? "0.2" : AirFormat.Version;
+        if (String(root["schemaVersion"], "/schemaVersion") != version)
+            throw Invalid("/schemaVersion", $"This command requires AIR {version}.");
         return root;
     }
 
@@ -111,7 +116,7 @@ public static class JsonInput
             parameters.ToImmutable(), ReadType(fields["returns"], path + "/returns"));
     }
 
-    private static Expression ReadExpression(JsonElement element, string path, int depth, NodeCounts counts)
+    private static Expression ReadExpression(JsonElement element, string path, int depth, NodeCounts counts, bool external)
     {
         if (depth > AirFormat.MaxExpressionDepth || ++counts.Nodes > AirFormat.MaxFunctionNodes)
             throw Limit(path, "Expression depth or function node limit exceeded.");
@@ -119,7 +124,7 @@ public static class JsonInput
         string id = Identifier(fields["id"], path + "/id");
         string op = String(fields["op"], path + "/op");
 
-        Expression Child(string key) => ReadExpression(fields[key], path + "/" + key, depth + 1, counts);
+        Expression Child(string key) => ReadExpression(fields[key], path + "/" + key, depth + 1, counts, external);
         switch (op)
         {
             case "const":
@@ -134,8 +139,14 @@ public static class JsonInput
             case "call":
                 fields.Require("id", "op", "function", "args");
                 var args = Array(fields["args"], path + "/args", 0, AirFormat.MaxParameters)
-                    .Select(item => ReadExpression(item.Element, item.Path, depth + 1, counts)).ToImmutableArray();
+                    .Select(item => ReadExpression(item.Element, item.Path, depth + 1, counts, external)).ToImmutableArray();
                 return new Call(id, Identifier(fields["function"], path + "/function"), args);
+            case "call_external" when external:
+                fields.Require("id", "op", "reference", "api", "args");
+                var operands = Array(fields["args"], path + "/args", 0, AirFormat.MaxParameters)
+                    .Select(item => ReadExpression(item.Element, item.Path, depth + 1, counts, external)).ToImmutableArray();
+                return new ExternalCall(id, Identifier(fields["reference"], path + "/reference"),
+                    Identifier(fields["api"], path + "/api"), operands);
             case "add": case "sub": case "mul": case "eq": case "lt": case "le":
                 fields.Require("id", "op", "left", "right");
                 return new Binary(id, Enum.Parse<BinaryOperator>(op, ignoreCase: true), Child("left"), Child("right"));
@@ -164,7 +175,7 @@ public static class JsonInput
         return element.GetArrayLength() == 1;
     }
 
-    private static AirType ReadType(JsonElement element, string path) => String(element, path) switch
+    public static AirType ReadType(JsonElement element, string path) => String(element, path) switch
     {
         "i32" => AirType.I32,
         "bool" => AirType.Bool,

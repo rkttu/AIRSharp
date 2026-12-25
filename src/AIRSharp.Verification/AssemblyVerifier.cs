@@ -40,7 +40,12 @@ public static class AssemblyVerifier
         Verify(approved.Contract, assemblyPath, frameworkAssemblyPath);
 
     public static void Verify(ApprovedContract contract, string assemblyPath, string frameworkAssemblyPath)
+        => Verify(contract, assemblyPath, frameworkAssemblyPath, [], []);
+
+    public static IReadOnlyList<ExternalCallEvidence> Verify(ApprovedContract contract, string assemblyPath,
+        string frameworkAssemblyPath, IEnumerable<AssemblyName> dependencies, IEnumerable<ExternalMethod> methods)
     {
+        var evidence = new List<ExternalCallEvidence>();
         try
         {
             using var stream = File.OpenRead(assemblyPath);
@@ -57,7 +62,7 @@ public static class AssemblyVerifier
                     reader.GetTableRowCount(TableIndex.ExportedType) == 0 &&
                     reader.GetTableRowCount(TableIndex.ManifestResource) == 0,
                 "Unexpected type, native reference, file, or resource metadata.");
-            VerifyReferences(reader, frameworkAssemblyPath);
+            var external = VerifyReferences(reader, frameworkAssemblyPath, dependencies, methods);
 
             var module = reader.GetTypeDefinition(reader.TypeDefinitions.First());
             var exports = reader.GetTypeDefinition(reader.TypeDefinitions.Last());
@@ -86,34 +91,45 @@ public static class AssemblyVerifier
                 if (!signatures.Remove(name, out var expected))
                     throw Fault("Unexpected or duplicate method name.");
                 VerifySignature(reader, method, expected);
-                VerifyBody(pe.GetMethodBody(method.RelativeVirtualAddress), handles);
+                VerifyBody(pe.GetMethodBody(method.RelativeVirtualAddress), target =>
+                {
+                    if (target.Kind == HandleKind.MethodDefinition && handles.Contains((MethodDefinitionHandle)target))
+                        return;
+                    Require(target.Kind == HandleKind.MemberReference &&
+                            external.ContainsKey((MemberReferenceHandle)target), "IL calls an unapproved method.");
+                    evidence.Add(new(name, external[(MemberReferenceHandle)target]));
+                });
             }
         }
         catch (BadImageFormatException)
         {
             throw Fault("Malformed .NET image.");
         }
+        return evidence;
     }
 
-    private static void VerifyReferences(MetadataReader reader, string frameworkAssemblyPath)
+    private static Dictionary<MemberReferenceHandle, ManagedMethod> VerifyReferences(MetadataReader reader,
+        string frameworkAssemblyPath, IEnumerable<AssemblyName> dependencies, IEnumerable<ExternalMethod> methods)
     {
-        Require(reader.AssemblyReferences.Count == 1, "Expected exactly one CLR/BCL assembly reference.");
-        var referenceHandle = reader.AssemblyReferences.First();
-        var reference = reader.GetAssemblyReference(referenceHandle);
         var expected = AssemblyName.GetAssemblyName(frameworkAssemblyPath);
-        var expectedKey = reference.Flags.HasFlag(AssemblyFlags.PublicKey)
-            ? expected.GetPublicKey()
-            : expected.GetPublicKeyToken();
-        Require(reader.GetString(reference.Name) == expected.Name && reference.Version == expected.Version &&
-                reader.GetString(reference.Culture) == (expected.CultureName ?? "") &&
-                (reference.Flags & ~AssemblyFlags.PublicKey) == 0 &&
-                expectedKey is { Length: > 0 } && reader.GetBlobBytes(reference.PublicKeyOrToken).SequenceEqual(expectedKey),
-            "Assembly reference differs from the pinned framework assembly.");
+        var references = ManagedMetadata.ReadReferences(reader, [expected, .. dependencies]);
+        Require(references.Values.Count(name => name == expected.Name) == 1, "Expected exactly one CLR/BCL assembly reference.");
+        var referenceHandle = references.Single(pair => pair.Value == expected.Name).Key;
+        var permitted = methods.Select(ManagedMethod.Of).ToHashSet();
+        var result = new Dictionary<MemberReferenceHandle, ManagedMethod>();
 
         foreach (var handle in reader.TypeReferences)
         {
             var type = reader.GetTypeReference(handle);
             var name = TypeName(reader, handle);
+            if (type.ResolutionScope.Kind == HandleKind.AssemblyReference &&
+                references.TryGetValue((AssemblyReferenceHandle)type.ResolutionScope, out string? assembly) &&
+                assembly != expected.Name)
+            {
+                Require(permitted.Any(api => api.Assembly == assembly && api.Type == name.Namespace + "." + name.Name),
+                    "Unexpected external type reference.");
+                continue;
+            }
             Require(FrameworkTypes.Contains(name), "Unexpected external type reference.");
             if (name == ("", "DebuggingModes"))
                 Require(type.ResolutionScope.Kind == HandleKind.TypeReference &&
@@ -126,12 +142,24 @@ public static class AssemblyVerifier
         foreach (var handle in reader.MemberReferences)
         {
             var member = reader.GetMemberReference(handle);
+            if (member.Parent.Kind == HandleKind.TypeReference)
+            {
+                var scope = reader.GetTypeReference((TypeReferenceHandle)member.Parent).ResolutionScope;
+                if (scope.Kind == HandleKind.AssemblyReference && scope != referenceHandle)
+                {
+                    var key = ManagedMetadata.Member(reader, handle, references);
+                    Require(permitted.Contains(key), "External member is not on the approval list.");
+                    result.Add(handle, key);
+                    continue;
+                }
+            }
             Require(member.Parent.Kind == HandleKind.TypeReference && reader.GetString(member.Name) == ".ctor" &&
                     TypeName(reader, (TypeReferenceHandle)member.Parent).Name is
                         "CompilationRelaxationsAttribute" or "RuntimeCompatibilityAttribute" or
                         "RefSafetyRulesAttribute" or "DebuggableAttribute",
                 "External member reference is not a compiler metadata attribute.");
         }
+        return result;
     }
 
     private static (string Namespace, string Name) TypeName(MetadataReader reader, TypeReferenceHandle handle)
@@ -163,9 +191,10 @@ public static class AssemblyVerifier
     private static SignatureTypeCode ClrType(AirType type) =>
         type == AirType.I32 ? SignatureTypeCode.Int32 : SignatureTypeCode.Boolean;
 
-    private static void VerifyBody(MethodBodyBlock body, HashSet<MethodDefinitionHandle> methodHandles)
+    internal static bool VerifyBody(MethodBodyBlock body, Action<EntityHandle> verifyCall)
     {
         Require(body.ExceptionRegions.Length == 0, "Exception regions are not part of AIR.");
+        bool overflow = false;
         var il = body.GetILReader();
         while (il.RemainingBytes > 0)
         {
@@ -174,6 +203,7 @@ public static class AssemblyVerifier
                 value = (ushort)(0xFE00 | il.ReadByte());
             if (!AllowedInstructions.TryGetValue(value, out var opcode))
                 throw Fault($"IL opcode 0x{value:x4} is not allowed.");
+            overflow |= opcode == OpCodes.Add_Ovf || opcode == OpCodes.Sub_Ovf || opcode == OpCodes.Mul_Ovf;
 
             switch (opcode.OperandType)
             {
@@ -196,14 +226,13 @@ public static class AssemblyVerifier
                     Require(il.ReadInt32() >= 0, "Backward IL branches are forbidden.");
                     break;
                 case OperandType.InlineMethod:
-                    var handle = MetadataTokens.EntityHandle(il.ReadInt32());
-                    Require(handle.Kind == HandleKind.MethodDefinition && methodHandles.Contains((MethodDefinitionHandle)handle),
-                        "IL calls may target only internal exported methods.");
+                    verifyCall(MetadataTokens.EntityHandle(il.ReadInt32()));
                     break;
                 default:
                     throw Fault("Unexpected IL operand.");
             }
         }
+        return overflow;
     }
 
     private static void Require(bool condition, string message)

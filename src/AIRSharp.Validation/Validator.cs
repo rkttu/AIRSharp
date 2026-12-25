@@ -6,14 +6,17 @@ public sealed class ValidatedModule
 {
     public AirModule Module { get; }
     public ImmutableDictionary<string, AirFunction> Functions { get; }
+    public ImmutableDictionary<(string Reference, string Api), ExternalMethod> ExternalMethods { get; }
     private readonly ImmutableDictionary<(string Function, string Node), AirType> types;
 
     internal ValidatedModule(AirModule module, ImmutableDictionary<string, AirFunction> functions,
-        ImmutableDictionary<(string, string), AirType> types)
+        ImmutableDictionary<(string, string), AirType> types,
+        ImmutableDictionary<(string, string), ExternalMethod> externalMethods)
     {
         Module = module;
         Functions = functions;
         this.types = types;
+        ExternalMethods = externalMethods;
     }
 
     public AirType TypeOf(string function, Expression expression) => types[(function, expression.Id)];
@@ -42,7 +45,8 @@ public static class Validator
         public bool InferredOverflow { get; set; }
     }
 
-    public static ValidatedModule Validate(AirModule module)
+    public static ValidatedModule Validate(AirModule module,
+        ImmutableDictionary<(string Reference, string Api), ExternalMethod>? approvedMethods = null)
     {
         if (!AirFormat.IsIdentifier(module.Id))
             throw Error("AIR1001", "Invalid module identifier.", "/moduleId");
@@ -51,6 +55,12 @@ public static class Validator
         var byId = new Dictionary<string, FunctionState>(StringComparer.Ordinal);
         var names = new HashSet<string>(StringComparer.Ordinal);
         var types = ImmutableDictionary.CreateBuilder<(string, string), AirType>();
+        var references = module.References.ToHashSet(StringComparer.Ordinal);
+        var available = approvedMethods ?? ImmutableDictionary<(string, string), ExternalMethod>.Empty;
+        if (references.Count != module.References.Length ||
+            references.Any(reference => !available.Keys.Any(key => key.Reference == reference)))
+            throw Error("AIR3004", "Reference alias is duplicate or absent from the trusted manifest.", "/references");
+        var external = available.Where(pair => references.Contains(pair.Key.Reference)).ToImmutableDictionary();
         for (int index = 0; index < module.Functions.Length; index++)
         {
             var function = module.Functions[index];
@@ -75,7 +85,7 @@ public static class Validator
             }
 
             string bodyPath = state.Path + "/body";
-            AirType type = Visit(state.Function.Body, bodyPath, state, parameters, byId, types, 1);
+            AirType type = Visit(state.Function.Body, bodyPath, state, parameters, byId, types, external, 1);
             moduleNodes += state.NodeCount;
             if (moduleNodes > AirFormat.MaxModuleNodes)
                 throw Error("AIR1002", "Module expression node limit exceeded.", bodyPath, signature.Id);
@@ -92,7 +102,7 @@ public static class Validator
                     state.Path + "/failures", state.Function.Signature.Id);
 
         return new(module, byId.ToImmutableDictionary(pair => pair.Key, pair => pair.Value.Function,
-            StringComparer.Ordinal), types.ToImmutable());
+            StringComparer.Ordinal), types.ToImmutable(), external);
     }
 
     public static ApprovedModule Approve(ValidatedModule validated, ApprovedContract contract)
@@ -125,7 +135,8 @@ public static class Validator
 
     private static AirType Visit(Expression expression, string path, FunctionState state,
         Dictionary<string, AirType> parameters, Dictionary<string, FunctionState> functions,
-        ImmutableDictionary<(string, string), AirType>.Builder types, int depth)
+        ImmutableDictionary<(string, string), AirType>.Builder types,
+        ImmutableDictionary<(string, string), ExternalMethod> external, int depth)
     {
         string functionId = state.Function.Signature.Id;
         if (depth > AirFormat.MaxExpressionDepth || ++state.NodeCount > AirFormat.MaxFunctionNodes)
@@ -136,7 +147,7 @@ public static class Validator
             throw Error("AIR2002", "Duplicate expression ID.", path + "/id", functionId, expression.Id);
 
         AirType Child(Expression child, string location) =>
-            Visit(child, path + location, state, parameters, functions, types, depth + 1);
+            Visit(child, path + location, state, parameters, functions, types, external, depth + 1);
         AirException TypeError(string message, string location = "") =>
             Error("AIR2001", message, path + location, functionId, expression.Id);
 
@@ -179,6 +190,17 @@ public static class Validator
                         throw TypeError("Incorrect call argument type.", "/args/" + index);
                 state.Calls.Add(new(call.FunctionId, path + "/function", call.Id));
                 result = signature.Returns;
+                break;
+            case ExternalCall call:
+                if (!external.TryGetValue((call.Reference, call.Api), out var method))
+                    throw Error("AIR3004", "The external call is not approved.", path, functionId, call.Id);
+                if (call.Arguments.IsDefault || method.Parameters.Length != call.Arguments.Length)
+                    throw TypeError("Incorrect external call arity.", "/args");
+                for (int index = 0; index < call.Arguments.Length; index++)
+                    if (Child(call.Arguments[index], "/args/" + index) != method.Parameters[index])
+                        throw TypeError("Incorrect external call argument type.", "/args/" + index);
+                state.LocalOverflow |= method.AllowsOverflow;
+                result = method.Returns;
                 break;
             default:
                 throw Error("AIR1001", "Unknown expression.", path, functionId, expression.Id);

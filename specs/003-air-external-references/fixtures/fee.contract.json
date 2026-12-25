@@ -1,0 +1,53 @@
+{
+  "schemaVersion": "0.1",
+  "moduleId": "fees",
+  "functions": [
+    {
+      "id": "total",
+      "name": "Total",
+      "parameters": [
+        {
+          "id": "amount",
+          "type": "i32"
+        }
+      ],
+      "returns": "i32",
+      "effects": [],
+      "allowedFailures": [
+        "overflow"
+      ]
+    },
+    {
+      "id": "waived",
+      "name": "Waived",
+      "parameters": [
+        {
+          "id": "enabled",
+          "type": "bool"
+        },
+        {
+          "id": "amount",
+          "type": "i32"
+        }
+      ],
+      "returns": "bool",
+      "effects": [],
+      "allowedFailures": []
+    },
+    {
+      "id": "overflow_check",
+      "name": "OverflowCheck",
+      "parameters": [
+        {
+          "id": "amount",
+          "type": "i32"
+        }
+      ],
+      "returns": "i32",
+      "effects": [],
+      "allowedFailures": [
+        "overflow"
+      ]
+    }
+  ]
+}

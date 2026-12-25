@@ -6,19 +6,20 @@ internal sealed record CheckedInput(ApprovedModule Approved, ModuleHashes Hashes
 
 internal static class Input
 {
-    public static (ValidatedModule Validated, ModuleHashes Hashes) Module(string path)
+    public static (ValidatedModule Validated, ModuleHashes Hashes) Module(string path, ExternalApproval? external = null)
     {
         var bytes = Read(path, "AIR1001");
-        var module = Validator.Validate(JsonInput.ReadModule(bytes));
+        var module = Validator.Validate(JsonInput.ReadModule(bytes, external is not null), external?.Methods);
         var hashes = new ModuleHashes(
             AirFormat.Hash(bytes), AirFormat.Hash(CanonicalJson.Module(module.Module)),
             module.Module.Functions.ToDictionary(f => f.Signature.Id, f => CanonicalJson.BodyHash(f.Body), StringComparer.Ordinal));
         return (module, hashes);
     }
 
-    public static CheckedInput WithContract(string path, string contractPath, string? expected)
+    public static CheckedInput WithContract(string path, string contractPath, string? expected,
+        ExternalApproval? external = null)
     {
-        var (module, hashes) = Module(path);
+        var (module, hashes) = Module(path, external);
         var bytes = Read(contractPath, "AIR3001");
         AirFormat.VerifyExpectedHash(bytes, expected, "/contract");
         ApprovedContract contract;

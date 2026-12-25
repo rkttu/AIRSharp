@@ -6,9 +6,10 @@ public sealed record EvaluationResult(AirValue? Value, string? Failure);
 
 public static class Interpreter
 {
-    public static EvaluationResult Run(ValidatedModule module, string functionId, ImmutableArray<AirValue> arguments)
+    public static EvaluationResult Run(ValidatedModule module, string functionId, ImmutableArray<AirValue> arguments,
+        Func<ExternalMethod, ImmutableArray<AirValue>, AirValue>? invokeExternal = null)
     {
-        var evaluation = new Evaluation(module);
+        var evaluation = new Evaluation(module, invokeExternal);
         try
         {
             return new(evaluation.Invoke(functionId, arguments), null);
@@ -19,7 +20,8 @@ public static class Interpreter
         }
     }
 
-    private sealed class Evaluation(ValidatedModule module)
+    private sealed class Evaluation(ValidatedModule module,
+        Func<ExternalMethod, ImmutableArray<AirValue>, AirValue>? invokeExternal)
     {
         private int remaining = AirFormat.EvaluationBudget;
 
@@ -78,6 +80,13 @@ public static class Interpreter
                     foreach (var argument in call.Arguments)
                         args.Add(Evaluate(argument, frame));
                     return Invoke(call.FunctionId, args.MoveToImmutable());
+                case ExternalCall call:
+                    if (invokeExternal is null)
+                        throw new AirException("AIR5002", "The reference evaluator requires an isolated external adapter.");
+                    var operands = ImmutableArray.CreateBuilder<AirValue>(call.Arguments.Length);
+                    foreach (var argument in call.Arguments)
+                        operands.Add(Evaluate(argument, frame));
+                    return invokeExternal(module.ExternalMethods[(call.Reference, call.Api)], operands.MoveToImmutable());
                 default:
                     throw new InvalidOperationException("Unknown AIR expression.");
             }

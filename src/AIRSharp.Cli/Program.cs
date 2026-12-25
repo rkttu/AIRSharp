@@ -22,6 +22,7 @@ internal static class Program
         air build <candidate> --contract <file> --approved-sha256 <hash> --backend <csharp|cil> --out <new-dir> [--json]
         air compare --before <candidate> --after <candidate> [--before-contract <file> --after-contract <file>] [--json]
         air conformance <candidate> --contract <file> --approved-sha256 <hash> --cases <file> --approved-cases-sha256 <hash> --out <new-dir> [--json]
+        air conformance-external <candidate> --contract <file> --approved-sha256 <hash> --external-contract <file> --approved-external-sha256 <hash> --assets <dir> --cases <file> --approved-cases-sha256 <hash> --out <new-dir> [--json]
         """;
 
     public static int Main(string[] args)
@@ -53,6 +54,12 @@ internal static class Program
                 case "conformance":
                     result = ConformanceCommand.Run(command.CheckedInput(), command.Required("--cases"),
                         command.Optional("--approved-cases-sha256"), command.Required("--out"));
+                    break;
+                case "conformance-external":
+                    var external = ExternalApproval.Read(command.Required("--external-contract"),
+                        command.Required("--approved-external-sha256"), command.Required("--assets"));
+                    result = ExternalConformance.Run(command.CheckedInput(external), external, command.Required("--cases"),
+                        command.Required("--approved-cases-sha256"), command.Required("--out"));
                     break;
                 default:
                     throw Usage("Unknown command. See air --help.");
@@ -158,6 +165,8 @@ internal static class Program
                 "build" => [.. ApprovalOptions, "--backend", "--out"],
                 "compare" => ["--before", "--after", "--before-contract", "--after-contract"],
                 "conformance" => [.. ApprovalOptions, "--cases", "--approved-cases-sha256", "--out"],
+                "conformance-external" => [.. ApprovalOptions, "--cases", "--approved-cases-sha256", "--out",
+                    "--external-contract", "--approved-external-sha256", "--assets"],
                 _ => throw Usage("Unknown command. See air --help.")
             };
 
@@ -185,6 +194,7 @@ internal static class Program
 
         public string Required(string name) => Optional(name) ?? throw Usage($"Option {name} is required.");
         public string? Optional(string name) => values.GetValueOrDefault(name);
-        public CheckedInput CheckedInput() => Input.WithContract(candidate!, Required("--contract"), Optional("--approved-sha256"));
+        public CheckedInput CheckedInput(ExternalApproval? external = null) =>
+            Input.WithContract(candidate!, Required("--contract"), Optional("--approved-sha256"), external);
     }
 }

@@ -1,0 +1,42 @@
+{
+  "backend": "csharp",
+  "sdk": "10.0.405",
+  "ilVerify": "10.0.16",
+  "externalContractSha256": "c12373e32a04e10f3ce828a8549bfab9d34f867e7959de54a99a684ea732b37f",
+  "moduleSha256": "5ce51edb3aabb522e4e8624749853d5275e0d6d24854305d1f746c59fc05e186",
+  "phases": {
+    "dependencyMetadata": "pass",
+    "dependencyIlVerify": "pass",
+    "metadata": "pass",
+    "ilVerify": "pass"
+  },
+  "calls": [
+    {
+      "export": "Total",
+      "target": {
+        "assembly": "Company.Billing.Fees",
+        "type": "Company.Billing.Fees.FeePolicy",
+        "member": "Apply",
+        "signature": "ii"
+      }
+    },
+    {
+      "export": "Waived",
+      "target": {
+        "assembly": "Company.Billing.Fees",
+        "type": "Company.Billing.Fees.FeePolicy",
+        "member": "IsWaived",
+        "signature": "bbi"
+      }
+    },
+    {
+      "export": "OverflowCheck",
+      "target": {
+        "assembly": "Company.Billing.Fees",
+        "type": "Company.Billing.Fees.FeePolicy",
+        "member": "OverflowCheck",
+        "signature": "ii"
+      }
+    }
+  ]
+}

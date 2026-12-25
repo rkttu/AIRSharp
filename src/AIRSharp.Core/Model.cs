@@ -29,6 +29,11 @@ public sealed record Argument(string Id, string ParameterId) : Expression(Id);
 public sealed record Binary(string Id, BinaryOperator Operator, Expression Left, Expression Right) : Expression(Id);
 public sealed record Conditional(string Id, Expression Condition, Expression Then, Expression Else) : Expression(Id);
 public sealed record Call(string Id, string FunctionId, ImmutableArray<Expression> Arguments) : Expression(Id);
+public sealed record ExternalCall(string Id, string Reference, string Api, ImmutableArray<Expression> Arguments)
+    : Expression(Id);
+
+public sealed record ExternalMethod(string Assembly, string Type, string Member, ImmutableArray<AirType> Parameters,
+    AirType Returns, bool AllowsOverflow);
 
 public sealed record Parameter(string Id, AirType Type);
 public sealed record Signature(string Id, string Name, ImmutableArray<Parameter> Parameters, AirType Returns)
@@ -39,7 +44,10 @@ public sealed record Signature(string Id, string Name, ImmutableArray<Parameter>
 }
 
 public sealed record AirFunction(Signature Signature, bool DeclaresOverflow, Expression Body);
-public sealed record AirModule(string Id, ImmutableArray<AirFunction> Functions);
+public sealed record AirModule(string Id, ImmutableArray<AirFunction> Functions)
+{
+    public ImmutableArray<string> References { get; init; } = [];
+}
 public sealed record ApprovedFunction(Signature Signature, bool AllowsOverflow);
 public sealed record ApprovedContract(string ModuleId, ImmutableArray<ApprovedFunction> Functions);
 

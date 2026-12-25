@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>Company.Billing.Rates</AssemblyName>
+    <PackageId>Company.Billing.Rates</PackageId>
+    <Version>2.1.0</Version>
+    <Authors>AIRSharp fixtures</Authors>
+    <Description>AIRSharp external reference acceptance fixture.</Description>
+    <NuGetAudit>false</NuGetAudit>
+  </PropertyGroup>
+</Project>

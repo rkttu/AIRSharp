@@ -1,0 +1,68 @@
+{
+  "schemaVersion": "0.2",
+  "tfm": "net10.0",
+  "rid": "linux-x64",
+  "source": "dll",
+  "assets": [
+    {
+      "name": "Company.Billing.Fees",
+      "version": "1.2.3.0",
+      "culture": "",
+      "publicKeyToken": "",
+      "sha256": "37bcdfeac04b6b7923f96b04dd4be3e34e20a56a4e9116baeceb56a95fe4af25"
+    },
+    {
+      "name": "Company.Billing.Rates",
+      "version": "2.1.0.0",
+      "culture": "",
+      "publicKeyToken": "",
+      "sha256": "2ccd48cf23ca55adfcceb767c14e27b9434fabccc32ff61cc7ec2f8ada66a50a"
+    }
+  ],
+  "apis": [
+    {
+      "reference": "billing",
+      "api": "apply_fee",
+      "assembly": "Company.Billing.Fees",
+      "type": "Company.Billing.Fees.FeePolicy",
+      "member": "Apply",
+      "parameters": [
+        "i32"
+      ],
+      "returns": "i32",
+      "effects": [],
+      "failures": [
+        "overflow"
+      ]
+    },
+    {
+      "reference": "billing",
+      "api": "is_waived",
+      "assembly": "Company.Billing.Fees",
+      "type": "Company.Billing.Fees.FeePolicy",
+      "member": "IsWaived",
+      "parameters": [
+        "bool",
+        "i32"
+      ],
+      "returns": "bool",
+      "effects": [],
+      "failures": []
+    },
+    {
+      "reference": "billing",
+      "api": "overflow_check",
+      "assembly": "Company.Billing.Fees",
+      "type": "Company.Billing.Fees.FeePolicy",
+      "member": "OverflowCheck",
+      "parameters": [
+        "i32"
+      ],
+      "returns": "i32",
+      "effects": [],
+      "failures": [
+        "overflow"
+      ]
+    }
+  ]
+}

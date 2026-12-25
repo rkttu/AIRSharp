@@ -1,0 +1,223 @@
+{
+  "receiptVersion": "0.2",
+  "status": "pass",
+  "source": "nuget",
+  "lockSha256": "04c022922afa9e626c81a02d4dea8da27bbe1b74f1860ceea9a1c43993be394e",
+  "externalContractSha256": "a28b00bf28b3a455cfbeb649fad5a2504a18543476cd7cae1e3b92d502597cd8",
+  "assetsManifestSha256": "385958fa084dcdb9cee6cb3f88e44fa837c475f30265340503d794e151063405",
+  "contractSha256": "d8dc75de03a13555d623f712d5e1750be4b13e6c291d7028113e638294304804",
+  "irSha256": "a86227df75109f9f0e6a744bf431d9924fb1a0fa49b2a6f13f03fb9c5fdedb87",
+  "corpusSha256": "f329df9c246b723d8f7133bccbb494b3a330795bedcf21e622451d1ca804ba4d",
+  "executionEnvironment": {
+    "environmentDescription": "WSL Ubuntu / bwrap / systemd user cgroup",
+    "runtime": "10.0.15",
+    "uid": 65534,
+    "memoryBytes": 268435456,
+    "maxTasks": 32,
+    "timePerInvocationSeconds": 2
+  },
+  "caseCount": 5,
+  "cases": [
+    {
+      "caseId": "fee_below",
+      "function": "total",
+      "arguments": [
+        49999
+      ],
+      "expected": {
+        "value": 51499
+      },
+      "reference": {
+        "value": 51499
+      },
+      "csharp": {
+        "value": 51499
+      },
+      "cil": {
+        "value": 51499
+      },
+      "referenceCalls": [
+        {
+          "target": {
+            "assembly": "Company.Billing.Fees",
+            "type": "Company.Billing.Fees.FeePolicy",
+            "member": "Apply",
+            "signature": "ii"
+          },
+          "loadedAssets": {
+            "Company.Billing.Fees.dll": "37bcdfeac04b6b7923f96b04dd4be3e34e20a56a4e9116baeceb56a95fe4af25",
+            "Company.Billing.Rates.dll": "2ccd48cf23ca55adfcceb767c14e27b9434fabccc32ff61cc7ec2f8ada66a50a"
+          }
+        }
+      ],
+      "csharpLoadedAssets": {
+        "Company.Billing.Fees.dll": "37bcdfeac04b6b7923f96b04dd4be3e34e20a56a4e9116baeceb56a95fe4af25",
+        "Company.Billing.Rates.dll": "2ccd48cf23ca55adfcceb767c14e27b9434fabccc32ff61cc7ec2f8ada66a50a"
+      },
+      "cilLoadedAssets": {
+        "Company.Billing.Fees.dll": "37bcdfeac04b6b7923f96b04dd4be3e34e20a56a4e9116baeceb56a95fe4af25",
+        "Company.Billing.Rates.dll": "2ccd48cf23ca55adfcceb767c14e27b9434fabccc32ff61cc7ec2f8ada66a50a"
+      }
+    },
+    {
+      "caseId": "fee_boundary",
+      "function": "total",
+      "arguments": [
+        50000
+      ],
+      "expected": {
+        "value": 50000
+      },
+      "reference": {
+        "value": 50000
+      },
+      "csharp": {
+        "value": 50000
+      },
+      "cil": {
+        "value": 50000
+      },
+      "referenceCalls": [
+        {
+          "target": {
+            "assembly": "Company.Billing.Fees",
+            "type": "Company.Billing.Fees.FeePolicy",
+            "member": "Apply",
+            "signature": "ii"
+          },
+          "loadedAssets": {
+            "Company.Billing.Fees.dll": "37bcdfeac04b6b7923f96b04dd4be3e34e20a56a4e9116baeceb56a95fe4af25",
+            "Company.Billing.Rates.dll": "2ccd48cf23ca55adfcceb767c14e27b9434fabccc32ff61cc7ec2f8ada66a50a"
+          }
+        }
+      ],
+      "csharpLoadedAssets": {
+        "Company.Billing.Fees.dll": "37bcdfeac04b6b7923f96b04dd4be3e34e20a56a4e9116baeceb56a95fe4af25",
+        "Company.Billing.Rates.dll": "2ccd48cf23ca55adfcceb767c14e27b9434fabccc32ff61cc7ec2f8ada66a50a"
+      },
+      "cilLoadedAssets": {
+        "Company.Billing.Fees.dll": "37bcdfeac04b6b7923f96b04dd4be3e34e20a56a4e9116baeceb56a95fe4af25",
+        "Company.Billing.Rates.dll": "2ccd48cf23ca55adfcceb767c14e27b9434fabccc32ff61cc7ec2f8ada66a50a"
+      }
+    },
+    {
+      "caseId": "boolean_false",
+      "function": "waived",
+      "arguments": [
+        false,
+        50000
+      ],
+      "expected": {
+        "value": false
+      },
+      "reference": {
+        "value": false
+      },
+      "csharp": {
+        "value": false
+      },
+      "cil": {
+        "value": false
+      },
+      "referenceCalls": [
+        {
+          "target": {
+            "assembly": "Company.Billing.Fees",
+            "type": "Company.Billing.Fees.FeePolicy",
+            "member": "IsWaived",
+            "signature": "bbi"
+          },
+          "loadedAssets": {
+            "Company.Billing.Fees.dll": "37bcdfeac04b6b7923f96b04dd4be3e34e20a56a4e9116baeceb56a95fe4af25"
+          }
+        }
+      ],
+      "csharpLoadedAssets": {
+        "Company.Billing.Fees.dll": "37bcdfeac04b6b7923f96b04dd4be3e34e20a56a4e9116baeceb56a95fe4af25"
+      },
+      "cilLoadedAssets": {
+        "Company.Billing.Fees.dll": "37bcdfeac04b6b7923f96b04dd4be3e34e20a56a4e9116baeceb56a95fe4af25"
+      }
+    },
+    {
+      "caseId": "boolean_true",
+      "function": "waived",
+      "arguments": [
+        true,
+        50000
+      ],
+      "expected": {
+        "value": true
+      },
+      "reference": {
+        "value": true
+      },
+      "csharp": {
+        "value": true
+      },
+      "cil": {
+        "value": true
+      },
+      "referenceCalls": [
+        {
+          "target": {
+            "assembly": "Company.Billing.Fees",
+            "type": "Company.Billing.Fees.FeePolicy",
+            "member": "IsWaived",
+            "signature": "bbi"
+          },
+          "loadedAssets": {
+            "Company.Billing.Fees.dll": "37bcdfeac04b6b7923f96b04dd4be3e34e20a56a4e9116baeceb56a95fe4af25"
+          }
+        }
+      ],
+      "csharpLoadedAssets": {
+        "Company.Billing.Fees.dll": "37bcdfeac04b6b7923f96b04dd4be3e34e20a56a4e9116baeceb56a95fe4af25"
+      },
+      "cilLoadedAssets": {
+        "Company.Billing.Fees.dll": "37bcdfeac04b6b7923f96b04dd4be3e34e20a56a4e9116baeceb56a95fe4af25"
+      }
+    },
+    {
+      "caseId": "approved_overflow",
+      "function": "overflow_check",
+      "arguments": [
+        2147483647
+      ],
+      "expected": {
+        "failure": "overflow"
+      },
+      "reference": {
+        "failure": "overflow"
+      },
+      "csharp": {
+        "failure": "overflow"
+      },
+      "cil": {
+        "failure": "overflow"
+      },
+      "referenceCalls": [
+        {
+          "target": {
+            "assembly": "Company.Billing.Fees",
+            "type": "Company.Billing.Fees.FeePolicy",
+            "member": "OverflowCheck",
+            "signature": "ii"
+          },
+          "loadedAssets": {
+            "Company.Billing.Fees.dll": "37bcdfeac04b6b7923f96b04dd4be3e34e20a56a4e9116baeceb56a95fe4af25",
+            "Company.Billing.Rates.dll": "2ccd48cf23ca55adfcceb767c14e27b9434fabccc32ff61cc7ec2f8ada66a50a"
+          }
+        }
+      ],
+      "csharpLoadedAssets": {
+        "Company.Billing.Fees.dll": "37bcdfeac04b6b7923f96b04dd4be3e34e20a56a4e9116baeceb56a95fe4af25",
+        "Company.Billing.Rates.dll": "2ccd48cf23ca55adfcceb767c14e27b9434fabccc32ff61cc7ec2f8ada66a50a"
+      },
+      "cilLoadedAssets": {
+        "Company.Billing.Fees.dll": "37bcdfeac04b6b7923f96b04dd4be3e34e20a56a4e9116baeceb56a95fe4af25",
+        "Company.Billing.Rates.dll": "2ccd48cf23ca55adfcceb767c14e27b9434fabccc32ff61cc7ec2f8ada66a50a"
+      }
+    }
+  ]
+}

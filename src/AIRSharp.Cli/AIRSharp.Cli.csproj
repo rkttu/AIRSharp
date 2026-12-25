@@ -4,6 +4,10 @@
     <AssemblyName>air</AssemblyName>
   </PropertyGroup>
   <ItemGroup>
+    <Reference Include="System.Reflection.MetadataLoadContext">
+      <HintPath>$(MSBuildToolsPath)/System.Reflection.MetadataLoadContext.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
     <InternalsVisibleTo Include="AIRSharp.Experiment" />
     <InternalsVisibleTo Include="AIRSharp.IntegrationTests" />
     <ProjectReference Include="../AIRSharp.Core/AIRSharp.Core.csproj" />

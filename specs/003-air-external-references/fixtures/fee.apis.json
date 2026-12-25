@@ -1,0 +1,46 @@
+[
+  {
+    "reference": "billing",
+    "api": "apply_fee",
+    "assembly": "Company.Billing.Fees",
+    "type": "Company.Billing.Fees.FeePolicy",
+    "member": "Apply",
+    "parameters": [
+      "i32"
+    ],
+    "returns": "i32",
+    "effects": [],
+    "failures": [
+      "overflow"
+    ]
+  },
+  {
+    "reference": "billing",
+    "api": "is_waived",
+    "assembly": "Company.Billing.Fees",
+    "type": "Company.Billing.Fees.FeePolicy",
+    "member": "IsWaived",
+    "parameters": [
+      "bool",
+      "i32"
+    ],
+    "returns": "bool",
+    "effects": [],
+    "failures": []
+  },
+  {
+    "reference": "billing",
+    "api": "overflow_check",
+    "assembly": "Company.Billing.Fees",
+    "type": "Company.Billing.Fees.FeePolicy",
+    "member": "OverflowCheck",
+    "parameters": [
+      "i32"
+    ],
+    "returns": "i32",
+    "effects": [],
+    "failures": [
+      "overflow"
+    ]
+  }
+]

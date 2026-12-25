@@ -1,0 +1,338 @@
+{
+  "workflow": "companion",
+  "specName": "기능 003. 승인한 관리형 외부 참조와 호출",
+  "branch": "003-air-external-references",
+  "currentStep": "implement",
+  "status": "implemented",
+  "history": [
+    {
+      "step": "specify",
+      "substep": null,
+      "kind": "start",
+      "by": "extension",
+      "at": "2026-12-25T08:27:19.606Z"
+    },
+    {
+      "step": "specify",
+      "substep": null,
+      "kind": "complete",
+      "by": "extension",
+      "at": "2026-12-25T08:27:46.209Z"
+    },
+    {
+      "step": "plan",
+      "substep": null,
+      "kind": "start",
+      "by": "extension",
+      "at": "2026-12-25T08:27:46.562Z"
+    },
+    {
+      "step": "plan",
+      "substep": null,
+      "kind": "complete",
+      "by": "extension",
+      "at": "2026-12-25T08:28:22.642Z"
+    },
+    {
+      "step": "tasks",
+      "substep": null,
+      "kind": "start",
+      "by": "extension",
+      "at": "2026-12-25T08:28:23.000Z"
+    },
+    {
+      "step": "tasks",
+      "substep": null,
+      "kind": "complete",
+      "by": "extension",
+      "at": "2026-12-25T08:28:24.277Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "kind": "start",
+      "by": "extension",
+      "at": "2026-12-25T08:28:24.609Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T001",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-25T08:45:16.956Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T002",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-25T08:45:16.957Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T003",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-25T08:45:16.958Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T004",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-25T08:45:16.958Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T005",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-25T08:50:35.143Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T006",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-25T08:50:35.144Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T007",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-25T08:50:35.144Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-25T08:50:35.231Z"
+    }
+  ],
+  "telemetryInstanceId": "754b8dbc-4b23-46ca-b523-fb71f142e413",
+  "currentTask": "T007",
+  "task_summaries": {
+    "T001": {
+      "status": "DONE",
+      "did": "AIR JSON 0.2, 해시로 고정한 두 공급 방식, 외부 호출 생성, 메타데이터 검사 및 격리 구현",
+      "files": [
+        "src",
+        "scripts/run-isolated.sh"
+      ],
+      "wave": "T001-T004"
+    },
+    "T002": {
+      "status": "DONE",
+      "did": "AIR JSON 0.2, 해시로 고정한 두 공급 방식, 외부 호출 생성, 메타데이터 검사 및 격리 구현",
+      "files": [
+        "src",
+        "scripts/run-isolated.sh"
+      ],
+      "wave": "T001-T004"
+    },
+    "T003": {
+      "status": "DONE",
+      "did": "AIR JSON 0.2, 해시로 고정한 두 공급 방식, 외부 호출 생성, 메타데이터 검사 및 격리 구현",
+      "files": [
+        "src",
+        "scripts/run-isolated.sh"
+      ],
+      "wave": "T001-T004"
+    },
+    "T004": {
+      "status": "DONE",
+      "did": "AIR JSON 0.2, 해시로 고정한 두 공급 방식, 외부 호출 생성, 메타데이터 검사 및 격리 구현",
+      "files": [
+        "src",
+        "scripts/run-isolated.sh"
+      ],
+      "wave": "T001-T004"
+    },
+    "T005": {
+      "status": "DONE",
+      "did": "공개 CLI 인수, 기존 회귀, 격리 실패 및 결과 보관을 확인했습니다.",
+      "files": [
+        "docs/EXTERNAL003-ACCEPTANCE.md",
+        "docs/evidence/external003"
+      ],
+      "wave": "T005-T007"
+    },
+    "T006": {
+      "status": "DONE",
+      "did": "공개 CLI 인수, 기존 회귀, 격리 실패 및 결과 보관을 확인했습니다.",
+      "files": [
+        "docs/EXTERNAL003-ACCEPTANCE.md",
+        "docs/evidence/external003"
+      ],
+      "wave": "T005-T007"
+    },
+    "T007": {
+      "status": "DONE",
+      "did": "공개 CLI 인수, 기존 회귀, 격리 실패 및 결과 보관을 확인했습니다.",
+      "files": [
+        "docs/EXTERNAL003-ACCEPTANCE.md",
+        "docs/evidence/external003"
+      ],
+      "wave": "T005-T007"
+    }
+  },
+  "verified": [
+    {
+      "what": "Release build",
+      "command": "dotnet build AIRSharp.sln -c Release --no-restore -v:q",
+      "source": "derived",
+      "exitCode": 0,
+      "durationSeconds": 2.1,
+      "result": "    0 Warning(s) ·     0 Error(s) · Time Elapsed 00:00:01.73",
+      "commit": "3b74e49",
+      "tree": "db573c7955986540f216b92ff7d2b6f7cef11221"
+    },
+    {
+      "what": "Release regression",
+      "command": "dotnet test AIRSharp.sln -c Release --no-build --no-restore",
+      "source": "derived",
+      "exitCode": 0,
+      "durationSeconds": 9.5,
+      "result": "A total of 1 test files matched the specified pattern. · Passed!  - Failed:     0, Passed:    20, Skipped:     0, Total:    20, Duration: 89 ms - AIRSharp.UnitTests.dll (net10.0) · Passed!  - Failed:     0, Passed:    12, Skipped:     0, Total:    12, Duration: 6 s - AIRSharp.IntegrationTests.dll (net10.0)",
+      "commit": "3b74e49",
+      "tree": "db573c7955986540f216b92ff7d2b6f7cef11221"
+    },
+    {
+      "what": "External references acceptance",
+      "command": "pwsh -NoProfile -File scripts/test-external-references.ps1 -Output artifacts/external-003-verified -IncludeRejections",
+      "source": "derived",
+      "exitCode": 0,
+      "durationSeconds": 48.5,
+      "result": "no output",
+      "commit": "3b74e49",
+      "tree": "1e6a2e73e918e9dc9f440f2cc45470c3d6487681"
+    },
+    {
+      "what": "Core 001 current acceptance",
+      "command": ".tooling\\specify\\Scripts\\python.exe -B tests/acceptance/acceptance.py --phase all --output artifacts/core001-with-003",
+      "source": "derived",
+      "exitCode": 0,
+      "durationSeconds": 179.0,
+      "result": "{\"phase\": \"diff\", \"checks\": 1, \"failed\": []} · {\"phase\": \"repro\", \"checks\": 1, \"failed\": []} · {\"phase\": \"faults\", \"checks\": 2, \"failed\": []}",
+      "commit": "3b74e49",
+      "tree": "1e6a2e73e918e9dc9f440f2cc45470c3d6487681"
+    },
+    {
+      "what": "Core 001 committed evidence audit",
+      "command": ".tooling\\specify\\Scripts\\python.exe -B tests/acceptance/audit_evidence.py",
+      "source": "derived",
+      "exitCode": 0,
+      "durationSeconds": 0.2,
+      "result": "{\"positive\": 22, \"negative\": 35, \"differential\": 148}",
+      "commit": "3b74e49",
+      "tree": "da41f498a43a27e5a3230327bf21ad290109fafc"
+    }
+  ],
+  "decisions": [
+    {
+      "decision": "기존 0.1 명령과 별도의 0.2 conformance-external 경로",
+      "rejected": "외부 참조의 단독 build 허용",
+      "why": "격리된 세 경로 대조 통과 후에만 공개",
+      "by": "agent",
+      "at": "2026-12-25T08:50:33.793Z"
+    }
+  ],
+  "concerns": [
+    {
+      "step": "implement",
+      "kind": "open",
+      "note": "독립 보안 검토 및 운영 승인 저장소 권한 분리는 미검증"
+    }
+  ],
+  "coverage": {
+    "FR-301": {
+      "tasks": [
+        "T001",
+        "T005"
+      ],
+      "tests": [
+        "scripts/test-external-references.ps1",
+        "reject-unapproved-alias",
+        "reject-unapproved-api",
+        "reject-unapproved-overload"
+      ]
+    },
+    "FR-302": {
+      "tasks": [
+        "T002",
+        "T005"
+      ],
+      "tests": [
+        "dll",
+        "nuget",
+        "reject-dll-hash",
+        "reject-package-hash",
+        "reject-dll-unlocked-transitive-edge",
+        "reject-dependency-collision"
+      ]
+    },
+    "FR-303": {
+      "tasks": [
+        "T002",
+        "T006"
+      ],
+      "tests": [
+        "reject-environment-effect",
+        "reject-declared-effect",
+        "boolean_true",
+        "boolean_false"
+      ]
+    },
+    "FR-304": {
+      "tasks": [
+        "T003",
+        "T004",
+        "T005"
+      ],
+      "tests": [
+        "docs/evidence/external003/dll-conformance.json",
+        "docs/evidence/external003/nuget-conformance.json"
+      ]
+    },
+    "FR-305": {
+      "tasks": [
+        "T004",
+        "T006"
+      ],
+      "tests": [
+        "reject-missing-isolation",
+        "reject-sandbox-timeout",
+        "approved_overflow",
+        "reject-unapproved-overflow"
+      ]
+    }
+  },
+  "step_summaries": {
+    "implement": {
+      "summary": "양성 결과 30개, 음성 20건, 기존 단위 및 통합 32개와 001 차분 148건 통과"
+    }
+  },
+  "last_action": "실행 증거를 docs/evidence/external003에 보관",
+  "risk": {
+    "tier": "high",
+    "computed": "normal",
+    "reasons": [
+      "the change could not be read"
+    ],
+    "raised": {
+      "tier": "high",
+      "reason": "외부 DLL 승인 및 OS 격리의 신뢰 경계 변경",
+      "by": "ai",
+      "at": "2026-12-25T08:50:34.893Z"
+    }
+  }
+}

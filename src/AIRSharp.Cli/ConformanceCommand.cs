@@ -5,18 +5,14 @@ namespace AIRSharp;
 
 internal static class ConformanceCommand
 {
-    private sealed record CheckedCase(string Id, Signature Signature, ImmutableArray<AirValue> Arguments,
-        EvaluationResult Expected, EvaluationResult Reference, string Path);
+    internal sealed record CheckedCase(string Id, Signature Signature, ImmutableArray<AirValue> Arguments,
+        EvaluationResult Expected, string Path);
 
-    public static object Run(CheckedInput input, string casesPath, string? expectedHash, string output)
+    internal static List<CheckedCase> ReadCases(ValidatedModule module, string casesPath, string? expectedHash)
     {
-        if (Directory.Exists(output) || File.Exists(output))
-            throw new AirException("AIR4003", "The output directory must be new.");
-
         var bytes = Input.Read(casesPath, "AIR3001");
         AirFormat.VerifyExpectedHash(bytes, expectedHash, "/cases");
         using var document = JsonInput.ReadDocument(bytes);
-        var module = input.Approved.Validated;
         var ids = new HashSet<string>(StringComparer.Ordinal);
         var tests = new List<CheckedCase>();
 
@@ -38,17 +34,33 @@ internal static class ConformanceCommand
                 arguments.Add(JsonInput.ReadValue(arg, signature.Parameters[arguments.Count].Type, argumentPath));
             var expected = ReadExpected(test["expected"], signature.Returns, path + "/expected");
             var operands = arguments.ToImmutable();
-            var reference = Interpreter.Run(module, function, operands);
-            if (reference != expected)
-                throw new AirException("AIR5001", "Reference evaluation differs from the supplied expectation.", path + "/expected", function);
-            tests.Add(new(id, signature, operands, expected, reference, path));
+            tests.Add(new(id, signature, operands, expected, path));
+        }
+        return tests;
+    }
+
+    public static object Run(CheckedInput input, string casesPath, string? expectedHash, string output)
+    {
+        if (Directory.Exists(output) || File.Exists(output))
+            throw new AirException("AIR4003", "The output directory must be new.");
+
+        var module = input.Approved.Validated;
+        var tests = ReadCases(module, casesPath, expectedHash);
+        var references = new Dictionary<string, EvaluationResult>(StringComparer.Ordinal);
+        foreach (var test in tests)
+        {
+            var reference = Interpreter.Run(module, test.Signature.Id, test.Arguments);
+            if (reference != test.Expected)
+                throw new AirException("AIR5001", "Reference evaluation differs from the supplied expectation.",
+                    test.Path + "/expected", test.Signature.Id);
+            references.Add(test.Id, reference);
         }
 
         IsolatedRunner runner;
         try { runner = new IsolatedRunner(); }
         catch (AirException error) when (error.ExitStatus == 5)
         {
-            throw new AirException("AIR5002", $"Reference results matched {ids.Count} cases. {error.Message}",
+            throw new AirException("AIR5002", $"Reference results matched {tests.Count} cases. {error.Message}",
                 "/executionEnvironment");
         }
 
@@ -73,7 +85,7 @@ internal static class ConformanceCommand
                 caseId = test.Id,
                 function = test.Signature.Id,
                 expected = Result(test.Expected),
-                reference = Result(test.Reference),
+                reference = Result(references[test.Id]),
                 csharp = Result(csharpResult),
                 cil = Result(cilResult)
             });
@@ -121,7 +133,7 @@ internal static class ConformanceCommand
         return new(null, "overflow");
     }
 
-    private static object Result(EvaluationResult result) => result.Value is { } value
+    internal static object Result(EvaluationResult result) => result.Value is { } value
         ? new { value = value.Type == AirType.Bool ? (object)value.Boolean : value.Integer }
         : new { failure = result.Failure };
 }

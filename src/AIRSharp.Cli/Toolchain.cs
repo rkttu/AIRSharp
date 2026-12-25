@@ -34,19 +34,20 @@ internal sealed class Toolchain
         ? Path.Combine(definitions, "System.Runtime.dll")
         : Path.Combine(runtime, "System.Private.CoreLib.dll");
 
-    public void Compile(string stage)
+    public void Compile(string stage, IEnumerable<string>? dependencies = null)
     {
         string framework = FrameworkAssembly("csharp");
         if (!File.Exists(compiler) || !File.Exists(framework))
             throw new AirException("AIR4001", "Pinned Roslyn compiler or net10.0 reference pack is missing.");
         int status = Run(stage,
             [compiler, "-nologo", "-noconfig", "-nostdlib+", "-target:library", "-langversion:14.0",
-             "-deterministic+", "-optimize+", "-debug-", "-reference:" + framework, "-out:module.dll", "generated.cs"]);
+             "-deterministic+", "-optimize+", "-debug-", "-reference:" + framework,
+             .. (dependencies ?? []).Select(path => "-reference:" + path), "-out:module.dll", "generated.cs"]);
         if (status != 0)
             throw new AirException("AIR4001", "Pinned Roslyn compilation failed.");
     }
 
-    public void VerifyIl(string assemblyPath, string backend)
+    public void VerifyIl(string assemblyPath, string backend, IEnumerable<string>? dependencies = null)
     {
         string framework = FrameworkAssembly(backend);
         if (!File.Exists(framework))
@@ -55,7 +56,11 @@ internal sealed class Toolchain
         var references = backend == "csharp"
             ? new[] { "-r", framework, "-s", "System.Runtime" }
             : new[] { "-r", framework, "-s", "System.Private.CoreLib" };
-        int status = Run(root, ["tool", "run", "ilverify", "--", assemblyPath, .. references]);
+        var dependenciesArguments = (dependencies ?? []).SelectMany(path => new[] { "-r", path });
+        // A generated CIL module uses CoreLib, whereas the external assemblies use the System.Runtime facade.
+        var facade = backend == "cil" && dependencies is not null
+            ? new[] { "-r", Path.Combine(runtime, "System.Runtime.dll") } : [];
+        int status = Run(root, ["tool", "run", "ilverify", "--", assemblyPath, .. references, .. facade, .. dependenciesArguments]);
         if (status != 0)
             throw new AirException("AIR4002", "ILVerify failed or was unavailable. Restore the pinned local .NET tool.");
     }

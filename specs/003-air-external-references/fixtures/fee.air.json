@@ -1,0 +1,100 @@
+{
+  "schemaVersion": "0.2",
+  "moduleId": "fees",
+  "references": [
+    "billing"
+  ],
+  "functions": [
+    {
+      "id": "total",
+      "name": "Total",
+      "parameters": [
+        {
+          "id": "amount",
+          "type": "i32"
+        }
+      ],
+      "returns": "i32",
+      "effects": [],
+      "failures": [
+        "overflow"
+      ],
+      "body": {
+        "id": "invoke",
+        "op": "call_external",
+        "reference": "billing",
+        "api": "apply_fee",
+        "args": [
+          {
+            "id": "arg_amount",
+            "op": "arg",
+            "parameter": "amount"
+          }
+        ]
+      }
+    },
+    {
+      "id": "waived",
+      "name": "Waived",
+      "parameters": [
+        {
+          "id": "enabled",
+          "type": "bool"
+        },
+        {
+          "id": "amount",
+          "type": "i32"
+        }
+      ],
+      "returns": "bool",
+      "effects": [],
+      "failures": [],
+      "body": {
+        "id": "invoke",
+        "op": "call_external",
+        "reference": "billing",
+        "api": "is_waived",
+        "args": [
+          {
+            "id": "arg_enabled",
+            "op": "arg",
+            "parameter": "enabled"
+          },
+          {
+            "id": "arg_amount",
+            "op": "arg",
+            "parameter": "amount"
+          }
+        ]
+      }
+    },
+    {
+      "id": "overflow_check",
+      "name": "OverflowCheck",
+      "parameters": [
+        {
+          "id": "amount",
+          "type": "i32"
+        }
+      ],
+      "returns": "i32",
+      "effects": [],
+      "failures": [
+        "overflow"
+      ],
+      "body": {
+        "id": "invoke",
+        "op": "call_external",
+        "reference": "billing",
+        "api": "overflow_check",
+        "args": [
+          {
+            "id": "arg_amount",
+            "op": "arg",
+            "parameter": "amount"
+          }
+        ]
+      }
+    }
+  ]
+}

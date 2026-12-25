@@ -1,0 +1,2 @@
+*.approval.json -text whitespace=cr-at-eol
+packages.lock.json -text whitespace=cr-at-eol
