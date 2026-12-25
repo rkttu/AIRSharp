@@ -1,0 +1,59 @@
+{
+  "workflow": "speckit",
+  "specName": "기능 007. 안전한 공통 조건 정준화와 복합 주문 분할 재검증",
+  "branch": "007-shared-semantic-normalization",
+  "currentStep": "implement",
+  "status": "implementing",
+  "history": [
+    {
+      "step": "specify",
+      "substep": null,
+      "kind": "start",
+      "by": "extension",
+      "at": "2026-12-25T12:14:39.851Z"
+    },
+    {
+      "step": "specify",
+      "substep": null,
+      "kind": "complete",
+      "by": "extension",
+      "at": "2026-12-25T12:16:02.869Z"
+    },
+    {
+      "step": "plan",
+      "substep": null,
+      "kind": "start",
+      "by": "extension",
+      "at": "2026-12-25T12:16:03.174Z"
+    },
+    {
+      "step": "plan",
+      "substep": null,
+      "kind": "complete",
+      "by": "extension",
+      "at": "2026-12-25T12:16:18.856Z"
+    },
+    {
+      "step": "tasks",
+      "substep": null,
+      "kind": "start",
+      "by": "extension",
+      "at": "2026-12-25T12:16:19.216Z"
+    },
+    {
+      "step": "tasks",
+      "substep": null,
+      "kind": "complete",
+      "by": "extension",
+      "at": "2026-12-25T12:16:32.523Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "kind": "start",
+      "by": "extension",
+      "at": "2026-12-25T12:16:32.806Z"
+    }
+  ],
+  "telemetryInstanceId": "8dda4f89-7cee-4424-869c-d2b310ee5ea9"
+}

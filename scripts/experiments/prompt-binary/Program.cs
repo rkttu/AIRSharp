@@ -4,12 +4,13 @@ using System.Reflection.PortableExecutable;
 using System.Text.Json;
 using AIRSharp;
 
-if (args is ["pe", var assemblyPath])
+if (args is ["pe", var assemblyPath, ..] && args.Length <= 3)
 {
+    string export = args.Length == 3 ? args[2] : "OrderTotal";
     using var pe = new PEReader(File.OpenRead(assemblyPath));
     var md = pe.GetMetadataReader();
     var definition = md.MethodDefinitions.Select(md.GetMethodDefinition)
-        .Single(m => md.GetString(m.Name) == "OrderTotal");
+        .Single(m => md.GetString(m.Name) == export);
     byte[] il = pe.GetMethodBody(definition.RelativeVirtualAddress).GetILBytes()!;
     Console.WriteLine(JsonSerializer.Serialize(new
     {

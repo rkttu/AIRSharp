@@ -31,7 +31,7 @@ public static class CilBackend
             return reference;
         }
 
-        foreach (var function in module.Module.Functions)
+        foreach (var function in CanonicalLowering.Lower(approved))
         {
             var emitter = new Emitter(function.Signature, methods, Resolve);
             int maxStack = emitter.Emit(function.Body);

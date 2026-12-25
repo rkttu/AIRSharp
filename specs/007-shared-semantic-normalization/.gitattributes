@@ -1,0 +1,4 @@
+.gitattributes text eol=lf
+.gitignore text eol=lf
+.spec-context*.json text eol=lf
+*.md text eol=lf

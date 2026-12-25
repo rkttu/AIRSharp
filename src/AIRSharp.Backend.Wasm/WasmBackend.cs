@@ -54,7 +54,7 @@ public static class WasmBackend
         Section(image, 10, code =>
         {
             code.Unsigned(count);
-            foreach (var function in module.Functions)
+            foreach (var function in CanonicalLowering.Lower(approved))
             {
                 using var body = new Encoder();
                 body.Unsigned(1); // One local group with the i64 temporary for checked arithmetic.
