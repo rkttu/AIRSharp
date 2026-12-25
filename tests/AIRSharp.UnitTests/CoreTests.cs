@@ -41,6 +41,7 @@ public sealed class CoreTests
     [InlineData("unknown-version", "AIR1001")]
     [InlineData("bom", "AIR1001")]
     [InlineData("oversized", "AIR1002")]
+    [InlineData("excessive-json-depth", "AIR1002")]
     [InlineData("duplicate-node", "AIR2002")]
     [InlineData("exponent", "AIR1001")]
     [InlineData("decimal", "AIR1001")]
@@ -56,6 +57,7 @@ public sealed class CoreTests
             "unknown-version" => Encoding.UTF8.GetBytes(source.Replace("\"0.1\"", "\"0.2\"", StringComparison.Ordinal)),
             "bom" => [0xEF, 0xBB, 0xBF, .. sample],
             "oversized" => new byte[AirFormat.DocumentBytes + 1],
+            "excessive-json-depth" => Encoding.UTF8.GetBytes(new string('[', 129) + "0" + new string(']', 129)),
             "duplicate-node" => Encoding.UTF8.GetBytes(source.Replace("\"id\": \"right\"", "\"id\": \"left\"", StringComparison.Ordinal)),
             "exponent" => Encoding.UTF8.GetBytes(source.Replace("\"value\": 1", "\"value\": 1e0", StringComparison.Ordinal)),
             "decimal" => Encoding.UTF8.GetBytes(source.Replace("\"value\": 1", "\"value\": 1.0", StringComparison.Ordinal)),

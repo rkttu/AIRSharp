@@ -6,6 +6,7 @@ namespace AIRSharp;
 
 public static class JsonInput
 {
+    private const int MaxJsonDepth = 128;
     private static readonly UTF8Encoding StrictUtf8 = new(false, true);
 
     public static byte[] ReadBounded(string path)
@@ -27,7 +28,13 @@ public static class JsonInput
         try
         {
             StrictUtf8.GetCharCount(bytes.Span);
-            return JsonDocument.Parse(bytes, new JsonDocumentOptions { MaxDepth = 128 });
+            var reader = new Utf8JsonReader(bytes.Span, new JsonReaderOptions { MaxDepth = MaxJsonDepth + 1 });
+            while (reader.Read())
+                if (reader.CurrentDepth == MaxJsonDepth &&
+                    reader.TokenType is JsonTokenType.StartArray or JsonTokenType.StartObject)
+                    throw Limit("", "JSON nesting exceeds the 128-level limit.");
+
+            return JsonDocument.Parse(bytes, new JsonDocumentOptions { MaxDepth = MaxJsonDepth });
         }
         catch (DecoderFallbackException)
         {
@@ -35,7 +42,7 @@ public static class JsonInput
         }
         catch (JsonException)
         {
-            throw Invalid("", "Malformed JSON or JSON nesting beyond 128 levels.");
+            throw Invalid("", "Malformed JSON.");
         }
     }
 

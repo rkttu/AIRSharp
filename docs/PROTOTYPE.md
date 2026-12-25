@@ -84,9 +84,9 @@ $casesHash = '6e1105843d4d48d553539f812b0f45335f1a68256527b51f3196eed358dae48b'
 
 ## 검증 증거와 남은 수용 조건
 
-Windows x64에서 Release 빌드는 경고와 오류 없이 완료했고, 단위 테스트 19개와 CLI 통합 테스트 11개가 통과했습니다. 제공된 무효 후보 5개를 기대한 진단 코드로 거부했습니다. C#을 세 번 빌드한 결과 정규 IR과 생성 소스의 SHA-256이 일치했습니다. [시드 입력과 기대 결과](../specs/001-air-core/fixtures/README.md)
+Windows x64에서 Release 빌드는 경고와 오류 없이 완료했고, 단위 테스트 20개와 CLI 통합 테스트 11개가 통과했습니다. 제공된 무효 후보 5개를 기대한 진단 코드로 거부했습니다. C#을 세 번 빌드한 결과 정규 IR과 생성 소스의 SHA-256이 일치했습니다. [시드 입력과 기대 결과](../specs/001-air-core/fixtures/README.md)
 
-WSL 2 Ubuntu에서 제공된 시드 10건을 참조 실행기와 두 백엔드에서 대조했습니다. 정상 반환, 양방향 오버플로, 내부 호출, 지연 분기와 부호 있는 비교에서 불일치는 0건이었습니다. 로컬 증거는 `artifacts/conformance-seed/conformance.json`과 같은 디렉터리의 백엔드별 `receipt.json`에 있습니다. [시드 코퍼스](../specs/001-air-core/fixtures/sample.cases.json)
+WSL 2 Ubuntu에서 제공된 시드 10건을 참조 실행기와 두 백엔드에서 대조했습니다. 정상 반환, 양방향 오버플로, 내부 호출, 지연 분기와 부호 있는 비교에서 불일치는 0건이었습니다. 로컬 증거는 `artifacts/conformance-verified/conformance.json`과 같은 디렉터리의 백엔드별 `receipt.json`에 있습니다. [시드 코퍼스](../specs/001-air-core/fixtures/sample.cases.json)
 
 여기까지 정리하면 기능 001의 실행 가능한 로컬 프로토타입을 제공합니다. 정식 수용에는 소유자 승인, 독립 양성 및 음성 사례 각 20개 이상, 차분 사례 100개 이상, ILVerify 도구 부재 및 타임아웃 검증, macOS arm64와 Linux x64의 전체 CI, 직접 C# 생성과 AIR 생성의 비교 실험이 남아 있습니다.
 
