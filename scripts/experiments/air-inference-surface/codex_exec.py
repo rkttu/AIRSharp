@@ -59,7 +59,8 @@ def ask(path,prompt,shell,source=None,mcp=False):
             tool_args=["-B",str(server),str(scratch/"src"),str(tool_log)]
             configured.extend(["-c","mcp_servers.quote_reader.command="+json.dumps(sys.executable),
                                "-c","mcp_servers.quote_reader.args="+json.dumps(tool_args),
-                               "-c","mcp_servers.quote_reader.required=true"])
+                               "-c","mcp_servers.quote_reader.required=true",
+                               "-c",'mcp_servers.quote_reader.default_tools_approval_mode="writes"'])
         args=[shutil.which("codex"),*configured,"--output-schema",str((path/"response-schema.json").resolve()),
               "--cd",str(scratch),"-"]
         setup=time.perf_counter()-start_all

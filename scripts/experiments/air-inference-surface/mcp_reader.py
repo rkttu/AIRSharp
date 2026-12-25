@@ -14,6 +14,8 @@ TOOLS=[
      "inputSchema":{"type":"object","required":["path"],"additionalProperties":False,
        "properties":{"path":{"type":"string"}}}},
 ]
+for tool in TOOLS:
+    tool["annotations"]=dict(readOnlyHint=True,destructiveHint=False,idempotentHint=True,openWorldHint=False)
 
 
 def content(root,path):
