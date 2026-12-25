@@ -8,26 +8,23 @@ namespace AIRSharp;
 public static class CanonicalLowering
 {
     private const string Synthetic = "decision";
-    private const int MaxSplitAttempts = 64;
+    private const int MaxSplitAttempts = 128;
     private const int MaxBooleanInputs = 4;
     private const int MaxProofSteps = 100_000;
 
     public static ImmutableArray<AirFunction> Lower(ApprovedModule approved)
     {
         var functions = approved.Validated.Module.Functions;
-        int capacity = AirFormat.MaxModuleNodes - functions.Sum(function => Count(function.Body));
-        return [.. functions.Select(function =>
+        var lowered = functions.Select(function =>
         {
             try
             {
                 var reducer = new Reducer(function.Signature);
-                var body = reducer.Decisions(function.Body);
-                int delta = Count(body) - Count(function.Body);
-                if (ReferenceEquals(body, function.Body) || delta > capacity ||
+                var body = reducer.Lower(function.Body);
+                if (ReferenceEquals(body, function.Body) ||
                     Count(body) > AirFormat.MaxFunctionNodes || Depth(body) > AirFormat.MaxExpressionDepth)
                     return function;
 
-                capacity -= delta;
                 int index = 0;
                 return function with { Body = Relabel(body, ref index) };
             }
@@ -35,7 +32,8 @@ public static class CanonicalLowering
             {
                 return function;
             }
-        })];
+        }).ToImmutableArray();
+        return lowered.Sum(function => Count(function.Body)) <= AirFormat.MaxModuleNodes ? lowered : functions;
     }
 
     private static IEnumerable<Expression> Children(Expression expression) => expression switch
@@ -106,7 +104,13 @@ public static class CanonicalLowering
         private readonly Dictionary<string, bool> booleanValues = new(StringComparer.Ordinal);
         private int steps;
 
-        public Expression Decisions(Expression expression)
+        public Expression Lower(Expression expression)
+        {
+            var decisions = Decisions(expression);
+            return decisions is Conditional ? TryReduce(decisions) ?? decisions : decisions;
+        }
+
+        private Expression Decisions(Expression expression)
         {
             if (expression is Conditional && ConstantArms(expression))
                 return TryReduce(expression) ?? expression;
@@ -296,8 +300,16 @@ public static class CanonicalLowering
             if (start == end)
             {
                 var value = pieces[start].Value;
-                return new Constant(Synthetic, value.Type == AirType.Bool ? AirValue.From(!value.Offset.IsZero)
-                    : AirValue.From((int)value.Offset));
+                if (value.Type == AirType.Bool)
+                    return new Constant(Synthetic, AirValue.From(!value.Offset.IsZero));
+                if (value.Slope.IsZero)
+                    return new Constant(Synthetic, AirValue.From((int)value.Offset));
+                if (!value.Slope.IsOne || !InI32(value.Offset))
+                    throw new UnsupportedPath();
+
+                var argument = new Argument(Synthetic, integer!.Id);
+                return value.Offset.IsZero ? argument : new Binary(Synthetic, BinaryOperator.Add, argument,
+                    new Constant(Synthetic, AirValue.From((int)value.Offset)));
             }
 
             int pivot = start + (end - start) / 2;
