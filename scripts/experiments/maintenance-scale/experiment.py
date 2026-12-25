@@ -59,11 +59,13 @@ def model_json(path, prompt, measurements, max_bytes=12_000):
     return parse_json(answer.strip().encode())
 
 
-def discovery_prompt(mode, diagnostic):
+def discovery_prompt(mode, diagnostic, literal_find=False):
+    selection = ' find에는 계약 ID "metro_partner"만 넣습니다.' if literal_find else ""
     return (REQUEST+"\n"+ARM_HELP[mode] +
             "\n첫 요청에서는 코드 답변을 제출하지 않습니다. 정확한 계약 검색어와 필요한 함수 ID 목록을 JSON으로 요청합니다. "
             "공개 대상 ID는 rate, shipping, coupon, vat_numerator입니다. 직접 및 전이 의존 함수도 조회할 수 있습니다. "
-            'JSON 키는 find(문자열), read(함수 ID 배열), follow(불리언)입니다. JSON 객체만 반환합니다.'+diagnostic)
+            'JSON 키는 find(문자열), read(함수 ID 배열), follow(불리언)입니다. JSON 객체만 반환합니다.'
+            +selection+diagnostic)
 
 
 def editing_prefix(mode, diagnostic):
@@ -208,7 +210,7 @@ def edit_air(source, contract, submitted, mode):
     return edited, ops, auth
 
 
-def evaluate(base, row):
+def evaluate(base, row, literal_find):
     target = base/"trials"/row["id"]
     target.mkdir(parents=True)
     started = now()
@@ -225,7 +227,7 @@ def evaluate(base, row):
         receipt = dict(number=number, inferences=[], status="failed", step="discovery")
         note = "\n앞선 시도는 "+attempts[-1]["step"]+" 단계의 공통 검증을 통과하지 못했습니다." if attempts else ""
         try:
-            prompt = discovery_prompt(row["mode"], note)
+            prompt = discovery_prompt(row["mode"], note, literal_find)
             receipt["commonRequirementBytes"] = len(REQUEST.encode())
             receipt["discoveryInstructionBytes"] = len(prompt.encode())-len(REQUEST.encode())
             request = model_json(run_dir/"discovery", prompt, receipt["inferences"])
@@ -285,7 +287,7 @@ def evaluate(base, row):
     return result
 
 
-def run_study(base, workers):
+def run_study(base, workers, literal_find):
     manifest = read(base/"inputs.json")
     for name, expected in manifest["locks"].items():
         if sha(ROOT/name) != expected:
@@ -298,11 +300,12 @@ def run_study(base, workers):
                 ["wsl.exe","-d","Ubuntu","--exec","uname","-r"]]
     environment = [subprocess.check_output(cmd,text=True,timeout=20).strip() for cmd in commands]
     write(base/"protocol.json", dict(startedAt=now(), model=MODEL, flags=FLAGS, workers=workers,
+        literalFind=literal_find,
         software=environment, revision=subprocess.check_output(["git","rev-parse","HEAD"],cwd=ROOT,text=True).strip(),
         hashes={str(p.relative_to(ROOT)):sha(p) for p in builders}))
     start = time.perf_counter()
     with ThreadPoolExecutor(max_workers=workers) as pool:
-        results = list(pool.map(lambda row:evaluate(base,row),manifest["schedule"]))
+        results = list(pool.map(lambda row:evaluate(base,row,literal_find),manifest["schedule"]))
     for name, expected in manifest["locks"].items():
         if sha(ROOT/name) != expected:
             raise ValueError(f"Post-study input hash changed: {name}")
@@ -313,5 +316,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("base", type=Path)
     parser.add_argument("--workers", type=int, default=3)
+    parser.add_argument("--literal-find", action="store_true",
+                        help="Repeat all study arms with the exact contract ID specified in discovery.")
     args = parser.parse_args()
-    run_study(args.base.resolve(), args.workers)
+    run_study(args.base.resolve(), args.workers, args.literal_find)
