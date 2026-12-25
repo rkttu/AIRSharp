@@ -1,0 +1,22 @@
+{
+  "sameFrozenCorpusFiles": 447,
+  "sameBaselineBinaries": 222,
+  "hashes": {
+    "artifacts/maintenance-scale-012-verified/inputs.json": "5fc08d76d4da7d18d82d5c9bcd05786e092d434746d7d5a75e039af776aec0f8",
+    "artifacts/maintenance-scale-012-verified/sizes.json": "0dc87f0776214f2f13c137cf9a7e65e1d478b175adbc3b8dcefb9a26cfe37693",
+    "artifacts/maintenance-scale-012-verified/baseline-results.json": "28d784a6bbf0bdb44f1108abe789c33294ca1f61208b31d81f57df1fc15739a3",
+    "artifacts/maintenance-scale-012-verified/protocol.json": "951e1da27711f20fda2cecb54c82af04da6ac2f6aab1fda03484b62159623642",
+    "artifacts/maintenance-scale-012-verified/ledger.json": "6208e5b049844b2ef883f6749ee79570788ced2e0e44be65a85ea33e028cced8",
+    "artifacts/maintenance-scale-012-literal/inputs.json": "82c8001648508371facf425a095606230bf94617f7c626c0edc9989fadd80d2b",
+    "artifacts/maintenance-scale-012-literal/sizes.json": "5a6d28a51ee95377583786f3200ee8c3d3fef976c2ed02c9510612fe7caa7e22",
+    "artifacts/maintenance-scale-012-literal/baseline-results.json": "dd5003e5351d8f00f5563dbf1da13438cd59f16d92fe7fb5f2fff638651e16d7",
+    "artifacts/maintenance-scale-012-literal/protocol.json": "0dd44093afb51b22e9712016291d35b60f7b5c5c70fecc761301aed21112ca96",
+    "artifacts/maintenance-scale-012-literal/ledger.json": "29b3f3e9553d0b71acaab6bd912eff333bf11f51ac5c49ef4c359a0f693a8e6b",
+    "artifacts/maintenance-scale-012-literal/trials/n100-r1-index/attempt-1/tool-response.txt": "90c88cfea8b72c4e0e11e100837a49e3ac63d7781d53627012cec449d14216d6",
+    "artifacts/maintenance-scale-012-literal/trials/n100-r1-index/attempt-1/approval.json": "3d94b147f3069e50998b5653a9d2e248b907ab5bb6e3aa6c616e378a0824d140",
+    "artifacts/maintenance-scale-012-literal/trials/n100-r1-index/attempt-1/operations.json": "d4e26eec673c6d3ecb02a134f56bc726285157165cf3189239cbf88b99cfe3f0",
+    "artifacts/maintenance-scale-012-literal/trials/n100-r1-index/attempt-1/candidate.air.json": "6cbc0044f421942ce1e77b0d441cdb0263dc738dda055f60eaf9ffc12e9faefe",
+    "artifacts/maintenance-scale-012-literal/trials/n100-r1-index/attempt-1/candidate.dll": "ddc9aac9854b884af20a23af945ceaaf31748a59fbc94dfe6770ff9ea2e85fea",
+    "artifacts/maintenance-scale-012-literal/trials/n100-r1-index/attempt-1/changed-verification.json": "b5d7459ece5a5ab5a66c911e36ea4cf58fba926f5d6085463b6b92901947ad38"
+  }
+}

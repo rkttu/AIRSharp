@@ -1,0 +1,8 @@
+D:\Projects\AIRSharp\tests\AIRSharp.UnitTests\bin\Release\net10.0\AIRSharp.UnitTests.dll(.NETCoreApp,Version=v10.0)에 대한 테스트 실행
+지정된 패턴과 일치한 총 테스트 파일 수는 1개입니다.
+D:\Projects\AIRSharp\tests\AIRSharp.IntegrationTests\bin\Release\net10.0\AIRSharp.IntegrationTests.dll(.NETCoreApp,Version=v10.0)에 대한 테스트 실행
+지정된 패턴과 일치한 총 테스트 파일 수는 1개입니다.
+
+통과!  - 실패:     0, 통과:    27, 건너뜀:     0, 전체:    27, 기간: 184 ms - AIRSharp.UnitTests.dll (net10.0)
+
+통과!  - 실패:     0, 통과:    19, 건너뜀:     0, 전체:    19, 기간: 11 s - AIRSharp.IntegrationTests.dll (net10.0)

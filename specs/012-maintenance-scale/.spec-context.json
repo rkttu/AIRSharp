@@ -1,9 +1,9 @@
 {
-  "workflow": "speckit",
+  "workflow": "companion",
   "specName": "기능 012. QuoteDesk 계약 규모와 유지보수 비용 실측",
   "branch": "012-maintenance-scale",
   "currentStep": "implement",
-  "status": "implementing",
+  "status": "implemented",
   "history": [
     {
       "step": "specify",
@@ -53,7 +53,77 @@
       "kind": "start",
       "by": "extension",
       "at": "2026-12-25T17:09:26.060Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T001",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-25T17:26:54.896Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T002",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-25T17:26:55.246Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T003",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-25T17:26:55.571Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T004",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-25T17:26:55.899Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T005",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-25T17:26:56.318Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-25T17:26:56.402Z"
     }
   ],
-  "telemetryInstanceId": "35e48369-0311-4de4-934d-6acf27596d93"
+  "telemetryInstanceId": "35e48369-0311-4de4-934d-6acf27596d93",
+  "currentTask": "T005",
+  "task_summaries": {
+    "T001": {
+      "status": "DONE"
+    },
+    "T002": {
+      "status": "DONE"
+    },
+    "T003": {
+      "status": "DONE"
+    },
+    "T004": {
+      "status": "DONE"
+    },
+    "T005": {
+      "status": "DONE"
+    }
+  },
+  "verified": [
+    {
+      "what": "Build 222/222 modules and 16300 baseline assertions per experiment; revised trial 27/27; dotnet suite 46/46; CLI and isolation checks 16/16"
+    }
+  ]
 }

@@ -1,0 +1,2688 @@
+{
+  "units": "USD and seconds",
+  "rates": [
+    2.0,
+    0.1,
+    2.5,
+    10.0
+  ],
+  "equalReadCap": 23040,
+  "studies": [
+    {
+      "run": "maintenance-scale-012-verified",
+      "sizes": {
+        "1": {
+          "profiles": 1,
+          "functions": 15,
+          "edges": 6,
+          "airBytes": 9703,
+          "csBytes": 1259,
+          "contractBytes": 4018,
+          "airNodes": 55,
+          "indexSeconds": 0.0019237999804317951,
+          "indexBytes": 958
+        },
+        "10": {
+          "profiles": 10,
+          "functions": 150,
+          "edges": 60,
+          "airBytes": 97005,
+          "csBytes": 12565,
+          "contractBytes": 40168,
+          "airNodes": 550,
+          "indexSeconds": 0.010958500002743676,
+          "indexBytes": 9217
+        },
+        "100": {
+          "profiles": 100,
+          "functions": 1500,
+          "edges": 600,
+          "airBytes": 970136,
+          "csBytes": 125736,
+          "contractBytes": 401710,
+          "airNodes": 5500,
+          "indexSeconds": 0.07646270000259392,
+          "indexBytes": 91849
+        }
+      },
+      "wallSeconds": 186.98262140000588,
+      "accountStop": false,
+      "baselines": {
+        "modules": 222,
+        "passed": 222,
+        "matched": 16300,
+        "seconds": 68.45832209999207
+      },
+      "protocol": {
+        "startedAt": "2026-12-25T17:17:17.743790+00:00",
+        "model": "gpt-6.2-sol",
+        "flags": [
+          "exec",
+          "--model",
+          "gpt-6.2-sol",
+          "-c",
+          "forced_login_method=\"chatgpt\"",
+          "-c",
+          "model_provider=\"openai\"",
+          "-c",
+          "model_reasoning_effort=\"low\"",
+          "-c",
+          "web_search=\"disabled\"",
+          "-c",
+          "hide_agent_reasoning=true",
+          "-c",
+          "project_doc_max_bytes=0",
+          "--disable",
+          "memories",
+          "--disable",
+          "shell_tool",
+          "--disable",
+          "plugins",
+          "--disable",
+          "multi_agent_v2",
+          "--ephemeral",
+          "--sandbox",
+          "read-only",
+          "--ignore-user-config",
+          "--ignore-rules",
+          "--skip-git-repo-check",
+          "--color",
+          "never",
+          "--json"
+        ],
+        "workers": 3,
+        "software": [
+          "codex-cli 0.168.0",
+          "10.0.405",
+          "ripgrep 16.0.0 (rev 669cb4c755)\n\nfeatures:+pcre2\nsimd(compile):+SSE2,-SSSE3,-AVX2\nsimd(runtime):+SSE2,+SSSE3,+AVX2\n\nPCRE2 10.45 is available (JIT is available)",
+          "6.18.58.1-microsoft-standard-WSL2"
+        ],
+        "revision": "b5e45cb2dcf090c3b1a513b06e3b5828ed596539",
+        "hashes": {
+          "scripts\\experiments\\maintenance-scale\\Build\\bin\\Release\\net10.0\\Build.dll": "cadc7eccb1c24372ad42fc4d88109a5c831231a1ee7bfd69bae0a3837133fba3",
+          "scripts\\run-isolated.sh": "01889f2fec708fcab3c5de6c437774cbfeb28ac5280d306044eca9b147ae2836",
+          "scripts\\experiments\\maintenance-scale\\Guest\\bin\\Release\\net10.0\\AIRSharp.SandboxRunner.dll": "68b172f60a3e9e980a181391b9c8df3be428e17175b208df87e5624356d41978",
+          "scripts\\experiments\\maintenance-scale\\runtime.py": "94b29f00076a92578206231ca6e457113dfbc782d9d573fc21d75709a30e8821",
+          "scripts\\experiments\\maintenance-scale\\experiment.py": "707217fc9b765ec4816a7534ddf344db6c18dbf63ff151d549706a5039ff120d",
+          "scripts\\experiments\\library-economics\\run.py": "2083bff6ef5a38b92ae0fc8ef4223d320ad9a69e80689813dac18ed0171b0657"
+        }
+      },
+      "total": {
+        "assigned": 27,
+        "started": 27,
+        "first": 18,
+        "passed": 21,
+        "retries": 9,
+        "attempts": 36,
+        "failures": {
+          "retrieval": 14,
+          "apply": 1
+        },
+        "threads": 58,
+        "turns": 58,
+        "missingTokenReceipts": 0,
+        "tokens": {
+          "input_tokens": 1381546,
+          "cached_input_tokens": 836864,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 3428,
+          "reasoning_output_tokens": 0
+        },
+        "tokenPerAccepted": 65951.14285714286,
+        "costsPerAccepted": {
+          "observed": 0.05749192380952381,
+          "cold": 0.13320819047619048,
+          "equal": 0.012303047619047618
+        },
+        "observedDoubleOutputPerAccepted": 0.059124304761904764,
+        "totalCosts": {
+          "observed": 1.2073304,
+          "cold": 2.797372,
+          "equal": 0.258364
+        },
+        "secPerAccepted": 25.771656514289567,
+        "allTrialSeconds": {
+          "n": 27,
+          "mean": 20.04462173333633,
+          "sampleSD": 8.90381570416093,
+          "min": 9.611653200001456,
+          "max": 42.54640729998937
+        },
+        "allTrialTokens": {
+          "n": 27,
+          "mean": 51295.333333333336,
+          "sampleSD": 10926.243213897023,
+          "min": 47291,
+          "max": 95790
+        },
+        "inferenceSeconds": {
+          "n": 58,
+          "mean": 7.749072262068411,
+          "sampleSD": 4.691382084492688,
+          "min": 4.394404499995289,
+          "max": 24.516647900018143
+        },
+        "retrievals": 22,
+        "retrievalSeconds": {
+          "n": 22,
+          "mean": 0.059268795453879815,
+          "sampleSD": 0.04861971075905813,
+          "min": 0.00505970002268441,
+          "max": 0.1931367999932263
+        },
+        "rgSeconds": {
+          "n": 19,
+          "mean": 0.0651892210574404,
+          "sampleSD": 0.04759846230959448,
+          "min": 0.022067800018703565,
+          "max": 0.19185059997835197
+        },
+        "sourceBytes": {
+          "n": 22,
+          "mean": 5864.818181818182,
+          "sampleSD": 4303.46088449931,
+          "min": 1259,
+          "max": 9703
+        },
+        "contractBytes": {
+          "n": 22,
+          "mean": 4018,
+          "sampleSD": 0.0,
+          "min": 4018,
+          "max": 4018
+        },
+        "indexBytes": {
+          "n": 22,
+          "mean": 4262.045454545455,
+          "sampleSD": 19564.84168939705,
+          "min": 0,
+          "max": 91849
+        },
+        "responseBytes": {
+          "n": 22,
+          "mean": 2142.7272727272725,
+          "sampleSD": 3.0578831486257534,
+          "min": 2140,
+          "max": 2146
+        },
+        "rootCount": {
+          "n": 22,
+          "mean": 10,
+          "sampleSD": 0.0,
+          "min": 10,
+          "max": 10
+        },
+        "instructionsBytes": 31155,
+        "requiredTextBytes": 29464,
+        "changedAssertions": 1218,
+        "regressionAssertions": 2388
+      },
+      "cells": {
+        "1/cs": {
+          "assigned": 3,
+          "started": 3,
+          "first": 3,
+          "passed": 3,
+          "retries": 0,
+          "attempts": 3,
+          "failures": {},
+          "threads": 6,
+          "turns": 6,
+          "missingTokenReceipts": 0,
+          "tokens": {
+            "input_tokens": 143225,
+            "cached_input_tokens": 33280,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 396,
+            "reasoning_output_tokens": 0
+          },
+          "tokenPerAccepted": 47873.666666666664,
+          "costsPerAccepted": {
+            "observed": 0.075726,
+            "cold": 0.09680333333333334,
+            "equal": 0.009251333333333334
+          },
+          "observedDoubleOutputPerAccepted": 0.077046,
+          "totalCosts": {
+            "observed": 0.227178,
+            "cold": 0.29041,
+            "equal": 0.027754
+          },
+          "secPerAccepted": 20.793391166672034,
+          "allTrialSeconds": {
+            "n": 3,
+            "mean": 20.793391166672034,
+            "sampleSD": 8.728554745343745,
+            "min": 12.493802400014829,
+            "max": 29.89548680000007
+          },
+          "allTrialTokens": {
+            "n": 3,
+            "mean": 47873.666666666664,
+            "sampleSD": 9.237604307034012,
+            "min": 47863,
+            "max": 47879
+          },
+          "inferenceSeconds": {
+            "n": 6,
+            "mean": 8.696124083333416,
+            "sampleSD": 5.390566370157636,
+            "min": 4.984210500027984,
+            "max": 19.476858099980745
+          },
+          "retrievals": 3,
+          "retrievalSeconds": {
+            "n": 3,
+            "mean": 0.06037140000262298,
+            "sampleSD": 0.029681429233462845,
+            "min": 0.03501920000417158,
+            "max": 0.0930209000071045
+          },
+          "rgSeconds": {
+            "n": 3,
+            "mean": 0.05866353333112784,
+            "sampleSD": 0.03027793653725595,
+            "min": 0.032415499998023733,
+            "max": 0.09178839999367483
+          },
+          "sourceBytes": {
+            "n": 3,
+            "mean": 1259,
+            "sampleSD": 0.0,
+            "min": 1259,
+            "max": 1259
+          },
+          "contractBytes": {
+            "n": 3,
+            "mean": 4018,
+            "sampleSD": 0.0,
+            "min": 4018,
+            "max": 4018
+          },
+          "indexBytes": {
+            "n": 3,
+            "mean": 0,
+            "sampleSD": 0.0,
+            "min": 0,
+            "max": 0
+          },
+          "responseBytes": {
+            "n": 3,
+            "mean": 2146,
+            "sampleSD": 0.0,
+            "min": 2146,
+            "max": 2146
+          },
+          "rootCount": {
+            "n": 3,
+            "mean": 10,
+            "sampleSD": 0.0,
+            "min": 10,
+            "max": 10
+          },
+          "instructionsBytes": 2913,
+          "requiredTextBytes": 3048,
+          "changedAssertions": 174,
+          "regressionAssertions": 174
+        },
+        "1/air": {
+          "assigned": 3,
+          "started": 3,
+          "first": 3,
+          "passed": 3,
+          "retries": 0,
+          "attempts": 3,
+          "failures": {},
+          "threads": 6,
+          "turns": 6,
+          "missingTokenReceipts": 0,
+          "tokens": {
+            "input_tokens": 143357,
+            "cached_input_tokens": 69120,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 409,
+            "reasoning_output_tokens": 0
+          },
+          "tokenPerAccepted": 47922.0,
+          "costsPerAccepted": {
+            "observed": 0.05315866666666667,
+            "cold": 0.09693466666666667,
+            "equal": 0.009382666666666666
+          },
+          "observedDoubleOutputPerAccepted": 0.054521999999999994,
+          "totalCosts": {
+            "observed": 0.159476,
+            "cold": 0.290804,
+            "equal": 0.028148
+          },
+          "secPerAccepted": 14.449488533340627,
+          "allTrialSeconds": {
+            "n": 3,
+            "mean": 14.449488533340627,
+            "sampleSD": 1.8836406708169233,
+            "min": 12.479069799999706,
+            "max": 16.23231290001422
+          },
+          "allTrialTokens": {
+            "n": 3,
+            "mean": 47922,
+            "sampleSD": 8.18535277187245,
+            "min": 47915,
+            "max": 47931
+          },
+          "inferenceSeconds": {
+            "n": 6,
+            "mean": 6.026973549999336,
+            "sampleSD": 0.9048745801406094,
+            "min": 5.11082709999755,
+            "max": 7.642934100003913
+          },
+          "retrievals": 3,
+          "retrievalSeconds": {
+            "n": 3,
+            "mean": 0.06585279999611278,
+            "sampleSD": 0.05737285369929302,
+            "min": 0.025753599999006838,
+            "max": 0.1315716999815777
+          },
+          "rgSeconds": {
+            "n": 3,
+            "mean": 0.06439070000002782,
+            "sampleSD": 0.05731145725088718,
+            "min": 0.0244892000046093,
+            "max": 0.13006349999341182
+          },
+          "sourceBytes": {
+            "n": 3,
+            "mean": 9703,
+            "sampleSD": 0.0,
+            "min": 9703,
+            "max": 9703
+          },
+          "contractBytes": {
+            "n": 3,
+            "mean": 4018,
+            "sampleSD": 0.0,
+            "min": 4018,
+            "max": 4018
+          },
+          "indexBytes": {
+            "n": 3,
+            "mean": 0,
+            "sampleSD": 0.0,
+            "min": 0,
+            "max": 0
+          },
+          "responseBytes": {
+            "n": 3,
+            "mean": 2140,
+            "sampleSD": 0.0,
+            "min": 2140,
+            "max": 2140
+          },
+          "rootCount": {
+            "n": 3,
+            "mean": 10,
+            "sampleSD": 0.0,
+            "min": 10,
+            "max": 10
+          },
+          "instructionsBytes": 3264,
+          "requiredTextBytes": 3048,
+          "changedAssertions": 174,
+          "regressionAssertions": 174
+        },
+        "1/index": {
+          "assigned": 3,
+          "started": 3,
+          "first": 1,
+          "passed": 2,
+          "retries": 2,
+          "attempts": 5,
+          "failures": {
+            "retrieval": 3
+          },
+          "threads": 7,
+          "turns": 7,
+          "missingTokenReceipts": 0,
+          "tokens": {
+            "input_tokens": 166497,
+            "cached_input_tokens": 84224,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 281,
+            "reasoning_output_tokens": 0
+          },
+          "tokenPerAccepted": 83389.0,
+          "costsPerAccepted": {
+            "observed": 0.0878892,
+            "cold": 0.167902,
+            "equal": 0.014686000000000001
+          },
+          "observedDoubleOutputPerAccepted": 0.0892942,
+          "totalCosts": {
+            "observed": 0.1757784,
+            "cold": 0.335804,
+            "equal": 0.029372000000000002
+          },
+          "secPerAccepted": 25.509423600000446,
+          "allTrialSeconds": {
+            "n": 3,
+            "mean": 17.0062824000003,
+            "sampleSD": 2.7965784125684845,
+            "min": 14.85309999997844,
+            "max": 20.167029300006106
+          },
+          "allTrialTokens": {
+            "n": 3,
+            "mean": 55592.666666666664,
+            "sampleSD": 13845.39895898032,
+            "min": 47293,
+            "max": 71576
+          },
+          "inferenceSeconds": {
+            "n": 7,
+            "mean": 6.2526563571425084,
+            "sampleSD": 1.7436550406299756,
+            "min": 4.796899399982067,
+            "max": 10.05109550000634
+          },
+          "retrievals": 2,
+          "retrievalSeconds": {
+            "n": 2,
+            "mean": 0.006623850014875643,
+            "sampleSD": 0.002212042132542612,
+            "min": 0.00505970002268441,
+            "max": 0.008188000007066876
+          },
+          "rgSeconds": {
+            "n": 0,
+            "mean": null,
+            "sampleSD": null,
+            "min": null,
+            "max": null
+          },
+          "sourceBytes": {
+            "n": 2,
+            "mean": 9703,
+            "sampleSD": 0.0,
+            "min": 9703,
+            "max": 9703
+          },
+          "contractBytes": {
+            "n": 2,
+            "mean": 4018,
+            "sampleSD": 0.0,
+            "min": 4018,
+            "max": 4018
+          },
+          "indexBytes": {
+            "n": 2,
+            "mean": 958,
+            "sampleSD": 0.0,
+            "min": 958,
+            "max": 958
+          },
+          "responseBytes": {
+            "n": 2,
+            "mean": 2140,
+            "sampleSD": 0.0,
+            "min": 2140,
+            "max": 2140
+          },
+          "rootCount": {
+            "n": 2,
+            "mean": 10,
+            "sampleSD": 0.0,
+            "min": 10,
+            "max": 10
+          },
+          "instructionsBytes": 4243,
+          "requiredTextBytes": 3556,
+          "changedAssertions": 116,
+          "regressionAssertions": 116
+        },
+        "10/cs": {
+          "assigned": 3,
+          "started": 3,
+          "first": 2,
+          "passed": 3,
+          "retries": 1,
+          "attempts": 4,
+          "failures": {
+            "apply": 1
+          },
+          "threads": 8,
+          "turns": 8,
+          "missingTokenReceipts": 0,
+          "tokens": {
+            "input_tokens": 191016,
+            "cached_input_tokens": 161280,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 552,
+            "reasoning_output_tokens": 0
+          },
+          "tokenPerAccepted": 63856.0,
+          "costsPerAccepted": {
+            "observed": 0.027039999999999998,
+            "cold": 0.129184,
+            "equal": 0.012448
+          },
+          "observedDoubleOutputPerAccepted": 0.028880000000000003,
+          "totalCosts": {
+            "observed": 0.08112,
+            "cold": 0.387552,
+            "equal": 0.037344
+          },
+          "secPerAccepted": 29.619513433329605,
+          "allTrialSeconds": {
+            "n": 3,
+            "mean": 29.619513433329605,
+            "sampleSD": 11.817508047009662,
+            "min": 16.603596000000834,
+            "max": 39.67612210000516
+          },
+          "allTrialTokens": {
+            "n": 3,
+            "mean": 63856,
+            "sampleSD": 27655.65526253175,
+            "min": 47888,
+            "max": 95790
+          },
+          "inferenceSeconds": {
+            "n": 8,
+            "mean": 8.98265531249126,
+            "sampleSD": 4.94163412444182,
+            "min": 5.669910099997651,
+            "max": 17.530933999980334
+          },
+          "retrievals": 4,
+          "retrievalSeconds": {
+            "n": 4,
+            "mean": 0.10836077498970553,
+            "sampleSD": 0.07877660249170158,
+            "min": 0.02361810000729747,
+            "max": 0.1931367999932263
+          },
+          "rgSeconds": {
+            "n": 4,
+            "mean": 0.10700394999730634,
+            "sampleSD": 0.07888533483821746,
+            "min": 0.022098999994341284,
+            "max": 0.19185059997835197
+          },
+          "sourceBytes": {
+            "n": 4,
+            "mean": 1259,
+            "sampleSD": 0.0,
+            "min": 1259,
+            "max": 1259
+          },
+          "contractBytes": {
+            "n": 4,
+            "mean": 4018,
+            "sampleSD": 0.0,
+            "min": 4018,
+            "max": 4018
+          },
+          "indexBytes": {
+            "n": 4,
+            "mean": 0,
+            "sampleSD": 0.0,
+            "min": 0,
+            "max": 0
+          },
+          "responseBytes": {
+            "n": 4,
+            "mean": 2146,
+            "sampleSD": 0.0,
+            "min": 2146,
+            "max": 2146
+          },
+          "rootCount": {
+            "n": 4,
+            "mean": 10,
+            "sampleSD": 0.0,
+            "min": 10,
+            "max": 10
+          },
+          "instructionsBytes": 4044,
+          "requiredTextBytes": 4064,
+          "changedAssertions": 174,
+          "regressionAssertions": 444
+        },
+        "10/air": {
+          "assigned": 3,
+          "started": 3,
+          "first": 3,
+          "passed": 3,
+          "retries": 0,
+          "attempts": 3,
+          "failures": {},
+          "threads": 6,
+          "turns": 6,
+          "missingTokenReceipts": 0,
+          "tokens": {
+            "input_tokens": 143345,
+            "cached_input_tokens": 72960,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 432,
+            "reasoning_output_tokens": 0
+          },
+          "tokenPerAccepted": 47925.666666666664,
+          "costsPerAccepted": {
+            "observed": 0.05079533333333333,
+            "cold": 0.09700333333333333,
+            "equal": 0.009451333333333332
+          },
+          "observedDoubleOutputPerAccepted": 0.05223533333333333,
+          "totalCosts": {
+            "observed": 0.152386,
+            "cold": 0.29101,
+            "equal": 0.028353999999999997
+          },
+          "secPerAccepted": 16.29008970002178,
+          "allTrialSeconds": {
+            "n": 3,
+            "mean": 16.29008970002178,
+            "sampleSD": 2.4489795426592216,
+            "min": 14.717877500021132,
+            "max": 19.11178230002406
+          },
+          "allTrialTokens": {
+            "n": 3,
+            "mean": 47925.666666666664,
+            "sampleSD": 1.1547005383792515,
+            "min": 47925,
+            "max": 47927
+          },
+          "inferenceSeconds": {
+            "n": 6,
+            "mean": 6.155258949996399,
+            "sampleSD": 1.5465101105931838,
+            "min": 4.394404499995289,
+            "max": 8.274374899978284
+          },
+          "retrievals": 3,
+          "retrievalSeconds": {
+            "n": 3,
+            "mean": 0.05049720001989044,
+            "sampleSD": 0.030332939357095925,
+            "min": 0.023405900021316484,
+            "max": 0.08326870002201758
+          },
+          "rgSeconds": {
+            "n": 3,
+            "mean": 0.04664443334331736,
+            "sampleSD": 0.02631411672929431,
+            "min": 0.022067800018703565,
+            "max": 0.07440610000048764
+          },
+          "sourceBytes": {
+            "n": 3,
+            "mean": 9703,
+            "sampleSD": 0.0,
+            "min": 9703,
+            "max": 9703
+          },
+          "contractBytes": {
+            "n": 3,
+            "mean": 4018,
+            "sampleSD": 0.0,
+            "min": 4018,
+            "max": 4018
+          },
+          "indexBytes": {
+            "n": 3,
+            "mean": 0,
+            "sampleSD": 0.0,
+            "min": 0,
+            "max": 0
+          },
+          "responseBytes": {
+            "n": 3,
+            "mean": 2140,
+            "sampleSD": 0.0,
+            "min": 2140,
+            "max": 2140
+          },
+          "rootCount": {
+            "n": 3,
+            "mean": 10,
+            "sampleSD": 0.0,
+            "min": 10,
+            "max": 10
+          },
+          "instructionsBytes": 3264,
+          "requiredTextBytes": 3048,
+          "changedAssertions": 174,
+          "regressionAssertions": 444
+        },
+        "10/index": {
+          "assigned": 3,
+          "started": 3,
+          "first": 0,
+          "passed": 0,
+          "retries": 3,
+          "attempts": 6,
+          "failures": {
+            "retrieval": 6
+          },
+          "threads": 6,
+          "turns": 6,
+          "missingTokenReceipts": 0,
+          "tokens": {
+            "input_tokens": 141639,
+            "cached_input_tokens": 60160,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 240,
+            "reasoning_output_tokens": 0
+          },
+          "tokenPerAccepted": null,
+          "costsPerAccepted": {
+            "observed": null,
+            "cold": null,
+            "equal": null
+          },
+          "observedDoubleOutputPerAccepted": null,
+          "totalCosts": {
+            "observed": 0.171374,
+            "cold": 0.285678,
+            "equal": 0.023022
+          },
+          "secPerAccepted": null,
+          "allTrialSeconds": {
+            "n": 3,
+            "mean": 19.53215246666029,
+            "sampleSD": 6.822786050018043,
+            "min": 11.885535599983996,
+            "max": 24.997821199998725
+          },
+          "allTrialTokens": {
+            "n": 3,
+            "mean": 47293,
+            "sampleSD": 3.4641016151377544,
+            "min": 47291,
+            "max": 47297
+          },
+          "inferenceSeconds": {
+            "n": 6,
+            "mean": 9.762317116663326,
+            "sampleSD": 6.487354375292045,
+            "min": 4.896317899983842,
+            "max": 20.09717819999787
+          },
+          "retrievals": 0,
+          "retrievalSeconds": {
+            "n": 0,
+            "mean": null,
+            "sampleSD": null,
+            "min": null,
+            "max": null
+          },
+          "rgSeconds": {
+            "n": 0,
+            "mean": null,
+            "sampleSD": null,
+            "min": null,
+            "max": null
+          },
+          "sourceBytes": {
+            "n": 0,
+            "mean": null,
+            "sampleSD": null,
+            "min": null,
+            "max": null
+          },
+          "contractBytes": {
+            "n": 0,
+            "mean": null,
+            "sampleSD": null,
+            "min": null,
+            "max": null
+          },
+          "indexBytes": {
+            "n": 0,
+            "mean": null,
+            "sampleSD": null,
+            "min": null,
+            "max": null
+          },
+          "responseBytes": {
+            "n": 0,
+            "mean": null,
+            "sampleSD": null,
+            "min": null,
+            "max": null
+          },
+          "rootCount": {
+            "n": 0,
+            "mean": null,
+            "sampleSD": null,
+            "min": null,
+            "max": null
+          },
+          "instructionsBytes": 3198,
+          "requiredTextBytes": 3048,
+          "changedAssertions": 0,
+          "regressionAssertions": 0
+        },
+        "100/cs": {
+          "assigned": 3,
+          "started": 3,
+          "first": 2,
+          "passed": 3,
+          "retries": 1,
+          "attempts": 4,
+          "failures": {
+            "retrieval": 1
+          },
+          "threads": 7,
+          "turns": 7,
+          "missingTokenReceipts": 0,
+          "tokens": {
+            "input_tokens": 166865,
+            "cached_input_tokens": 138240,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 441,
+            "reasoning_output_tokens": 0
+          },
+          "tokenPerAccepted": 55768.666666666664,
+          "costsPerAccepted": {
+            "observed": 0.02516133333333333,
+            "cold": 0.11271333333333333,
+            "equal": 0.010569333333333333
+          },
+          "observedDoubleOutputPerAccepted": 0.02663133333333333,
+          "totalCosts": {
+            "observed": 0.075484,
+            "cold": 0.33814,
+            "equal": 0.031708
+          },
+          "secPerAccepted": 18.05354576666529,
+          "allTrialSeconds": {
+            "n": 3,
+            "mean": 18.05354576666529,
+            "sampleSD": 3.728315357323891,
+            "min": 13.88262059999397,
+            "max": 21.062519500002963
+          },
+          "allTrialTokens": {
+            "n": 3,
+            "mean": 55768.666666666664,
+            "sampleSD": 13660.974135592722,
+            "min": 47877,
+            "max": 71543
+          },
+          "inferenceSeconds": {
+            "n": 7,
+            "mean": 5.731402914289252,
+            "sampleSD": 1.1164873920413143,
+            "min": 4.7370497999945655,
+            "max": 8.03544750000583
+          },
+          "retrievals": 3,
+          "retrievalSeconds": {
+            "n": 3,
+            "mean": 0.06525259999519524,
+            "sampleSD": 0.02591970828544051,
+            "min": 0.044290499994531274,
+            "max": 0.09423429999151267
+          },
+          "rgSeconds": {
+            "n": 3,
+            "mean": 0.06306933334174876,
+            "sampleSD": 0.026272391240066455,
+            "min": 0.041934400011086836,
+            "max": 0.09248419999494217
+          },
+          "sourceBytes": {
+            "n": 3,
+            "mean": 1259,
+            "sampleSD": 0.0,
+            "min": 1259,
+            "max": 1259
+          },
+          "contractBytes": {
+            "n": 3,
+            "mean": 4018,
+            "sampleSD": 0.0,
+            "min": 4018,
+            "max": 4018
+          },
+          "indexBytes": {
+            "n": 3,
+            "mean": 0,
+            "sampleSD": 0.0,
+            "min": 0,
+            "max": 0
+          },
+          "responseBytes": {
+            "n": 3,
+            "mean": 2146,
+            "sampleSD": 0.0,
+            "min": 2146,
+            "max": 2146
+          },
+          "rootCount": {
+            "n": 3,
+            "mean": 10,
+            "sampleSD": 0.0,
+            "min": 10,
+            "max": 10
+          },
+          "instructionsBytes": 3574,
+          "requiredTextBytes": 3556,
+          "changedAssertions": 174,
+          "regressionAssertions": 444
+        },
+        "100/air": {
+          "assigned": 3,
+          "started": 3,
+          "first": 3,
+          "passed": 3,
+          "retries": 0,
+          "attempts": 3,
+          "failures": {},
+          "threads": 6,
+          "turns": 6,
+          "missingTokenReceipts": 0,
+          "tokens": {
+            "input_tokens": 143351,
+            "cached_input_tokens": 102400,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 420,
+            "reasoning_output_tokens": 0
+          },
+          "tokenPerAccepted": 47923.666666666664,
+          "costsPerAccepted": {
+            "observed": 0.032114,
+            "cold": 0.09696733333333334,
+            "equal": 0.009415333333333333
+          },
+          "observedDoubleOutputPerAccepted": 0.033513999999999995,
+          "totalCosts": {
+            "observed": 0.096342,
+            "cold": 0.290902,
+            "equal": 0.028246
+          },
+          "secPerAccepted": 29.840637566667283,
+          "allTrialSeconds": {
+            "n": 3,
+            "mean": 29.840637566667283,
+            "sampleSD": 15.787700124183726,
+            "min": 12.166355400026077,
+            "max": 42.54640729998937
+          },
+          "allTrialTokens": {
+            "n": 3,
+            "mean": 47923.666666666664,
+            "sampleSD": 5.773502691896257,
+            "min": 47917,
+            "max": 47927
+          },
+          "inferenceSeconds": {
+            "n": 6,
+            "mean": 11.602300566674481,
+            "sampleSD": 8.989034926067474,
+            "min": 4.618187000014586,
+            "max": 24.516647900018143
+          },
+          "retrievals": 3,
+          "retrievalSeconds": {
+            "n": 3,
+            "mean": 0.03965589998794409,
+            "sampleSD": 0.015462502057669941,
+            "min": 0.02630289999069646,
+            "max": 0.05659699998795986
+          },
+          "rgSeconds": {
+            "n": 3,
+            "mean": 0.03742513335115897,
+            "sampleSD": 0.015215211676796531,
+            "min": 0.024272900016512722,
+            "max": 0.05408920001355
+          },
+          "sourceBytes": {
+            "n": 3,
+            "mean": 9703,
+            "sampleSD": 0.0,
+            "min": 9703,
+            "max": 9703
+          },
+          "contractBytes": {
+            "n": 3,
+            "mean": 4018,
+            "sampleSD": 0.0,
+            "min": 4018,
+            "max": 4018
+          },
+          "indexBytes": {
+            "n": 3,
+            "mean": 0,
+            "sampleSD": 0.0,
+            "min": 0,
+            "max": 0
+          },
+          "responseBytes": {
+            "n": 3,
+            "mean": 2140,
+            "sampleSD": 0.0,
+            "min": 2140,
+            "max": 2140
+          },
+          "rootCount": {
+            "n": 3,
+            "mean": 10,
+            "sampleSD": 0.0,
+            "min": 10,
+            "max": 10
+          },
+          "instructionsBytes": 3264,
+          "requiredTextBytes": 3048,
+          "changedAssertions": 174,
+          "regressionAssertions": 444
+        },
+        "100/index": {
+          "assigned": 3,
+          "started": 3,
+          "first": 1,
+          "passed": 1,
+          "retries": 2,
+          "attempts": 5,
+          "failures": {
+            "retrieval": 4
+          },
+          "threads": 6,
+          "turns": 6,
+          "missingTokenReceipts": 0,
+          "tokens": {
+            "input_tokens": 142251,
+            "cached_input_tokens": 115200,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 257,
+            "reasoning_output_tokens": 0
+          },
+          "tokenPerAccepted": 142508.0,
+          "costsPerAccepted": {
+            "observed": 0.068192,
+            "cold": 0.287072,
+            "equal": 0.024416
+          },
+          "observedDoubleOutputPerAccepted": 0.070762,
+          "totalCosts": {
+            "observed": 0.068192,
+            "cold": 0.287072,
+            "equal": 0.024416
+          },
+          "secPerAccepted": 44.449483700009296,
+          "allTrialSeconds": {
+            "n": 3,
+            "mean": 14.816494566669766,
+            "sampleSD": 8.724151782072422,
+            "min": 9.611653200001456,
+            "max": 24.88838940000278
+          },
+          "allTrialTokens": {
+            "n": 3,
+            "mean": 47502.666666666664,
+            "sampleSD": 363.15882659427865,
+            "min": 47291,
+            "max": 47922
+          },
+          "inferenceSeconds": {
+            "n": 6,
+            "mean": 6.706448033335619,
+            "sampleSD": 3.671061459194938,
+            "min": 4.690153300005477,
+            "max": 14.060935500019696
+          },
+          "retrievals": 1,
+          "retrievalSeconds": {
+            "n": 1,
+            "mean": 0.012332999991485849,
+            "sampleSD": null,
+            "min": 0.012332999991485849,
+            "max": 0.012332999991485849
+          },
+          "rgSeconds": {
+            "n": 0,
+            "mean": null,
+            "sampleSD": null,
+            "min": null,
+            "max": null
+          },
+          "sourceBytes": {
+            "n": 1,
+            "mean": 9703,
+            "sampleSD": null,
+            "min": 9703,
+            "max": 9703
+          },
+          "contractBytes": {
+            "n": 1,
+            "mean": 4018,
+            "sampleSD": null,
+            "min": 4018,
+            "max": 4018
+          },
+          "indexBytes": {
+            "n": 1,
+            "mean": 91849,
+            "sampleSD": null,
+            "min": 91849,
+            "max": 91849
+          },
+          "responseBytes": {
+            "n": 1,
+            "mean": 2140,
+            "sampleSD": null,
+            "min": 2140,
+            "max": 2140
+          },
+          "rootCount": {
+            "n": 1,
+            "mean": 10,
+            "sampleSD": null,
+            "min": 10,
+            "max": 10
+          },
+          "instructionsBytes": 3391,
+          "requiredTextBytes": 3048,
+          "changedAssertions": 58,
+          "regressionAssertions": 148
+        }
+      },
+      "ratios": {
+        "cs": {
+          "10": {
+            "secPerAccepted": 1.4244676684005355,
+            "tokenPerAccepted": 1.3338439364716859,
+            "costRatios": {
+              "observed": 0.35707682962258663,
+              "cold": 1.3344995007058984,
+              "equal": 1.3455357786265043
+            }
+          },
+          "100": {
+            "secPerAccepted": 0.8682347973909033,
+            "tokenPerAccepted": 1.1649132090710967,
+            "costRatios": {
+              "observed": 0.3322680893396367,
+              "cold": 1.1643538445645811,
+              "equal": 1.142465950853931
+            }
+          }
+        },
+        "air": {
+          "10": {
+            "secPerAccepted": 1.1273817521245937,
+            "tokenPerAccepted": 1.000076513222876,
+            "costRatios": {
+              "observed": 0.9555418997215882,
+              "cold": 1.000708380902601,
+              "equal": 1.0073184595708398
+            }
+          },
+          "100": {
+            "secPerAccepted": 2.0651691233093303,
+            "tokenPerAccepted": 1.0000347787376709,
+            "costRatios": {
+              "observed": 0.6041159798339562,
+              "cold": 1.0003369967400724,
+              "equal": 1.0034815972715647
+            }
+          }
+        },
+        "index": {
+          "10": {
+            "secPerAccepted": null,
+            "tokenPerAccepted": null,
+            "costRatios": {
+              "observed": null,
+              "cold": null,
+              "equal": null
+            }
+          },
+          "100": {
+            "secPerAccepted": 1.7424730717948687,
+            "tokenPerAccepted": 1.7089544184484764,
+            "costRatios": {
+              "observed": 0.7758860019206001,
+              "cold": 1.7097592643327655,
+              "equal": 1.6625357483317444
+            }
+          }
+        }
+      },
+      "preparation": {
+        "1/cs": {
+          "preparationSeconds": 0.0019237999804317951,
+          "secondsSaved": -4.716032433328412,
+          "timeBreaksEven": null,
+          "estimates": {
+            "observed": {
+              "saving": -0.012163199999999999,
+              "breaksEven": null
+            },
+            "cold": {
+              "saving": -0.07109866666666666,
+              "breaksEven": null
+            },
+            "equal": {
+              "saving": -0.0054346666666666675,
+              "breaksEven": null
+            }
+          }
+        },
+        "1/air": {
+          "preparationSeconds": 0.0019237999804317951,
+          "secondsSaved": -11.059935066659818,
+          "timeBreaksEven": null,
+          "estimates": {
+            "observed": {
+              "saving": -0.034730533333333334,
+              "breaksEven": null
+            },
+            "cold": {
+              "saving": -0.07096733333333333,
+              "breaksEven": null
+            },
+            "equal": {
+              "saving": -0.005303333333333335,
+              "breaksEven": null
+            }
+          }
+        },
+        "100/cs": {
+          "preparationSeconds": 0.07646270000259392,
+          "secondsSaved": -26.395937933344005,
+          "timeBreaksEven": null,
+          "estimates": {
+            "observed": {
+              "saving": -0.043030666666666675,
+              "breaksEven": null
+            },
+            "cold": {
+              "saving": -0.17435866666666666,
+              "breaksEven": null
+            },
+            "equal": {
+              "saving": -0.013846666666666667,
+              "breaksEven": null
+            }
+          }
+        },
+        "100/air": {
+          "preparationSeconds": 0.07646270000259392,
+          "secondsSaved": -14.608846133342013,
+          "timeBreaksEven": null,
+          "estimates": {
+            "observed": {
+              "saving": -0.036078000000000006,
+              "breaksEven": null
+            },
+            "cold": {
+              "saving": -0.19010466666666664,
+              "breaksEven": null
+            },
+            "equal": {
+              "saving": -0.015000666666666667,
+              "breaksEven": null
+            }
+          }
+        }
+      }
+    },
+    {
+      "run": "maintenance-scale-012-literal",
+      "sizes": {
+        "1": {
+          "profiles": 1,
+          "functions": 15,
+          "edges": 6,
+          "airBytes": 9703,
+          "csBytes": 1259,
+          "contractBytes": 4018,
+          "airNodes": 55,
+          "indexSeconds": 0.0050543000106699765,
+          "indexBytes": 958
+        },
+        "10": {
+          "profiles": 10,
+          "functions": 150,
+          "edges": 60,
+          "airBytes": 97005,
+          "csBytes": 12565,
+          "contractBytes": 40168,
+          "airNodes": 550,
+          "indexSeconds": 0.04468319998704828,
+          "indexBytes": 9217
+        },
+        "100": {
+          "profiles": 100,
+          "functions": 1500,
+          "edges": 600,
+          "airBytes": 970136,
+          "csBytes": 125736,
+          "contractBytes": 401710,
+          "airNodes": 5500,
+          "indexSeconds": 0.344128600001568,
+          "indexBytes": 91849
+        }
+      },
+      "wallSeconds": 169.15282449999359,
+      "accountStop": false,
+      "baselines": {
+        "modules": 222,
+        "passed": 222,
+        "matched": 16300,
+        "seconds": 87.01662369997939
+      },
+      "protocol": {
+        "startedAt": "2026-12-25T17:21:19.790048+00:00",
+        "model": "gpt-6.2-sol",
+        "flags": [
+          "exec",
+          "--model",
+          "gpt-6.2-sol",
+          "-c",
+          "forced_login_method=\"chatgpt\"",
+          "-c",
+          "model_provider=\"openai\"",
+          "-c",
+          "model_reasoning_effort=\"low\"",
+          "-c",
+          "web_search=\"disabled\"",
+          "-c",
+          "hide_agent_reasoning=true",
+          "-c",
+          "project_doc_max_bytes=0",
+          "--disable",
+          "memories",
+          "--disable",
+          "shell_tool",
+          "--disable",
+          "plugins",
+          "--disable",
+          "multi_agent_v2",
+          "--ephemeral",
+          "--sandbox",
+          "read-only",
+          "--ignore-user-config",
+          "--ignore-rules",
+          "--skip-git-repo-check",
+          "--color",
+          "never",
+          "--json"
+        ],
+        "workers": 3,
+        "literalFind": true,
+        "software": [
+          "codex-cli 0.168.0",
+          "10.0.405",
+          "ripgrep 16.0.0 (rev 669cb4c755)\n\nfeatures:+pcre2\nsimd(compile):+SSE2,-SSSE3,-AVX2\nsimd(runtime):+SSE2,+SSSE3,+AVX2\n\nPCRE2 10.45 is available (JIT is available)",
+          "6.18.58.1-microsoft-standard-WSL2"
+        ],
+        "revision": "378fbcfe3b254b74192c9eac290c9f6ff5a1803c",
+        "hashes": {
+          "scripts\\experiments\\maintenance-scale\\Build\\bin\\Release\\net10.0\\Build.dll": "cadc7eccb1c24372ad42fc4d88109a5c831231a1ee7bfd69bae0a3837133fba3",
+          "scripts\\run-isolated.sh": "01889f2fec708fcab3c5de6c437774cbfeb28ac5280d306044eca9b147ae2836",
+          "scripts\\experiments\\maintenance-scale\\Guest\\bin\\Release\\net10.0\\AIRSharp.SandboxRunner.dll": "68b172f60a3e9e980a181391b9c8df3be428e17175b208df87e5624356d41978",
+          "scripts\\experiments\\maintenance-scale\\runtime.py": "94b29f00076a92578206231ca6e457113dfbc782d9d573fc21d75709a30e8821",
+          "scripts\\experiments\\maintenance-scale\\experiment.py": "e2cff2608f03d02762296da54afdccaa48b4f1f888692e95ea2a6235154a2671",
+          "scripts\\experiments\\library-economics\\run.py": "2083bff6ef5a38b92ae0fc8ef4223d320ad9a69e80689813dac18ed0171b0657"
+        }
+      },
+      "total": {
+        "assigned": 27,
+        "started": 27,
+        "first": 27,
+        "passed": 27,
+        "retries": 0,
+        "attempts": 27,
+        "failures": {},
+        "threads": 54,
+        "turns": 54,
+        "missingTokenReceipts": 0,
+        "tokens": {
+          "input_tokens": 1290489,
+          "cached_input_tokens": 1149440,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 3364,
+          "reasoning_output_tokens": 0
+        },
+        "tokenPerAccepted": 47920.48148148148,
+        "costsPerAccepted": {
+          "observed": 0.015951185185185186,
+          "cold": 0.0968377037037037,
+          "equal": 0.009285703703703704
+        },
+        "observedDoubleOutputPerAccepted": 0.01719711111111111,
+        "totalCosts": {
+          "observed": 0.430682,
+          "cold": 2.614618,
+          "equal": 0.250714
+        },
+        "secPerAccepted": 18.63338409259881,
+        "allTrialSeconds": {
+          "n": 27,
+          "mean": 18.63338409259881,
+          "sampleSD": 10.383281335810066,
+          "min": 11.06681469999603,
+          "max": 40.49350090001826
+        },
+        "allTrialTokens": {
+          "n": 27,
+          "mean": 47920.48148148148,
+          "sampleSD": 20.364694884058483,
+          "min": 47880,
+          "max": 47943
+        },
+        "inferenceSeconds": {
+          "n": 54,
+          "mean": 7.455418685181131,
+          "sampleSD": 5.486529669121751,
+          "min": 4.354036399978213,
+          "max": 27.530104799981927
+        },
+        "retrievals": 27,
+        "retrievalSeconds": {
+          "n": 27,
+          "mean": 0.023624585183656396,
+          "sampleSD": 0.01857249437931519,
+          "min": 0.0027362000255379826,
+          "max": 0.08944979999796487
+        },
+        "rgSeconds": {
+          "n": 18,
+          "mean": 0.031468499998380944,
+          "sampleSD": 0.015077802019794024,
+          "min": 0.02117060002638027,
+          "max": 0.08689289999892935
+        },
+        "sourceBytes": {
+          "n": 27,
+          "mean": 6888.333333333333,
+          "sampleSD": 4056.366392190467,
+          "min": 1259,
+          "max": 9703
+        },
+        "contractBytes": {
+          "n": 27,
+          "mean": 4018,
+          "sampleSD": 0.0,
+          "min": 4018,
+          "max": 4018
+        },
+        "indexBytes": {
+          "n": 27,
+          "mean": 11336,
+          "sampleSD": 29152.580549452352,
+          "min": 0,
+          "max": 91849
+        },
+        "responseBytes": {
+          "n": 27,
+          "mean": 2142,
+          "sampleSD": 2.8823067684915684,
+          "min": 2140,
+          "max": 2146
+        },
+        "rootCount": {
+          "n": 27,
+          "mean": 10,
+          "sampleSD": 0.0,
+          "min": 10,
+          "max": 10
+        },
+        "instructionsBytes": 31320,
+        "requiredTextBytes": 27432,
+        "changedAssertions": 1566,
+        "regressionAssertions": 3186
+      },
+      "cells": {
+        "1/cs": {
+          "assigned": 3,
+          "started": 3,
+          "first": 3,
+          "passed": 3,
+          "retries": 0,
+          "attempts": 3,
+          "failures": {},
+          "threads": 6,
+          "turns": 6,
+          "missingTokenReceipts": 0,
+          "tokens": {
+            "input_tokens": 143267,
+            "cached_input_tokens": 138240,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 411,
+            "reasoning_output_tokens": 0
+          },
+          "tokenPerAccepted": 47892.666666666664,
+          "costsPerAccepted": {
+            "observed": 0.009329333333333334,
+            "cold": 0.09688133333333333,
+            "equal": 0.009329333333333334
+          },
+          "observedDoubleOutputPerAccepted": 0.010699333333333333,
+          "totalCosts": {
+            "observed": 0.027988,
+            "cold": 0.290644,
+            "equal": 0.027988
+          },
+          "secPerAccepted": 13.522176166676218,
+          "allTrialSeconds": {
+            "n": 3,
+            "mean": 13.522176166676218,
+            "sampleSD": 0.9025220012156316,
+            "min": 12.961137300007977,
+            "max": 14.563269400008721
+          },
+          "allTrialTokens": {
+            "n": 3,
+            "mean": 47892.666666666664,
+            "sampleSD": 11.015141094572204,
+            "min": 47880,
+            "max": 47900
+          },
+          "inferenceSeconds": {
+            "n": 6,
+            "mean": 5.731594533324824,
+            "sampleSD": 1.0262364934064316,
+            "min": 4.473624899983406,
+            "max": 7.32562930000131
+          },
+          "retrievals": 3,
+          "retrievalSeconds": {
+            "n": 3,
+            "mean": 0.02847046666041327,
+            "sampleSD": 0.005978835463353079,
+            "min": 0.02245540000149049,
+            "max": 0.034412399982102215
+          },
+          "rgSeconds": {
+            "n": 3,
+            "mean": 0.026610499994906906,
+            "sampleSD": 0.00585931690305905,
+            "min": 0.02117060002638027,
+            "max": 0.03281429997878149
+          },
+          "sourceBytes": {
+            "n": 3,
+            "mean": 1259,
+            "sampleSD": 0.0,
+            "min": 1259,
+            "max": 1259
+          },
+          "contractBytes": {
+            "n": 3,
+            "mean": 4018,
+            "sampleSD": 0.0,
+            "min": 4018,
+            "max": 4018
+          },
+          "indexBytes": {
+            "n": 3,
+            "mean": 0,
+            "sampleSD": 0.0,
+            "min": 0,
+            "max": 0
+          },
+          "responseBytes": {
+            "n": 3,
+            "mean": 2146,
+            "sampleSD": 0.0,
+            "min": 2146,
+            "max": 2146
+          },
+          "rootCount": {
+            "n": 3,
+            "mean": 10,
+            "sampleSD": 0.0,
+            "min": 10,
+            "max": 10
+          },
+          "instructionsBytes": 3075,
+          "requiredTextBytes": 3048,
+          "changedAssertions": 174,
+          "regressionAssertions": 174
+        },
+        "1/air": {
+          "assigned": 3,
+          "started": 3,
+          "first": 3,
+          "passed": 3,
+          "retries": 0,
+          "attempts": 3,
+          "failures": {},
+          "threads": 6,
+          "turns": 6,
+          "missingTokenReceipts": 0,
+          "tokens": {
+            "input_tokens": 143379,
+            "cached_input_tokens": 56320,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 432,
+            "reasoning_output_tokens": 0
+          },
+          "tokenPerAccepted": 47937.0,
+          "costsPerAccepted": {
+            "observed": 0.06135666666666667,
+            "cold": 0.097026,
+            "equal": 0.009474
+          },
+          "observedDoubleOutputPerAccepted": 0.06279666666666667,
+          "totalCosts": {
+            "observed": 0.18407,
+            "cold": 0.291078,
+            "equal": 0.028422
+          },
+          "secPerAccepted": 13.709356933337403,
+          "allTrialSeconds": {
+            "n": 3,
+            "mean": 13.709356933337403,
+            "sampleSD": 0.7876091748274333,
+            "min": 13.013126399979228,
+            "max": 14.564202400011709
+          },
+          "allTrialTokens": {
+            "n": 3,
+            "mean": 47937,
+            "sampleSD": 4.0,
+            "min": 47933,
+            "max": 47941
+          },
+          "inferenceSeconds": {
+            "n": 6,
+            "mean": 6.081368949991884,
+            "sampleSD": 0.9546461752303437,
+            "min": 4.732046999997692,
+            "max": 7.16526929999236
+          },
+          "retrievals": 3,
+          "retrievalSeconds": {
+            "n": 3,
+            "mean": 0.02902659999866349,
+            "sampleSD": 0.0049739733534158006,
+            "min": 0.0241321999928914,
+            "max": 0.0340765000146348
+          },
+          "rgSeconds": {
+            "n": 3,
+            "mean": 0.02762580000368568,
+            "sampleSD": 0.004938773240418396,
+            "min": 0.0227768000040669,
+            "max": 0.03264970000600442
+          },
+          "sourceBytes": {
+            "n": 3,
+            "mean": 9703,
+            "sampleSD": 0.0,
+            "min": 9703,
+            "max": 9703
+          },
+          "contractBytes": {
+            "n": 3,
+            "mean": 4018,
+            "sampleSD": 0.0,
+            "min": 4018,
+            "max": 4018
+          },
+          "indexBytes": {
+            "n": 3,
+            "mean": 0,
+            "sampleSD": 0.0,
+            "min": 0,
+            "max": 0
+          },
+          "responseBytes": {
+            "n": 3,
+            "mean": 2140,
+            "sampleSD": 0.0,
+            "min": 2140,
+            "max": 2140
+          },
+          "rootCount": {
+            "n": 3,
+            "mean": 10,
+            "sampleSD": 0.0,
+            "min": 10,
+            "max": 10
+          },
+          "instructionsBytes": 3426,
+          "requiredTextBytes": 3048,
+          "changedAssertions": 174,
+          "regressionAssertions": 174
+        },
+        "1/index": {
+          "assigned": 3,
+          "started": 3,
+          "first": 3,
+          "passed": 3,
+          "retries": 0,
+          "attempts": 3,
+          "failures": {},
+          "threads": 6,
+          "turns": 6,
+          "missingTokenReceipts": 0,
+          "tokens": {
+            "input_tokens": 143503,
+            "cached_input_tokens": 138240,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 258,
+            "reasoning_output_tokens": 0
+          },
+          "tokenPerAccepted": 47920.333333333336,
+          "costsPerAccepted": {
+            "observed": 0.008976666666666666,
+            "cold": 0.09652866666666667,
+            "equal": 0.008976666666666666
+          },
+          "observedDoubleOutputPerAccepted": 0.009836666666666667,
+          "totalCosts": {
+            "observed": 0.02693,
+            "cold": 0.289586,
+            "equal": 0.02693
+          },
+          "secPerAccepted": 11.791301566670882,
+          "allTrialSeconds": {
+            "n": 3,
+            "mean": 11.791301566670882,
+            "sampleSD": 1.0444120704190616,
+            "min": 11.06681469999603,
+            "max": 12.988491500000237
+          },
+          "allTrialTokens": {
+            "n": 3,
+            "mean": 47920.333333333336,
+            "sampleSD": 3.0550504633038935,
+            "min": 47917,
+            "max": 47923
+          },
+          "inferenceSeconds": {
+            "n": 6,
+            "mean": 5.295063583340379,
+            "sampleSD": 0.5249775910637594,
+            "min": 4.724917699990328,
+            "max": 6.033672199991997
+          },
+          "retrievals": 3,
+          "retrievalSeconds": {
+            "n": 3,
+            "mean": 0.003399333324826633,
+            "sampleSD": 0.000594362721966024,
+            "min": 0.0027984000043943524,
+            "max": 0.00398689997382462
+          },
+          "rgSeconds": {
+            "n": 0,
+            "mean": null,
+            "sampleSD": null,
+            "min": null,
+            "max": null
+          },
+          "sourceBytes": {
+            "n": 3,
+            "mean": 9703,
+            "sampleSD": 0.0,
+            "min": 9703,
+            "max": 9703
+          },
+          "contractBytes": {
+            "n": 3,
+            "mean": 4018,
+            "sampleSD": 0.0,
+            "min": 4018,
+            "max": 4018
+          },
+          "indexBytes": {
+            "n": 3,
+            "mean": 958,
+            "sampleSD": 0.0,
+            "min": 958,
+            "max": 958
+          },
+          "responseBytes": {
+            "n": 3,
+            "mean": 2140,
+            "sampleSD": 0.0,
+            "min": 2140,
+            "max": 2140
+          },
+          "rootCount": {
+            "n": 3,
+            "mean": 10,
+            "sampleSD": 0.0,
+            "min": 10,
+            "max": 10
+          },
+          "instructionsBytes": 3939,
+          "requiredTextBytes": 3048,
+          "changedAssertions": 174,
+          "regressionAssertions": 174
+        },
+        "10/cs": {
+          "assigned": 3,
+          "started": 3,
+          "first": 3,
+          "passed": 3,
+          "retries": 0,
+          "attempts": 3,
+          "failures": {},
+          "threads": 6,
+          "turns": 6,
+          "missingTokenReceipts": 0,
+          "tokens": {
+            "input_tokens": 143271,
+            "cached_input_tokens": 125440,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 403,
+            "reasoning_output_tokens": 0
+          },
+          "tokenPerAccepted": 47891.333333333336,
+          "costsPerAccepted": {
+            "observed": 0.017412,
+            "cold": 0.09685733333333334,
+            "equal": 0.009305333333333334
+          },
+          "observedDoubleOutputPerAccepted": 0.018755333333333336,
+          "totalCosts": {
+            "observed": 0.052236000000000005,
+            "cold": 0.290572,
+            "equal": 0.027916
+          },
+          "secPerAccepted": 22.280448200016206,
+          "allTrialSeconds": {
+            "n": 3,
+            "mean": 22.280448200016206,
+            "sampleSD": 15.273586917731782,
+            "min": 12.543876500014449,
+            "max": 39.88379730001907
+          },
+          "allTrialTokens": {
+            "n": 3,
+            "mean": 47891.333333333336,
+            "sampleSD": 12.741009902410928,
+            "min": 47883,
+            "max": 47906
+          },
+          "inferenceSeconds": {
+            "n": 6,
+            "mean": 9.070980349992169,
+            "sampleSD": 8.910368862420455,
+            "min": 4.400276000000304,
+            "max": 27.193302099971334
+          },
+          "retrievals": 3,
+          "retrievalSeconds": {
+            "n": 3,
+            "mean": 0.028978099998009082,
+            "sampleSD": 0.006602238032141692,
+            "min": 0.022234800009755418,
+            "max": 0.03542959998594597
+          },
+          "rgSeconds": {
+            "n": 3,
+            "mean": 0.02767103334190324,
+            "sampleSD": 0.006316924708206228,
+            "min": 0.021279400010826066,
+            "max": 0.03391050000209361
+          },
+          "sourceBytes": {
+            "n": 3,
+            "mean": 1259,
+            "sampleSD": 0.0,
+            "min": 1259,
+            "max": 1259
+          },
+          "contractBytes": {
+            "n": 3,
+            "mean": 4018,
+            "sampleSD": 0.0,
+            "min": 4018,
+            "max": 4018
+          },
+          "indexBytes": {
+            "n": 3,
+            "mean": 0,
+            "sampleSD": 0.0,
+            "min": 0,
+            "max": 0
+          },
+          "responseBytes": {
+            "n": 3,
+            "mean": 2146,
+            "sampleSD": 0.0,
+            "min": 2146,
+            "max": 2146
+          },
+          "rootCount": {
+            "n": 3,
+            "mean": 10,
+            "sampleSD": 0.0,
+            "min": 10,
+            "max": 10
+          },
+          "instructionsBytes": 3075,
+          "requiredTextBytes": 3048,
+          "changedAssertions": 174,
+          "regressionAssertions": 444
+        },
+        "10/air": {
+          "assigned": 3,
+          "started": 3,
+          "first": 3,
+          "passed": 3,
+          "retries": 0,
+          "attempts": 3,
+          "failures": {},
+          "threads": 6,
+          "turns": 6,
+          "missingTokenReceipts": 0,
+          "tokens": {
+            "input_tokens": 143389,
+            "cached_input_tokens": 138240,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 432,
+            "reasoning_output_tokens": 0
+          },
+          "tokenPerAccepted": 47940.333333333336,
+          "costsPerAccepted": {
+            "observed": 0.009480666666666667,
+            "cold": 0.09703266666666667,
+            "equal": 0.009480666666666667
+          },
+          "observedDoubleOutputPerAccepted": 0.010920666666666667,
+          "totalCosts": {
+            "observed": 0.028442,
+            "cold": 0.291098,
+            "equal": 0.028442
+          },
+          "secPerAccepted": 21.793601733341347,
+          "allTrialSeconds": {
+            "n": 3,
+            "mean": 21.793601733341347,
+            "sampleSD": 13.719995141116955,
+            "min": 13.793134200008353,
+            "max": 37.63582250001491
+          },
+          "allTrialTokens": {
+            "n": 3,
+            "mean": 47940.333333333336,
+            "sampleSD": 2.309401076758503,
+            "min": 47939,
+            "max": 47943
+          },
+          "inferenceSeconds": {
+            "n": 6,
+            "mean": 9.091848783335687,
+            "sampleSD": 7.6748415061824105,
+            "min": 4.607270400010748,
+            "max": 24.60206930001732
+          },
+          "retrievals": 3,
+          "retrievalSeconds": {
+            "n": 3,
+            "mean": 0.0276790666684974,
+            "sampleSD": 0.006450795633833594,
+            "min": 0.022800800012191758,
+            "max": 0.034993100009160116
+          },
+          "rgSeconds": {
+            "n": 3,
+            "mean": 0.026193566659154992,
+            "sampleSD": 0.0062663428213773015,
+            "min": 0.021557700005359948,
+            "max": 0.03332279997994192
+          },
+          "sourceBytes": {
+            "n": 3,
+            "mean": 9703,
+            "sampleSD": 0.0,
+            "min": 9703,
+            "max": 9703
+          },
+          "contractBytes": {
+            "n": 3,
+            "mean": 4018,
+            "sampleSD": 0.0,
+            "min": 4018,
+            "max": 4018
+          },
+          "indexBytes": {
+            "n": 3,
+            "mean": 0,
+            "sampleSD": 0.0,
+            "min": 0,
+            "max": 0
+          },
+          "responseBytes": {
+            "n": 3,
+            "mean": 2140,
+            "sampleSD": 0.0,
+            "min": 2140,
+            "max": 2140
+          },
+          "rootCount": {
+            "n": 3,
+            "mean": 10,
+            "sampleSD": 0.0,
+            "min": 10,
+            "max": 10
+          },
+          "instructionsBytes": 3426,
+          "requiredTextBytes": 3048,
+          "changedAssertions": 174,
+          "regressionAssertions": 444
+        },
+        "10/index": {
+          "assigned": 3,
+          "started": 3,
+          "first": 3,
+          "passed": 3,
+          "retries": 0,
+          "attempts": 3,
+          "failures": {},
+          "threads": 6,
+          "turns": 6,
+          "missingTokenReceipts": 0,
+          "tokens": {
+            "input_tokens": 143507,
+            "cached_input_tokens": 138240,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 292,
+            "reasoning_output_tokens": 0
+          },
+          "tokenPerAccepted": 47933.0,
+          "costsPerAccepted": {
+            "observed": 0.009092666666666667,
+            "cold": 0.09664466666666667,
+            "equal": 0.009092666666666667
+          },
+          "observedDoubleOutputPerAccepted": 0.010066,
+          "totalCosts": {
+            "observed": 0.027278,
+            "cold": 0.289934,
+            "equal": 0.027278
+          },
+          "secPerAccepted": 21.78299596668027,
+          "allTrialSeconds": {
+            "n": 3,
+            "mean": 21.78299596668027,
+            "sampleSD": 16.20405259961389,
+            "min": 12.33248330000788,
+            "max": 40.49350090001826
+          },
+          "allTrialTokens": {
+            "n": 3,
+            "mean": 47933,
+            "sampleSD": 2.6457513110645907,
+            "min": 47930,
+            "max": 47935
+          },
+          "inferenceSeconds": {
+            "n": 6,
+            "mean": 8.884462949984785,
+            "sampleSD": 9.144273370025104,
+            "min": 4.354036399978213,
+            "max": 27.530104799981927
+          },
+          "retrievals": 3,
+          "retrievalSeconds": {
+            "n": 3,
+            "mean": 0.00332420000146764,
+            "sampleSD": 0.0005326703181117098,
+            "min": 0.0027362000255379826,
+            "max": 0.003774499986320734
+          },
+          "rgSeconds": {
+            "n": 0,
+            "mean": null,
+            "sampleSD": null,
+            "min": null,
+            "max": null
+          },
+          "sourceBytes": {
+            "n": 3,
+            "mean": 9703,
+            "sampleSD": 0.0,
+            "min": 9703,
+            "max": 9703
+          },
+          "contractBytes": {
+            "n": 3,
+            "mean": 4018,
+            "sampleSD": 0.0,
+            "min": 4018,
+            "max": 4018
+          },
+          "indexBytes": {
+            "n": 3,
+            "mean": 9217,
+            "sampleSD": 0.0,
+            "min": 9217,
+            "max": 9217
+          },
+          "responseBytes": {
+            "n": 3,
+            "mean": 2140,
+            "sampleSD": 0.0,
+            "min": 2140,
+            "max": 2140
+          },
+          "rootCount": {
+            "n": 3,
+            "mean": 10,
+            "sampleSD": 0.0,
+            "min": 10,
+            "max": 10
+          },
+          "instructionsBytes": 3939,
+          "requiredTextBytes": 3048,
+          "changedAssertions": 174,
+          "regressionAssertions": 444
+        },
+        "100/cs": {
+          "assigned": 3,
+          "started": 3,
+          "first": 3,
+          "passed": 3,
+          "retries": 0,
+          "attempts": 3,
+          "failures": {},
+          "threads": 6,
+          "turns": 6,
+          "missingTokenReceipts": 0,
+          "tokens": {
+            "input_tokens": 143277,
+            "cached_input_tokens": 138240,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 424,
+            "reasoning_output_tokens": 0
+          },
+          "tokenPerAccepted": 47900.333333333336,
+          "costsPerAccepted": {
+            "observed": 0.009379333333333333,
+            "cold": 0.09693133333333333,
+            "equal": 0.009379333333333333
+          },
+          "observedDoubleOutputPerAccepted": 0.010792666666666666,
+          "totalCosts": {
+            "observed": 0.028138,
+            "cold": 0.290794,
+            "equal": 0.028138
+          },
+          "secPerAccepted": 20.648391333331045,
+          "allTrialSeconds": {
+            "n": 3,
+            "mean": 20.648391333331045,
+            "sampleSD": 11.997339646426445,
+            "min": 12.121558200014988,
+            "max": 34.36728229999426
+          },
+          "allTrialTokens": {
+            "n": 3,
+            "mean": 47900.333333333336,
+            "sampleSD": 4.725815626252609,
+            "min": 47895,
+            "max": 47904
+          },
+          "inferenceSeconds": {
+            "n": 6,
+            "mean": 8.04635071666174,
+            "sampleSD": 5.632688982273675,
+            "min": 4.492596299998695,
+            "max": 19.355227499996545
+          },
+          "retrievals": 3,
+          "retrievalSeconds": {
+            "n": 3,
+            "mean": 0.03398686666817715,
+            "sampleSD": 0.011438943733463656,
+            "min": 0.025574600003892556,
+            "max": 0.047011999995447695
+          },
+          "rgSeconds": {
+            "n": 3,
+            "mean": 0.03240539999872757,
+            "sampleSD": 0.011207336797460775,
+            "min": 0.024095800006762147,
+            "max": 0.04515190000529401
+          },
+          "sourceBytes": {
+            "n": 3,
+            "mean": 1259,
+            "sampleSD": 0.0,
+            "min": 1259,
+            "max": 1259
+          },
+          "contractBytes": {
+            "n": 3,
+            "mean": 4018,
+            "sampleSD": 0.0,
+            "min": 4018,
+            "max": 4018
+          },
+          "indexBytes": {
+            "n": 3,
+            "mean": 0,
+            "sampleSD": 0.0,
+            "min": 0,
+            "max": 0
+          },
+          "responseBytes": {
+            "n": 3,
+            "mean": 2146,
+            "sampleSD": 0.0,
+            "min": 2146,
+            "max": 2146
+          },
+          "rootCount": {
+            "n": 3,
+            "mean": 10,
+            "sampleSD": 0.0,
+            "min": 10,
+            "max": 10
+          },
+          "instructionsBytes": 3075,
+          "requiredTextBytes": 3048,
+          "changedAssertions": 174,
+          "regressionAssertions": 444
+        },
+        "100/air": {
+          "assigned": 3,
+          "started": 3,
+          "first": 3,
+          "passed": 3,
+          "retries": 0,
+          "attempts": 3,
+          "failures": {},
+          "threads": 6,
+          "turns": 6,
+          "missingTokenReceipts": 0,
+          "tokens": {
+            "input_tokens": 143391,
+            "cached_input_tokens": 138240,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 432,
+            "reasoning_output_tokens": 0
+          },
+          "tokenPerAccepted": 47941.0,
+          "costsPerAccepted": {
+            "observed": 0.009481999999999999,
+            "cold": 0.09703400000000001,
+            "equal": 0.009481999999999999
+          },
+          "observedDoubleOutputPerAccepted": 0.010922000000000001,
+          "totalCosts": {
+            "observed": 0.028446,
+            "cold": 0.291102,
+            "equal": 0.028446
+          },
+          "secPerAccepted": 21.547317100000026,
+          "allTrialSeconds": {
+            "n": 3,
+            "mean": 21.547317100000026,
+            "sampleSD": 13.454493467778653,
+            "min": 12.922946499980753,
+            "max": 37.05050630000187
+          },
+          "allTrialTokens": {
+            "n": 3,
+            "mean": 47941,
+            "sampleSD": 2.0,
+            "min": 47939,
+            "max": 47943
+          },
+          "inferenceSeconds": {
+            "n": 6,
+            "mean": 7.834973516665438,
+            "sampleSD": 5.096539980134293,
+            "min": 5.10849519999465,
+            "max": 18.17975809998461
+          },
+          "retrievals": 3,
+          "retrievalSeconds": {
+            "n": 3,
+            "mean": 0.05054763332979443,
+            "sampleSD": 0.03377713616377578,
+            "min": 0.028675600013229996,
+            "max": 0.08944979999796487
+          },
+          "rgSeconds": {
+            "n": 3,
+            "mean": 0.048304699991907306,
+            "sampleSD": 0.03348837876291221,
+            "min": 0.026846199994906783,
+            "max": 0.08689289999892935
+          },
+          "sourceBytes": {
+            "n": 3,
+            "mean": 9703,
+            "sampleSD": 0.0,
+            "min": 9703,
+            "max": 9703
+          },
+          "contractBytes": {
+            "n": 3,
+            "mean": 4018,
+            "sampleSD": 0.0,
+            "min": 4018,
+            "max": 4018
+          },
+          "indexBytes": {
+            "n": 3,
+            "mean": 0,
+            "sampleSD": 0.0,
+            "min": 0,
+            "max": 0
+          },
+          "responseBytes": {
+            "n": 3,
+            "mean": 2140,
+            "sampleSD": 0.0,
+            "min": 2140,
+            "max": 2140
+          },
+          "rootCount": {
+            "n": 3,
+            "mean": 10,
+            "sampleSD": 0.0,
+            "min": 10,
+            "max": 10
+          },
+          "instructionsBytes": 3426,
+          "requiredTextBytes": 3048,
+          "changedAssertions": 174,
+          "regressionAssertions": 444
+        },
+        "100/index": {
+          "assigned": 3,
+          "started": 3,
+          "first": 3,
+          "passed": 3,
+          "retries": 0,
+          "attempts": 3,
+          "failures": {},
+          "threads": 6,
+          "turns": 6,
+          "missingTokenReceipts": 0,
+          "tokens": {
+            "input_tokens": 143505,
+            "cached_input_tokens": 138240,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 280,
+            "reasoning_output_tokens": 0
+          },
+          "tokenPerAccepted": 47928.333333333336,
+          "costsPerAccepted": {
+            "observed": 0.009051333333333333,
+            "cold": 0.09660333333333333,
+            "equal": 0.009051333333333333
+          },
+          "observedDoubleOutputPerAccepted": 0.009984666666666668,
+          "totalCosts": {
+            "observed": 0.027153999999999998,
+            "cold": 0.28981,
+            "equal": 0.027153999999999998
+          },
+          "secPerAccepted": 20.624867833335884,
+          "allTrialSeconds": {
+            "n": 3,
+            "mean": 20.624867833335884,
+            "sampleSD": 13.02385127654898,
+            "min": 12.654407599999104,
+            "max": 35.65430570000899
+          },
+          "allTrialTokens": {
+            "n": 3,
+            "mean": 47928.333333333336,
+            "sampleSD": 6.3508529610858835,
+            "min": 47921,
+            "max": 47932
+          },
+          "inferenceSeconds": {
+            "n": 6,
+            "mean": 7.0621247833332745,
+            "sampleSD": 4.027150514377349,
+            "min": 4.973814199998742,
+            "max": 15.227559799997834
+          },
+          "retrievals": 3,
+          "retrievalSeconds": {
+            "n": 3,
+            "mean": 0.007209000003058463,
+            "sampleSD": 0.005930827617889294,
+            "min": 0.0030200000037439167,
+            "max": 0.013995399989653379
+          },
+          "rgSeconds": {
+            "n": 0,
+            "mean": null,
+            "sampleSD": null,
+            "min": null,
+            "max": null
+          },
+          "sourceBytes": {
+            "n": 3,
+            "mean": 9703,
+            "sampleSD": 0.0,
+            "min": 9703,
+            "max": 9703
+          },
+          "contractBytes": {
+            "n": 3,
+            "mean": 4018,
+            "sampleSD": 0.0,
+            "min": 4018,
+            "max": 4018
+          },
+          "indexBytes": {
+            "n": 3,
+            "mean": 91849,
+            "sampleSD": 0.0,
+            "min": 91849,
+            "max": 91849
+          },
+          "responseBytes": {
+            "n": 3,
+            "mean": 2140,
+            "sampleSD": 0.0,
+            "min": 2140,
+            "max": 2140
+          },
+          "rootCount": {
+            "n": 3,
+            "mean": 10,
+            "sampleSD": 0.0,
+            "min": 10,
+            "max": 10
+          },
+          "instructionsBytes": 3939,
+          "requiredTextBytes": 3048,
+          "changedAssertions": 174,
+          "regressionAssertions": 444
+        }
+      },
+      "ratios": {
+        "cs": {
+          "10": {
+            "secPerAccepted": 1.647696933199532,
+            "tokenPerAccepted": 0.9999721599688193,
+            "costRatios": {
+              "observed": 1.8663713019865658,
+              "cold": 0.9997522742599194,
+              "equal": 0.9974274689152495
+            }
+          },
+          "100": {
+            "secPerAccepted": 1.5270020948415486,
+            "tokenPerAccepted": 1.0001600801792898,
+            "costRatios": {
+              "observed": 1.005359439759897,
+              "cold": 1.0005160952918346,
+              "equal": 1.005359439759897
+            }
+          }
+        },
+        "air": {
+          "10": {
+            "secPerAccepted": 1.5896881115076429,
+            "tokenPerAccepted": 1.000069535710064,
+            "costRatios": {
+              "observed": 0.15451730319986962,
+              "cold": 1.0000687101051953,
+              "equal": 1.0007036802476954
+            }
+          },
+          "100": {
+            "secPerAccepted": 1.571723400650752,
+            "tokenPerAccepted": 1.0000834428520766,
+            "costRatios": {
+              "observed": 0.15453903406312813,
+              "cold": 1.0000824521262344,
+              "equal": 1.0008444162972345
+            }
+          }
+        },
+        "index": {
+          "10": {
+            "secPerAccepted": 1.847378412257029,
+            "tokenPerAccepted": 1.0002643275992793,
+            "costRatios": {
+              "observed": 1.0129223913850727,
+              "cold": 1.0012017155525474,
+              "equal": 1.0129223913850727
+            }
+          },
+          "100": {
+            "secPerAccepted": 1.749159557722943,
+            "tokenPerAccepted": 1.0001669437469132,
+            "costRatios": {
+              "observed": 1.008317861121426,
+              "cold": 1.0007735180568123,
+              "equal": 1.008317861121426
+            }
+          }
+        }
+      },
+      "preparation": {
+        "1/cs": {
+          "preparationSeconds": 0.0050543000106699765,
+          "secondsSaved": 1.730874600005336,
+          "timeBreaksEven": 1,
+          "estimates": {
+            "observed": {
+              "saving": 0.0003526666666666678,
+              "breaksEven": 1
+            },
+            "cold": {
+              "saving": 0.0003526666666666678,
+              "breaksEven": 1
+            },
+            "equal": {
+              "saving": 0.0003526666666666678,
+              "breaksEven": 1
+            }
+          }
+        },
+        "1/air": {
+          "preparationSeconds": 0.0050543000106699765,
+          "secondsSaved": 1.9180553666665219,
+          "timeBreaksEven": 1,
+          "estimates": {
+            "observed": {
+              "saving": 0.05238,
+              "breaksEven": 1
+            },
+            "cold": {
+              "saving": 0.0004973333333333357,
+              "breaksEven": 1
+            },
+            "equal": {
+              "saving": 0.000497333333333334,
+              "breaksEven": 1
+            }
+          }
+        },
+        "10/cs": {
+          "preparationSeconds": 0.04468319998704828,
+          "secondsSaved": 0.4974522333359346,
+          "timeBreaksEven": 1,
+          "estimates": {
+            "observed": {
+              "saving": 0.008319333333333333,
+              "breaksEven": 1
+            },
+            "cold": {
+              "saving": 0.00021266666666666656,
+              "breaksEven": 4
+            },
+            "equal": {
+              "saving": 0.00021266666666666656,
+              "breaksEven": 4
+            }
+          }
+        },
+        "10/air": {
+          "preparationSeconds": 0.04468319998704828,
+          "secondsSaved": 0.010605766661075933,
+          "timeBreaksEven": 5,
+          "estimates": {
+            "observed": {
+              "saving": 0.00038799999999999946,
+              "breaksEven": 2
+            },
+            "cold": {
+              "saving": 0.00038799999999999946,
+              "breaksEven": 2
+            },
+            "equal": {
+              "saving": 0.00038799999999999946,
+              "breaksEven": 2
+            }
+          }
+        },
+        "100/cs": {
+          "preparationSeconds": 0.344128600001568,
+          "secondsSaved": 0.02352349999516079,
+          "timeBreaksEven": 15,
+          "estimates": {
+            "observed": {
+              "saving": 0.00032800000000000017,
+              "breaksEven": 18
+            },
+            "cold": {
+              "saving": 0.00032799999999999496,
+              "breaksEven": 18
+            },
+            "equal": {
+              "saving": 0.00032800000000000017,
+              "breaksEven": 18
+            }
+          }
+        },
+        "100/air": {
+          "preparationSeconds": 0.344128600001568,
+          "secondsSaved": 0.9224492666641417,
+          "timeBreaksEven": 1,
+          "estimates": {
+            "observed": {
+              "saving": 0.000430666666666666,
+              "breaksEven": 14
+            },
+            "cold": {
+              "saving": 0.0004306666666666764,
+              "breaksEven": 14
+            },
+            "equal": {
+              "saving": 0.000430666666666666,
+              "breaksEven": 14
+            }
+          }
+        }
+      }
+    }
+  ]
+}

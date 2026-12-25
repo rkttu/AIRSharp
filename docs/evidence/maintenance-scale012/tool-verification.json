@@ -1,0 +1,3548 @@
+{
+  "index": {
+    "command": [
+      "C:\\Users\\rkttu\\AppData\\Local\\Python\\pythoncore-3.15-64\\python.exe",
+      "-B",
+      "D:\\Projects\\AIRSharp\\scripts\\air_context.py",
+      "index",
+      "D:\\Projects\\AIRSharp\\artifacts\\maintenance-scale-012-verified\\tmpnsjhdagr\\catalog",
+      "--index",
+      "D:\\Projects\\AIRSharp\\artifacts\\maintenance-scale-012-verified\\tmpnsjhdagr\\index.json"
+    ],
+    "exit": 0,
+    "output": {
+      "status": "ok",
+      "sha256": "dce43b24a2be8206f797dbba69634595ba66814d5c6239c8904f72f2b8eb9127",
+      "bytes": 958
+    },
+    "stderr": ""
+  },
+  "closure": {
+    "command": [
+      "C:\\Users\\rkttu\\AppData\\Local\\Python\\pythoncore-3.15-64\\python.exe",
+      "-B",
+      "D:\\Projects\\AIRSharp\\scripts\\air_context.py",
+      "query",
+      "D:\\Projects\\AIRSharp\\artifacts\\maintenance-scale-012-verified\\tmpnsjhdagr\\catalog",
+      "--index",
+      "D:\\Projects\\AIRSharp\\artifacts\\maintenance-scale-012-verified\\tmpnsjhdagr\\index.json",
+      "--index-sha256",
+      "dce43b24a2be8206f797dbba69634595ba66814d5c6239c8904f72f2b8eb9127",
+      "--profile",
+      "metro_partner",
+      "--read",
+      "rate",
+      "shipping",
+      "coupon",
+      "vat_numerator"
+    ],
+    "exit": 0,
+    "output": {
+      "context": {
+        "profile": "metro_partner",
+        "roots": [
+          "rate",
+          "shipping",
+          "coupon",
+          "vat_numerator"
+        ],
+        "entries": [
+          {
+            "signature": {
+              "id": "rate",
+              "name": "Rate",
+              "parameters": [
+                {
+                  "id": "tier",
+                  "type": "i32"
+                }
+              ],
+              "returns": "i32",
+              "effects": [],
+              "allowedFailures": []
+            },
+            "body": {
+              "id": "x7",
+              "op": "if",
+              "condition": {
+                "id": "x3",
+                "op": "eq",
+                "left": {
+                  "id": "x1",
+                  "op": "arg",
+                  "parameter": "tier"
+                },
+                "right": {
+                  "id": "x2",
+                  "op": "const",
+                  "type": "i32",
+                  "value": 2
+                }
+              },
+              "then": {
+                "id": "x4",
+                "op": "const",
+                "type": "i32",
+                "value": 15
+              },
+              "else": {
+                "id": "x6",
+                "op": "call",
+                "function": "standard_rate",
+                "args": [
+                  {
+                    "id": "x5",
+                    "op": "arg",
+                    "parameter": "tier"
+                  }
+                ]
+              }
+            },
+            "directDependencies": [
+              "standard_rate"
+            ]
+          },
+          {
+            "signature": {
+              "id": "standard_rate",
+              "name": "StandardRate",
+              "parameters": [
+                {
+                  "id": "tier",
+                  "type": "i32"
+                }
+              ],
+              "returns": "i32",
+              "effects": [],
+              "allowedFailures": []
+            },
+            "body": {
+              "id": "x33",
+              "op": "if",
+              "condition": {
+                "id": "x30",
+                "op": "eq",
+                "left": {
+                  "id": "x28",
+                  "op": "arg",
+                  "parameter": "tier"
+                },
+                "right": {
+                  "id": "x29",
+                  "op": "const",
+                  "type": "i32",
+                  "value": 1
+                }
+              },
+              "then": {
+                "id": "x31",
+                "op": "const",
+                "type": "i32",
+                "value": 5
+              },
+              "else": {
+                "id": "x32",
+                "op": "const",
+                "type": "i32",
+                "value": 0
+              }
+            },
+            "directDependencies": []
+          },
+          {
+            "signature": {
+              "id": "shipping",
+              "name": "Shipping",
+              "parameters": [
+                {
+                  "id": "amount",
+                  "type": "i32"
+                }
+              ],
+              "returns": "i32",
+              "effects": [],
+              "allowedFailures": []
+            },
+            "body": {
+              "id": "x22",
+              "op": "if",
+              "condition": {
+                "id": "x19",
+                "op": "lt",
+                "left": {
+                  "id": "x17",
+                  "op": "arg",
+                  "parameter": "amount"
+                },
+                "right": {
+                  "id": "x18",
+                  "op": "call",
+                  "function": "free_limit",
+                  "args": []
+                }
+              },
+              "then": {
+                "id": "x20",
+                "op": "call",
+                "function": "delivery_fee",
+                "args": []
+              },
+              "else": {
+                "id": "x21",
+                "op": "const",
+                "type": "i32",
+                "value": 0
+              }
+            },
+            "directDependencies": [
+              "delivery_fee",
+              "free_limit"
+            ]
+          },
+          {
+            "signature": {
+              "id": "delivery_fee",
+              "name": "DeliveryFee",
+              "parameters": [],
+              "returns": "i32",
+              "effects": [],
+              "allowedFailures": []
+            },
+            "body": {
+              "id": "x36",
+              "op": "const",
+              "type": "i32",
+              "value": 3000
+            },
+            "directDependencies": []
+          },
+          {
+            "signature": {
+              "id": "free_limit",
+              "name": "FreeLimit",
+              "parameters": [],
+              "returns": "i32",
+              "effects": [],
+              "allowedFailures": []
+            },
+            "body": {
+              "id": "x37",
+              "op": "const",
+              "type": "i32",
+              "value": 100000
+            },
+            "directDependencies": []
+          },
+          {
+            "signature": {
+              "id": "coupon",
+              "name": "Coupon",
+              "parameters": [
+                {
+                  "id": "amount",
+                  "type": "i32"
+                },
+                {
+                  "id": "coupon",
+                  "type": "bool"
+                }
+              ],
+              "returns": "i32",
+              "effects": [],
+              "allowedFailures": []
+            },
+            "body": {
+              "id": "x16",
+              "op": "if",
+              "condition": {
+                "id": "x8",
+                "op": "arg",
+                "parameter": "coupon"
+              },
+              "then": {
+                "id": "x14",
+                "op": "if",
+                "condition": {
+                  "id": "x11",
+                  "op": "lt",
+                  "left": {
+                    "id": "x9",
+                    "op": "arg",
+                    "parameter": "amount"
+                  },
+                  "right": {
+                    "id": "x10",
+                    "op": "call",
+                    "function": "coupon_floor",
+                    "args": []
+                  }
+                },
+                "then": {
+                  "id": "x12",
+                  "op": "const",
+                  "type": "i32",
+                  "value": 0
+                },
+                "else": {
+                  "id": "x13",
+                  "op": "call",
+                  "function": "coupon_credit",
+                  "args": []
+                }
+              },
+              "else": {
+                "id": "x15",
+                "op": "const",
+                "type": "i32",
+                "value": 0
+              }
+            },
+            "directDependencies": [
+              "coupon_credit",
+              "coupon_floor"
+            ]
+          },
+          {
+            "signature": {
+              "id": "coupon_credit",
+              "name": "CouponCredit",
+              "parameters": [],
+              "returns": "i32",
+              "effects": [],
+              "allowedFailures": []
+            },
+            "body": {
+              "id": "x35",
+              "op": "const",
+              "type": "i32",
+              "value": 3000
+            },
+            "directDependencies": []
+          },
+          {
+            "signature": {
+              "id": "coupon_floor",
+              "name": "CouponFloor",
+              "parameters": [],
+              "returns": "i32",
+              "effects": [],
+              "allowedFailures": []
+            },
+            "body": {
+              "id": "x34",
+              "op": "const",
+              "type": "i32",
+              "value": 50000
+            },
+            "directDependencies": []
+          },
+          {
+            "signature": {
+              "id": "vat_numerator",
+              "name": "VatNumerator",
+              "parameters": [
+                {
+                  "id": "amount",
+                  "type": "i32"
+                },
+                {
+                  "id": "delivery",
+                  "type": "i32"
+                }
+              ],
+              "returns": "i32",
+              "effects": [],
+              "allowedFailures": [
+                "overflow"
+              ]
+            },
+            "body": {
+              "id": "x27",
+              "op": "mul",
+              "left": {
+                "id": "x25",
+                "op": "add",
+                "left": {
+                  "id": "x23",
+                  "op": "arg",
+                  "parameter": "amount"
+                },
+                "right": {
+                  "id": "x24",
+                  "op": "arg",
+                  "parameter": "delivery"
+                }
+              },
+              "right": {
+                "id": "x26",
+                "op": "call",
+                "function": "vat_rate",
+                "args": []
+              }
+            },
+            "directDependencies": [
+              "vat_rate"
+            ]
+          },
+          {
+            "signature": {
+              "id": "vat_rate",
+              "name": "VatRate",
+              "parameters": [],
+              "returns": "i32",
+              "effects": [],
+              "allowedFailures": []
+            },
+            "body": {
+              "id": "x38",
+              "op": "const",
+              "type": "i32",
+              "value": 10
+            },
+            "directDependencies": []
+          }
+        ]
+      },
+      "reads": {
+        "paths": [
+          "rules_8e5a933974.air.json",
+          "rules_8e5a933974.contract.json"
+        ],
+        "sourceBytes": 9703,
+        "contractBytes": 4018
+      }
+    },
+    "stderr": ""
+  },
+  "rootsOnly": {
+    "command": [
+      "C:\\Users\\rkttu\\AppData\\Local\\Python\\pythoncore-3.15-64\\python.exe",
+      "-B",
+      "D:\\Projects\\AIRSharp\\scripts\\air_context.py",
+      "query",
+      "D:\\Projects\\AIRSharp\\artifacts\\maintenance-scale-012-verified\\tmpnsjhdagr\\catalog",
+      "--index",
+      "D:\\Projects\\AIRSharp\\artifacts\\maintenance-scale-012-verified\\tmpnsjhdagr\\index.json",
+      "--index-sha256",
+      "dce43b24a2be8206f797dbba69634595ba66814d5c6239c8904f72f2b8eb9127",
+      "--profile",
+      "metro_partner",
+      "--read",
+      "rate",
+      "shipping",
+      "coupon",
+      "vat_numerator",
+      "--without-dependencies"
+    ],
+    "exit": 0,
+    "output": {
+      "context": {
+        "profile": "metro_partner",
+        "roots": [
+          "rate",
+          "shipping",
+          "coupon",
+          "vat_numerator"
+        ],
+        "entries": [
+          {
+            "signature": {
+              "id": "rate",
+              "name": "Rate",
+              "parameters": [
+                {
+                  "id": "tier",
+                  "type": "i32"
+                }
+              ],
+              "returns": "i32",
+              "effects": [],
+              "allowedFailures": []
+            },
+            "body": {
+              "id": "x7",
+              "op": "if",
+              "condition": {
+                "id": "x3",
+                "op": "eq",
+                "left": {
+                  "id": "x1",
+                  "op": "arg",
+                  "parameter": "tier"
+                },
+                "right": {
+                  "id": "x2",
+                  "op": "const",
+                  "type": "i32",
+                  "value": 2
+                }
+              },
+              "then": {
+                "id": "x4",
+                "op": "const",
+                "type": "i32",
+                "value": 15
+              },
+              "else": {
+                "id": "x6",
+                "op": "call",
+                "function": "standard_rate",
+                "args": [
+                  {
+                    "id": "x5",
+                    "op": "arg",
+                    "parameter": "tier"
+                  }
+                ]
+              }
+            },
+            "directDependencies": [
+              "standard_rate"
+            ]
+          },
+          {
+            "signature": {
+              "id": "shipping",
+              "name": "Shipping",
+              "parameters": [
+                {
+                  "id": "amount",
+                  "type": "i32"
+                }
+              ],
+              "returns": "i32",
+              "effects": [],
+              "allowedFailures": []
+            },
+            "body": {
+              "id": "x22",
+              "op": "if",
+              "condition": {
+                "id": "x19",
+                "op": "lt",
+                "left": {
+                  "id": "x17",
+                  "op": "arg",
+                  "parameter": "amount"
+                },
+                "right": {
+                  "id": "x18",
+                  "op": "call",
+                  "function": "free_limit",
+                  "args": []
+                }
+              },
+              "then": {
+                "id": "x20",
+                "op": "call",
+                "function": "delivery_fee",
+                "args": []
+              },
+              "else": {
+                "id": "x21",
+                "op": "const",
+                "type": "i32",
+                "value": 0
+              }
+            },
+            "directDependencies": [
+              "delivery_fee",
+              "free_limit"
+            ]
+          },
+          {
+            "signature": {
+              "id": "coupon",
+              "name": "Coupon",
+              "parameters": [
+                {
+                  "id": "amount",
+                  "type": "i32"
+                },
+                {
+                  "id": "coupon",
+                  "type": "bool"
+                }
+              ],
+              "returns": "i32",
+              "effects": [],
+              "allowedFailures": []
+            },
+            "body": {
+              "id": "x16",
+              "op": "if",
+              "condition": {
+                "id": "x8",
+                "op": "arg",
+                "parameter": "coupon"
+              },
+              "then": {
+                "id": "x14",
+                "op": "if",
+                "condition": {
+                  "id": "x11",
+                  "op": "lt",
+                  "left": {
+                    "id": "x9",
+                    "op": "arg",
+                    "parameter": "amount"
+                  },
+                  "right": {
+                    "id": "x10",
+                    "op": "call",
+                    "function": "coupon_floor",
+                    "args": []
+                  }
+                },
+                "then": {
+                  "id": "x12",
+                  "op": "const",
+                  "type": "i32",
+                  "value": 0
+                },
+                "else": {
+                  "id": "x13",
+                  "op": "call",
+                  "function": "coupon_credit",
+                  "args": []
+                }
+              },
+              "else": {
+                "id": "x15",
+                "op": "const",
+                "type": "i32",
+                "value": 0
+              }
+            },
+            "directDependencies": [
+              "coupon_credit",
+              "coupon_floor"
+            ]
+          },
+          {
+            "signature": {
+              "id": "vat_numerator",
+              "name": "VatNumerator",
+              "parameters": [
+                {
+                  "id": "amount",
+                  "type": "i32"
+                },
+                {
+                  "id": "delivery",
+                  "type": "i32"
+                }
+              ],
+              "returns": "i32",
+              "effects": [],
+              "allowedFailures": [
+                "overflow"
+              ]
+            },
+            "body": {
+              "id": "x27",
+              "op": "mul",
+              "left": {
+                "id": "x25",
+                "op": "add",
+                "left": {
+                  "id": "x23",
+                  "op": "arg",
+                  "parameter": "amount"
+                },
+                "right": {
+                  "id": "x24",
+                  "op": "arg",
+                  "parameter": "delivery"
+                }
+              },
+              "right": {
+                "id": "x26",
+                "op": "call",
+                "function": "vat_rate",
+                "args": []
+              }
+            },
+            "directDependencies": [
+              "vat_rate"
+            ]
+          }
+        ]
+      },
+      "reads": {
+        "paths": [
+          "rules_8e5a933974.air.json",
+          "rules_8e5a933974.contract.json"
+        ],
+        "sourceBytes": 9703,
+        "contractBytes": 4018
+      }
+    },
+    "stderr": ""
+  },
+  "wrongHash": {
+    "command": [
+      "C:\\Users\\rkttu\\AppData\\Local\\Python\\pythoncore-3.15-64\\python.exe",
+      "-B",
+      "D:\\Projects\\AIRSharp\\scripts\\air_context.py",
+      "query",
+      "D:\\Projects\\AIRSharp\\artifacts\\maintenance-scale-012-verified\\tmpnsjhdagr\\catalog",
+      "--index",
+      "D:\\Projects\\AIRSharp\\artifacts\\maintenance-scale-012-verified\\tmpnsjhdagr\\index.json",
+      "--index-sha256",
+      "0000000000000000000000000000000000000000000000000000000000000000",
+      "--profile",
+      "metro_partner",
+      "--read",
+      "rate",
+      "shipping",
+      "coupon",
+      "vat_numerator"
+    ],
+    "exit": 2,
+    "output": {
+      "status": "error",
+      "code": "CONTEXT2001",
+      "message": "The index SHA-256 did not match the approved catalog."
+    },
+    "stderr": ""
+  },
+  "unknownRoot": {
+    "command": [
+      "C:\\Users\\rkttu\\AppData\\Local\\Python\\pythoncore-3.15-64\\python.exe",
+      "-B",
+      "D:\\Projects\\AIRSharp\\scripts\\air_context.py",
+      "query",
+      "D:\\Projects\\AIRSharp\\artifacts\\maintenance-scale-012-verified\\tmpnsjhdagr\\catalog",
+      "--index",
+      "D:\\Projects\\AIRSharp\\artifacts\\maintenance-scale-012-verified\\tmpnsjhdagr\\index.json",
+      "--index-sha256",
+      "dce43b24a2be8206f797dbba69634595ba66814d5c6239c8904f72f2b8eb9127",
+      "--profile",
+      "metro_partner",
+      "--read",
+      "missing"
+    ],
+    "exit": 2,
+    "output": {
+      "status": "error",
+      "code": "CONTEXT1002",
+      "message": "Unknown context root or dependency."
+    },
+    "stderr": ""
+  },
+  "duplicateRoots": {
+    "command": [
+      "C:\\Users\\rkttu\\AppData\\Local\\Python\\pythoncore-3.15-64\\python.exe",
+      "-B",
+      "D:\\Projects\\AIRSharp\\scripts\\air_context.py",
+      "query",
+      "D:\\Projects\\AIRSharp\\artifacts\\maintenance-scale-012-verified\\tmpnsjhdagr\\catalog",
+      "--index",
+      "D:\\Projects\\AIRSharp\\artifacts\\maintenance-scale-012-verified\\tmpnsjhdagr\\index.json",
+      "--index-sha256",
+      "dce43b24a2be8206f797dbba69634595ba66814d5c6239c8904f72f2b8eb9127",
+      "--profile",
+      "metro_partner",
+      "--read",
+      "rate",
+      "rate"
+    ],
+    "exit": 2,
+    "output": {
+      "status": "error",
+      "code": "CONTEXT1001",
+      "message": "Expected distinct context roots."
+    },
+    "stderr": ""
+  },
+  "existingDestination": {
+    "command": [
+      "C:\\Users\\rkttu\\AppData\\Local\\Python\\pythoncore-3.15-64\\python.exe",
+      "-B",
+      "D:\\Projects\\AIRSharp\\scripts\\air_context.py",
+      "index",
+      "D:\\Projects\\AIRSharp\\artifacts\\maintenance-scale-012-verified\\tmpnsjhdagr\\catalog",
+      "--index",
+      "D:\\Projects\\AIRSharp\\artifacts\\maintenance-scale-012-verified\\tmpnsjhdagr\\index.json"
+    ],
+    "exit": 2,
+    "output": {
+      "status": "error",
+      "code": "POL2004",
+      "message": "Output already exists."
+    },
+    "stderr": ""
+  },
+  "staleSource": {
+    "command": [
+      "C:\\Users\\rkttu\\AppData\\Local\\Python\\pythoncore-3.15-64\\python.exe",
+      "-B",
+      "D:\\Projects\\AIRSharp\\scripts\\air_context.py",
+      "query",
+      "D:\\Projects\\AIRSharp\\artifacts\\maintenance-scale-012-verified\\tmpnsjhdagr\\catalog",
+      "--index",
+      "D:\\Projects\\AIRSharp\\artifacts\\maintenance-scale-012-verified\\tmpnsjhdagr\\index.json",
+      "--index-sha256",
+      "dce43b24a2be8206f797dbba69634595ba66814d5c6239c8904f72f2b8eb9127",
+      "--profile",
+      "metro_partner",
+      "--read",
+      "rate",
+      "shipping",
+      "coupon",
+      "vat_numerator"
+    ],
+    "exit": 2,
+    "output": {
+      "status": "error",
+      "code": "POL2002",
+      "message": "Trusted file SHA-256 is absent or does not match."
+    },
+    "stderr": ""
+  },
+  "staleContract": {
+    "command": [
+      "C:\\Users\\rkttu\\AppData\\Local\\Python\\pythoncore-3.15-64\\python.exe",
+      "-B",
+      "D:\\Projects\\AIRSharp\\scripts\\air_context.py",
+      "query",
+      "D:\\Projects\\AIRSharp\\artifacts\\maintenance-scale-012-verified\\tmpnsjhdagr\\catalog",
+      "--index",
+      "D:\\Projects\\AIRSharp\\artifacts\\maintenance-scale-012-verified\\tmpnsjhdagr\\index.json",
+      "--index-sha256",
+      "dce43b24a2be8206f797dbba69634595ba66814d5c6239c8904f72f2b8eb9127",
+      "--profile",
+      "metro_partner",
+      "--read",
+      "rate",
+      "shipping",
+      "coupon",
+      "vat_numerator"
+    ],
+    "exit": 2,
+    "output": {
+      "status": "error",
+      "code": "POL2002",
+      "message": "Trusted file SHA-256 is absent or does not match."
+    },
+    "stderr": ""
+  },
+  "escape": {
+    "command": [
+      "C:\\Users\\rkttu\\AppData\\Local\\Python\\pythoncore-3.15-64\\python.exe",
+      "-B",
+      "D:\\Projects\\AIRSharp\\scripts\\air_context.py",
+      "query",
+      "D:\\Projects\\AIRSharp\\artifacts\\maintenance-scale-012-verified\\tmpnsjhdagr\\catalog",
+      "--index",
+      "D:\\Projects\\AIRSharp\\artifacts\\maintenance-scale-012-verified\\tmpnsjhdagr\\index.json",
+      "--index-sha256",
+      "f94d753a68283b700a5bbc1a5c3c14b184f0564ebb0479824b2524dc61800f46",
+      "--profile",
+      "metro_partner",
+      "--read",
+      "rate",
+      "shipping",
+      "coupon",
+      "vat_numerator"
+    ],
+    "exit": 2,
+    "output": {
+      "status": "error",
+      "code": "CONTEXT1001",
+      "message": "Catalog path left its authorized root."
+    },
+    "stderr": ""
+  },
+  "sameContext": {
+    "entries": 10,
+    "equal": true
+  },
+  "foreignCsCall": {
+    "rejected": true,
+    "error": "C# edit includes an unsupported token or call"
+  },
+  "foreignAirCall": {
+    "rejected": true,
+    "error": "Unknown expression operator or library call."
+  },
+  "wrongLocalType": {
+    "rejected": true,
+    "error": "SetConstant requires the original scalar type."
+  },
+  "wrongPolicy": {
+    "build": {
+      "exit": 0,
+      "stdout": "f53ad8de4b50e7557cc309ebf50b0b6aaebf4b6fbb0a75b2a2852b9939b9142d\r\n",
+      "stderr": "",
+      "seconds": 0.39457649999530986
+    },
+    "ok": false,
+    "dllSha256": "f53ad8de4b50e7557cc309ebf50b0b6aaebf4b6fbb0a75b2a2852b9939b9142d",
+    "isolation": {
+      "call": {
+        "exit": 0,
+        "stdout": "[{\"line\":0,\"subtotal\":0,\"rate\":0,\"discount\":0,\"coupon\":0,\"shipping\":3000,\"vat\":300,\"total\":3300},{\"line\":0,\"subtotal\":0,\"rate\":5,\"discount\":0,\"coupon\":0,\"shipping\":3000,\"vat\":300,\"total\":3300},{\"line\":0,\"subtotal\":0,\"rate\":15,\"discount\":0,\"coupon\":0,\"shipping\":3000,\"vat\":300,\"total\":3300},{\"line\":0,\"subtotal\":0,\"rate\":15,\"discount\":0,\"coupon\":0,\"shipping\":3000,\"vat\":300,\"total\":3300},{\"line\":49999,\"subtotal\":49999,\"rate\":0,\"discount\":0,\"coupon\":0,\"shipping\":3000,\"vat\":5300,\"total\":58299},{\"line\":49999,\"subtotal\":49999,\"rate\":5,\"discount\":2500,\"coupon\":0,\"shipping\":3000,\"vat\":5050,\"total\":55549},{\"line\":49999,\"subtotal\":49999,\"rate\":15,\"discount\":7500,\"coupon\":0,\"shipping\":3000,\"vat\":4550,\"total\":50049},{\"line\":49999,\"subtotal\":49999,\"rate\":15,\"discount\":7500,\"coupon\":0,\"shipping\":3000,\"vat\":4550,\"total\":50049},{\"line\":50000,\"subtotal\":50000,\"rate\":0,\"discount\":0,\"coupon\":3000,\"shipping\":3000,\"vat\":5000,\"total\":55000},{\"line\":50000,\"subtotal\":50000,\"rate\":5,\"discount\":2500,\"coupon\":0,\"shipping\":3000,\"vat\":5050,\"total\":55550},{\"line\":50000,\"subtotal\":50000,\"rate\":15,\"discount\":7500,\"coupon\":0,\"shipping\":3000,\"vat\":4550,\"total\":50050},{\"line\":50000,\"subtotal\":50000,\"rate\":15,\"discount\":7500,\"coupon\":0,\"shipping\":3000,\"vat\":4550,\"total\":50050},{\"line\":99999,\"subtotal\":99999,\"rate\":0,\"discount\":0,\"coupon\":3000,\"shipping\":3000,\"vat\":10000,\"total\":109999},{\"line\":99999,\"subtotal\":99999,\"rate\":5,\"discount\":5000,\"coupon\":3000,\"shipping\":3000,\"vat\":9500,\"total\":104499},{\"line\":99999,\"subtotal\":99999,\"rate\":15,\"discount\":15000,\"coupon\":0,\"shipping\":3000,\"vat\":8800,\"total\":96799},{\"line\":99999,\"subtotal\":99999,\"rate\":15,\"discount\":15000,\"coupon\":3000,\"shipping\":3000,\"vat\":8500,\"total\":93499},{\"line\":100000,\"subtotal\":100000,\"rate\":0,\"discount\":0,\"coupon\":3000,\"shipping\":3000,\"vat\":10000,\"total\":110000},{\"line\":100000,\"subtotal\":100000,\"rate\":5,\"discount\":5000,\"coupon\":3000,\"shipping\":3000,\"vat\":9500,\"total\":104500},{\"line\":100000,\"subtotal\":100000,\"rate\":15,\"discount\":15000,\"coupon\":0,\"shipping\":3000,\"vat\":8800,\"total\":96800},{\"line\":100000,\"subtotal\":100000,\"rate\":15,\"discount\":15000,\"coupon\":3000,\"shipping\":3000,\"vat\":8500,\"total\":93500},{\"line\":119999,\"subtotal\":119999,\"rate\":0,\"discount\":0,\"coupon\":3000,\"shipping\":0,\"vat\":11700,\"total\":128699},{\"line\":119999,\"subtotal\":119999,\"rate\":5,\"discount\":6000,\"coupon\":3000,\"shipping\":0,\"vat\":11100,\"total\":122099},{\"line\":119999,\"subtotal\":119999,\"rate\":15,\"discount\":18000,\"coupon\":0,\"shipping\":0,\"vat\":10200,\"total\":112199},{\"line\":119999,\"subtotal\":119999,\"rate\":15,\"discount\":18000,\"coupon\":3000,\"shipping\":3000,\"vat\":10200,\"total\":112199},{\"line\":120000,\"subtotal\":120000,\"rate\":0,\"discount\":0,\"coupon\":3000,\"shipping\":0,\"vat\":11700,\"total\":128700},{\"line\":120000,\"subtotal\":120000,\"rate\":5,\"discount\":6000,\"coupon\":3000,\"shipping\":0,\"vat\":11100,\"total\":122100},{\"line\":120000,\"subtotal\":120000,\"rate\":15,\"discount\":18000,\"coupon\":0,\"shipping\":0,\"vat\":10200,\"total\":112200},{\"line\":120000,\"subtotal\":120000,\"rate\":15,\"discount\":18000,\"coupon\":3000,\"shipping\":3000,\"vat\":10200,\"total\":112200},{\"line\":150000,\"subtotal\":150000,\"rate\":0,\"discount\":0,\"coupon\":3000,\"shipping\":0,\"vat\":14700,\"total\":161700},{\"line\":150000,\"subtotal\":150000,\"rate\":5,\"discount\":7500,\"coupon\":3000,\"shipping\":0,\"vat\":13950,\"total\":153450},{\"line\":150000,\"subtotal\":150000,\"rate\":15,\"discount\":22500,\"coupon\":0,\"shipping\":0,\"vat\":12750,\"total\":140250},{\"line\":150000,\"subtotal\":150000,\"rate\":15,\"discount\":22500,\"coupon\":3000,\"shipping\":0,\"vat\":12450,\"total\":136950},{\"line\":152003,\"subtotal\":152003,\"rate\":0,\"discount\":0,\"coupon\":3000,\"shipping\":0,\"vat\":14900,\"total\":163903},{\"line\":152003,\"subtotal\":152003,\"rate\":5,\"discount\":7600,\"coupon\":3000,\"shipping\":0,\"vat\":14140,\"total\":155543},{\"line\":152003,\"subtotal\":152003,\"rate\":15,\"discount\":22800,\"coupon\":0,\"shipping\":0,\"vat\":12920,\"total\":142123},{\"line\":152003,\"subtotal\":152003,\"rate\":15,\"discount\":22800,\"coupon\":3000,\"shipping\":0,\"vat\":12620,\"total\":138823},{\"value\":0},{\"value\":0},{\"value\":0},{\"value\":0},{\"value\":0},{\"value\":0},{\"value\":3000},{\"value\":0},{\"value\":3000},{\"value\":0},{\"value\":3000},{\"value\":50000},{\"value\":3000},{\"value\":3000},{\"value\":100000},{\"value\":10},{\"value\":5},{\"failure\":\"overflow\"},{\"failure\":\"overflow\"},{\"value\":30420},{\"value\":30000},{\"failure\":\"overflow\"}]\n",
+        "stderr": "",
+        "seconds": 6.198094599996693
+      },
+      "count": 58,
+      "matched": 17,
+      "ok": false,
+      "differences": [
+        {
+          "case": 1,
+          "method": "$quote",
+          "args": [
+            0,
+            1,
+            0,
+            true
+          ],
+          "expected": {
+            "line": 0,
+            "subtotal": 0,
+            "rate": 0,
+            "discount": 0,
+            "coupon": 0,
+            "shipping": 3000,
+            "vat": 0,
+            "total": 3000
+          },
+          "actual": {
+            "line": 0,
+            "subtotal": 0,
+            "rate": 0,
+            "discount": 0,
+            "coupon": 0,
+            "shipping": 3000,
+            "vat": 300,
+            "total": 3300
+          }
+        },
+        {
+          "case": 2,
+          "method": "$quote",
+          "args": [
+            0,
+            1,
+            1,
+            true
+          ],
+          "expected": {
+            "line": 0,
+            "subtotal": 0,
+            "rate": 5,
+            "discount": 0,
+            "coupon": 0,
+            "shipping": 3000,
+            "vat": 0,
+            "total": 3000
+          },
+          "actual": {
+            "line": 0,
+            "subtotal": 0,
+            "rate": 5,
+            "discount": 0,
+            "coupon": 0,
+            "shipping": 3000,
+            "vat": 300,
+            "total": 3300
+          }
+        },
+        {
+          "case": 3,
+          "method": "$quote",
+          "args": [
+            0,
+            1,
+            2,
+            false
+          ],
+          "expected": {
+            "line": 0,
+            "subtotal": 0,
+            "rate": 18,
+            "discount": 0,
+            "coupon": 0,
+            "shipping": 3000,
+            "vat": 0,
+            "total": 3000
+          },
+          "actual": {
+            "line": 0,
+            "subtotal": 0,
+            "rate": 15,
+            "discount": 0,
+            "coupon": 0,
+            "shipping": 3000,
+            "vat": 300,
+            "total": 3300
+          }
+        },
+        {
+          "case": 4,
+          "method": "$quote",
+          "args": [
+            0,
+            1,
+            2,
+            true
+          ],
+          "expected": {
+            "line": 0,
+            "subtotal": 0,
+            "rate": 18,
+            "discount": 0,
+            "coupon": 0,
+            "shipping": 3000,
+            "vat": 0,
+            "total": 3000
+          },
+          "actual": {
+            "line": 0,
+            "subtotal": 0,
+            "rate": 15,
+            "discount": 0,
+            "coupon": 0,
+            "shipping": 3000,
+            "vat": 300,
+            "total": 3300
+          }
+        },
+        {
+          "case": 5,
+          "method": "$quote",
+          "args": [
+            49999,
+            1,
+            0,
+            true
+          ],
+          "expected": {
+            "line": 49999,
+            "subtotal": 49999,
+            "rate": 0,
+            "discount": 0,
+            "coupon": 0,
+            "shipping": 3000,
+            "vat": 5000,
+            "total": 57999
+          },
+          "actual": {
+            "line": 49999,
+            "subtotal": 49999,
+            "rate": 0,
+            "discount": 0,
+            "coupon": 0,
+            "shipping": 3000,
+            "vat": 5300,
+            "total": 58299
+          }
+        },
+        {
+          "case": 6,
+          "method": "$quote",
+          "args": [
+            49999,
+            1,
+            1,
+            true
+          ],
+          "expected": {
+            "line": 49999,
+            "subtotal": 49999,
+            "rate": 5,
+            "discount": 2500,
+            "coupon": 0,
+            "shipping": 3000,
+            "vat": 4750,
+            "total": 55249
+          },
+          "actual": {
+            "line": 49999,
+            "subtotal": 49999,
+            "rate": 5,
+            "discount": 2500,
+            "coupon": 0,
+            "shipping": 3000,
+            "vat": 5050,
+            "total": 55549
+          }
+        },
+        {
+          "case": 7,
+          "method": "$quote",
+          "args": [
+            49999,
+            1,
+            2,
+            false
+          ],
+          "expected": {
+            "line": 49999,
+            "subtotal": 49999,
+            "rate": 18,
+            "discount": 9000,
+            "coupon": 0,
+            "shipping": 3000,
+            "vat": 4100,
+            "total": 48099
+          },
+          "actual": {
+            "line": 49999,
+            "subtotal": 49999,
+            "rate": 15,
+            "discount": 7500,
+            "coupon": 0,
+            "shipping": 3000,
+            "vat": 4550,
+            "total": 50049
+          }
+        },
+        {
+          "case": 8,
+          "method": "$quote",
+          "args": [
+            49999,
+            1,
+            2,
+            true
+          ],
+          "expected": {
+            "line": 49999,
+            "subtotal": 49999,
+            "rate": 18,
+            "discount": 9000,
+            "coupon": 0,
+            "shipping": 3000,
+            "vat": 4100,
+            "total": 48099
+          },
+          "actual": {
+            "line": 49999,
+            "subtotal": 49999,
+            "rate": 15,
+            "discount": 7500,
+            "coupon": 0,
+            "shipping": 3000,
+            "vat": 4550,
+            "total": 50049
+          }
+        },
+        {
+          "case": 9,
+          "method": "$quote",
+          "args": [
+            50000,
+            1,
+            0,
+            true
+          ],
+          "expected": {
+            "line": 50000,
+            "subtotal": 50000,
+            "rate": 0,
+            "discount": 0,
+            "coupon": 3000,
+            "shipping": 3000,
+            "vat": 4700,
+            "total": 54700
+          },
+          "actual": {
+            "line": 50000,
+            "subtotal": 50000,
+            "rate": 0,
+            "discount": 0,
+            "coupon": 3000,
+            "shipping": 3000,
+            "vat": 5000,
+            "total": 55000
+          }
+        },
+        {
+          "case": 10,
+          "method": "$quote",
+          "args": [
+            50000,
+            1,
+            1,
+            true
+          ],
+          "expected": {
+            "line": 50000,
+            "subtotal": 50000,
+            "rate": 5,
+            "discount": 2500,
+            "coupon": 0,
+            "shipping": 3000,
+            "vat": 4750,
+            "total": 55250
+          },
+          "actual": {
+            "line": 50000,
+            "subtotal": 50000,
+            "rate": 5,
+            "discount": 2500,
+            "coupon": 0,
+            "shipping": 3000,
+            "vat": 5050,
+            "total": 55550
+          }
+        },
+        {
+          "case": 11,
+          "method": "$quote",
+          "args": [
+            50000,
+            1,
+            2,
+            false
+          ],
+          "expected": {
+            "line": 50000,
+            "subtotal": 50000,
+            "rate": 18,
+            "discount": 9000,
+            "coupon": 0,
+            "shipping": 3000,
+            "vat": 4100,
+            "total": 48100
+          },
+          "actual": {
+            "line": 50000,
+            "subtotal": 50000,
+            "rate": 15,
+            "discount": 7500,
+            "coupon": 0,
+            "shipping": 3000,
+            "vat": 4550,
+            "total": 50050
+          }
+        },
+        {
+          "case": 12,
+          "method": "$quote",
+          "args": [
+            50000,
+            1,
+            2,
+            true
+          ],
+          "expected": {
+            "line": 50000,
+            "subtotal": 50000,
+            "rate": 18,
+            "discount": 9000,
+            "coupon": 0,
+            "shipping": 3000,
+            "vat": 4100,
+            "total": 48100
+          },
+          "actual": {
+            "line": 50000,
+            "subtotal": 50000,
+            "rate": 15,
+            "discount": 7500,
+            "coupon": 0,
+            "shipping": 3000,
+            "vat": 4550,
+            "total": 50050
+          }
+        },
+        {
+          "case": 13,
+          "method": "$quote",
+          "args": [
+            99999,
+            1,
+            0,
+            true
+          ],
+          "expected": {
+            "line": 99999,
+            "subtotal": 99999,
+            "rate": 0,
+            "discount": 0,
+            "coupon": 3000,
+            "shipping": 3000,
+            "vat": 9700,
+            "total": 109699
+          },
+          "actual": {
+            "line": 99999,
+            "subtotal": 99999,
+            "rate": 0,
+            "discount": 0,
+            "coupon": 3000,
+            "shipping": 3000,
+            "vat": 10000,
+            "total": 109999
+          }
+        },
+        {
+          "case": 14,
+          "method": "$quote",
+          "args": [
+            99999,
+            1,
+            1,
+            true
+          ],
+          "expected": {
+            "line": 99999,
+            "subtotal": 99999,
+            "rate": 5,
+            "discount": 5000,
+            "coupon": 3000,
+            "shipping": 3000,
+            "vat": 9200,
+            "total": 104199
+          },
+          "actual": {
+            "line": 99999,
+            "subtotal": 99999,
+            "rate": 5,
+            "discount": 5000,
+            "coupon": 3000,
+            "shipping": 3000,
+            "vat": 9500,
+            "total": 104499
+          }
+        },
+        {
+          "case": 15,
+          "method": "$quote",
+          "args": [
+            99999,
+            1,
+            2,
+            false
+          ],
+          "expected": {
+            "line": 99999,
+            "subtotal": 99999,
+            "rate": 18,
+            "discount": 18000,
+            "coupon": 0,
+            "shipping": 3000,
+            "vat": 8200,
+            "total": 93199
+          },
+          "actual": {
+            "line": 99999,
+            "subtotal": 99999,
+            "rate": 15,
+            "discount": 15000,
+            "coupon": 0,
+            "shipping": 3000,
+            "vat": 8800,
+            "total": 96799
+          }
+        },
+        {
+          "case": 16,
+          "method": "$quote",
+          "args": [
+            99999,
+            1,
+            2,
+            true
+          ],
+          "expected": {
+            "line": 99999,
+            "subtotal": 99999,
+            "rate": 18,
+            "discount": 18000,
+            "coupon": 3000,
+            "shipping": 3000,
+            "vat": 7900,
+            "total": 89899
+          },
+          "actual": {
+            "line": 99999,
+            "subtotal": 99999,
+            "rate": 15,
+            "discount": 15000,
+            "coupon": 3000,
+            "shipping": 3000,
+            "vat": 8500,
+            "total": 93499
+          }
+        },
+        {
+          "case": 17,
+          "method": "$quote",
+          "args": [
+            100000,
+            1,
+            0,
+            true
+          ],
+          "expected": {
+            "line": 100000,
+            "subtotal": 100000,
+            "rate": 0,
+            "discount": 0,
+            "coupon": 5000,
+            "shipping": 3000,
+            "vat": 9500,
+            "total": 107500
+          },
+          "actual": {
+            "line": 100000,
+            "subtotal": 100000,
+            "rate": 0,
+            "discount": 0,
+            "coupon": 3000,
+            "shipping": 3000,
+            "vat": 10000,
+            "total": 110000
+          }
+        },
+        {
+          "case": 18,
+          "method": "$quote",
+          "args": [
+            100000,
+            1,
+            1,
+            true
+          ],
+          "expected": {
+            "line": 100000,
+            "subtotal": 100000,
+            "rate": 5,
+            "discount": 5000,
+            "coupon": 3000,
+            "shipping": 3000,
+            "vat": 9200,
+            "total": 104200
+          },
+          "actual": {
+            "line": 100000,
+            "subtotal": 100000,
+            "rate": 5,
+            "discount": 5000,
+            "coupon": 3000,
+            "shipping": 3000,
+            "vat": 9500,
+            "total": 104500
+          }
+        },
+        {
+          "case": 19,
+          "method": "$quote",
+          "args": [
+            100000,
+            1,
+            2,
+            false
+          ],
+          "expected": {
+            "line": 100000,
+            "subtotal": 100000,
+            "rate": 18,
+            "discount": 18000,
+            "coupon": 0,
+            "shipping": 3000,
+            "vat": 8200,
+            "total": 93200
+          },
+          "actual": {
+            "line": 100000,
+            "subtotal": 100000,
+            "rate": 15,
+            "discount": 15000,
+            "coupon": 0,
+            "shipping": 3000,
+            "vat": 8800,
+            "total": 96800
+          }
+        },
+        {
+          "case": 20,
+          "method": "$quote",
+          "args": [
+            100000,
+            1,
+            2,
+            true
+          ],
+          "expected": {
+            "line": 100000,
+            "subtotal": 100000,
+            "rate": 18,
+            "discount": 18000,
+            "coupon": 3000,
+            "shipping": 3000,
+            "vat": 7900,
+            "total": 89900
+          },
+          "actual": {
+            "line": 100000,
+            "subtotal": 100000,
+            "rate": 15,
+            "discount": 15000,
+            "coupon": 3000,
+            "shipping": 3000,
+            "vat": 8500,
+            "total": 93500
+          }
+        },
+        {
+          "case": 21,
+          "method": "$quote",
+          "args": [
+            119999,
+            1,
+            0,
+            true
+          ],
+          "expected": {
+            "line": 119999,
+            "subtotal": 119999,
+            "rate": 0,
+            "discount": 0,
+            "coupon": 5000,
+            "shipping": 3000,
+            "vat": 11500,
+            "total": 129499
+          },
+          "actual": {
+            "line": 119999,
+            "subtotal": 119999,
+            "rate": 0,
+            "discount": 0,
+            "coupon": 3000,
+            "shipping": 0,
+            "vat": 11700,
+            "total": 128699
+          }
+        },
+        {
+          "case": 22,
+          "method": "$quote",
+          "args": [
+            119999,
+            1,
+            1,
+            true
+          ],
+          "expected": {
+            "line": 119999,
+            "subtotal": 119999,
+            "rate": 5,
+            "discount": 6000,
+            "coupon": 5000,
+            "shipping": 3000,
+            "vat": 10900,
+            "total": 122899
+          },
+          "actual": {
+            "line": 119999,
+            "subtotal": 119999,
+            "rate": 5,
+            "discount": 6000,
+            "coupon": 3000,
+            "shipping": 0,
+            "vat": 11100,
+            "total": 122099
+          }
+        },
+        {
+          "case": 23,
+          "method": "$quote",
+          "args": [
+            119999,
+            1,
+            2,
+            false
+          ],
+          "expected": {
+            "line": 119999,
+            "subtotal": 119999,
+            "rate": 18,
+            "discount": 21600,
+            "coupon": 0,
+            "shipping": 3000,
+            "vat": 9840,
+            "total": 111239
+          },
+          "actual": {
+            "line": 119999,
+            "subtotal": 119999,
+            "rate": 15,
+            "discount": 18000,
+            "coupon": 0,
+            "shipping": 0,
+            "vat": 10200,
+            "total": 112199
+          }
+        },
+        {
+          "case": 24,
+          "method": "$quote",
+          "args": [
+            119999,
+            1,
+            2,
+            true
+          ],
+          "expected": {
+            "line": 119999,
+            "subtotal": 119999,
+            "rate": 18,
+            "discount": 21600,
+            "coupon": 3000,
+            "shipping": 3000,
+            "vat": 9540,
+            "total": 107939
+          },
+          "actual": {
+            "line": 119999,
+            "subtotal": 119999,
+            "rate": 15,
+            "discount": 18000,
+            "coupon": 3000,
+            "shipping": 3000,
+            "vat": 10200,
+            "total": 112199
+          }
+        },
+        {
+          "case": 25,
+          "method": "$quote",
+          "args": [
+            120000,
+            1,
+            0,
+            true
+          ],
+          "expected": {
+            "line": 120000,
+            "subtotal": 120000,
+            "rate": 0,
+            "discount": 0,
+            "coupon": 5000,
+            "shipping": 3000,
+            "vat": 11500,
+            "total": 129500
+          },
+          "actual": {
+            "line": 120000,
+            "subtotal": 120000,
+            "rate": 0,
+            "discount": 0,
+            "coupon": 3000,
+            "shipping": 0,
+            "vat": 11700,
+            "total": 128700
+          }
+        },
+        {
+          "case": 26,
+          "method": "$quote",
+          "args": [
+            120000,
+            1,
+            1,
+            true
+          ],
+          "expected": {
+            "line": 120000,
+            "subtotal": 120000,
+            "rate": 5,
+            "discount": 6000,
+            "coupon": 5000,
+            "shipping": 3000,
+            "vat": 10900,
+            "total": 122900
+          },
+          "actual": {
+            "line": 120000,
+            "subtotal": 120000,
+            "rate": 5,
+            "discount": 6000,
+            "coupon": 3000,
+            "shipping": 0,
+            "vat": 11100,
+            "total": 122100
+          }
+        },
+        {
+          "case": 27,
+          "method": "$quote",
+          "args": [
+            120000,
+            1,
+            2,
+            false
+          ],
+          "expected": {
+            "line": 120000,
+            "subtotal": 120000,
+            "rate": 18,
+            "discount": 21600,
+            "coupon": 0,
+            "shipping": 3000,
+            "vat": 9840,
+            "total": 111240
+          },
+          "actual": {
+            "line": 120000,
+            "subtotal": 120000,
+            "rate": 15,
+            "discount": 18000,
+            "coupon": 0,
+            "shipping": 0,
+            "vat": 10200,
+            "total": 112200
+          }
+        },
+        {
+          "case": 28,
+          "method": "$quote",
+          "args": [
+            120000,
+            1,
+            2,
+            true
+          ],
+          "expected": {
+            "line": 120000,
+            "subtotal": 120000,
+            "rate": 18,
+            "discount": 21600,
+            "coupon": 3000,
+            "shipping": 3000,
+            "vat": 9540,
+            "total": 107940
+          },
+          "actual": {
+            "line": 120000,
+            "subtotal": 120000,
+            "rate": 15,
+            "discount": 18000,
+            "coupon": 3000,
+            "shipping": 3000,
+            "vat": 10200,
+            "total": 112200
+          }
+        },
+        {
+          "case": 29,
+          "method": "$quote",
+          "args": [
+            150000,
+            1,
+            0,
+            true
+          ],
+          "expected": {
+            "line": 150000,
+            "subtotal": 150000,
+            "rate": 0,
+            "discount": 0,
+            "coupon": 5000,
+            "shipping": 0,
+            "vat": 14500,
+            "total": 159500
+          },
+          "actual": {
+            "line": 150000,
+            "subtotal": 150000,
+            "rate": 0,
+            "discount": 0,
+            "coupon": 3000,
+            "shipping": 0,
+            "vat": 14700,
+            "total": 161700
+          }
+        },
+        {
+          "case": 30,
+          "method": "$quote",
+          "args": [
+            150000,
+            1,
+            1,
+            true
+          ],
+          "expected": {
+            "line": 150000,
+            "subtotal": 150000,
+            "rate": 5,
+            "discount": 7500,
+            "coupon": 5000,
+            "shipping": 0,
+            "vat": 13750,
+            "total": 151250
+          },
+          "actual": {
+            "line": 150000,
+            "subtotal": 150000,
+            "rate": 5,
+            "discount": 7500,
+            "coupon": 3000,
+            "shipping": 0,
+            "vat": 13950,
+            "total": 153450
+          }
+        },
+        {
+          "case": 31,
+          "method": "$quote",
+          "args": [
+            150000,
+            1,
+            2,
+            false
+          ],
+          "expected": {
+            "line": 150000,
+            "subtotal": 150000,
+            "rate": 18,
+            "discount": 27000,
+            "coupon": 0,
+            "shipping": 0,
+            "vat": 12300,
+            "total": 135300
+          },
+          "actual": {
+            "line": 150000,
+            "subtotal": 150000,
+            "rate": 15,
+            "discount": 22500,
+            "coupon": 0,
+            "shipping": 0,
+            "vat": 12750,
+            "total": 140250
+          }
+        },
+        {
+          "case": 32,
+          "method": "$quote",
+          "args": [
+            150000,
+            1,
+            2,
+            true
+          ],
+          "expected": {
+            "line": 150000,
+            "subtotal": 150000,
+            "rate": 18,
+            "discount": 27000,
+            "coupon": 5000,
+            "shipping": 3000,
+            "vat": 11800,
+            "total": 132800
+          },
+          "actual": {
+            "line": 150000,
+            "subtotal": 150000,
+            "rate": 15,
+            "discount": 22500,
+            "coupon": 3000,
+            "shipping": 0,
+            "vat": 12450,
+            "total": 136950
+          }
+        },
+        {
+          "case": 33,
+          "method": "$quote",
+          "args": [
+            152003,
+            1,
+            0,
+            true
+          ],
+          "expected": {
+            "line": 152003,
+            "subtotal": 152003,
+            "rate": 0,
+            "discount": 0,
+            "coupon": 5000,
+            "shipping": 0,
+            "vat": 14700,
+            "total": 161703
+          },
+          "actual": {
+            "line": 152003,
+            "subtotal": 152003,
+            "rate": 0,
+            "discount": 0,
+            "coupon": 3000,
+            "shipping": 0,
+            "vat": 14900,
+            "total": 163903
+          }
+        },
+        {
+          "case": 34,
+          "method": "$quote",
+          "args": [
+            152003,
+            1,
+            1,
+            true
+          ],
+          "expected": {
+            "line": 152003,
+            "subtotal": 152003,
+            "rate": 5,
+            "discount": 7600,
+            "coupon": 5000,
+            "shipping": 0,
+            "vat": 13940,
+            "total": 153343
+          },
+          "actual": {
+            "line": 152003,
+            "subtotal": 152003,
+            "rate": 5,
+            "discount": 7600,
+            "coupon": 3000,
+            "shipping": 0,
+            "vat": 14140,
+            "total": 155543
+          }
+        },
+        {
+          "case": 35,
+          "method": "$quote",
+          "args": [
+            152003,
+            1,
+            2,
+            false
+          ],
+          "expected": {
+            "line": 152003,
+            "subtotal": 152003,
+            "rate": 18,
+            "discount": 27361,
+            "coupon": 0,
+            "shipping": 0,
+            "vat": 12464,
+            "total": 137106
+          },
+          "actual": {
+            "line": 152003,
+            "subtotal": 152003,
+            "rate": 15,
+            "discount": 22800,
+            "coupon": 0,
+            "shipping": 0,
+            "vat": 12920,
+            "total": 142123
+          }
+        },
+        {
+          "case": 36,
+          "method": "$quote",
+          "args": [
+            152003,
+            1,
+            2,
+            true
+          ],
+          "expected": {
+            "line": 152003,
+            "subtotal": 152003,
+            "rate": 18,
+            "discount": 27361,
+            "coupon": 5000,
+            "shipping": 3000,
+            "vat": 11964,
+            "total": 134606
+          },
+          "actual": {
+            "line": 152003,
+            "subtotal": 152003,
+            "rate": 15,
+            "discount": 22800,
+            "coupon": 3000,
+            "shipping": 0,
+            "vat": 12620,
+            "total": 138823
+          }
+        },
+        {
+          "case": 37,
+          "method": "Shipping",
+          "args": [
+            119999
+          ],
+          "expected": {
+            "value": 3000
+          },
+          "actual": {
+            "value": 0
+          }
+        },
+        {
+          "case": 47,
+          "method": "Coupon",
+          "args": [
+            100000,
+            true
+          ],
+          "expected": {
+            "value": 5000
+          },
+          "actual": {
+            "value": 3000
+          }
+        },
+        {
+          "case": 56,
+          "method": "VatNumerator",
+          "args": [
+            42,
+            3000
+          ],
+          "expected": {
+            "value": 420
+          },
+          "actual": {
+            "value": 30420
+          }
+        },
+        {
+          "case": 57,
+          "method": "VatNumerator",
+          "args": [
+            0,
+            3000
+          ],
+          "expected": {
+            "value": 0
+          },
+          "actual": {
+            "value": 30000
+          }
+        },
+        {
+          "case": 58,
+          "method": "VatNumerator",
+          "args": [
+            12,
+            2147483647
+          ],
+          "expected": {
+            "value": 120
+          },
+          "actual": {
+            "failure": "overflow"
+          }
+        }
+      ],
+      "actual": [
+        {
+          "line": 0,
+          "subtotal": 0,
+          "rate": 0,
+          "discount": 0,
+          "coupon": 0,
+          "shipping": 3000,
+          "vat": 300,
+          "total": 3300
+        },
+        {
+          "line": 0,
+          "subtotal": 0,
+          "rate": 5,
+          "discount": 0,
+          "coupon": 0,
+          "shipping": 3000,
+          "vat": 300,
+          "total": 3300
+        },
+        {
+          "line": 0,
+          "subtotal": 0,
+          "rate": 15,
+          "discount": 0,
+          "coupon": 0,
+          "shipping": 3000,
+          "vat": 300,
+          "total": 3300
+        },
+        {
+          "line": 0,
+          "subtotal": 0,
+          "rate": 15,
+          "discount": 0,
+          "coupon": 0,
+          "shipping": 3000,
+          "vat": 300,
+          "total": 3300
+        },
+        {
+          "line": 49999,
+          "subtotal": 49999,
+          "rate": 0,
+          "discount": 0,
+          "coupon": 0,
+          "shipping": 3000,
+          "vat": 5300,
+          "total": 58299
+        },
+        {
+          "line": 49999,
+          "subtotal": 49999,
+          "rate": 5,
+          "discount": 2500,
+          "coupon": 0,
+          "shipping": 3000,
+          "vat": 5050,
+          "total": 55549
+        },
+        {
+          "line": 49999,
+          "subtotal": 49999,
+          "rate": 15,
+          "discount": 7500,
+          "coupon": 0,
+          "shipping": 3000,
+          "vat": 4550,
+          "total": 50049
+        },
+        {
+          "line": 49999,
+          "subtotal": 49999,
+          "rate": 15,
+          "discount": 7500,
+          "coupon": 0,
+          "shipping": 3000,
+          "vat": 4550,
+          "total": 50049
+        },
+        {
+          "line": 50000,
+          "subtotal": 50000,
+          "rate": 0,
+          "discount": 0,
+          "coupon": 3000,
+          "shipping": 3000,
+          "vat": 5000,
+          "total": 55000
+        },
+        {
+          "line": 50000,
+          "subtotal": 50000,
+          "rate": 5,
+          "discount": 2500,
+          "coupon": 0,
+          "shipping": 3000,
+          "vat": 5050,
+          "total": 55550
+        },
+        {
+          "line": 50000,
+          "subtotal": 50000,
+          "rate": 15,
+          "discount": 7500,
+          "coupon": 0,
+          "shipping": 3000,
+          "vat": 4550,
+          "total": 50050
+        },
+        {
+          "line": 50000,
+          "subtotal": 50000,
+          "rate": 15,
+          "discount": 7500,
+          "coupon": 0,
+          "shipping": 3000,
+          "vat": 4550,
+          "total": 50050
+        },
+        {
+          "line": 99999,
+          "subtotal": 99999,
+          "rate": 0,
+          "discount": 0,
+          "coupon": 3000,
+          "shipping": 3000,
+          "vat": 10000,
+          "total": 109999
+        },
+        {
+          "line": 99999,
+          "subtotal": 99999,
+          "rate": 5,
+          "discount": 5000,
+          "coupon": 3000,
+          "shipping": 3000,
+          "vat": 9500,
+          "total": 104499
+        },
+        {
+          "line": 99999,
+          "subtotal": 99999,
+          "rate": 15,
+          "discount": 15000,
+          "coupon": 0,
+          "shipping": 3000,
+          "vat": 8800,
+          "total": 96799
+        },
+        {
+          "line": 99999,
+          "subtotal": 99999,
+          "rate": 15,
+          "discount": 15000,
+          "coupon": 3000,
+          "shipping": 3000,
+          "vat": 8500,
+          "total": 93499
+        },
+        {
+          "line": 100000,
+          "subtotal": 100000,
+          "rate": 0,
+          "discount": 0,
+          "coupon": 3000,
+          "shipping": 3000,
+          "vat": 10000,
+          "total": 110000
+        },
+        {
+          "line": 100000,
+          "subtotal": 100000,
+          "rate": 5,
+          "discount": 5000,
+          "coupon": 3000,
+          "shipping": 3000,
+          "vat": 9500,
+          "total": 104500
+        },
+        {
+          "line": 100000,
+          "subtotal": 100000,
+          "rate": 15,
+          "discount": 15000,
+          "coupon": 0,
+          "shipping": 3000,
+          "vat": 8800,
+          "total": 96800
+        },
+        {
+          "line": 100000,
+          "subtotal": 100000,
+          "rate": 15,
+          "discount": 15000,
+          "coupon": 3000,
+          "shipping": 3000,
+          "vat": 8500,
+          "total": 93500
+        },
+        {
+          "line": 119999,
+          "subtotal": 119999,
+          "rate": 0,
+          "discount": 0,
+          "coupon": 3000,
+          "shipping": 0,
+          "vat": 11700,
+          "total": 128699
+        },
+        {
+          "line": 119999,
+          "subtotal": 119999,
+          "rate": 5,
+          "discount": 6000,
+          "coupon": 3000,
+          "shipping": 0,
+          "vat": 11100,
+          "total": 122099
+        },
+        {
+          "line": 119999,
+          "subtotal": 119999,
+          "rate": 15,
+          "discount": 18000,
+          "coupon": 0,
+          "shipping": 0,
+          "vat": 10200,
+          "total": 112199
+        },
+        {
+          "line": 119999,
+          "subtotal": 119999,
+          "rate": 15,
+          "discount": 18000,
+          "coupon": 3000,
+          "shipping": 3000,
+          "vat": 10200,
+          "total": 112199
+        },
+        {
+          "line": 120000,
+          "subtotal": 120000,
+          "rate": 0,
+          "discount": 0,
+          "coupon": 3000,
+          "shipping": 0,
+          "vat": 11700,
+          "total": 128700
+        },
+        {
+          "line": 120000,
+          "subtotal": 120000,
+          "rate": 5,
+          "discount": 6000,
+          "coupon": 3000,
+          "shipping": 0,
+          "vat": 11100,
+          "total": 122100
+        },
+        {
+          "line": 120000,
+          "subtotal": 120000,
+          "rate": 15,
+          "discount": 18000,
+          "coupon": 0,
+          "shipping": 0,
+          "vat": 10200,
+          "total": 112200
+        },
+        {
+          "line": 120000,
+          "subtotal": 120000,
+          "rate": 15,
+          "discount": 18000,
+          "coupon": 3000,
+          "shipping": 3000,
+          "vat": 10200,
+          "total": 112200
+        },
+        {
+          "line": 150000,
+          "subtotal": 150000,
+          "rate": 0,
+          "discount": 0,
+          "coupon": 3000,
+          "shipping": 0,
+          "vat": 14700,
+          "total": 161700
+        },
+        {
+          "line": 150000,
+          "subtotal": 150000,
+          "rate": 5,
+          "discount": 7500,
+          "coupon": 3000,
+          "shipping": 0,
+          "vat": 13950,
+          "total": 153450
+        },
+        {
+          "line": 150000,
+          "subtotal": 150000,
+          "rate": 15,
+          "discount": 22500,
+          "coupon": 0,
+          "shipping": 0,
+          "vat": 12750,
+          "total": 140250
+        },
+        {
+          "line": 150000,
+          "subtotal": 150000,
+          "rate": 15,
+          "discount": 22500,
+          "coupon": 3000,
+          "shipping": 0,
+          "vat": 12450,
+          "total": 136950
+        },
+        {
+          "line": 152003,
+          "subtotal": 152003,
+          "rate": 0,
+          "discount": 0,
+          "coupon": 3000,
+          "shipping": 0,
+          "vat": 14900,
+          "total": 163903
+        },
+        {
+          "line": 152003,
+          "subtotal": 152003,
+          "rate": 5,
+          "discount": 7600,
+          "coupon": 3000,
+          "shipping": 0,
+          "vat": 14140,
+          "total": 155543
+        },
+        {
+          "line": 152003,
+          "subtotal": 152003,
+          "rate": 15,
+          "discount": 22800,
+          "coupon": 0,
+          "shipping": 0,
+          "vat": 12920,
+          "total": 142123
+        },
+        {
+          "line": 152003,
+          "subtotal": 152003,
+          "rate": 15,
+          "discount": 22800,
+          "coupon": 3000,
+          "shipping": 0,
+          "vat": 12620,
+          "total": 138823
+        },
+        {
+          "value": 0
+        },
+        {
+          "value": 0
+        },
+        {
+          "value": 0
+        },
+        {
+          "value": 0
+        },
+        {
+          "value": 0
+        },
+        {
+          "value": 0
+        },
+        {
+          "value": 3000
+        },
+        {
+          "value": 0
+        },
+        {
+          "value": 3000
+        },
+        {
+          "value": 0
+        },
+        {
+          "value": 3000
+        },
+        {
+          "value": 50000
+        },
+        {
+          "value": 3000
+        },
+        {
+          "value": 3000
+        },
+        {
+          "value": 100000
+        },
+        {
+          "value": 10
+        },
+        {
+          "value": 5
+        },
+        {
+          "failure": "overflow"
+        },
+        {
+          "failure": "overflow"
+        },
+        {
+          "value": 30420
+        },
+        {
+          "value": 30000
+        },
+        {
+          "failure": "overflow"
+        }
+      ]
+    }
+  },
+  "missingModule": {
+    "call": {
+      "exit": 125,
+      "stdout": "",
+      "stderr": "",
+      "seconds": 0.27323510000132956
+    },
+    "count": 58,
+    "matched": 0,
+    "ok": false,
+    "differences": [
+      {
+        "case": 1,
+        "method": "$quote",
+        "args": [
+          0,
+          1,
+          0,
+          true
+        ],
+        "expected": {
+          "line": 0,
+          "subtotal": 0,
+          "rate": 0,
+          "discount": 0,
+          "coupon": 0,
+          "shipping": 3000,
+          "vat": 0,
+          "total": 3000
+        },
+        "actual": null
+      },
+      {
+        "case": 2,
+        "method": "$quote",
+        "args": [
+          0,
+          1,
+          1,
+          true
+        ],
+        "expected": {
+          "line": 0,
+          "subtotal": 0,
+          "rate": 5,
+          "discount": 0,
+          "coupon": 0,
+          "shipping": 3000,
+          "vat": 0,
+          "total": 3000
+        },
+        "actual": null
+      },
+      {
+        "case": 3,
+        "method": "$quote",
+        "args": [
+          0,
+          1,
+          2,
+          false
+        ],
+        "expected": {
+          "line": 0,
+          "subtotal": 0,
+          "rate": 18,
+          "discount": 0,
+          "coupon": 0,
+          "shipping": 3000,
+          "vat": 0,
+          "total": 3000
+        },
+        "actual": null
+      },
+      {
+        "case": 4,
+        "method": "$quote",
+        "args": [
+          0,
+          1,
+          2,
+          true
+        ],
+        "expected": {
+          "line": 0,
+          "subtotal": 0,
+          "rate": 18,
+          "discount": 0,
+          "coupon": 0,
+          "shipping": 3000,
+          "vat": 0,
+          "total": 3000
+        },
+        "actual": null
+      },
+      {
+        "case": 5,
+        "method": "$quote",
+        "args": [
+          49999,
+          1,
+          0,
+          true
+        ],
+        "expected": {
+          "line": 49999,
+          "subtotal": 49999,
+          "rate": 0,
+          "discount": 0,
+          "coupon": 0,
+          "shipping": 3000,
+          "vat": 5000,
+          "total": 57999
+        },
+        "actual": null
+      },
+      {
+        "case": 6,
+        "method": "$quote",
+        "args": [
+          49999,
+          1,
+          1,
+          true
+        ],
+        "expected": {
+          "line": 49999,
+          "subtotal": 49999,
+          "rate": 5,
+          "discount": 2500,
+          "coupon": 0,
+          "shipping": 3000,
+          "vat": 4750,
+          "total": 55249
+        },
+        "actual": null
+      },
+      {
+        "case": 7,
+        "method": "$quote",
+        "args": [
+          49999,
+          1,
+          2,
+          false
+        ],
+        "expected": {
+          "line": 49999,
+          "subtotal": 49999,
+          "rate": 18,
+          "discount": 9000,
+          "coupon": 0,
+          "shipping": 3000,
+          "vat": 4100,
+          "total": 48099
+        },
+        "actual": null
+      },
+      {
+        "case": 8,
+        "method": "$quote",
+        "args": [
+          49999,
+          1,
+          2,
+          true
+        ],
+        "expected": {
+          "line": 49999,
+          "subtotal": 49999,
+          "rate": 18,
+          "discount": 9000,
+          "coupon": 0,
+          "shipping": 3000,
+          "vat": 4100,
+          "total": 48099
+        },
+        "actual": null
+      },
+      {
+        "case": 9,
+        "method": "$quote",
+        "args": [
+          50000,
+          1,
+          0,
+          true
+        ],
+        "expected": {
+          "line": 50000,
+          "subtotal": 50000,
+          "rate": 0,
+          "discount": 0,
+          "coupon": 3000,
+          "shipping": 3000,
+          "vat": 4700,
+          "total": 54700
+        },
+        "actual": null
+      },
+      {
+        "case": 10,
+        "method": "$quote",
+        "args": [
+          50000,
+          1,
+          1,
+          true
+        ],
+        "expected": {
+          "line": 50000,
+          "subtotal": 50000,
+          "rate": 5,
+          "discount": 2500,
+          "coupon": 0,
+          "shipping": 3000,
+          "vat": 4750,
+          "total": 55250
+        },
+        "actual": null
+      },
+      {
+        "case": 11,
+        "method": "$quote",
+        "args": [
+          50000,
+          1,
+          2,
+          false
+        ],
+        "expected": {
+          "line": 50000,
+          "subtotal": 50000,
+          "rate": 18,
+          "discount": 9000,
+          "coupon": 0,
+          "shipping": 3000,
+          "vat": 4100,
+          "total": 48100
+        },
+        "actual": null
+      },
+      {
+        "case": 12,
+        "method": "$quote",
+        "args": [
+          50000,
+          1,
+          2,
+          true
+        ],
+        "expected": {
+          "line": 50000,
+          "subtotal": 50000,
+          "rate": 18,
+          "discount": 9000,
+          "coupon": 0,
+          "shipping": 3000,
+          "vat": 4100,
+          "total": 48100
+        },
+        "actual": null
+      },
+      {
+        "case": 13,
+        "method": "$quote",
+        "args": [
+          99999,
+          1,
+          0,
+          true
+        ],
+        "expected": {
+          "line": 99999,
+          "subtotal": 99999,
+          "rate": 0,
+          "discount": 0,
+          "coupon": 3000,
+          "shipping": 3000,
+          "vat": 9700,
+          "total": 109699
+        },
+        "actual": null
+      },
+      {
+        "case": 14,
+        "method": "$quote",
+        "args": [
+          99999,
+          1,
+          1,
+          true
+        ],
+        "expected": {
+          "line": 99999,
+          "subtotal": 99999,
+          "rate": 5,
+          "discount": 5000,
+          "coupon": 3000,
+          "shipping": 3000,
+          "vat": 9200,
+          "total": 104199
+        },
+        "actual": null
+      },
+      {
+        "case": 15,
+        "method": "$quote",
+        "args": [
+          99999,
+          1,
+          2,
+          false
+        ],
+        "expected": {
+          "line": 99999,
+          "subtotal": 99999,
+          "rate": 18,
+          "discount": 18000,
+          "coupon": 0,
+          "shipping": 3000,
+          "vat": 8200,
+          "total": 93199
+        },
+        "actual": null
+      },
+      {
+        "case": 16,
+        "method": "$quote",
+        "args": [
+          99999,
+          1,
+          2,
+          true
+        ],
+        "expected": {
+          "line": 99999,
+          "subtotal": 99999,
+          "rate": 18,
+          "discount": 18000,
+          "coupon": 3000,
+          "shipping": 3000,
+          "vat": 7900,
+          "total": 89899
+        },
+        "actual": null
+      },
+      {
+        "case": 17,
+        "method": "$quote",
+        "args": [
+          100000,
+          1,
+          0,
+          true
+        ],
+        "expected": {
+          "line": 100000,
+          "subtotal": 100000,
+          "rate": 0,
+          "discount": 0,
+          "coupon": 5000,
+          "shipping": 3000,
+          "vat": 9500,
+          "total": 107500
+        },
+        "actual": null
+      },
+      {
+        "case": 18,
+        "method": "$quote",
+        "args": [
+          100000,
+          1,
+          1,
+          true
+        ],
+        "expected": {
+          "line": 100000,
+          "subtotal": 100000,
+          "rate": 5,
+          "discount": 5000,
+          "coupon": 3000,
+          "shipping": 3000,
+          "vat": 9200,
+          "total": 104200
+        },
+        "actual": null
+      },
+      {
+        "case": 19,
+        "method": "$quote",
+        "args": [
+          100000,
+          1,
+          2,
+          false
+        ],
+        "expected": {
+          "line": 100000,
+          "subtotal": 100000,
+          "rate": 18,
+          "discount": 18000,
+          "coupon": 0,
+          "shipping": 3000,
+          "vat": 8200,
+          "total": 93200
+        },
+        "actual": null
+      },
+      {
+        "case": 20,
+        "method": "$quote",
+        "args": [
+          100000,
+          1,
+          2,
+          true
+        ],
+        "expected": {
+          "line": 100000,
+          "subtotal": 100000,
+          "rate": 18,
+          "discount": 18000,
+          "coupon": 3000,
+          "shipping": 3000,
+          "vat": 7900,
+          "total": 89900
+        },
+        "actual": null
+      },
+      {
+        "case": 21,
+        "method": "$quote",
+        "args": [
+          119999,
+          1,
+          0,
+          true
+        ],
+        "expected": {
+          "line": 119999,
+          "subtotal": 119999,
+          "rate": 0,
+          "discount": 0,
+          "coupon": 5000,
+          "shipping": 3000,
+          "vat": 11500,
+          "total": 129499
+        },
+        "actual": null
+      },
+      {
+        "case": 22,
+        "method": "$quote",
+        "args": [
+          119999,
+          1,
+          1,
+          true
+        ],
+        "expected": {
+          "line": 119999,
+          "subtotal": 119999,
+          "rate": 5,
+          "discount": 6000,
+          "coupon": 5000,
+          "shipping": 3000,
+          "vat": 10900,
+          "total": 122899
+        },
+        "actual": null
+      },
+      {
+        "case": 23,
+        "method": "$quote",
+        "args": [
+          119999,
+          1,
+          2,
+          false
+        ],
+        "expected": {
+          "line": 119999,
+          "subtotal": 119999,
+          "rate": 18,
+          "discount": 21600,
+          "coupon": 0,
+          "shipping": 3000,
+          "vat": 9840,
+          "total": 111239
+        },
+        "actual": null
+      },
+      {
+        "case": 24,
+        "method": "$quote",
+        "args": [
+          119999,
+          1,
+          2,
+          true
+        ],
+        "expected": {
+          "line": 119999,
+          "subtotal": 119999,
+          "rate": 18,
+          "discount": 21600,
+          "coupon": 3000,
+          "shipping": 3000,
+          "vat": 9540,
+          "total": 107939
+        },
+        "actual": null
+      },
+      {
+        "case": 25,
+        "method": "$quote",
+        "args": [
+          120000,
+          1,
+          0,
+          true
+        ],
+        "expected": {
+          "line": 120000,
+          "subtotal": 120000,
+          "rate": 0,
+          "discount": 0,
+          "coupon": 5000,
+          "shipping": 3000,
+          "vat": 11500,
+          "total": 129500
+        },
+        "actual": null
+      },
+      {
+        "case": 26,
+        "method": "$quote",
+        "args": [
+          120000,
+          1,
+          1,
+          true
+        ],
+        "expected": {
+          "line": 120000,
+          "subtotal": 120000,
+          "rate": 5,
+          "discount": 6000,
+          "coupon": 5000,
+          "shipping": 3000,
+          "vat": 10900,
+          "total": 122900
+        },
+        "actual": null
+      },
+      {
+        "case": 27,
+        "method": "$quote",
+        "args": [
+          120000,
+          1,
+          2,
+          false
+        ],
+        "expected": {
+          "line": 120000,
+          "subtotal": 120000,
+          "rate": 18,
+          "discount": 21600,
+          "coupon": 0,
+          "shipping": 3000,
+          "vat": 9840,
+          "total": 111240
+        },
+        "actual": null
+      },
+      {
+        "case": 28,
+        "method": "$quote",
+        "args": [
+          120000,
+          1,
+          2,
+          true
+        ],
+        "expected": {
+          "line": 120000,
+          "subtotal": 120000,
+          "rate": 18,
+          "discount": 21600,
+          "coupon": 3000,
+          "shipping": 3000,
+          "vat": 9540,
+          "total": 107940
+        },
+        "actual": null
+      },
+      {
+        "case": 29,
+        "method": "$quote",
+        "args": [
+          150000,
+          1,
+          0,
+          true
+        ],
+        "expected": {
+          "line": 150000,
+          "subtotal": 150000,
+          "rate": 0,
+          "discount": 0,
+          "coupon": 5000,
+          "shipping": 0,
+          "vat": 14500,
+          "total": 159500
+        },
+        "actual": null
+      },
+      {
+        "case": 30,
+        "method": "$quote",
+        "args": [
+          150000,
+          1,
+          1,
+          true
+        ],
+        "expected": {
+          "line": 150000,
+          "subtotal": 150000,
+          "rate": 5,
+          "discount": 7500,
+          "coupon": 5000,
+          "shipping": 0,
+          "vat": 13750,
+          "total": 151250
+        },
+        "actual": null
+      },
+      {
+        "case": 31,
+        "method": "$quote",
+        "args": [
+          150000,
+          1,
+          2,
+          false
+        ],
+        "expected": {
+          "line": 150000,
+          "subtotal": 150000,
+          "rate": 18,
+          "discount": 27000,
+          "coupon": 0,
+          "shipping": 0,
+          "vat": 12300,
+          "total": 135300
+        },
+        "actual": null
+      },
+      {
+        "case": 32,
+        "method": "$quote",
+        "args": [
+          150000,
+          1,
+          2,
+          true
+        ],
+        "expected": {
+          "line": 150000,
+          "subtotal": 150000,
+          "rate": 18,
+          "discount": 27000,
+          "coupon": 5000,
+          "shipping": 3000,
+          "vat": 11800,
+          "total": 132800
+        },
+        "actual": null
+      },
+      {
+        "case": 33,
+        "method": "$quote",
+        "args": [
+          152003,
+          1,
+          0,
+          true
+        ],
+        "expected": {
+          "line": 152003,
+          "subtotal": 152003,
+          "rate": 0,
+          "discount": 0,
+          "coupon": 5000,
+          "shipping": 0,
+          "vat": 14700,
+          "total": 161703
+        },
+        "actual": null
+      },
+      {
+        "case": 34,
+        "method": "$quote",
+        "args": [
+          152003,
+          1,
+          1,
+          true
+        ],
+        "expected": {
+          "line": 152003,
+          "subtotal": 152003,
+          "rate": 5,
+          "discount": 7600,
+          "coupon": 5000,
+          "shipping": 0,
+          "vat": 13940,
+          "total": 153343
+        },
+        "actual": null
+      },
+      {
+        "case": 35,
+        "method": "$quote",
+        "args": [
+          152003,
+          1,
+          2,
+          false
+        ],
+        "expected": {
+          "line": 152003,
+          "subtotal": 152003,
+          "rate": 18,
+          "discount": 27361,
+          "coupon": 0,
+          "shipping": 0,
+          "vat": 12464,
+          "total": 137106
+        },
+        "actual": null
+      },
+      {
+        "case": 36,
+        "method": "$quote",
+        "args": [
+          152003,
+          1,
+          2,
+          true
+        ],
+        "expected": {
+          "line": 152003,
+          "subtotal": 152003,
+          "rate": 18,
+          "discount": 27361,
+          "coupon": 5000,
+          "shipping": 3000,
+          "vat": 11964,
+          "total": 134606
+        },
+        "actual": null
+      },
+      {
+        "case": 37,
+        "method": "Shipping",
+        "args": [
+          119999
+        ],
+        "expected": {
+          "value": 3000
+        },
+        "actual": null
+      },
+      {
+        "case": 38,
+        "method": "Shipping",
+        "args": [
+          120000
+        ],
+        "expected": {
+          "value": 0
+        },
+        "actual": null
+      },
+      {
+        "case": 39,
+        "method": "Shipping",
+        "args": [
+          120001
+        ],
+        "expected": {
+          "value": 0
+        },
+        "actual": null
+      },
+      {
+        "case": 40,
+        "method": "Coupon",
+        "args": [
+          49999,
+          false
+        ],
+        "expected": {
+          "value": 0
+        },
+        "actual": null
+      },
+      {
+        "case": 41,
+        "method": "Coupon",
+        "args": [
+          49999,
+          true
+        ],
+        "expected": {
+          "value": 0
+        },
+        "actual": null
+      },
+      {
+        "case": 42,
+        "method": "Coupon",
+        "args": [
+          50000,
+          false
+        ],
+        "expected": {
+          "value": 0
+        },
+        "actual": null
+      },
+      {
+        "case": 43,
+        "method": "Coupon",
+        "args": [
+          50000,
+          true
+        ],
+        "expected": {
+          "value": 3000
+        },
+        "actual": null
+      },
+      {
+        "case": 44,
+        "method": "Coupon",
+        "args": [
+          99999,
+          false
+        ],
+        "expected": {
+          "value": 0
+        },
+        "actual": null
+      },
+      {
+        "case": 45,
+        "method": "Coupon",
+        "args": [
+          99999,
+          true
+        ],
+        "expected": {
+          "value": 3000
+        },
+        "actual": null
+      },
+      {
+        "case": 46,
+        "method": "Coupon",
+        "args": [
+          100000,
+          false
+        ],
+        "expected": {
+          "value": 0
+        },
+        "actual": null
+      },
+      {
+        "case": 47,
+        "method": "Coupon",
+        "args": [
+          100000,
+          true
+        ],
+        "expected": {
+          "value": 5000
+        },
+        "actual": null
+      },
+      {
+        "case": 48,
+        "method": "CouponFloor",
+        "args": [],
+        "expected": {
+          "value": 50000
+        },
+        "actual": null
+      },
+      {
+        "case": 49,
+        "method": "CouponCredit",
+        "args": [],
+        "expected": {
+          "value": 3000
+        },
+        "actual": null
+      },
+      {
+        "case": 50,
+        "method": "DeliveryFee",
+        "args": [],
+        "expected": {
+          "value": 3000
+        },
+        "actual": null
+      },
+      {
+        "case": 51,
+        "method": "FreeLimit",
+        "args": [],
+        "expected": {
+          "value": 100000
+        },
+        "actual": null
+      },
+      {
+        "case": 52,
+        "method": "VatRate",
+        "args": [],
+        "expected": {
+          "value": 10
+        },
+        "actual": null
+      },
+      {
+        "case": 53,
+        "method": "StandardRate",
+        "args": [
+          1
+        ],
+        "expected": {
+          "value": 5
+        },
+        "actual": null
+      },
+      {
+        "case": 54,
+        "method": "Line",
+        "args": [
+          2147483647,
+          2
+        ],
+        "expected": {
+          "failure": "overflow"
+        },
+        "actual": null
+      },
+      {
+        "case": 55,
+        "method": "VatNumerator",
+        "args": [
+          2147483647,
+          1
+        ],
+        "expected": {
+          "failure": "overflow"
+        },
+        "actual": null
+      },
+      {
+        "case": 56,
+        "method": "VatNumerator",
+        "args": [
+          42,
+          3000
+        ],
+        "expected": {
+          "value": 420
+        },
+        "actual": null
+      },
+      {
+        "case": 57,
+        "method": "VatNumerator",
+        "args": [
+          0,
+          3000
+        ],
+        "expected": {
+          "value": 0
+        },
+        "actual": null
+      },
+      {
+        "case": 58,
+        "method": "VatNumerator",
+        "args": [
+          12,
+          2147483647
+        ],
+        "expected": {
+          "value": 120
+        },
+        "actual": null
+      }
+    ],
+    "actual": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  }
+}
