@@ -1,0 +1,59 @@
+{
+  "success": {
+    "cs": {
+      "path": "artifacts/air-inference-014/trials/s100-r1-cs/attempt-1",
+      "response": "{\n  \"policy\": \"pearl\",\n  \"implementation\": \"checked((tens * 10) + (cash && !issued ? (digit <= 2 ? 0 : digit <= 7 ? 5 : 10) : digit))\",\n  \"forward\": [\"cash\", \"issued\"],\n  \"select\": \"callers\"\n}",
+      "nativeCalls": 105,
+      "nativeOutputBytes": 16567,
+      "modified": 100,
+      "outputModules": 100,
+      "archived": 300
+    },
+    "air": {
+      "path": "artifacts/air-inference-014/trials/s100-r1-air/attempt-1",
+      "response": "{\n  \"policy\": \"pearl\",\n  \"implementation\": \"(add (mul tens 10) (if issued digit (if cash (if (le digit 2) 0 (if (le digit 7) 5 10)) digit)))\",\n  \"forward\": [\"cash\", \"issued\"],\n  \"select\": \"callers\"\n}",
+      "nativeCalls": 106,
+      "nativeOutputBytes": 102366,
+      "modified": 100,
+      "outputModules": 100,
+      "archived": 300
+    },
+    "index": {
+      "path": "artifacts/air-inference-014/trials/s100-r1-index/attempt-1",
+      "response": "{\n  \"policy\": \"pearl\",\n  \"implementation\": \"(if cash (if issued (add (mul tens 10) digit) (if (le digit 2) (mul tens 10) (if (le digit 7) (add (mul tens 10) 5) (add (mul tens 10) 10)))) (add (mul tens 10) digit))\",\n  \"forward\": [\"cash\", \"issued\"],\n  \"select\": \"callers\"\n}",
+      "nativeCalls": 0,
+      "nativeOutputBytes": 0,
+      "modified": 100,
+      "outputModules": 100,
+      "archived": 300
+    }
+  },
+  "observedRejections": {
+    "policyMissing": {
+      "path": "artifacts/air-inference-014/trials/s10-r1-index/attempt-2",
+      "response": "{\n  \"policy\": \"\",\n  \"implementation\": \"(if issued (add (mul tens 10) digit) (if cash (add (mul tens 10) (if (le digit 2) 0 (if (le digit 7) 5 10))) (add (mul tens 10) digit)))\",\n  \"forward\": [\"cash\", \"issued\"],\n  \"select\": \"callers\"\n}",
+      "receipt": "The proposed policy identity is outside the approved change"
+    },
+    "issuedRound": {
+      "path": "artifacts/air-inference-014/host-bound/trials/s100-r2-index/attempt-1",
+      "response": "{\n  \"implementation\": \"(if (eq cash (eq issued (lt digit 0))) (add (mul tens 10) (if (le digit 2) 0 (if (le digit 7) 5 10))) (add (mul tens 10) digit))\",\n  \"forward\": [\"cash\", \"issued\"],\n  \"select\": \"callers\"\n}",
+      "module": "q_02d20bb",
+      "representativeMismatch": {
+        "case": 6,
+        "method": "QuoteFinal",
+        "args": [
+          9,
+          1,
+          false,
+          true
+        ],
+        "expected": {
+          "value": 131
+        },
+        "actual": {
+          "value": 130
+        }
+      }
+    }
+  }
+}

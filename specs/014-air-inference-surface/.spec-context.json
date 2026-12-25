@@ -1,9 +1,9 @@
 {
-  "workflow": "speckit",
+  "workflow": "companion",
   "specName": "기능 014. 범용 Codex와 AIR 전용 추론 경로의 비용",
   "branch": "014-air-inference-surface",
   "currentStep": "implement",
-  "status": "implementing",
+  "status": "implemented",
   "history": [
     {
       "step": "specify",
@@ -53,7 +53,77 @@
       "kind": "start",
       "by": "extension",
       "at": "2026-12-25T21:58:33.155Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T001",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-25T22:13:04.237Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T002",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-25T22:13:05.568Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T003",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-25T22:15:16.349Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T004",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-25T22:15:16.661Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T005",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-25T22:15:17.021Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-25T22:15:17.122Z"
     }
   ],
-  "telemetryInstanceId": "f1514a12-d1c7-4fcf-b306-73191f62f627"
+  "telemetryInstanceId": "f1514a12-d1c7-4fcf-b306-73191f62f627",
+  "currentTask": "T005",
+  "task_summaries": {
+    "T001": {
+      "status": "DONE"
+    },
+    "T002": {
+      "status": "DONE"
+    },
+    "T003": {
+      "status": "DONE"
+    },
+    "T004": {
+      "status": "DONE"
+    },
+    "T005": {
+      "status": "DONE"
+    }
+  },
+  "verified": [
+    {
+      "what": "Primary 22/27 first, 23/27 final with all failures; host-bound 8/9 first and 9/9 final; 240 baseline DLL hashes; independent assertions and 3903 issued snapshots; 15 scope checks and 46 .NET tests"
+    }
+  ]
 }

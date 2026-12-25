@@ -1,0 +1,262 @@
+{
+  "checks": {
+    "scope/Alpine": {
+      "relevant": 1,
+      "disclosedIndividualIds": 0
+    },
+    "tool-search/Alpine/cs": {
+      "matches": 1
+    },
+    "tool-search/Alpine/air": {
+      "matches": 1
+    },
+    "scope/Rhone": {
+      "relevant": 10,
+      "disclosedIndividualIds": 0
+    },
+    "tool-search/Rhone/cs": {
+      "matches": 10
+    },
+    "tool-search/Rhone/air": {
+      "matches": 10
+    },
+    "scope/Helvetia": {
+      "relevant": 100,
+      "disclosedIndividualIds": 0
+    },
+    "tool-search/Helvetia/cs": {
+      "matches": 100
+    },
+    "tool-search/Helvetia/air": {
+      "matches": 100
+    },
+    "wrongDigest": {
+      "rejected": true,
+      "message": "Unapproved dependency index"
+    },
+    "unknownLabel": {
+      "rejected": true,
+      "message": "Unknown policy label"
+    },
+    "pathEscape": {
+      "rejected": true,
+      "message": "Path is outside the staged source files"
+    },
+    "scopeEscape": {
+      "rejected": true,
+      "message": "Invalid search arguments"
+    },
+    "omit": {
+      "rejected": true,
+      "message": "Caller selection did not match the independently frozen scope",
+      "missing": [
+        "q_108c995"
+      ],
+      "extra": []
+    },
+    "overEdit": {
+      "rejected": true,
+      "message": "Caller selection did not match the independently frozen scope",
+      "missing": [],
+      "extra": [
+        "q_4ec9599"
+      ]
+    }
+  },
+  "accepted": 23,
+  "effects": {
+    "direct": 968,
+    "indirect": 968,
+    "archived": 2904,
+    "directBehaviors": 8712,
+    "indirectBehaviors": 8712
+  },
+  "rows": [
+    {
+      "id": "s1-r1-cs",
+      "direct": 1,
+      "indirect": 1,
+      "archived": 3,
+      "directBehaviors": 9,
+      "indirectBehaviors": 9
+    },
+    {
+      "id": "s1-r1-air",
+      "direct": 1,
+      "indirect": 1,
+      "archived": 3,
+      "directBehaviors": 9,
+      "indirectBehaviors": 9
+    },
+    {
+      "id": "s1-r1-index",
+      "direct": 1,
+      "indirect": 1,
+      "archived": 3,
+      "directBehaviors": 9,
+      "indirectBehaviors": 9
+    },
+    {
+      "id": "s10-r1-air",
+      "direct": 10,
+      "indirect": 10,
+      "archived": 30,
+      "directBehaviors": 90,
+      "indirectBehaviors": 90
+    },
+    {
+      "id": "s10-r1-cs",
+      "direct": 10,
+      "indirect": 10,
+      "archived": 30,
+      "directBehaviors": 90,
+      "indirectBehaviors": 90
+    },
+    {
+      "id": "s100-r1-index",
+      "direct": 100,
+      "indirect": 100,
+      "archived": 300,
+      "directBehaviors": 900,
+      "indirectBehaviors": 900
+    },
+    {
+      "id": "s100-r1-cs",
+      "direct": 100,
+      "indirect": 100,
+      "archived": 300,
+      "directBehaviors": 900,
+      "indirectBehaviors": 900
+    },
+    {
+      "id": "s100-r1-air",
+      "direct": 100,
+      "indirect": 100,
+      "archived": 300,
+      "directBehaviors": 900,
+      "indirectBehaviors": 900
+    },
+    {
+      "id": "s10-r2-cs",
+      "direct": 10,
+      "indirect": 10,
+      "archived": 30,
+      "directBehaviors": 90,
+      "indirectBehaviors": 90
+    },
+    {
+      "id": "s10-r2-air",
+      "direct": 10,
+      "indirect": 10,
+      "archived": 30,
+      "directBehaviors": 90,
+      "indirectBehaviors": 90
+    },
+    {
+      "id": "s100-r2-cs",
+      "direct": 100,
+      "indirect": 100,
+      "archived": 300,
+      "directBehaviors": 900,
+      "indirectBehaviors": 900
+    },
+    {
+      "id": "s100-r2-air",
+      "direct": 100,
+      "indirect": 100,
+      "archived": 300,
+      "directBehaviors": 900,
+      "indirectBehaviors": 900
+    },
+    {
+      "id": "s100-r2-index",
+      "direct": 100,
+      "indirect": 100,
+      "archived": 300,
+      "directBehaviors": 900,
+      "indirectBehaviors": 900
+    },
+    {
+      "id": "s1-r2-air",
+      "direct": 1,
+      "indirect": 1,
+      "archived": 3,
+      "directBehaviors": 9,
+      "indirectBehaviors": 9
+    },
+    {
+      "id": "s1-r2-cs",
+      "direct": 1,
+      "indirect": 1,
+      "archived": 3,
+      "directBehaviors": 9,
+      "indirectBehaviors": 9
+    },
+    {
+      "id": "s100-r3-air",
+      "direct": 100,
+      "indirect": 100,
+      "archived": 300,
+      "directBehaviors": 900,
+      "indirectBehaviors": 900
+    },
+    {
+      "id": "s100-r3-index",
+      "direct": 100,
+      "indirect": 100,
+      "archived": 300,
+      "directBehaviors": 900,
+      "indirectBehaviors": 900
+    },
+    {
+      "id": "s100-r3-cs",
+      "direct": 100,
+      "indirect": 100,
+      "archived": 300,
+      "directBehaviors": 900,
+      "indirectBehaviors": 900
+    },
+    {
+      "id": "s1-r3-index",
+      "direct": 1,
+      "indirect": 1,
+      "archived": 3,
+      "directBehaviors": 9,
+      "indirectBehaviors": 9
+    },
+    {
+      "id": "s1-r3-cs",
+      "direct": 1,
+      "indirect": 1,
+      "archived": 3,
+      "directBehaviors": 9,
+      "indirectBehaviors": 9
+    },
+    {
+      "id": "s1-r3-air",
+      "direct": 1,
+      "indirect": 1,
+      "archived": 3,
+      "directBehaviors": 9,
+      "indirectBehaviors": 9
+    },
+    {
+      "id": "s10-r3-cs",
+      "direct": 10,
+      "indirect": 10,
+      "archived": 30,
+      "directBehaviors": 90,
+      "indirectBehaviors": 90
+    },
+    {
+      "id": "s10-r3-air",
+      "direct": 10,
+      "indirect": 10,
+      "archived": 30,
+      "directBehaviors": 90,
+      "indirectBehaviors": 90
+    }
+  ],
+  "baselineImages": 240,
+  "frozenInputs": 1091
+}

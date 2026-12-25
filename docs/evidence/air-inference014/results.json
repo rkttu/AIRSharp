@@ -1,0 +1,3763 @@
+{
+  "wallSeconds": 311.51889599999413,
+  "accountStop": false,
+  "rates": [
+    2.0,
+    0.1,
+    2.5,
+    10.0
+  ],
+  "equalCache": 23040,
+  "total": {
+    "assigned": 27,
+    "started": 27,
+    "first": 22,
+    "passed": 23,
+    "retries": 5,
+    "attempts": 32,
+    "failures": {
+      "retrieval": 9
+    },
+    "threads": 32,
+    "turns": 32,
+    "missingTokenReceipts": 0,
+    "tokens": {
+      "input_tokens": 2799214,
+      "cached_input_tokens": 2397995,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 9606,
+      "reasoning_output_tokens": 1654
+    },
+    "tokenPerAccepted": 122122.60869565218,
+    "costsPerAccepted": {
+      "observed": 0.049491195652173914,
+      "cold": 0.2475864347826087,
+      "equal": 0.18668069565217393
+    },
+    "observedDoubleOutputPerAccepted": 0.05366771739130435,
+    "totalCosts": {
+      "observed": 1.1382975,
+      "cold": 5.694488,
+      "equal": 4.293656
+    },
+    "secPerAccepted": 29.90250854347529,
+    "allTrialSeconds": {
+      "n": 27,
+      "mean": 25.472507277775247,
+      "sampleSD": 12.232674439998878,
+      "min": 12.421242699987488,
+      "max": 53.096809800044866
+    },
+    "allTrialTokens": {
+      "n": 27,
+      "mean": 104030.37037037036,
+      "sampleSD": 45324.08744225232,
+      "min": 23943,
+      "max": 152891
+    },
+    "inferenceSeconds": {
+      "n": 32,
+      "mean": 13.368778709375874,
+      "sampleSD": 5.678196542223456,
+      "min": 4.536923899984686,
+      "max": 24.34733170000254
+    },
+    "retrievals": 32,
+    "retrievalSeconds": {
+      "n": 32,
+      "mean": 0.07903754062499502,
+      "sampleSD": 0.08093112657906004,
+      "min": 0.0007947999984025955,
+      "max": 0.22817319998284802
+    },
+    "rgSeconds": {
+      "n": 18,
+      "mean": 0.13860288333348258,
+      "sampleSD": 0.057912504574813915,
+      "min": 0.06116219999967143,
+      "max": 0.22817319998284802
+    },
+    "sourceBytes": {
+      "n": 32,
+      "mean": 1611.0625,
+      "sampleSD": 883.4557125106736,
+      "min": 377,
+      "max": 2685
+    },
+    "contractBytes": {
+      "n": 32,
+      "mean": 0,
+      "sampleSD": 0.0,
+      "min": 0,
+      "max": 0
+    },
+    "indexBytes": {
+      "n": 32,
+      "mean": 13254.0625,
+      "sampleSD": 15269.168621213943,
+      "min": 0,
+      "max": 30295
+    },
+    "responseBytes": {
+      "n": 32,
+      "mean": 101,
+      "sampleSD": 116.35679277896264,
+      "min": 0,
+      "max": 232
+    },
+    "rootCount": {
+      "n": 32,
+      "mean": 32.21875,
+      "sampleSD": 43.252249149051345,
+      "min": 1,
+      "max": 100
+    },
+    "instructionsBytes": 24311,
+    "requiredTextBytes": 22118,
+    "changedAssertions": 76472,
+    "regressionAssertions": 5451,
+    "applications": {
+      "requestedDirect": 968,
+      "compiled": 968,
+      "approved": 968,
+      "archived": 2904,
+      "policyEdits": 23,
+      "directChanged": 968,
+      "indirectAffected": 968
+    },
+    "stages": {
+      "linkSeconds": 0.17705372171780176,
+      "compileSeconds": 27.025082965213148,
+      "isolationSeconds": 30.76020074784933,
+      "regressionSeconds": 1.2125755739107262,
+      "verificationWallSeconds": 10.331821791306341
+    },
+    "retrievalPerAccepted": 0.10996527391303655,
+    "inferencePerAccepted": 18.600039943479477,
+    "secWithQueuePerAccepted": 39.65665940434606,
+    "queueSeconds": {
+      "n": 27,
+      "mean": 8.309091474075103,
+      "sampleSD": 12.384385637175932,
+      "min": 0,
+      "max": 36.67208180000307
+    },
+    "scopeChecked": 23,
+    "missing": 0,
+    "extra": 0,
+    "surface": {
+      "toolCalls": 746,
+      "toolOutputBytes": 397131,
+      "toolSecondsPerAccepted": 0.1734446999920613,
+      "workspaceSetupSecondsPerAccepted": 0.30160522173948423,
+      "inputBytes": {
+        "n": 32,
+        "mean": 1552.34375,
+        "sampleSD": 37.23474736439503,
+        "min": 1495,
+        "max": 1593
+      },
+      "sharedSchemaBytes": {
+        "n": 32,
+        "mean": 565,
+        "sampleSD": 0.0,
+        "min": 565,
+        "max": 565
+      },
+      "commonRequirementBytes": {
+        "n": 32,
+        "mean": 691.1875,
+        "sampleSD": 1.2296734420949118,
+        "min": 690,
+        "max": 693
+      },
+      "instructionsBytes": {
+        "n": 32,
+        "mean": 759.71875,
+        "sampleSD": 147.73783108557865,
+        "min": 573,
+        "max": 900
+      },
+      "preparedContextBytes": {
+        "n": 32,
+        "mean": 101,
+        "sampleSD": 116.35679277896264,
+        "min": 0,
+        "max": 232
+      },
+      "contextPreparationSecondsPerAccepted": 0.0014934521737893153
+    },
+    "uniformCache90PerAccepted": 0.03947095913043478
+  },
+  "arms": {
+    "cs": {
+      "assigned": 9,
+      "started": 9,
+      "first": 9,
+      "passed": 9,
+      "retries": 0,
+      "attempts": 9,
+      "failures": {},
+      "threads": 9,
+      "turns": 9,
+      "missingTokenReceipts": 0,
+      "tokens": {
+        "input_tokens": 1178845,
+        "cached_input_tokens": 1066783,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2992,
+        "reasoning_output_tokens": 71
+      },
+      "tokenPerAccepted": 131315.22222222222,
+      "costsPerAccepted": {
+        "observed": 0.040080255555555555,
+        "cold": 0.26529,
+        "equal": 0.221514
+      },
+      "observedDoubleOutputPerAccepted": 0.0434047,
+      "totalCosts": {
+        "observed": 0.3607223,
+        "cold": 2.38761,
+        "equal": 1.993626
+      },
+      "secPerAccepted": 28.42290082222381,
+      "allTrialSeconds": {
+        "n": 9,
+        "mean": 28.42290082222381,
+        "sampleSD": 15.153340685220416,
+        "min": 17.002053400006844,
+        "max": 53.096809800044866
+      },
+      "allTrialTokens": {
+        "n": 9,
+        "mean": 131315.22222222222,
+        "sampleSD": 12077.570593643593,
+        "min": 121133,
+        "max": 148360
+      },
+      "inferenceSeconds": {
+        "n": 9,
+        "mean": 16.09765503333377,
+        "sampleSD": 1.8792065782029554,
+        "min": 13.283880300004967,
+        "max": 20.155901399994036
+      },
+      "retrievals": 9,
+      "retrievalSeconds": {
+        "n": 9,
+        "mean": 0.1399449222242563,
+        "sampleSD": 0.06748523970908148,
+        "min": 0.06205519998911768,
+        "max": 0.22817319998284802
+      },
+      "rgSeconds": {
+        "n": 9,
+        "mean": 0.1399449222242563,
+        "sampleSD": 0.06748523970908148,
+        "min": 0.06205519998911768,
+        "max": 0.22817319998284802
+      },
+      "sourceBytes": {
+        "n": 9,
+        "mean": 377.6666666666667,
+        "sampleSD": 1.0,
+        "min": 377,
+        "max": 379
+      },
+      "contractBytes": {
+        "n": 9,
+        "mean": 0,
+        "sampleSD": 0.0,
+        "min": 0,
+        "max": 0
+      },
+      "indexBytes": {
+        "n": 9,
+        "mean": 0,
+        "sampleSD": 0.0,
+        "min": 0,
+        "max": 0
+      },
+      "responseBytes": {
+        "n": 9,
+        "mean": 0,
+        "sampleSD": 0.0,
+        "min": 0,
+        "max": 0
+      },
+      "rootCount": {
+        "n": 9,
+        "mean": 37,
+        "sampleSD": 47.41044188783732,
+        "min": 1,
+        "max": 100
+      },
+      "instructionsBytes": 7869,
+      "requiredTextBytes": 6222,
+      "changedAssertions": 26307,
+      "regressionAssertions": 2133,
+      "applications": {
+        "requestedDirect": 333,
+        "compiled": 333,
+        "approved": 333,
+        "archived": 999,
+        "policyEdits": 9,
+        "directChanged": 333,
+        "indirectAffected": 333
+      },
+      "stages": {
+        "linkSeconds": 0.10141316668402094,
+        "compileSeconds": 37.875646022238975,
+        "isolationSeconds": 26.086025233361095,
+        "regressionSeconds": 1.217168588886529,
+        "verificationWallSeconds": 11.235979211115692
+      },
+      "retrievalPerAccepted": 0.1399449222242563,
+      "inferencePerAccepted": 16.09765503333377,
+      "secWithQueuePerAccepted": 38.16180431111328,
+      "queueSeconds": {
+        "n": 9,
+        "mean": 9.738903488889466,
+        "sampleSD": 10.278115659920543,
+        "min": 8.00006091594696e-07,
+        "max": 23.293944700009888
+      },
+      "scopeChecked": 9,
+      "missing": 0,
+      "extra": 0,
+      "surface": {
+        "toolCalls": 370,
+        "toolOutputBytes": 50138,
+        "toolSecondsPerAccepted": 0.23508883335550004,
+        "workspaceSetupSecondsPerAccepted": 0.3724338666684667,
+        "inputBytes": {
+          "n": 9,
+          "mean": 1565.6666666666667,
+          "sampleSD": 2.6457513110645907,
+          "min": 1563,
+          "max": 1569
+        },
+        "sharedSchemaBytes": {
+          "n": 9,
+          "mean": 565,
+          "sampleSD": 0.0,
+          "min": 565,
+          "max": 565
+        },
+        "commonRequirementBytes": {
+          "n": 9,
+          "mean": 691.3333333333334,
+          "sampleSD": 1.3228756555322954,
+          "min": 690,
+          "max": 693
+        },
+        "instructionsBytes": {
+          "n": 9,
+          "mean": 874.3333333333334,
+          "sampleSD": 1.3228756555322954,
+          "min": 873,
+          "max": 876
+        },
+        "preparedContextBytes": {
+          "n": 9,
+          "mean": 0,
+          "sampleSD": 0.0,
+          "min": 0,
+          "max": 0
+        },
+        "contextPreparationSecondsPerAccepted": 0.0
+      },
+      "uniformCache90PerAccepted": 0.04130945
+    },
+    "air": {
+      "assigned": 9,
+      "started": 9,
+      "first": 9,
+      "passed": 9,
+      "retries": 0,
+      "attempts": 9,
+      "failures": {},
+      "threads": 9,
+      "turns": 9,
+      "missingTokenReceipts": 0,
+      "tokens": {
+        "input_tokens": 1214184,
+        "cached_input_tokens": 1085308,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 4245,
+        "reasoning_output_tokens": 583
+      },
+      "tokenPerAccepted": 135381.0,
+      "costsPerAccepted": {
+        "observed": 0.045414755555555554,
+        "cold": 0.27453533333333335,
+        "equal": 0.23075933333333332
+      },
+      "observedDoubleOutputPerAccepted": 0.05013142222222222,
+      "totalCosts": {
+        "observed": 0.4087328,
+        "cold": 2.470818,
+        "equal": 2.076834
+      },
+      "secPerAccepted": 27.67270899999615,
+      "allTrialSeconds": {
+        "n": 9,
+        "mean": 27.67270899999615,
+        "sampleSD": 12.590352389629516,
+        "min": 16.071235899988096,
+        "max": 45.38033459999133
+      },
+      "allTrialTokens": {
+        "n": 9,
+        "mean": 135381,
+        "sampleSD": 14827.933124680594,
+        "min": 122085,
+        "max": 152891
+      },
+      "inferenceSeconds": {
+        "n": 9,
+        "mean": 18.983281500003713,
+        "sampleSD": 3.6814634093724012,
+        "min": 14.400888399977703,
+        "max": 24.34733170000254
+      },
+      "retrievals": 9,
+      "retrievalSeconds": {
+        "n": 9,
+        "mean": 0.13726084444270883,
+        "sampleSD": 0.050681738950678214,
+        "min": 0.06116219999967143,
+        "max": 0.1958013999974355
+      },
+      "rgSeconds": {
+        "n": 9,
+        "mean": 0.13726084444270883,
+        "sampleSD": 0.050681738950678214,
+        "min": 0.06116219999967143,
+        "max": 0.1958013999974355
+      },
+      "sourceBytes": {
+        "n": 9,
+        "mean": 2683.6666666666665,
+        "sampleSD": 1.0,
+        "min": 2683,
+        "max": 2685
+      },
+      "contractBytes": {
+        "n": 9,
+        "mean": 0,
+        "sampleSD": 0.0,
+        "min": 0,
+        "max": 0
+      },
+      "indexBytes": {
+        "n": 9,
+        "mean": 0,
+        "sampleSD": 0.0,
+        "min": 0,
+        "max": 0
+      },
+      "responseBytes": {
+        "n": 9,
+        "mean": 0,
+        "sampleSD": 0.0,
+        "min": 0,
+        "max": 0
+      },
+      "rootCount": {
+        "n": 9,
+        "mean": 37,
+        "sampleSD": 47.41044188783732,
+        "min": 1,
+        "max": 100
+      },
+      "instructionsBytes": 8085,
+      "requiredTextBytes": 6222,
+      "changedAssertions": 26307,
+      "regressionAssertions": 2133,
+      "applications": {
+        "requestedDirect": 333,
+        "compiled": 333,
+        "approved": 333,
+        "archived": 999,
+        "policyEdits": 9,
+        "directChanged": 333,
+        "indirectAffected": 333
+      },
+      "stages": {
+        "linkSeconds": 0.14214303331229733,
+        "compileSeconds": 16.290254666660783,
+        "isolationSeconds": 26.760983722216526,
+        "regressionSeconds": 1.1971619111136533,
+        "verificationWallSeconds": 7.594275433334082
+      },
+      "retrievalPerAccepted": 0.13726084444270883,
+      "inferencePerAccepted": 18.983281500003713,
+      "secWithQueuePerAccepted": 39.75039627777814,
+      "queueSeconds": {
+        "n": 9,
+        "mean": 12.077687277781983,
+        "sampleSD": 16.032984420123334,
+        "min": 1.00000761449337e-06,
+        "max": 36.67208180000307
+      },
+      "scopeChecked": 9,
+      "missing": 0,
+      "extra": 0,
+      "surface": {
+        "toolCalls": 376,
+        "toolOutputBytes": 346993,
+        "toolSecondsPerAccepted": 0.20815873329087886,
+        "workspaceSetupSecondsPerAccepted": 0.3583533222230876,
+        "inputBytes": {
+          "n": 9,
+          "mean": 1589.6666666666667,
+          "sampleSD": 2.6457513110645907,
+          "min": 1587,
+          "max": 1593
+        },
+        "sharedSchemaBytes": {
+          "n": 9,
+          "mean": 565,
+          "sampleSD": 0.0,
+          "min": 565,
+          "max": 565
+        },
+        "commonRequirementBytes": {
+          "n": 9,
+          "mean": 691.3333333333334,
+          "sampleSD": 1.3228756555322954,
+          "min": 690,
+          "max": 693
+        },
+        "instructionsBytes": {
+          "n": 9,
+          "mean": 898.3333333333334,
+          "sampleSD": 1.3228756555322954,
+          "min": 897,
+          "max": 900
+        },
+        "preparedContextBytes": {
+          "n": 9,
+          "mean": 0,
+          "sampleSD": 0.0,
+          "min": 0,
+          "max": 0
+        },
+        "contextPreparationSecondsPerAccepted": 0.0
+      },
+      "uniformCache90PerAccepted": 0.04384037333333333
+    },
+    "index": {
+      "assigned": 9,
+      "started": 9,
+      "first": 4,
+      "passed": 5,
+      "retries": 5,
+      "attempts": 14,
+      "failures": {
+        "retrieval": 9
+      },
+      "threads": 14,
+      "turns": 14,
+      "missingTokenReceipts": 0,
+      "tokens": {
+        "input_tokens": 406185,
+        "cached_input_tokens": 245904,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2369,
+        "reasoning_output_tokens": 1000
+      },
+      "tokenPerAccepted": 81710.8,
+      "costsPerAccepted": {
+        "observed": 0.07376848,
+        "cold": 0.167212,
+        "equal": 0.044639200000000004
+      },
+      "observedDoubleOutputPerAccepted": 0.07850648,
+      "totalCosts": {
+        "observed": 0.3688424,
+        "cold": 0.83606,
+        "equal": 0.223196
+      },
+      "secPerAccepted": 36.57944161999039,
+      "allTrialSeconds": {
+        "n": 9,
+        "mean": 20.321912011105773,
+        "sampleSD": 7.286989206036765,
+        "min": 12.421242699987488,
+        "max": 30.220471600012388
+      },
+      "allTrialTokens": {
+        "n": 9,
+        "mean": 45394.88888888889,
+        "sampleSD": 22350.083056022657,
+        "min": 23943,
+        "max": 72364
+      },
+      "inferenceSeconds": {
+        "n": 14,
+        "mean": 8.00517784999933,
+        "sampleSD": 2.9001724995393836,
+        "min": 4.536923899984686,
+        "max": 15.195031599985668
+      },
+      "retrievals": 14,
+      "retrievalSeconds": {
+        "n": 14,
+        "mean": 0.0024535285712253036,
+        "sampleSD": 0.00203019511563501,
+        "min": 0.0007947999984025955,
+        "max": 0.006157299998449162
+      },
+      "rgSeconds": {
+        "n": 0,
+        "mean": null,
+        "sampleSD": null,
+        "min": null,
+        "max": null
+      },
+      "sourceBytes": {
+        "n": 14,
+        "mean": 1714.4285714285713,
+        "sampleSD": 0.8516306272526402,
+        "min": 1714,
+        "max": 1716
+      },
+      "contractBytes": {
+        "n": 14,
+        "mean": 0,
+        "sampleSD": 0.0,
+        "min": 0,
+        "max": 0
+      },
+      "indexBytes": {
+        "n": 14,
+        "mean": 30295,
+        "sampleSD": 0.0,
+        "min": 30295,
+        "max": 30295
+      },
+      "responseBytes": {
+        "n": 14,
+        "mean": 230.85714285714286,
+        "sampleSD": 0.7703288865196433,
+        "min": 230,
+        "max": 232
+      },
+      "rootCount": {
+        "n": 14,
+        "mean": 26.071428571428573,
+        "sampleSD": 40.276857806006596,
+        "min": 1,
+        "max": 100
+      },
+      "instructionsBytes": 8357,
+      "requiredTextBytes": 9674,
+      "changedAssertions": 23858,
+      "regressionAssertions": 1185,
+      "applications": {
+        "requestedDirect": 302,
+        "compiled": 302,
+        "approved": 302,
+        "archived": 906,
+        "policyEdits": 5,
+        "directChanged": 302,
+        "indirectAffected": 302
+      },
+      "stages": {
+        "linkSeconds": 0.3760459599085152,
+        "compileSeconds": 26.816760399960913,
+        "isolationSeconds": 46.37230732006719,
+        "regressionSeconds": 1.2320527399890124,
+        "verificationWallSeconds": 13.631921879999572
+      },
+      "retrievalPerAccepted": 0.00686987999943085,
+      "inferencePerAccepted": 22.414497979998124,
+      "secWithQueuePerAccepted": 42.17867219998734,
+      "queueSeconds": {
+        "n": 9,
+        "mean": 3.1106836555538595,
+        "sampleSD": 9.332048979168297,
+        "min": 0,
+        "max": 27.996147600002587
+      },
+      "scopeChecked": 5,
+      "missing": 0,
+      "extra": 0,
+      "surface": {
+        "toolCalls": 0,
+        "toolOutputBytes": 0,
+        "toolSecondsPerAccepted": 0.0,
+        "workspaceSetupSecondsPerAccepted": 0.07196707999682986,
+        "inputBytes": {
+          "n": 14,
+          "mean": 1519.7857142857142,
+          "sampleSD": 32.69010335166986,
+          "min": 1495,
+          "max": 1562
+        },
+        "sharedSchemaBytes": {
+          "n": 14,
+          "mean": 565,
+          "sampleSD": 0.0,
+          "min": 565,
+          "max": 565
+        },
+        "commonRequirementBytes": {
+          "n": 14,
+          "mean": 691,
+          "sampleSD": 1.1766968108291043,
+          "min": 690,
+          "max": 693
+        },
+        "instructionsBytes": {
+          "n": 14,
+          "mean": 596.9285714285714,
+          "sampleSD": 33.315425592622745,
+          "min": 573,
+          "max": 640
+        },
+        "preparedContextBytes": {
+          "n": 14,
+          "mean": 230.85714285714286,
+          "sampleSD": 0.7703288865196433,
+          "min": 230,
+          "max": 232
+        },
+        "contextPreparationSecondsPerAccepted": 0.00686987999943085
+      },
+      "uniformCache90PerAccepted": 0.02829673
+    }
+  },
+  "cells": {
+    "1/cs": {
+      "assigned": 3,
+      "started": 3,
+      "first": 3,
+      "passed": 3,
+      "retries": 0,
+      "attempts": 3,
+      "failures": {},
+      "threads": 3,
+      "turns": 3,
+      "missingTokenReceipts": 0,
+      "tokens": {
+        "input_tokens": 362477,
+        "cached_input_tokens": 327389,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 976,
+        "reasoning_output_tokens": 71
+      },
+      "tokenPerAccepted": 121151.0,
+      "costsPerAccepted": {
+        "observed": 0.037558299999999996,
+        "cold": 0.24490466666666666,
+        "equal": 0.20112866666666665
+      },
+      "observedDoubleOutputPerAccepted": 0.040811633333333326,
+      "totalCosts": {
+        "observed": 0.1126749,
+        "cold": 0.734714,
+        "equal": 0.603386
+      },
+      "secPerAccepted": 17.369344000006095,
+      "allTrialSeconds": {
+        "n": 3,
+        "mean": 17.369344000006095,
+        "sampleSD": 0.34454642981703265,
+        "min": 17.002053400006844,
+        "max": 17.685410800011596
+      },
+      "allTrialTokens": {
+        "n": 3,
+        "mean": 121151,
+        "sampleSD": 21.633307652783937,
+        "min": 121133,
+        "max": 121175
+      },
+      "inferenceSeconds": {
+        "n": 3,
+        "mean": 15.423630566666057,
+        "sampleSD": 0.23544778977904987,
+        "min": 15.200744700006908,
+        "max": 15.66989590000594
+      },
+      "retrievals": 3,
+      "retrievalSeconds": {
+        "n": 3,
+        "mean": 0.12621089999447577,
+        "sampleSD": 0.08927934661603423,
+        "min": 0.06205519998911768,
+        "max": 0.22817319998284802
+      },
+      "rgSeconds": {
+        "n": 3,
+        "mean": 0.12621089999447577,
+        "sampleSD": 0.08927934661603423,
+        "min": 0.06205519998911768,
+        "max": 0.22817319998284802
+      },
+      "sourceBytes": {
+        "n": 3,
+        "mean": 377,
+        "sampleSD": 0.0,
+        "min": 377,
+        "max": 377
+      },
+      "contractBytes": {
+        "n": 3,
+        "mean": 0,
+        "sampleSD": 0.0,
+        "min": 0,
+        "max": 0
+      },
+      "indexBytes": {
+        "n": 3,
+        "mean": 0,
+        "sampleSD": 0.0,
+        "min": 0,
+        "max": 0
+      },
+      "responseBytes": {
+        "n": 3,
+        "mean": 0,
+        "sampleSD": 0.0,
+        "min": 0,
+        "max": 0
+      },
+      "rootCount": {
+        "n": 3,
+        "mean": 1,
+        "sampleSD": 0.0,
+        "min": 1,
+        "max": 1
+      },
+      "instructionsBytes": 2622,
+      "requiredTextBytes": 2073,
+      "changedAssertions": 237,
+      "regressionAssertions": 711,
+      "applications": {
+        "requestedDirect": 3,
+        "compiled": 3,
+        "approved": 3,
+        "archived": 9,
+        "policyEdits": 3,
+        "directChanged": 3,
+        "indirectAffected": 3
+      },
+      "stages": {
+        "linkSeconds": 0.0015941666788421571,
+        "compileSeconds": 0.5734333666720582,
+        "isolationSeconds": 0.32820813333576854,
+        "regressionSeconds": 1.1239511666450805,
+        "verificationWallSeconds": 0.9069425333388305
+      },
+      "retrievalPerAccepted": 0.12621089999447577,
+      "inferencePerAccepted": 15.423630566666057,
+      "secWithQueuePerAccepted": 23.143964066674624,
+      "queueSeconds": {
+        "n": 3,
+        "mean": 5.774620066668528,
+        "sampleSD": 9.674992930859702,
+        "min": 8.00006091594696e-07,
+        "max": 16.94418890000088
+      },
+      "scopeChecked": 3,
+      "missing": 0,
+      "extra": 0,
+      "surface": {
+        "toolCalls": 15,
+        "toolOutputBytes": 840,
+        "toolSecondsPerAccepted": 0.17336163333190294,
+        "workspaceSetupSecondsPerAccepted": 0.3905376000038814,
+        "inputBytes": {
+          "n": 3,
+          "mean": 1565,
+          "sampleSD": 0.0,
+          "min": 1565,
+          "max": 1565
+        },
+        "sharedSchemaBytes": {
+          "n": 3,
+          "mean": 565,
+          "sampleSD": 0.0,
+          "min": 565,
+          "max": 565
+        },
+        "commonRequirementBytes": {
+          "n": 3,
+          "mean": 691,
+          "sampleSD": 0.0,
+          "min": 691,
+          "max": 691
+        },
+        "instructionsBytes": {
+          "n": 3,
+          "mean": 874,
+          "sampleSD": 0.0,
+          "min": 874,
+          "max": 874
+        },
+        "preparedContextBytes": {
+          "n": 3,
+          "mean": 0,
+          "sampleSD": 0.0,
+          "min": 0,
+          "max": 0
+        },
+        "contextPreparationSecondsPerAccepted": 0.0
+      },
+      "uniformCache90PerAccepted": 0.03829277666666666
+    },
+    "1/air": {
+      "assigned": 3,
+      "started": 3,
+      "first": 3,
+      "passed": 3,
+      "retries": 0,
+      "attempts": 3,
+      "failures": {},
+      "threads": 3,
+      "turns": 3,
+      "missingTokenReceipts": 0,
+      "tokens": {
+        "input_tokens": 365344,
+        "cached_input_tokens": 324875,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 972,
+        "reasoning_output_tokens": 96
+      },
+      "tokenPerAccepted": 122105.33333333333,
+      "costsPerAccepted": {
+        "observed": 0.0410485,
+        "cold": 0.24680266666666664,
+        "equal": 0.2030266666666667
+      },
+      "observedDoubleOutputPerAccepted": 0.04428850000000001,
+      "totalCosts": {
+        "observed": 0.1231455,
+        "cold": 0.740408,
+        "equal": 0.6090800000000001
+      },
+      "secPerAccepted": 16.866552566672908,
+      "allTrialSeconds": {
+        "n": 3,
+        "mean": 16.866552566672908,
+        "sampleSD": 1.2635593454882252,
+        "min": 16.071235899988096,
+        "max": 18.323543600039557
+      },
+      "allTrialTokens": {
+        "n": 3,
+        "mean": 122105.33333333333,
+        "sampleSD": 18.44812546936228,
+        "min": 122085,
+        "max": 122121
+      },
+      "inferenceSeconds": {
+        "n": 3,
+        "mean": 15.16465536666025,
+        "sampleSD": 0.8361216634347516,
+        "min": 14.400888399977703,
+        "max": 16.058001900004456
+      },
+      "retrievals": 3,
+      "retrievalSeconds": {
+        "n": 3,
+        "mean": 0.10609166666593713,
+        "sampleSD": 0.04727119866092208,
+        "min": 0.06116219999967143,
+        "max": 0.15539989998796955
+      },
+      "rgSeconds": {
+        "n": 3,
+        "mean": 0.10609166666593713,
+        "sampleSD": 0.04727119866092208,
+        "min": 0.06116219999967143,
+        "max": 0.15539989998796955
+      },
+      "sourceBytes": {
+        "n": 3,
+        "mean": 2683,
+        "sampleSD": 0.0,
+        "min": 2683,
+        "max": 2683
+      },
+      "contractBytes": {
+        "n": 3,
+        "mean": 0,
+        "sampleSD": 0.0,
+        "min": 0,
+        "max": 0
+      },
+      "indexBytes": {
+        "n": 3,
+        "mean": 0,
+        "sampleSD": 0.0,
+        "min": 0,
+        "max": 0
+      },
+      "responseBytes": {
+        "n": 3,
+        "mean": 0,
+        "sampleSD": 0.0,
+        "min": 0,
+        "max": 0
+      },
+      "rootCount": {
+        "n": 3,
+        "mean": 1,
+        "sampleSD": 0.0,
+        "min": 1,
+        "max": 1
+      },
+      "instructionsBytes": 2694,
+      "requiredTextBytes": 2073,
+      "changedAssertions": 237,
+      "regressionAssertions": 711,
+      "applications": {
+        "requestedDirect": 3,
+        "compiled": 3,
+        "approved": 3,
+        "archived": 9,
+        "policyEdits": 3,
+        "directChanged": 3,
+        "indirectAffected": 3
+      },
+      "stages": {
+        "linkSeconds": 0.0022370666750551513,
+        "compileSeconds": 0.24228979999315925,
+        "isolationSeconds": 0.39213849999941885,
+        "regressionSeconds": 1.073349633331721,
+        "verificationWallSeconds": 0.6402004333309984
+      },
+      "retrievalPerAccepted": 0.10609166666593713,
+      "inferencePerAccepted": 15.16465536666025,
+      "secWithQueuePerAccepted": 26.83563743333798,
+      "queueSeconds": {
+        "n": 3,
+        "mean": 9.96908486666507,
+        "sampleSD": 17.266959588759512,
+        "min": 1.00000761449337e-06,
+        "max": 29.90725239997846
+      },
+      "scopeChecked": 3,
+      "missing": 0,
+      "extra": 0,
+      "surface": {
+        "toolCalls": 15,
+        "toolOutputBytes": 5301,
+        "toolSecondsPerAccepted": 0.12544823332185237,
+        "workspaceSetupSecondsPerAccepted": 0.41392773333548877,
+        "inputBytes": {
+          "n": 3,
+          "mean": 1589,
+          "sampleSD": 0.0,
+          "min": 1589,
+          "max": 1589
+        },
+        "sharedSchemaBytes": {
+          "n": 3,
+          "mean": 565,
+          "sampleSD": 0.0,
+          "min": 565,
+          "max": 565
+        },
+        "commonRequirementBytes": {
+          "n": 3,
+          "mean": 691,
+          "sampleSD": 0.0,
+          "min": 691,
+          "max": 691
+        },
+        "instructionsBytes": {
+          "n": 3,
+          "mean": 898,
+          "sampleSD": 0.0,
+          "min": 898,
+          "max": 898
+        },
+        "preparedContextBytes": {
+          "n": 3,
+          "mean": 0,
+          "sampleSD": 0.0,
+          "min": 0,
+          "max": 0
+        },
+        "contextPreparationSecondsPerAccepted": 0.0
+      },
+      "uniformCache90PerAccepted": 0.03855658666666666
+    },
+    "1/index": {
+      "assigned": 3,
+      "started": 3,
+      "first": 1,
+      "passed": 2,
+      "retries": 2,
+      "attempts": 5,
+      "failures": {
+        "retrieval": 3
+      },
+      "threads": 5,
+      "turns": 5,
+      "missingTokenReceipts": 0,
+      "tokens": {
+        "input_tokens": 143234,
+        "cached_input_tokens": 79664,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 965,
+        "reasoning_output_tokens": 450
+      },
+      "tokenPerAccepted": 72099.5,
+      "costsPerAccepted": {
+        "observed": 0.0723782,
+        "cold": 0.148059,
+        "equal": 0.038619
+      },
+      "observedDoubleOutputPerAccepted": 0.0772032,
+      "totalCosts": {
+        "observed": 0.1447564,
+        "cold": 0.296118,
+        "equal": 0.077238
+      },
+      "secPerAccepted": 25.49641769999289,
+      "allTrialSeconds": {
+        "n": 3,
+        "mean": 16.99761179999526,
+        "sampleSD": 6.544935450710462,
+        "min": 12.421242699987488,
+        "max": 24.49432919998071
+      },
+      "allTrialTokens": {
+        "n": 3,
+        "mean": 48066.333333333336,
+        "sampleSD": 24117.005666818037,
+        "min": 24040,
+        "max": 72273
+      },
+      "inferenceSeconds": {
+        "n": 5,
+        "mean": 8.68885675999918,
+        "sampleSD": 3.7759380436090675,
+        "min": 5.514267799997469,
+        "max": 15.195031599985668
+      },
+      "retrievals": 5,
+      "retrievalSeconds": {
+        "n": 5,
+        "mean": 0.0036851399985607714,
+        "sampleSD": 0.002217431497312978,
+        "min": 0.0013275000092107803,
+        "max": 0.005871000001206994
+      },
+      "rgSeconds": {
+        "n": 0,
+        "mean": null,
+        "sampleSD": null,
+        "min": null,
+        "max": null
+      },
+      "sourceBytes": {
+        "n": 5,
+        "mean": 1714,
+        "sampleSD": 0.0,
+        "min": 1714,
+        "max": 1714
+      },
+      "contractBytes": {
+        "n": 5,
+        "mean": 0,
+        "sampleSD": 0.0,
+        "min": 0,
+        "max": 0
+      },
+      "indexBytes": {
+        "n": 5,
+        "mean": 30295,
+        "sampleSD": 0.0,
+        "min": 30295,
+        "max": 30295
+      },
+      "responseBytes": {
+        "n": 5,
+        "mean": 230,
+        "sampleSD": 0.0,
+        "min": 230,
+        "max": 230
+      },
+      "rootCount": {
+        "n": 5,
+        "mean": 1,
+        "sampleSD": 0.0,
+        "min": 1,
+        "max": 1
+      },
+      "instructionsBytes": 2999,
+      "requiredTextBytes": 3455,
+      "changedAssertions": 158,
+      "regressionAssertions": 474,
+      "applications": {
+        "requestedDirect": 2,
+        "compiled": 2,
+        "approved": 2,
+        "archived": 6,
+        "policyEdits": 2,
+        "directChanged": 2,
+        "indirectAffected": 2
+      },
+      "stages": {
+        "linkSeconds": 0.002906599998823367,
+        "compileSeconds": 0.23938504999387078,
+        "isolationSeconds": 2.973463950009318,
+        "regressionSeconds": 1.3021632000163663,
+        "verificationWallSeconds": 3.219372299994575
+      },
+      "retrievalPerAccepted": 0.009212849996401928,
+      "inferencePerAccepted": 21.72214189999795,
+      "secWithQueuePerAccepted": 39.49449229998572,
+      "queueSeconds": {
+        "n": 3,
+        "mean": 9.332049733328555,
+        "sampleSD": 16.163582891258677,
+        "min": 0,
+        "max": 27.996147600002587
+      },
+      "scopeChecked": 2,
+      "missing": 0,
+      "extra": 0,
+      "surface": {
+        "toolCalls": 0,
+        "toolOutputBytes": 0,
+        "toolSecondsPerAccepted": 0.0,
+        "workspaceSetupSecondsPerAccepted": 0.07491939999454189,
+        "inputBytes": {
+          "n": 5,
+          "mean": 1521.8,
+          "sampleSD": 36.69741135284613,
+          "min": 1495,
+          "max": 1562
+        },
+        "sharedSchemaBytes": {
+          "n": 5,
+          "mean": 565,
+          "sampleSD": 0.0,
+          "min": 565,
+          "max": 565
+        },
+        "commonRequirementBytes": {
+          "n": 5,
+          "mean": 691,
+          "sampleSD": 0.0,
+          "min": 691,
+          "max": 691
+        },
+        "instructionsBytes": {
+          "n": 5,
+          "mean": 599.8,
+          "sampleSD": 36.69741135284613,
+          "min": 573,
+          "max": 640
+        },
+        "preparedContextBytes": {
+          "n": 5,
+          "mean": 230,
+          "sampleSD": 0.0,
+          "min": 230,
+          "max": 230
+        },
+        "contextPreparationSecondsPerAccepted": 0.009212849996401928
+      },
+      "uniformCache90PerAccepted": 0.025593929999999997
+    },
+    "10/cs": {
+      "assigned": 3,
+      "started": 3,
+      "first": 3,
+      "passed": 3,
+      "retries": 0,
+      "attempts": 3,
+      "failures": {},
+      "threads": 3,
+      "turns": 3,
+      "missingTokenReceipts": 0,
+      "tokens": {
+        "input_tokens": 413304,
+        "cached_input_tokens": 372745,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 990,
+        "reasoning_output_tokens": 0
+      },
+      "tokenPerAccepted": 138098.0,
+      "costsPerAccepted": {
+        "observed": 0.04276416666666666,
+        "cold": 0.27883600000000003,
+        "equal": 0.23505999999999996
+      },
+      "observedDoubleOutputPerAccepted": 0.04606416666666666,
+      "totalCosts": {
+        "observed": 0.12829249999999998,
+        "cold": 0.836508,
+        "equal": 0.7051799999999999
+      },
+      "secPerAccepted": 19.66273243332398,
+      "allTrialSeconds": {
+        "n": 3,
+        "mean": 19.66273243332398,
+        "sampleSD": 2.7927800419139586,
+        "min": 17.13551630001166,
+        "max": 22.661132799985353
+      },
+      "allTrialTokens": {
+        "n": 3,
+        "mean": 138098,
+        "sampleSD": 14218.405395824104,
+        "min": 121680,
+        "max": 146310
+      },
+      "inferenceSeconds": {
+        "n": 3,
+        "mean": 15.583694400003878,
+        "sampleSD": 2.1333395227081358,
+        "min": 13.283880300004967,
+        "max": 17.497982800006866
+      },
+      "retrievals": 3,
+      "retrievalSeconds": {
+        "n": 3,
+        "mean": 0.09435996666434221,
+        "sampleSD": 0.038923592585433084,
+        "min": 0.06879249998019077,
+        "max": 0.13915579998865724
+      },
+      "rgSeconds": {
+        "n": 3,
+        "mean": 0.09435996666434221,
+        "sampleSD": 0.038923592585433084,
+        "min": 0.06879249998019077,
+        "max": 0.13915579998865724
+      },
+      "sourceBytes": {
+        "n": 3,
+        "mean": 377,
+        "sampleSD": 0.0,
+        "min": 377,
+        "max": 377
+      },
+      "contractBytes": {
+        "n": 3,
+        "mean": 0,
+        "sampleSD": 0.0,
+        "min": 0,
+        "max": 0
+      },
+      "indexBytes": {
+        "n": 3,
+        "mean": 0,
+        "sampleSD": 0.0,
+        "min": 0,
+        "max": 0
+      },
+      "responseBytes": {
+        "n": 3,
+        "mean": 0,
+        "sampleSD": 0.0,
+        "min": 0,
+        "max": 0
+      },
+      "rootCount": {
+        "n": 3,
+        "mean": 10,
+        "sampleSD": 0.0,
+        "min": 10,
+        "max": 10
+      },
+      "instructionsBytes": 2619,
+      "requiredTextBytes": 2070,
+      "changedAssertions": 2370,
+      "regressionAssertions": 711,
+      "applications": {
+        "requestedDirect": 30,
+        "compiled": 30,
+        "approved": 30,
+        "archived": 90,
+        "policyEdits": 3,
+        "directChanged": 30,
+        "indirectAffected": 30
+      },
+      "stages": {
+        "linkSeconds": 0.030897900006190564,
+        "compileSeconds": 9.080380800005514,
+        "isolationSeconds": 6.594179866660852,
+        "regressionSeconds": 1.3019325333298184,
+        "verificationWallSeconds": 3.0833085333385193
+      },
+      "retrievalPerAccepted": 0.09435996666434221,
+      "inferencePerAccepted": 15.583694400003878,
+      "secWithQueuePerAccepted": 26.95721633332626,
+      "queueSeconds": {
+        "n": 3,
+        "mean": 7.294483900002281,
+        "sampleSD": 12.634414131726341,
+        "min": 1.100008375942707e-06,
+        "max": 21.883448700013105
+      },
+      "scopeChecked": 3,
+      "missing": 0,
+      "extra": 0,
+      "surface": {
+        "toolCalls": 42,
+        "toolOutputBytes": 4599,
+        "toolSecondsPerAccepted": 0.142632299985659,
+        "workspaceSetupSecondsPerAccepted": 0.3245845000007345,
+        "inputBytes": {
+          "n": 3,
+          "mean": 1563,
+          "sampleSD": 0.0,
+          "min": 1563,
+          "max": 1563
+        },
+        "sharedSchemaBytes": {
+          "n": 3,
+          "mean": 565,
+          "sampleSD": 0.0,
+          "min": 565,
+          "max": 565
+        },
+        "commonRequirementBytes": {
+          "n": 3,
+          "mean": 690,
+          "sampleSD": 0.0,
+          "min": 690,
+          "max": 690
+        },
+        "instructionsBytes": {
+          "n": 3,
+          "mean": 873,
+          "sampleSD": 0.0,
+          "min": 873,
+          "max": 873
+        },
+        "preparedContextBytes": {
+          "n": 3,
+          "mean": 0,
+          "sampleSD": 0.0,
+          "min": 0,
+          "max": 0
+        },
+        "contextPreparationSecondsPerAccepted": 0.0
+      },
+      "uniformCache90PerAccepted": 0.04325272
+    },
+    "10/air": {
+      "assigned": 3,
+      "started": 3,
+      "first": 3,
+      "passed": 3,
+      "retries": 0,
+      "attempts": 3,
+      "failures": {},
+      "threads": 3,
+      "turns": 3,
+      "missingTokenReceipts": 0,
+      "tokens": {
+        "input_tokens": 396426,
+        "cached_input_tokens": 349711,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1489,
+        "reasoning_output_tokens": 220
+      },
+      "tokenPerAccepted": 132638.33333333334,
+      "costsPerAccepted": {
+        "observed": 0.0477637,
+        "cold": 0.26924733333333334,
+        "equal": 0.22547133333333333
+      },
+      "observedDoubleOutputPerAccepted": 0.05272703333333334,
+      "totalCosts": {
+        "observed": 0.1432911,
+        "cold": 0.807742,
+        "equal": 0.676414
+      },
+      "secPerAccepted": 22.1685772666436,
+      "allTrialSeconds": {
+        "n": 3,
+        "mean": 22.1685772666436,
+        "sampleSD": 3.216054903508712,
+        "min": 19.521157999988645,
+        "max": 25.74758899997687
+      },
+      "allTrialTokens": {
+        "n": 3,
+        "mean": 132638.33333333334,
+        "sampleSD": 14740.00492989515,
+        "min": 122527,
+        "max": 149551
+      },
+      "inferenceSeconds": {
+        "n": 3,
+        "mean": 19.07830406667199,
+        "sampleSD": 2.2556961094480923,
+        "min": 17.25091470000916,
+        "max": 21.599372700002277
+      },
+      "retrievals": 3,
+      "retrievalSeconds": {
+        "n": 3,
+        "mean": 0.1293817333256205,
+        "sampleSD": 0.057828809208100775,
+        "min": 0.07650009999633767,
+        "max": 0.1911328999849502
+      },
+      "rgSeconds": {
+        "n": 3,
+        "mean": 0.1293817333256205,
+        "sampleSD": 0.057828809208100775,
+        "min": 0.07650009999633767,
+        "max": 0.1911328999849502
+      },
+      "sourceBytes": {
+        "n": 3,
+        "mean": 2683,
+        "sampleSD": 0.0,
+        "min": 2683,
+        "max": 2683
+      },
+      "contractBytes": {
+        "n": 3,
+        "mean": 0,
+        "sampleSD": 0.0,
+        "min": 0,
+        "max": 0
+      },
+      "indexBytes": {
+        "n": 3,
+        "mean": 0,
+        "sampleSD": 0.0,
+        "min": 0,
+        "max": 0
+      },
+      "responseBytes": {
+        "n": 3,
+        "mean": 0,
+        "sampleSD": 0.0,
+        "min": 0,
+        "max": 0
+      },
+      "rootCount": {
+        "n": 3,
+        "mean": 10,
+        "sampleSD": 0.0,
+        "min": 10,
+        "max": 10
+      },
+      "instructionsBytes": 2691,
+      "requiredTextBytes": 2070,
+      "changedAssertions": 2370,
+      "regressionAssertions": 711,
+      "applications": {
+        "requestedDirect": 30,
+        "compiled": 30,
+        "approved": 30,
+        "archived": 90,
+        "policyEdits": 3,
+        "directChanged": 30,
+        "indirectAffected": 30
+      },
+      "stages": {
+        "linkSeconds": 0.05435449999640696,
+        "compileSeconds": 3.714650733328502,
+        "isolationSeconds": 6.254244066648728,
+        "regressionSeconds": 1.269798666665641,
+        "verificationWallSeconds": 1.9575698666740209
+      },
+      "retrievalPerAccepted": 0.1293817333256205,
+      "inferencePerAccepted": 19.07830406667199,
+      "secWithQueuePerAccepted": 23.795303099992452,
+      "queueSeconds": {
+        "n": 3,
+        "mean": 1.6267258333488523,
+        "sampleSD": 1.6623232255549962,
+        "min": 0.003728200012119487,
+        "max": 3.32576480001444
+      },
+      "scopeChecked": 3,
+      "missing": 0,
+      "extra": 0,
+      "surface": {
+        "toolCalls": 42,
+        "toolOutputBytes": 31740,
+        "toolSecondsPerAccepted": 0.12906606667093,
+        "workspaceSetupSecondsPerAccepted": 0.3656006333379385,
+        "inputBytes": {
+          "n": 3,
+          "mean": 1587,
+          "sampleSD": 0.0,
+          "min": 1587,
+          "max": 1587
+        },
+        "sharedSchemaBytes": {
+          "n": 3,
+          "mean": 565,
+          "sampleSD": 0.0,
+          "min": 565,
+          "max": 565
+        },
+        "commonRequirementBytes": {
+          "n": 3,
+          "mean": 690,
+          "sampleSD": 0.0,
+          "min": 690,
+          "max": 690
+        },
+        "instructionsBytes": {
+          "n": 3,
+          "mean": 897,
+          "sampleSD": 0.0,
+          "min": 897,
+          "max": 897
+        },
+        "preparedContextBytes": {
+          "n": 3,
+          "mean": 0,
+          "sampleSD": 0.0,
+          "min": 0,
+          "max": 0
+        },
+        "contextPreparationSecondsPerAccepted": 0.0
+      },
+      "uniformCache90PerAccepted": 0.04328451333333333
+    },
+    "10/index": {
+      "assigned": 3,
+      "started": 3,
+      "first": 0,
+      "passed": 0,
+      "retries": 3,
+      "attempts": 6,
+      "failures": {
+        "retrieval": 6
+      },
+      "threads": 6,
+      "turns": 6,
+      "missingTokenReceipts": 0,
+      "tokens": {
+        "input_tokens": 191410,
+        "cached_input_tokens": 145248,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 831,
+        "reasoning_output_tokens": 286
+      },
+      "tokenPerAccepted": null,
+      "costsPerAccepted": {
+        "observed": null,
+        "cold": null,
+        "equal": null
+      },
+      "observedDoubleOutputPerAccepted": null,
+      "totalCosts": {
+        "observed": 0.1151588,
+        "cold": 0.39113000000000003,
+        "equal": 0.128474
+      },
+      "secPerAccepted": null,
+      "allTrialSeconds": {
+        "n": 3,
+        "mean": 15.120154266653117,
+        "sampleSD": 1.3775576020498592,
+        "min": 13.534400000004098,
+        "max": 16.021209499973338
+      },
+      "allTrialTokens": {
+        "n": 3,
+        "mean": 64080.333333333336,
+        "sampleSD": 14066.351706584523,
+        "min": 47839,
+        "max": 72364
+      },
+      "inferenceSeconds": {
+        "n": 6,
+        "mean": 7.52741893332859,
+        "sampleSD": 2.7695340851552923,
+        "min": 4.536923899984686,
+        "max": 11.220595099992352
+      },
+      "retrievals": 6,
+      "retrievalSeconds": {
+        "n": 6,
+        "mean": 0.002004233334446326,
+        "sampleSD": 0.002055126182623834,
+        "min": 0.0007947999984025955,
+        "max": 0.006157299998449162
+      },
+      "rgSeconds": {
+        "n": 0,
+        "mean": null,
+        "sampleSD": null,
+        "min": null,
+        "max": null
+      },
+      "sourceBytes": {
+        "n": 6,
+        "mean": 1714,
+        "sampleSD": 0.0,
+        "min": 1714,
+        "max": 1714
+      },
+      "contractBytes": {
+        "n": 6,
+        "mean": 0,
+        "sampleSD": 0.0,
+        "min": 0,
+        "max": 0
+      },
+      "indexBytes": {
+        "n": 6,
+        "mean": 30295,
+        "sampleSD": 0.0,
+        "min": 30295,
+        "max": 30295
+      },
+      "responseBytes": {
+        "n": 6,
+        "mean": 231,
+        "sampleSD": 0.0,
+        "min": 231,
+        "max": 231
+      },
+      "rootCount": {
+        "n": 6,
+        "mean": 10,
+        "sampleSD": 0.0,
+        "min": 10,
+        "max": 10
+      },
+      "instructionsBytes": 3639,
+      "requiredTextBytes": 4140,
+      "changedAssertions": 0,
+      "regressionAssertions": 0,
+      "applications": {
+        "requestedDirect": 0,
+        "compiled": 0,
+        "approved": 0,
+        "archived": 0,
+        "policyEdits": 0,
+        "directChanged": 0,
+        "indirectAffected": 0
+      },
+      "stages": {
+        "linkSeconds": null,
+        "compileSeconds": null,
+        "isolationSeconds": null,
+        "regressionSeconds": null,
+        "verificationWallSeconds": null
+      },
+      "retrievalPerAccepted": null,
+      "inferencePerAccepted": null,
+      "secWithQueuePerAccepted": null,
+      "queueSeconds": {
+        "n": 3,
+        "mean": 0,
+        "sampleSD": 0.0,
+        "min": 0,
+        "max": 0
+      },
+      "scopeChecked": 0,
+      "missing": 0,
+      "extra": 0,
+      "surface": {
+        "toolCalls": 0,
+        "toolOutputBytes": 0,
+        "toolSecondsPerAccepted": null,
+        "workspaceSetupSecondsPerAccepted": null,
+        "inputBytes": {
+          "n": 6,
+          "mean": 1528.5,
+          "sampleSD": 36.69741135284613,
+          "min": 1495,
+          "max": 1562
+        },
+        "sharedSchemaBytes": {
+          "n": 6,
+          "mean": 565,
+          "sampleSD": 0.0,
+          "min": 565,
+          "max": 565
+        },
+        "commonRequirementBytes": {
+          "n": 6,
+          "mean": 690,
+          "sampleSD": 0.0,
+          "min": 690,
+          "max": 690
+        },
+        "instructionsBytes": {
+          "n": 6,
+          "mean": 606.5,
+          "sampleSD": 36.69741135284613,
+          "min": 573,
+          "max": 640
+        },
+        "preparedContextBytes": {
+          "n": 6,
+          "mean": 231,
+          "sampleSD": 0.0,
+          "min": 231,
+          "max": 231
+        },
+        "contextPreparationSecondsPerAccepted": null
+      },
+      "uniformCache90PerAccepted": null
+    },
+    "100/cs": {
+      "assigned": 3,
+      "started": 3,
+      "first": 3,
+      "passed": 3,
+      "retries": 0,
+      "attempts": 3,
+      "failures": {},
+      "threads": 3,
+      "turns": 3,
+      "missingTokenReceipts": 0,
+      "tokens": {
+        "input_tokens": 403064,
+        "cached_input_tokens": 366649,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1026,
+        "reasoning_output_tokens": 0
+      },
+      "tokenPerAccepted": 134696.66666666666,
+      "costsPerAccepted": {
+        "observed": 0.0399183,
+        "cold": 0.2721293333333333,
+        "equal": 0.22835333333333332
+      },
+      "observedDoubleOutputPerAccepted": 0.043338299999999996,
+      "totalCosts": {
+        "observed": 0.1197549,
+        "cold": 0.8163879999999999,
+        "equal": 0.68506
+      },
+      "secPerAccepted": 48.23662603334136,
+      "allTrialSeconds": {
+        "n": 3,
+        "mean": 48.23662603334136,
+        "sampleSD": 4.828927420896563,
+        "min": 43.43957399998908,
+        "max": 53.096809800044866
+      },
+      "allTrialTokens": {
+        "n": 3,
+        "mean": 134696.66666666666,
+        "sampleSD": 11839.756937257342,
+        "min": 127459,
+        "max": 148360
+      },
+      "inferenceSeconds": {
+        "n": 3,
+        "mean": 17.285640133331373,
+        "sampleSD": 2.5148432565948946,
+        "min": 15.468885599984787,
+        "max": 20.155901399994036
+      },
+      "retrievals": 3,
+      "retrievalSeconds": {
+        "n": 3,
+        "mean": 0.19926390001395097,
+        "sampleSD": 0.007290646294628466,
+        "min": 0.19442890002392232,
+        "max": 0.2076496999943629
+      },
+      "rgSeconds": {
+        "n": 3,
+        "mean": 0.19926390001395097,
+        "sampleSD": 0.007290646294628466,
+        "min": 0.19442890002392232,
+        "max": 0.2076496999943629
+      },
+      "sourceBytes": {
+        "n": 3,
+        "mean": 379,
+        "sampleSD": 0.0,
+        "min": 379,
+        "max": 379
+      },
+      "contractBytes": {
+        "n": 3,
+        "mean": 0,
+        "sampleSD": 0.0,
+        "min": 0,
+        "max": 0
+      },
+      "indexBytes": {
+        "n": 3,
+        "mean": 0,
+        "sampleSD": 0.0,
+        "min": 0,
+        "max": 0
+      },
+      "responseBytes": {
+        "n": 3,
+        "mean": 0,
+        "sampleSD": 0.0,
+        "min": 0,
+        "max": 0
+      },
+      "rootCount": {
+        "n": 3,
+        "mean": 100,
+        "sampleSD": 0.0,
+        "min": 100,
+        "max": 100
+      },
+      "instructionsBytes": 2628,
+      "requiredTextBytes": 2079,
+      "changedAssertions": 23700,
+      "regressionAssertions": 711,
+      "applications": {
+        "requestedDirect": 300,
+        "compiled": 300,
+        "approved": 300,
+        "archived": 900,
+        "policyEdits": 3,
+        "directChanged": 300,
+        "indirectAffected": 300
+      },
+      "stages": {
+        "linkSeconds": 0.27174743336703006,
+        "compileSeconds": 103.97312390003935,
+        "isolationSeconds": 71.33568770008667,
+        "regressionSeconds": 1.2256220666846882,
+        "verificationWallSeconds": 29.717686566669727
+      },
+      "retrievalPerAccepted": 0.19926390001395097,
+      "inferencePerAccepted": 17.285640133331373,
+      "secWithQueuePerAccepted": 64.38423253333895,
+      "queueSeconds": {
+        "n": 3,
+        "mean": 16.14760649999759,
+        "sampleSD": 8.67072261789281,
+        "min": 6.501644099975238,
+        "max": 23.293944700009888
+      },
+      "scopeChecked": 3,
+      "missing": 0,
+      "extra": 0,
+      "surface": {
+        "toolCalls": 313,
+        "toolOutputBytes": 44699,
+        "toolSecondsPerAccepted": 0.38927256674893823,
+        "workspaceSetupSecondsPerAccepted": 0.4021795000007842,
+        "inputBytes": {
+          "n": 3,
+          "mean": 1569,
+          "sampleSD": 0.0,
+          "min": 1569,
+          "max": 1569
+        },
+        "sharedSchemaBytes": {
+          "n": 3,
+          "mean": 565,
+          "sampleSD": 0.0,
+          "min": 565,
+          "max": 565
+        },
+        "commonRequirementBytes": {
+          "n": 3,
+          "mean": 693,
+          "sampleSD": 0.0,
+          "min": 693,
+          "max": 693
+        },
+        "instructionsBytes": {
+          "n": 3,
+          "mean": 876,
+          "sampleSD": 0.0,
+          "min": 876,
+          "max": 876
+        },
+        "preparedContextBytes": {
+          "n": 3,
+          "mean": 0,
+          "sampleSD": 0.0,
+          "min": 0,
+          "max": 0
+        },
+        "contextPreparationSecondsPerAccepted": 0.0
+      },
+      "uniformCache90PerAccepted": 0.04238285333333333
+    },
+    "100/air": {
+      "assigned": 3,
+      "started": 3,
+      "first": 3,
+      "passed": 3,
+      "retries": 0,
+      "attempts": 3,
+      "failures": {},
+      "threads": 3,
+      "turns": 3,
+      "missingTokenReceipts": 0,
+      "tokens": {
+        "input_tokens": 452414,
+        "cached_input_tokens": 410722,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1784,
+        "reasoning_output_tokens": 267
+      },
+      "tokenPerAccepted": 151399.33333333334,
+      "costsPerAccepted": {
+        "observed": 0.04743206666666667,
+        "cold": 0.307556,
+        "equal": 0.26377999999999996
+      },
+      "observedDoubleOutputPerAccepted": 0.05337873333333334,
+      "totalCosts": {
+        "observed": 0.1422962,
+        "cold": 0.922668,
+        "equal": 0.7913399999999999
+      },
+      "secPerAccepted": 43.98299716667194,
+      "allTrialSeconds": {
+        "n": 3,
+        "mean": 43.98299716667194,
+        "sampleSD": 1.577126246979309,
+        "min": 42.27293669999926,
+        "max": 45.38033459999133
+      },
+      "allTrialTokens": {
+        "n": 3,
+        "mean": 151399.33333333334,
+        "sampleSD": 1293.6360899933695,
+        "min": 150585,
+        "max": 152891
+      },
+      "inferenceSeconds": {
+        "n": 3,
+        "mean": 22.706885066678904,
+        "sampleSD": 2.3960779264598653,
+        "min": 19.95718240001588,
+        "max": 24.34733170000254
+      },
+      "retrievals": 3,
+      "retrievalSeconds": {
+        "n": 3,
+        "mean": 0.17630913333656886,
+        "sampleSD": 0.029296192649742474,
+        "min": 0.14261919999262318,
+        "max": 0.1958013999974355
+      },
+      "rgSeconds": {
+        "n": 3,
+        "mean": 0.17630913333656886,
+        "sampleSD": 0.029296192649742474,
+        "min": 0.14261919999262318,
+        "max": 0.1958013999974355
+      },
+      "sourceBytes": {
+        "n": 3,
+        "mean": 2685,
+        "sampleSD": 0.0,
+        "min": 2685,
+        "max": 2685
+      },
+      "contractBytes": {
+        "n": 3,
+        "mean": 0,
+        "sampleSD": 0.0,
+        "min": 0,
+        "max": 0
+      },
+      "indexBytes": {
+        "n": 3,
+        "mean": 0,
+        "sampleSD": 0.0,
+        "min": 0,
+        "max": 0
+      },
+      "responseBytes": {
+        "n": 3,
+        "mean": 0,
+        "sampleSD": 0.0,
+        "min": 0,
+        "max": 0
+      },
+      "rootCount": {
+        "n": 3,
+        "mean": 100,
+        "sampleSD": 0.0,
+        "min": 100,
+        "max": 100
+      },
+      "instructionsBytes": 2700,
+      "requiredTextBytes": 2079,
+      "changedAssertions": 23700,
+      "regressionAssertions": 711,
+      "applications": {
+        "requestedDirect": 300,
+        "compiled": 300,
+        "approved": 300,
+        "archived": 900,
+        "policyEdits": 3,
+        "directChanged": 300,
+        "indirectAffected": 300
+      },
+      "stages": {
+        "linkSeconds": 0.36983753326542984,
+        "compileSeconds": 44.91382346666069,
+        "isolationSeconds": 73.63656860000144,
+        "regressionSeconds": 1.248337433343598,
+        "verificationWallSeconds": 20.18505599999723
+      },
+      "retrievalPerAccepted": 0.17630913333656886,
+      "inferencePerAccepted": 22.706885066678904,
+      "secWithQueuePerAccepted": 68.62024830000398,
+      "queueSeconds": {
+        "n": 3,
+        "mean": 24.63725113333203,
+        "sampleSD": 17.894076687366244,
+        "min": 4.074385699990671,
+        "max": 36.67208180000307
+      },
+      "scopeChecked": 3,
+      "missing": 0,
+      "extra": 0,
+      "surface": {
+        "toolCalls": 319,
+        "toolOutputBytes": 309952,
+        "toolSecondsPerAccepted": 0.3699618998798542,
+        "workspaceSetupSecondsPerAccepted": 0.2955315999958354,
+        "inputBytes": {
+          "n": 3,
+          "mean": 1593,
+          "sampleSD": 0.0,
+          "min": 1593,
+          "max": 1593
+        },
+        "sharedSchemaBytes": {
+          "n": 3,
+          "mean": 565,
+          "sampleSD": 0.0,
+          "min": 565,
+          "max": 565
+        },
+        "commonRequirementBytes": {
+          "n": 3,
+          "mean": 693,
+          "sampleSD": 0.0,
+          "min": 693,
+          "max": 693
+        },
+        "instructionsBytes": {
+          "n": 3,
+          "mean": 900,
+          "sampleSD": 0.0,
+          "min": 900,
+          "max": 900
+        },
+        "preparedContextBytes": {
+          "n": 3,
+          "mean": 0,
+          "sampleSD": 0.0,
+          "min": 0,
+          "max": 0
+        },
+        "contextPreparationSecondsPerAccepted": 0.0
+      },
+      "uniformCache90PerAccepted": 0.04968002
+    },
+    "100/index": {
+      "assigned": 3,
+      "started": 3,
+      "first": 3,
+      "passed": 3,
+      "retries": 0,
+      "attempts": 3,
+      "failures": {},
+      "threads": 3,
+      "turns": 3,
+      "missingTokenReceipts": 0,
+      "tokens": {
+        "input_tokens": 71541,
+        "cached_input_tokens": 20992,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 573,
+        "reasoning_output_tokens": 264
+      },
+      "tokenPerAccepted": 24038.0,
+      "costsPerAccepted": {
+        "observed": 0.03630906666666667,
+        "cold": 0.049604,
+        "equal": 0.005828
+      },
+      "observedDoubleOutputPerAccepted": 0.03821906666666667,
+      "totalCosts": {
+        "observed": 0.1089272,
+        "cold": 0.148812,
+        "equal": 0.017484
+      },
+      "secPerAccepted": 28.847969966668945,
+      "allTrialSeconds": {
+        "n": 3,
+        "mean": 28.847969966668945,
+        "sampleSD": 1.2093891325278003,
+        "min": 27.938556599983713,
+        "max": 30.220471600012388
+      },
+      "allTrialTokens": {
+        "n": 3,
+        "mean": 24038,
+        "sampleSD": 117.93642355099632,
+        "min": 23943,
+        "max": 24170
+      },
+      "inferenceSeconds": {
+        "n": 3,
+        "mean": 7.821230833341057,
+        "sampleSD": 2.2530494781252686,
+        "min": 5.40156840000418,
+        "max": 9.85880429999088
+      },
+      "retrievals": 3,
+      "retrievalSeconds": {
+        "n": 3,
+        "mean": 0.0012994333325574796,
+        "sampleSD": 4.9661485464456555e-05,
+        "min": 0.0012629999837372452,
+        "max": 0.0013559999933931977
+      },
+      "rgSeconds": {
+        "n": 0,
+        "mean": null,
+        "sampleSD": null,
+        "min": null,
+        "max": null
+      },
+      "sourceBytes": {
+        "n": 3,
+        "mean": 1716,
+        "sampleSD": 0.0,
+        "min": 1716,
+        "max": 1716
+      },
+      "contractBytes": {
+        "n": 3,
+        "mean": 0,
+        "sampleSD": 0.0,
+        "min": 0,
+        "max": 0
+      },
+      "indexBytes": {
+        "n": 3,
+        "mean": 30295,
+        "sampleSD": 0.0,
+        "min": 30295,
+        "max": 30295
+      },
+      "responseBytes": {
+        "n": 3,
+        "mean": 232,
+        "sampleSD": 0.0,
+        "min": 232,
+        "max": 232
+      },
+      "rootCount": {
+        "n": 3,
+        "mean": 100,
+        "sampleSD": 0.0,
+        "min": 100,
+        "max": 100
+      },
+      "instructionsBytes": 1719,
+      "requiredTextBytes": 2079,
+      "changedAssertions": 23700,
+      "regressionAssertions": 711,
+      "applications": {
+        "requestedDirect": 300,
+        "compiled": 300,
+        "approved": 300,
+        "archived": 900,
+        "policyEdits": 3,
+        "directChanged": 300,
+        "indirectAffected": 300
+      },
+      "stages": {
+        "linkSeconds": 0.6248055331816431,
+        "compileSeconds": 44.53501063327227,
+        "isolationSeconds": 75.30486956677244,
+        "regressionSeconds": 1.1853124333041098,
+        "verificationWallSeconds": 20.573621600002905
+      },
+      "retrievalPerAccepted": 0.0012994333325574796,
+      "inferencePerAccepted": 7.821230833341057,
+      "secWithQueuePerAccepted": 28.847971200001968,
+      "queueSeconds": {
+        "n": 3,
+        "mean": 1.2333330232650042e-06,
+        "sampleSD": 2.0816352531318025e-07,
+        "min": 1.00000761449337e-06,
+        "max": 1.400010660290718e-06
+      },
+      "scopeChecked": 3,
+      "missing": 0,
+      "extra": 0,
+      "surface": {
+        "toolCalls": 0,
+        "toolOutputBytes": 0,
+        "toolSecondsPerAccepted": 0.0,
+        "workspaceSetupSecondsPerAccepted": 0.024583166659188766,
+        "inputBytes": {
+          "n": 3,
+          "mean": 1499,
+          "sampleSD": 0.0,
+          "min": 1499,
+          "max": 1499
+        },
+        "sharedSchemaBytes": {
+          "n": 3,
+          "mean": 565,
+          "sampleSD": 0.0,
+          "min": 565,
+          "max": 565
+        },
+        "commonRequirementBytes": {
+          "n": 3,
+          "mean": 693,
+          "sampleSD": 0.0,
+          "min": 693,
+          "max": 693
+        },
+        "instructionsBytes": {
+          "n": 3,
+          "mean": 573,
+          "sampleSD": 0.0,
+          "min": 573,
+          "max": 573
+        },
+        "preparedContextBytes": {
+          "n": 3,
+          "mean": 232,
+          "sampleSD": 0.0,
+          "min": 232,
+          "max": 232
+        },
+        "contextPreparationSecondsPerAccepted": 0.0012994333325574796
+      },
+      "uniformCache90PerAccepted": 0.00882563
+    }
+  },
+  "growth": {
+    "cs": {
+      "10": {
+        "secPerAccepted": 1.1320365601209281,
+        "tokenPerAccepted": 1.1398832861470396,
+        "costRatios": {
+          "observed": 1.1386076224607253,
+          "cold": 1.1385491497371767,
+          "equal": 1.1687046103157845
+        }
+      },
+      "100": {
+        "secPerAccepted": 2.777112712680711,
+        "tokenPerAccepted": 1.1118081292491737,
+        "costRatios": {
+          "observed": 1.0628356448508054,
+          "cold": 1.1111643442210164,
+          "equal": 1.135359454810022
+        }
+      }
+    },
+    "air": {
+      "10": {
+        "secPerAccepted": 1.3143514170434039,
+        "tokenPerAccepted": 1.0862615883554092,
+        "costRatios": {
+          "observed": 1.1635918486668209,
+          "cold": 1.090941751034565,
+          "equal": 1.1105503382150126
+        }
+      },
+      "100": {
+        "secPerAccepted": 2.6077052197127215,
+        "tokenPerAccepted": 1.2399076207427469,
+        "costRatios": {
+          "observed": 1.1555127877185931,
+          "cold": 1.2461615757798403,
+          "equal": 1.2992381953109604
+        }
+      }
+    },
+    "index": {
+      "10": {
+        "secPerAccepted": null,
+        "tokenPerAccepted": null,
+        "costRatios": {
+          "observed": null,
+          "cold": null,
+          "equal": null
+        }
+      },
+      "100": {
+        "secPerAccepted": 1.1314518888932774,
+        "tokenPerAccepted": 0.3334003703215695,
+        "costRatios": {
+          "observed": 0.5016574972390397,
+          "cold": 0.33502860346213337,
+          "equal": 0.15091017374867294
+        }
+      }
+    }
+  },
+  "breaksEven": {
+    "1/cs": {
+      "allSecondsSaved": -8.127073699986795,
+      "lookupSecondsSaved": 0.122525759995915,
+      "editsTime": null,
+      "editsLookup": 1,
+      "estimates": {
+        "observed": {
+          "delta": 0.03481990000000001,
+          "edits": {
+            "30": null,
+            "60": null,
+            "120": null
+          },
+          "editsPer100Dollars": null
+        },
+        "cold": {
+          "delta": -0.09684566666666666,
+          "edits": {
+            "30": 1,
+            "60": 1,
+            "120": 1
+          },
+          "editsPer100Dollars": 1033
+        },
+        "equal": {
+          "delta": -0.16250966666666666,
+          "edits": {
+            "30": 1,
+            "60": 1,
+            "120": 1
+          },
+          "editsPer100Dollars": 616
+        }
+      },
+      "uniformCache90": {
+        "saving": 0.012698846666666663,
+        "editsPer100Dollars": 7875
+      }
+    },
+    "1/air": {
+      "allSecondsSaved": -8.629865133319981,
+      "lookupSecondsSaved": 0.10240652666737636,
+      "editsTime": null,
+      "editsLookup": 1,
+      "estimates": {
+        "observed": {
+          "delta": 0.0313297,
+          "edits": {
+            "30": null,
+            "60": null,
+            "120": null
+          },
+          "editsPer100Dollars": null
+        },
+        "cold": {
+          "delta": -0.09874366666666665,
+          "edits": {
+            "30": 1,
+            "60": 1,
+            "120": 1
+          },
+          "editsPer100Dollars": 1013
+        },
+        "equal": {
+          "delta": -0.16440766666666667,
+          "edits": {
+            "30": 1,
+            "60": 1,
+            "120": 1
+          },
+          "editsPer100Dollars": 609
+        }
+      },
+      "uniformCache90": {
+        "saving": 0.012962656666666666,
+        "editsPer100Dollars": 7715
+      }
+    },
+    "100/cs": {
+      "allSecondsSaved": 19.388656066672414,
+      "lookupSecondsSaved": 0.1979644666813935,
+      "editsTime": 1,
+      "editsLookup": 1,
+      "estimates": {
+        "observed": {
+          "delta": -0.0036092333333333296,
+          "edits": {
+            "30": 1,
+            "60": 1,
+            "120": 1
+          },
+          "editsPer100Dollars": 27707
+        },
+        "cold": {
+          "delta": -0.22252533333333327,
+          "edits": {
+            "30": 1,
+            "60": 1,
+            "120": 1
+          },
+          "editsPer100Dollars": 450
+        },
+        "equal": {
+          "delta": -0.22252533333333332,
+          "edits": {
+            "30": 1,
+            "60": 1,
+            "120": 1
+          },
+          "editsPer100Dollars": 450
+        }
+      },
+      "uniformCache90": {
+        "saving": 0.03355722333333333,
+        "editsPer100Dollars": 2980
+      }
+    },
+    "100/air": {
+      "allSecondsSaved": 15.135027200002998,
+      "lookupSecondsSaved": 0.1750097000040114,
+      "editsTime": 1,
+      "editsLookup": 1,
+      "estimates": {
+        "observed": {
+          "delta": -0.011123000000000001,
+          "edits": {
+            "30": 1,
+            "60": 1,
+            "120": 1
+          },
+          "editsPer100Dollars": 8991
+        },
+        "cold": {
+          "delta": -0.257952,
+          "edits": {
+            "30": 1,
+            "60": 1,
+            "120": 1
+          },
+          "editsPer100Dollars": 388
+        },
+        "equal": {
+          "delta": -0.25795199999999996,
+          "edits": {
+            "30": 1,
+            "60": 1,
+            "120": 1
+          },
+          "editsPer100Dollars": 388
+        }
+      },
+      "uniformCache90": {
+        "saving": 0.04085439,
+        "editsPer100Dollars": 2448
+      }
+    }
+  },
+  "controls": {
+    "shell": {
+      "groups": {
+        "general": {
+          "assigned": 3,
+          "completed": 3,
+          "inputTokens": {
+            "n": 3,
+            "mean": 24332.333333333332,
+            "sampleSD": 1.1547005383792515,
+            "min": 24331,
+            "max": 24333
+          },
+          "outputTokens": {
+            "n": 3,
+            "mean": 31,
+            "sampleSD": 0.0,
+            "min": 31,
+            "max": 31
+          },
+          "cachedTokens": {
+            "n": 3,
+            "mean": 0,
+            "sampleSD": 0.0,
+            "min": 0,
+            "max": 0
+          },
+          "seconds": {
+            "n": 3,
+            "mean": 4.705065533334467,
+            "sampleSD": 0.19212229048173798,
+            "min": 4.591812600003323,
+            "max": 4.926892799994675
+          },
+          "costs": {
+            "observed": {
+              "n": 3,
+              "mean": 0.048974666666666666,
+              "sampleSD": 2.3094010767568065e-06,
+              "min": 0.048972,
+              "max": 0.048976
+            },
+            "cold": {
+              "n": 3,
+              "mean": 0.048974666666666666,
+              "sampleSD": 2.3094010767568065e-06,
+              "min": 0.048972,
+              "max": 0.048976
+            },
+            "equal": {
+              "n": 3,
+              "mean": 0.0051986666666666665,
+              "sampleSD": 2.3094010767583087e-06,
+              "min": 0.005196,
+              "max": 0.0052
+            }
+          }
+        },
+        "specialized": {
+          "assigned": 3,
+          "completed": 3,
+          "inputTokens": {
+            "n": 3,
+            "mean": 23480.333333333332,
+            "sampleSD": 2.309401076758503,
+            "min": 23479,
+            "max": 23483
+          },
+          "outputTokens": {
+            "n": 3,
+            "mean": 31,
+            "sampleSD": 0.0,
+            "min": 31,
+            "max": 31
+          },
+          "cachedTokens": {
+            "n": 3,
+            "mean": 0,
+            "sampleSD": 0.0,
+            "min": 0,
+            "max": 0
+          },
+          "seconds": {
+            "n": 3,
+            "mean": 4.5177477666681325,
+            "sampleSD": 0.15737775353025432,
+            "min": 4.412840700009838,
+            "max": 4.698706700000912
+          },
+          "costs": {
+            "observed": {
+              "n": 3,
+              "mean": 0.04727066666666666,
+              "sampleSD": 4.6188021535176195e-06,
+              "min": 0.047268,
+              "max": 0.047276
+            },
+            "cold": {
+              "n": 3,
+              "mean": 0.04727066666666666,
+              "sampleSD": 4.6188021535176195e-06,
+              "min": 0.047268,
+              "max": 0.047276
+            },
+            "equal": {
+              "n": 3,
+              "mean": 0.0034946666666666668,
+              "sampleSD": 4.618802153517118e-06,
+              "min": 0.003492,
+              "max": 0.0035
+            }
+          }
+        }
+      },
+      "inputDifference": {
+        "n": 3,
+        "mean": 852,
+        "sampleSD": 2.0,
+        "min": 850,
+        "max": 854
+      },
+      "probe": {
+        "ok": false,
+        "turn": {
+          "model": "gpt-6.2-sol",
+          "reasoningEffort": "low",
+          "shell": true,
+          "startedAt": "2026-12-25T22:00:25.310419+00:00",
+          "exit": 0,
+          "threadId": "01a2af38-328d-7210-8e0c-9551670268b1",
+          "completedTurns": 1,
+          "seconds": 10.734733499994036,
+          "usage": {
+            "input_tokens": 98142,
+            "cached_input_tokens": 73456,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 175,
+            "reasoning_output_tokens": 0
+          },
+          "accountStop": false,
+          "sourceUnchanged": true,
+          "workspaceSetupSeconds": 0.20283860000199638,
+          "workspaceFiles": 244,
+          "promptBytes": 206,
+          "schemaBytes": 565,
+          "messages": 2,
+          "toolCalls": 0,
+          "toolOutputBytes": 0,
+          "toolSeconds": 0
+        }
+      }
+    },
+    "mcpDefault": {
+      "groups": {
+        "general": {
+          "assigned": 3,
+          "completed": 3,
+          "inputTokens": {
+            "n": 3,
+            "mean": 23484,
+            "sampleSD": 2.0,
+            "min": 23482,
+            "max": 23486
+          },
+          "outputTokens": {
+            "n": 3,
+            "mean": 31,
+            "sampleSD": 0.0,
+            "min": 31,
+            "max": 31
+          },
+          "cachedTokens": {
+            "n": 3,
+            "mean": 3498.6666666666665,
+            "sampleSD": 6059.868425414312,
+            "min": 0,
+            "max": 10496
+          },
+          "seconds": {
+            "n": 3,
+            "mean": 4.163565399998333,
+            "sampleSD": 0.05466965437759128,
+            "min": 4.127800599992042,
+            "max": 4.226496999996016
+          },
+          "costs": {
+            "observed": {
+              "n": 3,
+              "mean": 0.04063053333333333,
+              "sampleSD": 0.011517214283555436,
+              "min": 0.027331599999999998,
+              "max": 0.047282
+            },
+            "cold": {
+              "n": 3,
+              "mean": 0.047278,
+              "sampleSD": 4.000000000000531e-06,
+              "min": 0.047274,
+              "max": 0.047282
+            },
+            "equal": {
+              "n": 3,
+              "mean": 0.003502,
+              "sampleSD": 4.000000000000097e-06,
+              "min": 0.003498,
+              "max": 0.003506
+            }
+          }
+        },
+        "specialized": {
+          "assigned": 3,
+          "completed": 3,
+          "inputTokens": {
+            "n": 3,
+            "mean": 23480.333333333332,
+            "sampleSD": 1.1547005383792515,
+            "min": 23479,
+            "max": 23481
+          },
+          "outputTokens": {
+            "n": 3,
+            "mean": 31,
+            "sampleSD": 0.0,
+            "min": 31,
+            "max": 31
+          },
+          "cachedTokens": {
+            "n": 3,
+            "mean": 0,
+            "sampleSD": 0.0,
+            "min": 0,
+            "max": 0
+          },
+          "seconds": {
+            "n": 3,
+            "mean": 4.514028333331225,
+            "sampleSD": 0.3026171424895568,
+            "min": 4.196141299995361,
+            "max": 4.798622200003592
+          },
+          "costs": {
+            "observed": {
+              "n": 3,
+              "mean": 0.04727066666666667,
+              "sampleSD": 2.3094010767608126e-06,
+              "min": 0.047268,
+              "max": 0.047272
+            },
+            "cold": {
+              "n": 3,
+              "mean": 0.04727066666666667,
+              "sampleSD": 2.3094010767608126e-06,
+              "min": 0.047268,
+              "max": 0.047272
+            },
+            "equal": {
+              "n": 3,
+              "mean": 0.0034946666666666668,
+              "sampleSD": 2.309401076758559e-06,
+              "min": 0.003492,
+              "max": 0.003496
+            }
+          }
+        }
+      },
+      "inputDifference": {
+        "n": 3,
+        "mean": 3.6666666666666665,
+        "sampleSD": 2.309401076758503,
+        "min": 1,
+        "max": 5
+      },
+      "probe": {
+        "ok": false,
+        "turn": {
+          "model": "gpt-6.2-sol",
+          "reasoningEffort": "low",
+          "shell": false,
+          "mcp": true,
+          "startedAt": "2026-12-25T22:03:34.986358+00:00",
+          "exit": 0,
+          "threadId": "01a2af3b-177c-79b2-b194-9d603cfc22ab",
+          "completedTurns": 1,
+          "seconds": 8.589474100008374,
+          "usage": {
+            "input_tokens": 71035,
+            "cached_input_tokens": 47222,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 143,
+            "reasoning_output_tokens": 8
+          },
+          "accountStop": false,
+          "sourceUnchanged": true,
+          "workspaceSetupSeconds": 0.20582370000192896,
+          "workspaceFiles": 244,
+          "promptBytes": 209,
+          "schemaBytes": 565,
+          "messages": 2,
+          "toolCalls": 0,
+          "toolOutputBytes": 0,
+          "toolSeconds": 0
+        }
+      }
+    },
+    "mcpReadOnly": {
+      "groups": {
+        "general": {
+          "assigned": 3,
+          "completed": 3,
+          "inputTokens": {
+            "n": 3,
+            "mean": 23484.666666666668,
+            "sampleSD": 2.309401076758503,
+            "min": 23482,
+            "max": 23486
+          },
+          "outputTokens": {
+            "n": 3,
+            "mean": 31,
+            "sampleSD": 0.0,
+            "min": 31,
+            "max": 31
+          },
+          "cachedTokens": {
+            "n": 3,
+            "mean": 5802.666666666667,
+            "sampleSD": 10050.513486053005,
+            "min": 0,
+            "max": 17408
+          },
+          "seconds": {
+            "n": 3,
+            "mean": 4.295595199985352,
+            "sampleSD": 0.1548026783680473,
+            "min": 4.120112199976575,
+            "max": 4.412801200000104
+          },
+          "costs": {
+            "observed": {
+              "n": 3,
+              "mean": 0.03625426666666667,
+              "sampleSD": 0.019093666641411055,
+              "min": 0.014206799999999999,
+              "max": 0.047282
+            },
+            "cold": {
+              "n": 3,
+              "mean": 0.04727933333333333,
+              "sampleSD": 4.6188021535176195e-06,
+              "min": 0.047274,
+              "max": 0.047282
+            },
+            "equal": {
+              "n": 3,
+              "mean": 0.003503333333333333,
+              "sampleSD": 4.618802153517118e-06,
+              "min": 0.003498,
+              "max": 0.003506
+            }
+          }
+        },
+        "specialized": {
+          "assigned": 3,
+          "completed": 3,
+          "inputTokens": {
+            "n": 3,
+            "mean": 23481.666666666668,
+            "sampleSD": 1.1547005383792515,
+            "min": 23481,
+            "max": 23483
+          },
+          "outputTokens": {
+            "n": 3,
+            "mean": 31,
+            "sampleSD": 0.0,
+            "min": 31,
+            "max": 31
+          },
+          "cachedTokens": {
+            "n": 3,
+            "mean": 5802.666666666667,
+            "sampleSD": 10050.513486053005,
+            "min": 0,
+            "max": 17408
+          },
+          "seconds": {
+            "n": 3,
+            "mean": 4.1777770666716,
+            "sampleSD": 0.2804277461580493,
+            "min": 3.987389299989445,
+            "max": 4.499805900006322
+          },
+          "costs": {
+            "observed": {
+              "n": 3,
+              "mean": 0.03624826666666667,
+              "sampleSD": 0.019093666222423953,
+              "min": 0.0142008,
+              "max": 0.047272
+            },
+            "cold": {
+              "n": 3,
+              "mean": 0.047273333333333334,
+              "sampleSD": 2.3094010767568065e-06,
+              "min": 0.047272,
+              "max": 0.047276
+            },
+            "equal": {
+              "n": 3,
+              "mean": 0.003497333333333333,
+              "sampleSD": 2.309401076758559e-06,
+              "min": 0.003496,
+              "max": 0.0035
+            }
+          }
+        }
+      },
+      "inputDifference": {
+        "n": 3,
+        "mean": 3,
+        "sampleSD": 3.4641016151377544,
+        "min": -1,
+        "max": 5
+      },
+      "probe": {
+        "ok": true,
+        "turn": {
+          "model": "gpt-6.2-sol",
+          "reasoningEffort": "low",
+          "shell": false,
+          "mcp": true,
+          "startedAt": "2026-12-25T22:05:24.767330+00:00",
+          "exit": 0,
+          "threadId": "01a2af3c-c44f-7831-a3ca-895412759ae0",
+          "completedTurns": 1,
+          "seconds": 8.456343999976525,
+          "usage": {
+            "input_tokens": 71048,
+            "cached_input_tokens": 47217,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 116,
+            "reasoning_output_tokens": 0
+          },
+          "accountStop": false,
+          "sourceUnchanged": true,
+          "workspaceSetupSeconds": 0.21609560001525097,
+          "workspaceFiles": 244,
+          "promptBytes": 209,
+          "schemaBytes": 565,
+          "messages": 2,
+          "toolCalls": 1,
+          "toolOutputBytes": 117,
+          "toolSeconds": 0.000994000001810491
+        }
+      }
+    }
+  },
+  "hostBoundSupplement": {
+    "total": {
+      "assigned": 9,
+      "started": 9,
+      "first": 8,
+      "passed": 9,
+      "retries": 1,
+      "attempts": 10,
+      "failures": {
+        "acceptance": 1
+      },
+      "threads": 10,
+      "turns": 10,
+      "missingTokenReceipts": 0,
+      "tokens": {
+        "input_tokens": 238475,
+        "cached_input_tokens": 34816,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1614,
+        "reasoning_output_tokens": 675
+      },
+      "tokenPerAccepted": 26676.555555555555,
+      "costsPerAccepted": {
+        "observed": 0.047437733333333336,
+        "cold": 0.05478777777777778,
+        "equal": 0.006147777777777777
+      },
+      "observedDoubleOutputPerAccepted": 0.04923106666666667,
+      "totalCosts": {
+        "observed": 0.42693960000000003,
+        "cold": 0.49309000000000003,
+        "equal": 0.05533
+      },
+      "secPerAccepted": 20.94806513332555,
+      "allTrialSeconds": {
+        "n": 9,
+        "mean": 20.94806513332555,
+        "sampleSD": 18.089299091535132,
+        "min": 8.388288599991938,
+        "max": 61.73396809998667
+      },
+      "allTrialTokens": {
+        "n": 9,
+        "mean": 26676.555555555555,
+        "sampleSD": 7972.90276673294,
+        "min": 23941,
+        "max": 47937
+      },
+      "inferenceSeconds": {
+        "n": 10,
+        "mean": 7.474815140006831,
+        "sampleSD": 1.1376828079804873,
+        "min": 6.1493848000245634,
+        "max": 9.771211899991613
+      },
+      "retrievals": 10,
+      "retrievalSeconds": {
+        "n": 10,
+        "mean": 0.005853079998632893,
+        "sampleSD": 0.0034143972312530688,
+        "min": 0.002428100007819012,
+        "max": 0.011219999985769391
+      },
+      "rgSeconds": {
+        "n": 0,
+        "mean": null,
+        "sampleSD": null,
+        "min": null,
+        "max": null
+      },
+      "sourceBytes": {
+        "n": 10,
+        "mean": 1714.8,
+        "sampleSD": 1.0327955589886446,
+        "min": 1714,
+        "max": 1716
+      },
+      "contractBytes": {
+        "n": 10,
+        "mean": 0,
+        "sampleSD": 0.0,
+        "min": 0,
+        "max": 0
+      },
+      "indexBytes": {
+        "n": 10,
+        "mean": 30295,
+        "sampleSD": 0.0,
+        "min": 30295,
+        "max": 30295
+      },
+      "responseBytes": {
+        "n": 10,
+        "mean": 214.1,
+        "sampleSD": 0.8755950357709131,
+        "min": 213,
+        "max": 215
+      },
+      "rootCount": {
+        "n": 10,
+        "mean": 43.3,
+        "sampleSD": 48.93771551676682,
+        "min": 1,
+        "max": 100
+      },
+      "instructionsBytes": 6468,
+      "requiredTextBytes": 6915,
+      "changedAssertions": 26307,
+      "regressionAssertions": 2133,
+      "applications": {
+        "requestedDirect": 433,
+        "compiled": 433,
+        "approved": 333,
+        "archived": 999,
+        "policyEdits": 9,
+        "directChanged": 333,
+        "indirectAffected": 333
+      },
+      "stages": {
+        "linkSeconds": 0.33021218887168086,
+        "compileSeconds": 24.17618517779435,
+        "isolationSeconds": 42.01838424443526,
+        "regressionSeconds": 1.5999657000001106,
+        "verificationWallSeconds": 12.016477911115443
+      },
+      "retrievalPerAccepted": 0.006503422220703214,
+      "inferencePerAccepted": 8.305350155563145,
+      "secWithQueuePerAccepted": 39.507825966662494,
+      "queueSeconds": {
+        "n": 9,
+        "mean": 18.559760833336945,
+        "sampleSD": 14.112841673402242,
+        "min": 1.200009137392044e-06,
+        "max": 42.1348491999961
+      },
+      "scopeChecked": 10,
+      "missing": 0,
+      "extra": 0,
+      "surface": {
+        "toolCalls": 0,
+        "toolOutputBytes": 0,
+        "toolSecondsPerAccepted": 0.0,
+        "workspaceSetupSecondsPerAccepted": 0.043190855552287154,
+        "inputBytes": {
+          "n": 10,
+          "mean": 1553.4,
+          "sampleSD": 22.426175182882464,
+          "min": 1545,
+          "max": 1617
+        },
+        "sharedSchemaBytes": {
+          "n": 10,
+          "mean": 505,
+          "sampleSD": 0.0,
+          "min": 505,
+          "max": 505
+        },
+        "commonRequirementBytes": {
+          "n": 10,
+          "mean": 691.5,
+          "sampleSD": 1.35400640077266,
+          "min": 690,
+          "max": 693
+        },
+        "instructionsBytes": {
+          "n": 10,
+          "mean": 646.8,
+          "sampleSD": 21.50348808914498,
+          "min": 640,
+          "max": 708
+        },
+        "preparedContextBytes": {
+          "n": 10,
+          "mean": 214.1,
+          "sampleSD": 0.8755950357709131,
+          "min": 213,
+          "max": 215
+        },
+        "contextPreparationSecondsPerAccepted": 0.006503422220703214
+      },
+      "uniformCache90PerAccepted": 0.009477527777777777
+    },
+    "wallSeconds": 120.81172359999618,
+    "accountStop": false,
+    "controls": {
+      "completed": 3,
+      "inputTokens": {
+        "n": 3,
+        "mean": 23468.666666666668,
+        "sampleSD": 1.1547005383792515,
+        "min": 23468,
+        "max": 23470
+      }
+    },
+    "cells": {
+      "1": {
+        "assigned": 3,
+        "started": 3,
+        "first": 3,
+        "passed": 3,
+        "retries": 0,
+        "attempts": 3,
+        "failures": {},
+        "threads": 3,
+        "turns": 3,
+        "missingTokenReceipts": 0,
+        "tokens": {
+          "input_tokens": 71540,
+          "cached_input_tokens": 17408,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 474,
+          "reasoning_output_tokens": 226
+        },
+        "tokenPerAccepted": 24004.666666666668,
+        "costsPerAccepted": {
+          "observed": 0.03824826666666667,
+          "cold": 0.049273333333333336,
+          "equal": 0.005497333333333333
+        },
+        "observedDoubleOutputPerAccepted": 0.03982826666666667,
+        "totalCosts": {
+          "observed": 0.11474480000000001,
+          "cold": 0.14782,
+          "equal": 0.016492
+        },
+        "secPerAccepted": 10.43838946664861,
+        "allTrialSeconds": {
+          "n": 3,
+          "mean": 10.43838946664861,
+          "sampleSD": 2.6667678538004216,
+          "min": 8.388288599991938,
+          "max": 13.453280499990797
+        },
+        "allTrialTokens": {
+          "n": 3,
+          "mean": 24004.666666666668,
+          "sampleSD": 25.890796305508513,
+          "min": 23985,
+          "max": 24034
+        },
+        "inferenceSeconds": {
+          "n": 3,
+          "mean": 7.59146343334578,
+          "sampleSD": 0.43386358487671745,
+          "min": 7.208473000006052,
+          "max": 8.062648400024045
+        },
+        "retrievals": 3,
+        "retrievalSeconds": {
+          "n": 3,
+          "mean": 0.007447366660926491,
+          "sampleSD": 0.00434190854401307,
+          "min": 0.002701399993384257,
+          "max": 0.011219999985769391
+        },
+        "rgSeconds": {
+          "n": 0,
+          "mean": null,
+          "sampleSD": null,
+          "min": null,
+          "max": null
+        },
+        "sourceBytes": {
+          "n": 3,
+          "mean": 1714,
+          "sampleSD": 0.0,
+          "min": 1714,
+          "max": 1714
+        },
+        "contractBytes": {
+          "n": 3,
+          "mean": 0,
+          "sampleSD": 0.0,
+          "min": 0,
+          "max": 0
+        },
+        "indexBytes": {
+          "n": 3,
+          "mean": 30295,
+          "sampleSD": 0.0,
+          "min": 30295,
+          "max": 30295
+        },
+        "responseBytes": {
+          "n": 3,
+          "mean": 213,
+          "sampleSD": 0.0,
+          "min": 213,
+          "max": 213
+        },
+        "rootCount": {
+          "n": 3,
+          "mean": 1,
+          "sampleSD": 0.0,
+          "min": 1,
+          "max": 1
+        },
+        "instructionsBytes": 1920,
+        "requiredTextBytes": 2073,
+        "changedAssertions": 237,
+        "regressionAssertions": 711,
+        "applications": {
+          "requestedDirect": 3,
+          "compiled": 3,
+          "approved": 3,
+          "archived": 9,
+          "policyEdits": 3,
+          "directChanged": 3,
+          "indirectAffected": 3
+        },
+        "stages": {
+          "linkSeconds": 0.00401866666895027,
+          "compileSeconds": 0.27877540000675555,
+          "isolationSeconds": 2.010880233331894,
+          "regressionSeconds": 1.41557006665001,
+          "verificationWallSeconds": 2.2978036333418763
+        },
+        "retrievalPerAccepted": 0.007447366660926491,
+        "inferencePerAccepted": 7.59146343334578,
+        "secWithQueuePerAccepted": 30.653378199989675,
+        "queueSeconds": {
+          "n": 3,
+          "mean": 20.214988733341062,
+          "sampleSD": 21.11909793965132,
+          "min": 1.200009137392044e-06,
+          "max": 42.1348491999961
+        },
+        "scopeChecked": 3,
+        "missing": 0,
+        "extra": 0,
+        "surface": {
+          "toolCalls": 0,
+          "toolOutputBytes": 0,
+          "toolSecondsPerAccepted": 0.0,
+          "workspaceSetupSecondsPerAccepted": 0.032298300007823855,
+          "inputBytes": {
+            "n": 3,
+            "mean": 1545,
+            "sampleSD": 0.0,
+            "min": 1545,
+            "max": 1545
+          },
+          "sharedSchemaBytes": {
+            "n": 3,
+            "mean": 505,
+            "sampleSD": 0.0,
+            "min": 505,
+            "max": 505
+          },
+          "commonRequirementBytes": {
+            "n": 3,
+            "mean": 691,
+            "sampleSD": 0.0,
+            "min": 691,
+            "max": 691
+          },
+          "instructionsBytes": {
+            "n": 3,
+            "mean": 640,
+            "sampleSD": 0.0,
+            "min": 640,
+            "max": 640
+          },
+          "preparedContextBytes": {
+            "n": 3,
+            "mean": 213,
+            "sampleSD": 0.0,
+            "min": 213,
+            "max": 213
+          },
+          "contextPreparationSecondsPerAccepted": 0.007447366660926491
+        },
+        "uniformCache90PerAccepted": 0.008495533333333331
+      },
+      "10": {
+        "assigned": 3,
+        "started": 3,
+        "first": 3,
+        "passed": 3,
+        "retries": 0,
+        "attempts": 3,
+        "failures": {},
+        "threads": 3,
+        "turns": 3,
+        "missingTokenReceipts": 0,
+        "tokens": {
+          "input_tokens": 71537,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 454,
+          "reasoning_output_tokens": 159
+        },
+        "tokenPerAccepted": 23997.0,
+        "costsPerAccepted": {
+          "observed": 0.04920466666666667,
+          "cold": 0.04920466666666667,
+          "equal": 0.005428666666666666
+        },
+        "observedDoubleOutputPerAccepted": 0.050718000000000006,
+        "totalCosts": {
+          "observed": 0.147614,
+          "cold": 0.147614,
+          "equal": 0.016286
+        },
+        "secPerAccepted": 10.274910933328405,
+        "allTrialSeconds": {
+          "n": 3,
+          "mean": 10.274910933328405,
+          "sampleSD": 1.9679507377101253,
+          "min": 9.013260200008517,
+          "max": 12.542503899981966
+        },
+        "allTrialTokens": {
+          "n": 3,
+          "mean": 23997,
+          "sampleSD": 90.15542135667715,
+          "min": 23941,
+          "max": 24101
+        },
+        "inferenceSeconds": {
+          "n": 3,
+          "mean": 7.042041466678104,
+          "sampleSD": 1.435689138437343,
+          "min": 6.1493848000245634,
+          "max": 8.698153400007868
+        },
+        "retrievals": 3,
+        "retrievalSeconds": {
+          "n": 3,
+          "mean": 0.0050872333425407605,
+          "sampleSD": 0.0035986758973386066,
+          "min": 0.0025517000176478177,
+          "max": 0.009206100017763674
+        },
+        "rgSeconds": {
+          "n": 0,
+          "mean": null,
+          "sampleSD": null,
+          "min": null,
+          "max": null
+        },
+        "sourceBytes": {
+          "n": 3,
+          "mean": 1714,
+          "sampleSD": 0.0,
+          "min": 1714,
+          "max": 1714
+        },
+        "contractBytes": {
+          "n": 3,
+          "mean": 0,
+          "sampleSD": 0.0,
+          "min": 0,
+          "max": 0
+        },
+        "indexBytes": {
+          "n": 3,
+          "mean": 30295,
+          "sampleSD": 0.0,
+          "min": 30295,
+          "max": 30295
+        },
+        "responseBytes": {
+          "n": 3,
+          "mean": 214,
+          "sampleSD": 0.0,
+          "min": 214,
+          "max": 214
+        },
+        "rootCount": {
+          "n": 3,
+          "mean": 10,
+          "sampleSD": 0.0,
+          "min": 10,
+          "max": 10
+        },
+        "instructionsBytes": 1920,
+        "requiredTextBytes": 2070,
+        "changedAssertions": 2370,
+        "regressionAssertions": 711,
+        "applications": {
+          "requestedDirect": 30,
+          "compiled": 30,
+          "approved": 30,
+          "archived": 90,
+          "policyEdits": 3,
+          "directChanged": 30,
+          "indirectAffected": 30
+        },
+        "stages": {
+          "linkSeconds": 0.0938188999813671,
+          "compileSeconds": 4.610664233342201,
+          "isolationSeconds": 8.359312266654646,
+          "regressionSeconds": 1.739724700009295,
+          "verificationWallSeconds": 2.572593100000328
+        },
+        "retrievalPerAccepted": 0.0050872333425407605,
+        "inferencePerAccepted": 7.042041466678104,
+        "secWithQueuePerAccepted": 24.899235466660077,
+        "queueSeconds": {
+          "n": 3,
+          "mean": 14.624324533331674,
+          "sampleSD": 8.584461014396297,
+          "min": 4.715617200010456,
+          "max": 19.815554000000702
+        },
+        "scopeChecked": 3,
+        "missing": 0,
+        "extra": 0,
+        "surface": {
+          "toolCalls": 0,
+          "toolOutputBytes": 0,
+          "toolSecondsPerAccepted": 0.0,
+          "workspaceSetupSecondsPerAccepted": 0.03823573332435141,
+          "inputBytes": {
+            "n": 3,
+            "mean": 1545,
+            "sampleSD": 0.0,
+            "min": 1545,
+            "max": 1545
+          },
+          "sharedSchemaBytes": {
+            "n": 3,
+            "mean": 505,
+            "sampleSD": 0.0,
+            "min": 505,
+            "max": 505
+          },
+          "commonRequirementBytes": {
+            "n": 3,
+            "mean": 690,
+            "sampleSD": 0.0,
+            "min": 690,
+            "max": 690
+          },
+          "instructionsBytes": {
+            "n": 3,
+            "mean": 640,
+            "sampleSD": 0.0,
+            "min": 640,
+            "max": 640
+          },
+          "preparedContextBytes": {
+            "n": 3,
+            "mean": 214,
+            "sampleSD": 0.0,
+            "min": 214,
+            "max": 214
+          },
+          "contextPreparationSecondsPerAccepted": 0.0050872333425407605
+        },
+        "uniformCache90PerAccepted": 0.008428576666666665
+      },
+      "100": {
+        "assigned": 3,
+        "started": 3,
+        "first": 2,
+        "passed": 3,
+        "retries": 1,
+        "attempts": 4,
+        "failures": {
+          "acceptance": 1
+        },
+        "threads": 4,
+        "turns": 4,
+        "missingTokenReceipts": 0,
+        "tokens": {
+          "input_tokens": 95398,
+          "cached_input_tokens": 17408,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 686,
+          "reasoning_output_tokens": 290
+        },
+        "tokenPerAccepted": 32028.0,
+        "costsPerAccepted": {
+          "observed": 0.054860266666666664,
+          "cold": 0.06588533333333334,
+          "equal": 0.007517333333333333
+        },
+        "observedDoubleOutputPerAccepted": 0.05714693333333334,
+        "totalCosts": {
+          "observed": 0.1645808,
+          "cold": 0.197656,
+          "equal": 0.022552
+        },
+        "secPerAccepted": 42.13089499999963,
+        "allTrialSeconds": {
+          "n": 3,
+          "mean": 42.13089499999963,
+          "sampleSD": 16.978922494250384,
+          "min": 32.05833659999189,
+          "max": 61.73396809998667
+        },
+        "allTrialTokens": {
+          "n": 3,
+          "mean": 32028,
+          "sampleSD": 13777.680029671179,
+          "min": 24026,
+          "max": 47937
+        },
+        "inferenceSeconds": {
+          "n": 4,
+          "mean": 7.711909174999164,
+          "sampleSD": 1.4517189539117012,
+          "min": 6.4716139000083786,
+          "max": 9.771211899991613
+        },
+        "retrievals": 4,
+        "retrievalSeconds": {
+          "n": 4,
+          "mean": 0.0052317499939817935,
+          "sampleSD": 0.003182697124160331,
+          "min": 0.002428100007819012,
+          "max": 0.008564799994928762
+        },
+        "rgSeconds": {
+          "n": 0,
+          "mean": null,
+          "sampleSD": null,
+          "min": null,
+          "max": null
+        },
+        "sourceBytes": {
+          "n": 4,
+          "mean": 1716,
+          "sampleSD": 0.0,
+          "min": 1716,
+          "max": 1716
+        },
+        "contractBytes": {
+          "n": 4,
+          "mean": 0,
+          "sampleSD": 0.0,
+          "min": 0,
+          "max": 0
+        },
+        "indexBytes": {
+          "n": 4,
+          "mean": 30295,
+          "sampleSD": 0.0,
+          "min": 30295,
+          "max": 30295
+        },
+        "responseBytes": {
+          "n": 4,
+          "mean": 215,
+          "sampleSD": 0.0,
+          "min": 215,
+          "max": 215
+        },
+        "rootCount": {
+          "n": 4,
+          "mean": 100,
+          "sampleSD": 0.0,
+          "min": 100,
+          "max": 100
+        },
+        "instructionsBytes": 2628,
+        "requiredTextBytes": 2772,
+        "changedAssertions": 23700,
+        "regressionAssertions": 711,
+        "applications": {
+          "requestedDirect": 400,
+          "compiled": 400,
+          "approved": 300,
+          "archived": 900,
+          "policyEdits": 3,
+          "directChanged": 300,
+          "indirectAffected": 300
+        },
+        "stages": {
+          "linkSeconds": 0.8927989999647252,
+          "compileSeconds": 67.63911590003408,
+          "isolationSeconds": 115.68496023331925,
+          "regressionSeconds": 1.6446023333410267,
+          "verificationWallSeconds": 31.179037000004126
+        },
+        "retrievalPerAccepted": 0.006975666658642392,
+        "inferencePerAccepted": 10.282545566665553,
+        "secWithQueuePerAccepted": 62.97086423333773,
+        "queueSeconds": {
+          "n": 3,
+          "mean": 20.8399692333381,
+          "sampleSD": 15.551197663592378,
+          "min": 7.448245700012194,
+          "max": 37.89614250001614
+        },
+        "scopeChecked": 4,
+        "missing": 0,
+        "extra": 0,
+        "surface": {
+          "toolCalls": 0,
+          "toolOutputBytes": 0,
+          "toolSecondsPerAccepted": 0.0,
+          "workspaceSetupSecondsPerAccepted": 0.05903853332468619,
+          "inputBytes": {
+            "n": 4,
+            "mean": 1566,
+            "sampleSD": 34.0,
+            "min": 1549,
+            "max": 1617
+          },
+          "sharedSchemaBytes": {
+            "n": 4,
+            "mean": 505,
+            "sampleSD": 0.0,
+            "min": 505,
+            "max": 505
+          },
+          "commonRequirementBytes": {
+            "n": 4,
+            "mean": 693,
+            "sampleSD": 0.0,
+            "min": 693,
+            "max": 693
+          },
+          "instructionsBytes": {
+            "n": 4,
+            "mean": 657,
+            "sampleSD": 34.0,
+            "min": 640,
+            "max": 708
+          },
+          "preparedContextBytes": {
+            "n": 4,
+            "mean": 215,
+            "sampleSD": 0.0,
+            "min": 215,
+            "max": 215
+          },
+          "contextPreparationSecondsPerAccepted": 0.006975666658642392
+        },
+        "uniformCache90PerAccepted": 0.011508473333333333
+      }
+    }
+  }
+}

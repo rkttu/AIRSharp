@@ -26,6 +26,8 @@ def aggregate(rows):
         preparedContextBytes=describe([a["contextBytes"] for a in attempts if "contextBytes" in a]),
         contextPreparationSecondsPerAccepted=divide(sum(a.get("contextPreparationSeconds",0) for a in attempts),pass_count))
     result.update(surface=annotation)
+    result["retrievalPerAccepted"]=divide(sum(a.get("retrieval",{}).get("totalSeconds",0) for a in attempts),pass_count)
+    result["instructionsBytes"]=sum(a.get("instructionBytes",0) for a in attempts)
     if all(t["usage"] is not None for t in streams):
         usage=[t["usage"] for t in streams]
         # An identical cache fraction on total observed input is an additional sensitivity assumption.

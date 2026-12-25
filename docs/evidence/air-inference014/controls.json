@@ -1,0 +1,936 @@
+{
+  "control": {
+    "minimal": [
+      {
+        "repeat": 1,
+        "mode": "general",
+        "ok": true,
+        "turn": {
+          "model": "gpt-6.2-sol",
+          "reasoningEffort": "low",
+          "shell": true,
+          "startedAt": "2026-12-25T21:59:57.356469+00:00",
+          "exit": 0,
+          "threadId": "01a2af37-c571-7892-a280-aeda1e263045",
+          "completedTurns": 1,
+          "seconds": 4.926892799994675,
+          "usage": {
+            "input_tokens": 24331,
+            "cached_input_tokens": 0,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 31,
+            "reasoning_output_tokens": 0
+          },
+          "accountStop": false,
+          "sourceUnchanged": true,
+          "workspaceSetupSeconds": 0.012970800016773865,
+          "workspaceFiles": 0,
+          "promptBytes": 143,
+          "schemaBytes": 565,
+          "messages": 1,
+          "toolCalls": 0,
+          "toolOutputBytes": 0,
+          "toolSeconds": 0
+        }
+      },
+      {
+        "repeat": 1,
+        "mode": "specialized",
+        "ok": true,
+        "turn": {
+          "model": "gpt-6.2-sol",
+          "reasoningEffort": "low",
+          "shell": false,
+          "startedAt": "2026-12-25T22:00:02.298981+00:00",
+          "exit": 0,
+          "threadId": "01a2af37-d8af-7e92-b6c2-e901a5e95136",
+          "completedTurns": 1,
+          "seconds": 4.441695899993647,
+          "usage": {
+            "input_tokens": 23479,
+            "cached_input_tokens": 0,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 31,
+            "reasoning_output_tokens": 0
+          },
+          "accountStop": false,
+          "sourceUnchanged": true,
+          "workspaceSetupSeconds": 0.011861400009365752,
+          "workspaceFiles": 0,
+          "promptBytes": 143,
+          "schemaBytes": 565,
+          "messages": 1,
+          "toolCalls": 0,
+          "toolOutputBytes": 0,
+          "toolSeconds": 0
+        }
+      },
+      {
+        "repeat": 2,
+        "mode": "specialized",
+        "ok": true,
+        "turn": {
+          "model": "gpt-6.2-sol",
+          "reasoningEffort": "low",
+          "shell": false,
+          "startedAt": "2026-12-25T22:00:06.758556+00:00",
+          "exit": 0,
+          "threadId": "01a2af37-ea3b-7523-abe8-888dad7ffaec",
+          "completedTurns": 1,
+          "seconds": 4.412840700009838,
+          "usage": {
+            "input_tokens": 23483,
+            "cached_input_tokens": 0,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 31,
+            "reasoning_output_tokens": 0
+          },
+          "accountStop": false,
+          "sourceUnchanged": true,
+          "workspaceSetupSeconds": 0.014020000002346933,
+          "workspaceFiles": 0,
+          "promptBytes": 143,
+          "schemaBytes": 565,
+          "messages": 1,
+          "toolCalls": 0,
+          "toolOutputBytes": 0,
+          "toolSeconds": 0
+        }
+      },
+      {
+        "repeat": 2,
+        "mode": "general",
+        "ok": true,
+        "turn": {
+          "model": "gpt-6.2-sol",
+          "reasoningEffort": "low",
+          "shell": true,
+          "startedAt": "2026-12-25T22:00:11.186537+00:00",
+          "exit": 0,
+          "threadId": "01a2af37-fb6d-77c1-907f-9330c506438a",
+          "completedTurns": 1,
+          "seconds": 4.596491200005403,
+          "usage": {
+            "input_tokens": 24333,
+            "cached_input_tokens": 0,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 31,
+            "reasoning_output_tokens": 0
+          },
+          "accountStop": false,
+          "sourceUnchanged": true,
+          "workspaceSetupSeconds": 0.01104969999869354,
+          "workspaceFiles": 0,
+          "promptBytes": 143,
+          "schemaBytes": 565,
+          "messages": 1,
+          "toolCalls": 0,
+          "toolOutputBytes": 0,
+          "toolSeconds": 0
+        }
+      },
+      {
+        "repeat": 3,
+        "mode": "general",
+        "ok": true,
+        "turn": {
+          "model": "gpt-6.2-sol",
+          "reasoningEffort": "low",
+          "shell": true,
+          "startedAt": "2026-12-25T22:00:15.798274+00:00",
+          "exit": 0,
+          "threadId": "01a2af38-0d73-7bc0-a441-56bfa32519f4",
+          "completedTurns": 1,
+          "seconds": 4.591812600003323,
+          "usage": {
+            "input_tokens": 24333,
+            "cached_input_tokens": 0,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 31,
+            "reasoning_output_tokens": 0
+          },
+          "accountStop": false,
+          "sourceUnchanged": true,
+          "workspaceSetupSeconds": 0.011854999989736825,
+          "workspaceFiles": 0,
+          "promptBytes": 143,
+          "schemaBytes": 565,
+          "messages": 1,
+          "toolCalls": 0,
+          "toolOutputBytes": 0,
+          "toolSeconds": 0
+        }
+      },
+      {
+        "repeat": 3,
+        "mode": "specialized",
+        "ok": true,
+        "turn": {
+          "model": "gpt-6.2-sol",
+          "reasoningEffort": "low",
+          "shell": false,
+          "startedAt": "2026-12-25T22:00:20.404718+00:00",
+          "exit": 0,
+          "threadId": "01a2af38-1f65-70c2-82db-e3e244b26543",
+          "completedTurns": 1,
+          "seconds": 4.698706700000912,
+          "usage": {
+            "input_tokens": 23479,
+            "cached_input_tokens": 0,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 31,
+            "reasoning_output_tokens": 0
+          },
+          "accountStop": false,
+          "sourceUnchanged": true,
+          "workspaceSetupSeconds": 0.010960299987345934,
+          "workspaceFiles": 0,
+          "promptBytes": 143,
+          "schemaBytes": 565,
+          "messages": 1,
+          "toolCalls": 0,
+          "toolOutputBytes": 0,
+          "toolSeconds": 0
+        }
+      }
+    ],
+    "probe": {
+      "ok": false,
+      "turn": {
+        "model": "gpt-6.2-sol",
+        "reasoningEffort": "low",
+        "shell": true,
+        "startedAt": "2026-12-25T22:00:25.310419+00:00",
+        "exit": 0,
+        "threadId": "01a2af38-328d-7210-8e0c-9551670268b1",
+        "completedTurns": 1,
+        "seconds": 10.734733499994036,
+        "usage": {
+          "input_tokens": 98142,
+          "cached_input_tokens": 73456,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 175,
+          "reasoning_output_tokens": 0
+        },
+        "accountStop": false,
+        "sourceUnchanged": true,
+        "workspaceSetupSeconds": 0.20283860000199638,
+        "workspaceFiles": 244,
+        "promptBytes": 206,
+        "schemaBytes": 565,
+        "messages": 2,
+        "toolCalls": 0,
+        "toolOutputBytes": 0,
+        "toolSeconds": 0
+      }
+    },
+    "probeEvents": {
+      "turn": [
+        {
+          "type": "thread.started",
+          "seconds": 0.3414508999849204,
+          "threadId": "01a2af38-328d-7210-8e0c-9551670268b1"
+        },
+        {
+          "type": "turn.started",
+          "seconds": 1.1225230999989435,
+          "usage": null,
+          "problem": ""
+        },
+        {
+          "type": "turn.completed",
+          "seconds": 10.125168700003996,
+          "usage": {
+            "input_tokens": 98142,
+            "cached_input_tokens": 73456,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 175,
+            "reasoning_output_tokens": 0
+          },
+          "problem": ""
+        }
+      ],
+      "tools": []
+    }
+  },
+  "control-mcp": {
+    "minimal": [
+      {
+        "repeat": 1,
+        "mode": "general",
+        "ok": true,
+        "turn": {
+          "model": "gpt-6.2-sol",
+          "reasoningEffort": "low",
+          "shell": false,
+          "mcp": true,
+          "startedAt": "2026-12-25T22:03:08.654276+00:00",
+          "exit": 0,
+          "threadId": "01a2af3a-b0a8-7af0-a649-77a696c375c8",
+          "completedTurns": 1,
+          "seconds": 4.226496999996016,
+          "usage": {
+            "input_tokens": 23486,
+            "cached_input_tokens": 0,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 31,
+            "reasoning_output_tokens": 0
+          },
+          "accountStop": false,
+          "sourceUnchanged": true,
+          "workspaceSetupSeconds": 0.01584109998657368,
+          "workspaceFiles": 0,
+          "promptBytes": 143,
+          "schemaBytes": 565,
+          "messages": 1,
+          "toolCalls": 0,
+          "toolOutputBytes": 0,
+          "toolSeconds": 0
+        }
+      },
+      {
+        "repeat": 1,
+        "mode": "specialized",
+        "ok": true,
+        "turn": {
+          "model": "gpt-6.2-sol",
+          "reasoningEffort": "low",
+          "shell": false,
+          "mcp": false,
+          "startedAt": "2026-12-25T22:03:12.896136+00:00",
+          "exit": 0,
+          "threadId": "01a2af3a-c131-7651-9cbb-9311835ee15f",
+          "completedTurns": 1,
+          "seconds": 4.798622200003592,
+          "usage": {
+            "input_tokens": 23481,
+            "cached_input_tokens": 0,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 31,
+            "reasoning_output_tokens": 0
+          },
+          "accountStop": false,
+          "sourceUnchanged": true,
+          "workspaceSetupSeconds": 0.011656399990897626,
+          "workspaceFiles": 0,
+          "promptBytes": 143,
+          "schemaBytes": 565,
+          "messages": 1,
+          "toolCalls": 0,
+          "toolOutputBytes": 0,
+          "toolSeconds": 0
+        }
+      },
+      {
+        "repeat": 2,
+        "mode": "specialized",
+        "ok": true,
+        "turn": {
+          "model": "gpt-6.2-sol",
+          "reasoningEffort": "low",
+          "shell": false,
+          "mcp": false,
+          "startedAt": "2026-12-25T22:03:17.712373+00:00",
+          "exit": 0,
+          "threadId": "01a2af3a-d430-7a11-8e63-b557a59857dd",
+          "completedTurns": 1,
+          "seconds": 4.547321499994723,
+          "usage": {
+            "input_tokens": 23481,
+            "cached_input_tokens": 0,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 31,
+            "reasoning_output_tokens": 0
+          },
+          "accountStop": false,
+          "sourceUnchanged": true,
+          "workspaceSetupSeconds": 0.013594899995950982,
+          "workspaceFiles": 0,
+          "promptBytes": 143,
+          "schemaBytes": 565,
+          "messages": 1,
+          "toolCalls": 0,
+          "toolOutputBytes": 0,
+          "toolSeconds": 0
+        }
+      },
+      {
+        "repeat": 2,
+        "mode": "general",
+        "ok": true,
+        "turn": {
+          "model": "gpt-6.2-sol",
+          "reasoningEffort": "low",
+          "shell": false,
+          "mcp": true,
+          "startedAt": "2026-12-25T22:03:22.275065+00:00",
+          "exit": 0,
+          "threadId": "01a2af3a-e5db-7d91-a5ea-fc81d309b71e",
+          "completedTurns": 1,
+          "seconds": 4.136398600006942,
+          "usage": {
+            "input_tokens": 23482,
+            "cached_input_tokens": 10496,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 31,
+            "reasoning_output_tokens": 0
+          },
+          "accountStop": false,
+          "sourceUnchanged": true,
+          "workspaceSetupSeconds": 0.011900399986188859,
+          "workspaceFiles": 0,
+          "promptBytes": 143,
+          "schemaBytes": 565,
+          "messages": 1,
+          "toolCalls": 0,
+          "toolOutputBytes": 0,
+          "toolSeconds": 0
+        }
+      },
+      {
+        "repeat": 3,
+        "mode": "general",
+        "ok": true,
+        "turn": {
+          "model": "gpt-6.2-sol",
+          "reasoningEffort": "low",
+          "shell": false,
+          "mcp": true,
+          "startedAt": "2026-12-25T22:03:26.428770+00:00",
+          "exit": 0,
+          "threadId": "01a2af3a-f611-7a41-a714-7d7ca7cc47b8",
+          "completedTurns": 1,
+          "seconds": 4.127800599992042,
+          "usage": {
+            "input_tokens": 23484,
+            "cached_input_tokens": 0,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 31,
+            "reasoning_output_tokens": 0
+          },
+          "accountStop": false,
+          "sourceUnchanged": true,
+          "workspaceSetupSeconds": 0.013345899991691113,
+          "workspaceFiles": 0,
+          "promptBytes": 143,
+          "schemaBytes": 565,
+          "messages": 1,
+          "toolCalls": 0,
+          "toolOutputBytes": 0,
+          "toolSeconds": 0
+        }
+      },
+      {
+        "repeat": 3,
+        "mode": "specialized",
+        "ok": true,
+        "turn": {
+          "model": "gpt-6.2-sol",
+          "reasoningEffort": "low",
+          "shell": false,
+          "mcp": false,
+          "startedAt": "2026-12-25T22:03:30.580418+00:00",
+          "exit": 0,
+          "threadId": "01a2af3b-065c-70d1-a695-1e84f446469f",
+          "completedTurns": 1,
+          "seconds": 4.196141299995361,
+          "usage": {
+            "input_tokens": 23479,
+            "cached_input_tokens": 0,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 31,
+            "reasoning_output_tokens": 0
+          },
+          "accountStop": false,
+          "sourceUnchanged": true,
+          "workspaceSetupSeconds": 0.019433400011621416,
+          "workspaceFiles": 0,
+          "promptBytes": 143,
+          "schemaBytes": 565,
+          "messages": 1,
+          "toolCalls": 0,
+          "toolOutputBytes": 0,
+          "toolSeconds": 0
+        }
+      }
+    ],
+    "probe": {
+      "ok": false,
+      "turn": {
+        "model": "gpt-6.2-sol",
+        "reasoningEffort": "low",
+        "shell": false,
+        "mcp": true,
+        "startedAt": "2026-12-25T22:03:34.986358+00:00",
+        "exit": 0,
+        "threadId": "01a2af3b-177c-79b2-b194-9d603cfc22ab",
+        "completedTurns": 1,
+        "seconds": 8.589474100008374,
+        "usage": {
+          "input_tokens": 71035,
+          "cached_input_tokens": 47222,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 143,
+          "reasoning_output_tokens": 8
+        },
+        "accountStop": false,
+        "sourceUnchanged": true,
+        "workspaceSetupSeconds": 0.20582370000192896,
+        "workspaceFiles": 244,
+        "promptBytes": 209,
+        "schemaBytes": 565,
+        "messages": 2,
+        "toolCalls": 0,
+        "toolOutputBytes": 0,
+        "toolSeconds": 0
+      }
+    },
+    "probeEvents": {
+      "turn": [
+        {
+          "type": "thread.started",
+          "seconds": 0.3992945000063628,
+          "threadId": "01a2af3b-177c-79b2-b194-9d603cfc22ab"
+        },
+        {
+          "type": "turn.started",
+          "seconds": 1.0536799000110477,
+          "usage": null,
+          "problem": ""
+        },
+        {
+          "type": "mcp_tool_call",
+          "seconds": 5.488996300002327,
+          "server": "quote_reader",
+          "tool": "read"
+        },
+        {
+          "type": "turn.completed",
+          "seconds": 8.099665899993852,
+          "usage": {
+            "input_tokens": 71035,
+            "cached_input_tokens": 47222,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 143,
+            "reasoning_output_tokens": 8
+          },
+          "problem": ""
+        }
+      ],
+      "tools": []
+    }
+  },
+  "control-readonly": {
+    "minimal": [
+      {
+        "repeat": 1,
+        "mode": "general",
+        "ok": true,
+        "turn": {
+          "model": "gpt-6.2-sol",
+          "reasoningEffort": "low",
+          "shell": false,
+          "mcp": true,
+          "startedAt": "2026-12-25T22:04:59.031343+00:00",
+          "exit": 0,
+          "threadId": "01a2af3c-5fed-7832-b678-e6f44cc57bf6",
+          "completedTurns": 1,
+          "seconds": 4.412801200000104,
+          "usage": {
+            "input_tokens": 23482,
+            "cached_input_tokens": 0,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 31,
+            "reasoning_output_tokens": 0
+          },
+          "accountStop": false,
+          "sourceUnchanged": true,
+          "workspaceSetupSeconds": 0.017772999999579042,
+          "workspaceFiles": 0,
+          "promptBytes": 143,
+          "schemaBytes": 565,
+          "messages": 1,
+          "toolCalls": 0,
+          "toolOutputBytes": 0,
+          "toolSeconds": 0
+        }
+      },
+      {
+        "repeat": 1,
+        "mode": "specialized",
+        "ok": true,
+        "turn": {
+          "model": "gpt-6.2-sol",
+          "reasoningEffort": "low",
+          "shell": false,
+          "mcp": false,
+          "startedAt": "2026-12-25T22:05:03.461821+00:00",
+          "exit": 0,
+          "threadId": "01a2af3c-7137-7700-a980-78ada211674a",
+          "completedTurns": 1,
+          "seconds": 4.499805900006322,
+          "usage": {
+            "input_tokens": 23483,
+            "cached_input_tokens": 17408,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 31,
+            "reasoning_output_tokens": 0
+          },
+          "accountStop": false,
+          "sourceUnchanged": true,
+          "workspaceSetupSeconds": 0.013926700019510463,
+          "workspaceFiles": 0,
+          "promptBytes": 143,
+          "schemaBytes": 565,
+          "messages": 1,
+          "toolCalls": 0,
+          "toolOutputBytes": 0,
+          "toolSeconds": 0
+        }
+      },
+      {
+        "repeat": 2,
+        "mode": "specialized",
+        "ok": true,
+        "turn": {
+          "model": "gpt-6.2-sol",
+          "reasoningEffort": "low",
+          "shell": false,
+          "mcp": false,
+          "startedAt": "2026-12-25T22:05:07.983193+00:00",
+          "exit": 0,
+          "threadId": "01a2af3c-82f6-7633-b457-e430f153e973",
+          "completedTurns": 1,
+          "seconds": 4.0461360000190325,
+          "usage": {
+            "input_tokens": 23481,
+            "cached_input_tokens": 0,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 31,
+            "reasoning_output_tokens": 0
+          },
+          "accountStop": false,
+          "sourceUnchanged": true,
+          "workspaceSetupSeconds": 0.017366600019158795,
+          "workspaceFiles": 0,
+          "promptBytes": 143,
+          "schemaBytes": 565,
+          "messages": 1,
+          "toolCalls": 0,
+          "toolOutputBytes": 0,
+          "toolSeconds": 0
+        }
+      },
+      {
+        "repeat": 2,
+        "mode": "general",
+        "ok": true,
+        "turn": {
+          "model": "gpt-6.2-sol",
+          "reasoningEffort": "low",
+          "shell": false,
+          "mcp": true,
+          "startedAt": "2026-12-25T22:05:12.052973+00:00",
+          "exit": 0,
+          "threadId": "01a2af3c-92af-7221-97dd-72ff6fe1896d",
+          "completedTurns": 1,
+          "seconds": 4.120112199976575,
+          "usage": {
+            "input_tokens": 23486,
+            "cached_input_tokens": 0,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 31,
+            "reasoning_output_tokens": 0
+          },
+          "accountStop": false,
+          "sourceUnchanged": true,
+          "workspaceSetupSeconds": 0.019846400013193488,
+          "workspaceFiles": 0,
+          "promptBytes": 143,
+          "schemaBytes": 565,
+          "messages": 1,
+          "toolCalls": 0,
+          "toolOutputBytes": 0,
+          "toolSeconds": 0
+        }
+      },
+      {
+        "repeat": 3,
+        "mode": "general",
+        "ok": true,
+        "turn": {
+          "model": "gpt-6.2-sol",
+          "reasoningEffort": "low",
+          "shell": false,
+          "mcp": true,
+          "startedAt": "2026-12-25T22:05:16.190853+00:00",
+          "exit": 0,
+          "threadId": "01a2af3c-a2f2-7a82-adba-78cd81fc2302",
+          "completedTurns": 1,
+          "seconds": 4.353872199979378,
+          "usage": {
+            "input_tokens": 23486,
+            "cached_input_tokens": 17408,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 31,
+            "reasoning_output_tokens": 0
+          },
+          "accountStop": false,
+          "sourceUnchanged": true,
+          "workspaceSetupSeconds": 0.01375220000045374,
+          "workspaceFiles": 0,
+          "promptBytes": 143,
+          "schemaBytes": 565,
+          "messages": 1,
+          "toolCalls": 0,
+          "toolOutputBytes": 0,
+          "toolSeconds": 0
+        }
+      },
+      {
+        "repeat": 3,
+        "mode": "specialized",
+        "ok": true,
+        "turn": {
+          "model": "gpt-6.2-sol",
+          "reasoningEffort": "low",
+          "shell": false,
+          "mcp": false,
+          "startedAt": "2026-12-25T22:05:20.559939+00:00",
+          "exit": 0,
+          "threadId": "01a2af3c-b3e0-7cb0-bc5b-dd7ad78ea058",
+          "completedTurns": 1,
+          "seconds": 3.987389299989445,
+          "usage": {
+            "input_tokens": 23481,
+            "cached_input_tokens": 0,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 31,
+            "reasoning_output_tokens": 0
+          },
+          "accountStop": false,
+          "sourceUnchanged": true,
+          "workspaceSetupSeconds": 0.011800499982200563,
+          "workspaceFiles": 0,
+          "promptBytes": 143,
+          "schemaBytes": 565,
+          "messages": 1,
+          "toolCalls": 0,
+          "toolOutputBytes": 0,
+          "toolSeconds": 0
+        }
+      }
+    ],
+    "probe": {
+      "ok": true,
+      "turn": {
+        "model": "gpt-6.2-sol",
+        "reasoningEffort": "low",
+        "shell": false,
+        "mcp": true,
+        "startedAt": "2026-12-25T22:05:24.767330+00:00",
+        "exit": 0,
+        "threadId": "01a2af3c-c44f-7831-a3ca-895412759ae0",
+        "completedTurns": 1,
+        "seconds": 8.456343999976525,
+        "usage": {
+          "input_tokens": 71048,
+          "cached_input_tokens": 47217,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 116,
+          "reasoning_output_tokens": 0
+        },
+        "accountStop": false,
+        "sourceUnchanged": true,
+        "workspaceSetupSeconds": 0.21609560001525097,
+        "workspaceFiles": 244,
+        "promptBytes": 209,
+        "schemaBytes": 565,
+        "messages": 2,
+        "toolCalls": 1,
+        "toolOutputBytes": 117,
+        "toolSeconds": 0.000994000001810491
+      }
+    },
+    "probeEvents": {
+      "turn": [
+        {
+          "type": "thread.started",
+          "seconds": 0.392057199991541,
+          "threadId": "01a2af3c-c44f-7831-a3ca-895412759ae0"
+        },
+        {
+          "type": "turn.started",
+          "seconds": 1.342431500001112,
+          "usage": null,
+          "problem": ""
+        },
+        {
+          "type": "mcp_tool_call",
+          "seconds": 5.944862599979388,
+          "server": "quote_reader",
+          "tool": "read"
+        },
+        {
+          "type": "turn.completed",
+          "seconds": 7.684238899993943,
+          "usage": {
+            "input_tokens": 71048,
+            "cached_input_tokens": 47217,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 116,
+            "reasoning_output_tokens": 0
+          },
+          "problem": ""
+        }
+      ],
+      "tools": [
+        {
+          "kind": "mcp_tool_call",
+          "tool": "read",
+          "arguments": {
+            "path": "policies/sable.cs"
+          },
+          "output": "// Desk policy label Alpine\n    public static int Sable(int tens, int digit) => checked(checked(tens * 10) + digit);\n",
+          "outputBytes": 117,
+          "seconds": 0.000994000001810491,
+          "exit": 0
+        }
+      ]
+    }
+  },
+  "host-bound/control": {
+    "minimal": [
+      {
+        "repeat": 1,
+        "mode": "host-bound",
+        "ok": true,
+        "turn": {
+          "model": "gpt-6.2-sol",
+          "reasoningEffort": "low",
+          "shell": false,
+          "mcp": false,
+          "startedAt": "2026-12-25T22:10:57.987361+00:00",
+          "exit": 0,
+          "threadId": "01a2af41-da2f-7a52-91e6-797b5c402486",
+          "completedTurns": 1,
+          "seconds": 4.030436600005487,
+          "usage": {
+            "input_tokens": 23470,
+            "cached_input_tokens": 0,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 27,
+            "reasoning_output_tokens": 0
+          },
+          "accountStop": false,
+          "sourceUnchanged": true,
+          "workspaceSetupSeconds": 0.015990299987606704,
+          "workspaceFiles": 0,
+          "promptBytes": 124,
+          "schemaBytes": 505,
+          "messages": 1,
+          "toolCalls": 0,
+          "toolOutputBytes": 0,
+          "toolSeconds": 0
+        }
+      },
+      {
+        "repeat": 2,
+        "mode": "host-bound",
+        "ok": true,
+        "turn": {
+          "model": "gpt-6.2-sol",
+          "reasoningEffort": "low",
+          "shell": false,
+          "mcp": false,
+          "startedAt": "2026-12-25T22:11:02.033291+00:00",
+          "exit": 0,
+          "threadId": "01a2af41-e9cc-7f53-85de-fbe384d7bb88",
+          "completedTurns": 1,
+          "seconds": 3.8920666000049096,
+          "usage": {
+            "input_tokens": 23468,
+            "cached_input_tokens": 0,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 27,
+            "reasoning_output_tokens": 0
+          },
+          "accountStop": false,
+          "sourceUnchanged": true,
+          "workspaceSetupSeconds": 0.011323099985020235,
+          "workspaceFiles": 0,
+          "promptBytes": 124,
+          "schemaBytes": 505,
+          "messages": 1,
+          "toolCalls": 0,
+          "toolOutputBytes": 0,
+          "toolSeconds": 0
+        }
+      },
+      {
+        "repeat": 3,
+        "mode": "host-bound",
+        "ok": true,
+        "turn": {
+          "model": "gpt-6.2-sol",
+          "reasoningEffort": "low",
+          "shell": false,
+          "mcp": false,
+          "startedAt": "2026-12-25T22:11:05.946863+00:00",
+          "exit": 0,
+          "threadId": "01a2af41-f935-7571-8b7e-206f0f25d6db",
+          "completedTurns": 1,
+          "seconds": 5.067458199977409,
+          "usage": {
+            "input_tokens": 23468,
+            "cached_input_tokens": 0,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 27,
+            "reasoning_output_tokens": 0
+          },
+          "accountStop": false,
+          "sourceUnchanged": true,
+          "workspaceSetupSeconds": 0.017314600001554936,
+          "workspaceFiles": 0,
+          "promptBytes": 124,
+          "schemaBytes": 505,
+          "messages": 1,
+          "toolCalls": 0,
+          "toolOutputBytes": 0,
+          "toolSeconds": 0
+        }
+      }
+    ]
+  },
+  "probe-readonly": {
+    "ok": true,
+    "turn": {
+      "model": "gpt-6.2-sol",
+      "reasoningEffort": "low",
+      "shell": false,
+      "mcp": true,
+      "startedAt": "2026-12-25T22:04:22.135303+00:00",
+      "exit": 0,
+      "threadId": "01a2af3b-cfaf-7e12-853f-0cee3bc21096",
+      "completedTurns": 1,
+      "seconds": 8.809681499988073,
+      "usage": {
+        "input_tokens": 71063,
+        "cached_input_tokens": 57721,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 114,
+        "reasoning_output_tokens": 0
+      },
+      "accountStop": false,
+      "sourceUnchanged": true,
+      "workspaceSetupSeconds": 0.23300869998638518,
+      "workspaceFiles": 244,
+      "promptBytes": 209,
+      "schemaBytes": 565,
+      "messages": 2,
+      "toolCalls": 1,
+      "toolOutputBytes": 117,
+      "toolSeconds": 0.0008941999985836446
+    }
+  }
+}
