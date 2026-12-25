@@ -1,0 +1,3975 @@
+{
+  "rows": [
+    {
+      "id": "s1-r1-cs",
+      "scale": 1,
+      "repeat": 1,
+      "position": 1,
+      "mode": "cs",
+      "label": "Alpine",
+      "startedAt": "2026-12-25T17:40:00.101534+00:00",
+      "seconds": 11.511726999975508,
+      "secondsWithQueue": 11.51172849998693,
+      "queueSeconds": 1.500011421740055e-06,
+      "attempts": [
+        {
+          "number": 1,
+          "step": "passed",
+          "status": "passed",
+          "inferences": [
+            {
+              "model": "gpt-6.2-sol",
+              "reasoningEffort": "low",
+              "exit": 0,
+              "threadId": "01a2ae49-c755-7fd3-a6ae-415aec8fe1f1",
+              "usage": {
+                "input_tokens": 23618,
+                "cached_input_tokens": 23040,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 14,
+                "reasoning_output_tokens": 0
+              },
+              "startedAt": "2026-12-25T17:40:00.103018+00:00",
+              "seconds": 4.926064600003883,
+              "messages": 1,
+              "unexpectedTools": [],
+              "promptSha256": "24965af10f9c07a1f6a630e5520128fc0ff98af5dd8125c3d1ce8d8987f1a206",
+              "responseSha256": "d1d2798caef706585039adbe66f6d3891bb40ecac5c0c2064423385668e754e1",
+              "accountStop": false
+            },
+            {
+              "model": "gpt-6.2-sol",
+              "reasoningEffort": "low",
+              "exit": 0,
+              "threadId": "01a2ae49-da85-74d3-84ef-dc1886b7c861",
+              "usage": {
+                "input_tokens": 23850,
+                "cached_input_tokens": 23040,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 69,
+                "reasoning_output_tokens": 0
+              },
+              "startedAt": "2026-12-25T17:40:05.108700+00:00",
+              "seconds": 5.257528200017987,
+              "messages": 1,
+              "unexpectedTools": [],
+              "promptSha256": "7888ed7962a305130521bc30333d948b9c2c601fb0d5edc488c7b3fad4e27812",
+              "responseSha256": "2705886386231e670b9001ab045c559b9f05898e7022ed8d36c89998a8b99bab",
+              "accountStop": false
+            }
+          ],
+          "commonRequirementBytes": 691,
+          "discoveryInstructionBytes": 332,
+          "retrieval": {
+            "seconds": 0.07695360001525842,
+            "lookupSeconds": 0.0763730000180658,
+            "reads": [
+              "source/cs/policies/sable.cs",
+              "source/cs/consumers/q_4ec9599.cs",
+              "source/cs/reports/q_4ec9599.cs"
+            ],
+            "fileBytes": 377,
+            "commands": [
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "// Desk policy label Alpine",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\cs\\policies"
+                ],
+                "stdoutBytes": 86
+              },
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "Sable(",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\cs\\consumers"
+                ],
+                "stdoutBytes": 91
+              },
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "// Consumer ",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\cs\\reports"
+                ],
+                "stdoutBytes": 10680
+              }
+            ],
+            "indexBytes": 0,
+            "totalSeconds": 0.07695360001525842,
+            "sourceBytes": 377,
+            "contractBytes": 0,
+            "searchSeconds": 0.0763730000180658,
+            "closure": 1,
+            "searchCommand": [
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "// Desk policy label Alpine",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\cs\\policies"
+                ],
+                "stdoutBytes": 86
+              },
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "Sable(",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\cs\\consumers"
+                ],
+                "stdoutBytes": 91
+              },
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "// Consumer ",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\cs\\reports"
+                ],
+                "stdoutBytes": 10680
+              }
+            ]
+          },
+          "toolResponseBytes": 567,
+          "editingInstructionBytes": 580,
+          "requestedDirect": 1,
+          "missing": [],
+          "overEdited": [],
+          "queueSeconds": 1.500011421740055e-06,
+          "verificationWallSeconds": 0.8677496000018436,
+          "compiled": 1,
+          "approved": 1,
+          "changedMatched": 79,
+          "compileSeconds": 0.5046878999855835,
+          "linkSeconds": 0.001197000005049631,
+          "isolationSeconds": 0.35591280000517145,
+          "archived": 3,
+          "regressionMatched": 237,
+          "regressionSeconds": 1.0994068000291009,
+          "policyEdits": 1,
+          "directChanged": 1,
+          "indirectAffected": 1,
+          "seconds": 11.50914950002334
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "id": "s1-r1-air",
+      "scale": 1,
+      "repeat": 1,
+      "position": 2,
+      "mode": "air",
+      "label": "Alpine",
+      "startedAt": "2026-12-25T17:40:00.101057+00:00",
+      "seconds": 13.070159799972316,
+      "secondsWithQueue": 13.54073919999064,
+      "queueSeconds": 0.4705794000183232,
+      "attempts": [
+        {
+          "number": 1,
+          "step": "passed",
+          "status": "passed",
+          "inferences": [
+            {
+              "model": "gpt-6.2-sol",
+              "reasoningEffort": "low",
+              "exit": 0,
+              "threadId": "01a2ae49-c74d-7672-9494-0b9d29928ba1",
+              "usage": {
+                "input_tokens": 23619,
+                "cached_input_tokens": 23040,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 14,
+                "reasoning_output_tokens": 0
+              },
+              "startedAt": "2026-12-25T17:40:00.102297+00:00",
+              "seconds": 4.771854799997527,
+              "messages": 1,
+              "unexpectedTools": [],
+              "promptSha256": "1cef1ec4f23d00bb19705e2d764c2a68890b5b7368f65bdf3b0c4d7345ac060f",
+              "responseSha256": "d1d2798caef706585039adbe66f6d3891bb40ecac5c0c2064423385668e754e1",
+              "accountStop": false
+            },
+            {
+              "model": "gpt-6.2-sol",
+              "reasoningEffort": "low",
+              "exit": 0,
+              "threadId": "01a2ae49-da19-71a3-8aa9-459a254eaca3",
+              "usage": {
+                "input_tokens": 23800,
+                "cached_input_tokens": 23040,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 145,
+                "reasoning_output_tokens": 74
+              },
+              "startedAt": "2026-12-25T17:40:05.004152+00:00",
+              "seconds": 7.15828689999762,
+              "messages": 1,
+              "unexpectedTools": [],
+              "promptSha256": "d54c21bfd74af7ee2fc2dcd228c6806adbd96a66bf0e64615e3616b78295b8cb",
+              "responseSha256": "7c9690d0579a8f5aa3edddde77886be11574c2dbfe5c3f2ef2c093ea2c1e4aff",
+              "accountStop": false
+            }
+          ],
+          "commonRequirementBytes": 691,
+          "discoveryInstructionBytes": 333,
+          "retrieval": {
+            "seconds": 0.12712269998155534,
+            "lookupSeconds": 0.12628509997739457,
+            "reads": [
+              "source/air/policies/sable.json",
+              "source/air/consumers/q_4ec9599.json",
+              "source/air/reports/q_4ec9599.json"
+            ],
+            "fileBytes": 2683,
+            "commands": [
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "\"label\": \"Alpine\"",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\air\\policies"
+                ],
+                "stdoutBytes": 89
+              },
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "\"function\": \"sable\"",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\air\\consumers"
+                ],
+                "stdoutBytes": 94
+              },
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "\"consumer\": \"",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\air\\reports"
+                ],
+                "stdoutBytes": 11040
+              }
+            ],
+            "indexBytes": 0,
+            "totalSeconds": 0.12712269998155534,
+            "sourceBytes": 2683,
+            "contractBytes": 0,
+            "searchSeconds": 0.12628509997739457,
+            "closure": 1,
+            "searchCommand": [
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "\"label\": \"Alpine\"",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\air\\policies"
+                ],
+                "stdoutBytes": 89
+              },
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "\"function\": \"sable\"",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\air\\consumers"
+                ],
+                "stdoutBytes": 94
+              },
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "\"consumer\": \"",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\air\\reports"
+                ],
+                "stdoutBytes": 11040
+              }
+            ]
+          },
+          "toolResponseBytes": 282,
+          "editingInstructionBytes": 605,
+          "requestedDirect": 1,
+          "missing": [],
+          "overEdited": [],
+          "queueSeconds": 0.4705794000183232,
+          "verificationWallSeconds": 0.6262929000076838,
+          "compiled": 1,
+          "approved": 1,
+          "changedMatched": 79,
+          "compileSeconds": 0.260319699998945,
+          "linkSeconds": 0.0017785000090952963,
+          "isolationSeconds": 0.3606705999991391,
+          "archived": 3,
+          "regressionMatched": 237,
+          "regressionSeconds": 1.0957405999943148,
+          "policyEdits": 1,
+          "directChanged": 1,
+          "indirectAffected": 1,
+          "seconds": 13.539974900020752
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "id": "s1-r1-index",
+      "scale": 1,
+      "repeat": 1,
+      "position": 3,
+      "mode": "index",
+      "label": "Alpine",
+      "startedAt": "2026-12-25T17:40:00.101455+00:00",
+      "seconds": 12.011373400018783,
+      "secondsWithQueue": 12.5331400000141,
+      "queueSeconds": 0.5217665999953169,
+      "attempts": [
+        {
+          "number": 1,
+          "step": "passed",
+          "status": "passed",
+          "inferences": [
+            {
+              "model": "gpt-6.2-sol",
+              "reasoningEffort": "low",
+              "exit": 0,
+              "threadId": "01a2ae49-c750-7ee2-93d9-7864f49cb41e",
+              "usage": {
+                "input_tokens": 23624,
+                "cached_input_tokens": 23040,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 14,
+                "reasoning_output_tokens": 0
+              },
+              "startedAt": "2026-12-25T17:40:00.102853+00:00",
+              "seconds": 5.0335463999945205,
+              "messages": 1,
+              "unexpectedTools": [],
+              "promptSha256": "9eae87c676dde30978b8060d643d0cb00d427dfd02e594de018cabd626037ba0",
+              "responseSha256": "d1d2798caef706585039adbe66f6d3891bb40ecac5c0c2064423385668e754e1",
+              "accountStop": false
+            },
+            {
+              "model": "gpt-6.2-sol",
+              "reasoningEffort": "low",
+              "exit": 0,
+              "threadId": "01a2ae49-dabe-7ba1-b9ab-5918e3a89c6d",
+              "usage": {
+                "input_tokens": 23798,
+                "cached_input_tokens": 23040,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 112,
+                "reasoning_output_tokens": 24
+              },
+              "startedAt": "2026-12-25T17:40:05.140636+00:00",
+              "seconds": 5.947852599987527,
+              "messages": 1,
+              "unexpectedTools": [],
+              "promptSha256": "d54c21bfd74af7ee2fc2dcd228c6806adbd96a66bf0e64615e3616b78295b8cb",
+              "responseSha256": "e79c3dd4092d53e75c0b88c4e53fa537db8e3c1d27a0cb856343245f63185bd3",
+              "accountStop": false
+            }
+          ],
+          "commonRequirementBytes": 691,
+          "discoveryInstructionBytes": 341,
+          "retrieval": {
+            "seconds": 0.0015471999940928072,
+            "lookupSeconds": 0.0005101999850012362,
+            "reads": [
+              "source/air/policies/sable.json",
+              "source/air/consumers/q_4ec9599.json",
+              "source/air/reports/q_4ec9599.json"
+            ],
+            "fileBytes": 2683,
+            "commands": [],
+            "indexBytes": 30295,
+            "totalSeconds": 0.0015471999940928072,
+            "sourceBytes": 2683,
+            "contractBytes": 0,
+            "searchSeconds": 0.0005101999850012362,
+            "closure": 1
+          },
+          "toolResponseBytes": 282,
+          "editingInstructionBytes": 605,
+          "requestedDirect": 1,
+          "missing": [],
+          "overEdited": [],
+          "queueSeconds": 0.5217665999953169,
+          "verificationWallSeconds": 0.6215657999855466,
+          "compiled": 1,
+          "approved": 1,
+          "changedMatched": 79,
+          "compileSeconds": 0.23928100001649,
+          "linkSeconds": 0.004546400014078245,
+          "isolationSeconds": 0.37399540000478737,
+          "archived": 3,
+          "regressionMatched": 237,
+          "regressionSeconds": 1.1443739000242203,
+          "policyEdits": 1,
+          "directChanged": 1,
+          "indirectAffected": 1,
+          "seconds": 12.532119199982844
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "id": "s10-r1-air",
+      "scale": 10,
+      "repeat": 1,
+      "position": 1,
+      "mode": "air",
+      "label": "Rhone",
+      "startedAt": "2026-12-25T17:40:11.614308+00:00",
+      "seconds": 15.978517600015039,
+      "secondsWithQueue": 16.824865300004603,
+      "queueSeconds": 0.8463476999895647,
+      "attempts": [
+        {
+          "number": 1,
+          "step": "passed",
+          "status": "passed",
+          "inferences": [
+            {
+              "model": "gpt-6.2-sol",
+              "reasoningEffort": "low",
+              "exit": 0,
+              "threadId": "01a2ae49-f3d6-78b1-92ac-3324d4cab49a",
+              "usage": {
+                "input_tokens": 23618,
+                "cached_input_tokens": 23040,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 14,
+                "reasoning_output_tokens": 0
+              },
+              "startedAt": "2026-12-25T17:40:11.615421+00:00",
+              "seconds": 4.328706400003284,
+              "messages": 1,
+              "unexpectedTools": [],
+              "promptSha256": "e7c6a2e6f39d7ea282a3913ecfd3fca0647a12dfb5c53c26cefd8ac1dd037acb",
+              "responseSha256": "43134142853fabcb7c2501384f94def7dd6846cddc9d35fdb46f7ec58fcd0757",
+              "accountStop": false
+            },
+            {
+              "model": "gpt-6.2-sol",
+              "reasoningEffort": "low",
+              "exit": 0,
+              "threadId": "01a2ae4a-0502-7122-91d0-3c86d4d7dd0c",
+              "usage": {
+                "input_tokens": 23928,
+                "cached_input_tokens": 23040,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 205,
+                "reasoning_output_tokens": 104
+              },
+              "startedAt": "2026-12-25T17:40:16.018263+00:00",
+              "seconds": 8.681153300014557,
+              "messages": 1,
+              "unexpectedTools": [],
+              "promptSha256": "178dc4a64833dc43e72e4901ee843acadb744d7343d40cddafb0319733d86fa4",
+              "responseSha256": "9a4882b893723552ceb24214740fd7b6ef075094e2ed870359de7f2df7c6df16",
+              "accountStop": false
+            }
+          ],
+          "commonRequirementBytes": 690,
+          "discoveryInstructionBytes": 332,
+          "retrieval": {
+            "seconds": 0.0717622000083793,
+            "lookupSeconds": 0.07105580001370981,
+            "reads": [
+              "source/air/policies/cedar.json",
+              "source/air/consumers/q_108c995.json",
+              "source/air/reports/q_108c995.json"
+            ],
+            "fileBytes": 2683,
+            "commands": [
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "\"label\": \"Rhone\"",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\air\\policies"
+                ],
+                "stdoutBytes": 89
+              },
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "\"function\": \"cedar\"",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\air\\consumers"
+                ],
+                "stdoutBytes": 940
+              },
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "\"consumer\": \"",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\air\\reports"
+                ],
+                "stdoutBytes": 11040
+              }
+            ],
+            "indexBytes": 0,
+            "totalSeconds": 0.0717622000083793,
+            "sourceBytes": 2683,
+            "contractBytes": 0,
+            "searchSeconds": 0.07105580001370981,
+            "closure": 10,
+            "searchCommand": [
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "\"label\": \"Rhone\"",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\air\\policies"
+                ],
+                "stdoutBytes": 89
+              },
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "\"function\": \"cedar\"",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\air\\consumers"
+                ],
+                "stdoutBytes": 940
+              },
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "\"consumer\": \"",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\air\\reports"
+                ],
+                "stdoutBytes": 11040
+              }
+            ]
+          },
+          "toolResponseBytes": 500,
+          "editingInstructionBytes": 605,
+          "requestedDirect": 10,
+          "missing": [],
+          "overEdited": [],
+          "queueSeconds": 0.8463476999895647,
+          "verificationWallSeconds": 2.3764093999925535,
+          "compiled": 10,
+          "approved": 10,
+          "changedMatched": 790,
+          "compileSeconds": 4.338806400017347,
+          "linkSeconds": 0.05922509997617453,
+          "isolationSeconds": 7.777729699970223,
+          "archived": 30,
+          "regressionMatched": 237,
+          "regressionSeconds": 1.4853838999697473,
+          "policyEdits": 1,
+          "directChanged": 10,
+          "indirectAffected": 10,
+          "seconds": 16.82261699999799
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "id": "s10-r1-index",
+      "scale": 10,
+      "repeat": 1,
+      "position": 2,
+      "mode": "index",
+      "label": "Rhone",
+      "startedAt": "2026-12-25T17:40:12.635580+00:00",
+      "seconds": 15.62523949999013,
+      "secondsWithQueue": 18.865147499978775,
+      "queueSeconds": 3.2399079999886453,
+      "attempts": [
+        {
+          "number": 1,
+          "step": "passed",
+          "status": "passed",
+          "inferences": [
+            {
+              "model": "gpt-6.2-sol",
+              "reasoningEffort": "low",
+              "exit": 0,
+              "threadId": "01a2ae49-f7e6-75c0-962c-1de0ac417050",
+              "usage": {
+                "input_tokens": 23625,
+                "cached_input_tokens": 23040,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 14,
+                "reasoning_output_tokens": 0
+              },
+              "startedAt": "2026-12-25T17:40:12.636786+00:00",
+              "seconds": 3.9907224999915343,
+              "messages": 1,
+              "unexpectedTools": [],
+              "promptSha256": "91d6683a53ca463a1d6a44eccc6c24a09c2a4605313e54e066bc47341a86dd1e",
+              "responseSha256": "43134142853fabcb7c2501384f94def7dd6846cddc9d35fdb46f7ec58fcd0757",
+              "accountStop": false
+            },
+            {
+              "model": "gpt-6.2-sol",
+              "reasoningEffort": "low",
+              "exit": 0,
+              "threadId": "01a2ae4a-0778-7e60-b294-66d661414b6e",
+              "usage": {
+                "input_tokens": 23928,
+                "cached_input_tokens": 23040,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 217,
+                "reasoning_output_tokens": 92
+              },
+              "startedAt": "2026-12-25T17:40:16.632076+00:00",
+              "seconds": 8.564295599993784,
+              "messages": 1,
+              "unexpectedTools": [],
+              "promptSha256": "178dc4a64833dc43e72e4901ee843acadb744d7343d40cddafb0319733d86fa4",
+              "responseSha256": "f97d9adf12f51d9a65a64d25b5f429f367a042d92d06a645c850697bd591971d",
+              "accountStop": false
+            }
+          ],
+          "commonRequirementBytes": 690,
+          "discoveryInstructionBytes": 340,
+          "retrieval": {
+            "seconds": 0.0015374000067822635,
+            "lookupSeconds": 0.0006030999938957393,
+            "reads": [
+              "source/air/policies/cedar.json",
+              "source/air/consumers/q_108c995.json",
+              "source/air/reports/q_108c995.json"
+            ],
+            "fileBytes": 2683,
+            "commands": [],
+            "indexBytes": 30295,
+            "totalSeconds": 0.0015374000067822635,
+            "sourceBytes": 2683,
+            "contractBytes": 0,
+            "searchSeconds": 0.0006030999938957393,
+            "closure": 10
+          },
+          "toolResponseBytes": 500,
+          "editingInstructionBytes": 605,
+          "requestedDirect": 10,
+          "missing": [],
+          "overEdited": [],
+          "queueSeconds": 3.2399079999886453,
+          "verificationWallSeconds": 2.5454114000021946,
+          "compiled": 10,
+          "approved": 10,
+          "changedMatched": 790,
+          "compileSeconds": 4.4826538000197615,
+          "linkSeconds": 0.093137200048659,
+          "isolationSeconds": 8.218907500093337,
+          "archived": 30,
+          "regressionMatched": 237,
+          "regressionSeconds": 1.5199944000050891,
+          "policyEdits": 1,
+          "directChanged": 10,
+          "indirectAffected": 10,
+          "seconds": 18.864211200008867
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "id": "s10-r1-cs",
+      "scale": 10,
+      "repeat": 1,
+      "position": 3,
+      "mode": "cs",
+      "label": "Rhone",
+      "startedAt": "2026-12-25T17:40:13.642879+00:00",
+      "seconds": 11.906808300031116,
+      "secondsWithQueue": 11.906810300017241,
+      "queueSeconds": 1.9999861251562834e-06,
+      "attempts": [
+        {
+          "number": 1,
+          "step": "passed",
+          "status": "passed",
+          "inferences": [
+            {
+              "model": "gpt-6.2-sol",
+              "reasoningEffort": "low",
+              "exit": 0,
+              "threadId": "01a2ae49-fbb6-76d0-91c4-6cb33cfe2ff8",
+              "usage": {
+                "input_tokens": 23621,
+                "cached_input_tokens": 0,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 14,
+                "reasoning_output_tokens": 0
+              },
+              "startedAt": "2026-12-25T17:40:13.643697+00:00",
+              "seconds": 3.5780317000171635,
+              "messages": 1,
+              "unexpectedTools": [],
+              "promptSha256": "1ca1b58404d4687b57debbc53a0dc9fc503d3d050f1fd7fac8f4a349f32b3c24",
+              "responseSha256": "43134142853fabcb7c2501384f94def7dd6846cddc9d35fdb46f7ec58fcd0757",
+              "accountStop": false
+            },
+            {
+              "model": "gpt-6.2-sol",
+              "reasoningEffort": "low",
+              "exit": 0,
+              "threadId": "01a2ae4a-0a75-7e90-befd-e89ab5e956c3",
+              "usage": {
+                "input_tokens": 23980,
+                "cached_input_tokens": 23040,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 69,
+                "reasoning_output_tokens": 0
+              },
+              "startedAt": "2026-12-25T17:40:17.370645+00:00",
+              "seconds": 5.130875800008653,
+              "messages": 1,
+              "unexpectedTools": [],
+              "promptSha256": "f36382f13d84e425bc095fe633b0ce178791caf0f48f0f3f6e26870e87da3886",
+              "responseSha256": "2705886386231e670b9001ab045c559b9f05898e7022ed8d36c89998a8b99bab",
+              "accountStop": false
+            }
+          ],
+          "commonRequirementBytes": 690,
+          "discoveryInstructionBytes": 331,
+          "retrieval": {
+            "seconds": 0.14619200001470745,
+            "lookupSeconds": 0.1453495999739971,
+            "reads": [
+              "source/cs/policies/cedar.cs",
+              "source/cs/consumers/q_108c995.cs",
+              "source/cs/reports/q_108c995.cs"
+            ],
+            "fileBytes": 377,
+            "commands": [
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "// Desk policy label Rhone",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\cs\\policies"
+                ],
+                "stdoutBytes": 86
+              },
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "Cedar(",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\cs\\consumers"
+                ],
+                "stdoutBytes": 910
+              },
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "// Consumer ",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\cs\\reports"
+                ],
+                "stdoutBytes": 10680
+              }
+            ],
+            "indexBytes": 0,
+            "totalSeconds": 0.14619200001470745,
+            "sourceBytes": 377,
+            "contractBytes": 0,
+            "searchSeconds": 0.1453495999739971,
+            "closure": 10,
+            "searchCommand": [
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "// Desk policy label Rhone",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\cs\\policies"
+                ],
+                "stdoutBytes": 86
+              },
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "Cedar(",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\cs\\consumers"
+                ],
+                "stdoutBytes": 910
+              },
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "// Consumer ",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\cs\\reports"
+                ],
+                "stdoutBytes": 10680
+              }
+            ]
+          },
+          "toolResponseBytes": 784,
+          "editingInstructionBytes": 580,
+          "requestedDirect": 10,
+          "missing": [],
+          "overEdited": [],
+          "queueSeconds": 1.9999861251562834e-06,
+          "verificationWallSeconds": 2.6414609999919776,
+          "compiled": 10,
+          "approved": 10,
+          "changedMatched": 790,
+          "compileSeconds": 7.70206029995461,
+          "linkSeconds": 0.03259679998154752,
+          "isolationSeconds": 5.743010300007882,
+          "archived": 30,
+          "regressionMatched": 237,
+          "regressionSeconds": 1.1794051000033505,
+          "policyEdits": 1,
+          "directChanged": 10,
+          "indirectAffected": 10,
+          "seconds": 11.903809499985073
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "id": "s100-r1-index",
+      "scale": 100,
+      "repeat": 1,
+      "position": 1,
+      "mode": "index",
+      "label": "Helvetia",
+      "startedAt": "2026-12-25T17:40:25.554935+00:00",
+      "seconds": 38.11306709999917,
+      "secondsWithQueue": 70.48080190000474,
+      "queueSeconds": 32.367734800005564,
+      "attempts": [
+        {
+          "number": 1,
+          "step": "passed",
+          "status": "passed",
+          "inferences": [
+            {
+              "model": "gpt-6.2-sol",
+              "reasoningEffort": "low",
+              "exit": 0,
+              "threadId": "01a2ae4a-2b45-7cf2-8abd-0a0d8346563a",
+              "usage": {
+                "input_tokens": 23625,
+                "cached_input_tokens": 23040,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 22,
+                "reasoning_output_tokens": 0
+              },
+              "startedAt": "2026-12-25T17:40:25.556883+00:00",
+              "seconds": 4.483626900007948,
+              "messages": 1,
+              "unexpectedTools": [],
+              "promptSha256": "85ade3a49ae22f4acb19cb1548990d8d8aa4c9bf159a667632f4cde759e5bf0e",
+              "responseSha256": "e4b9b2584b290170cfcf6778caa4bbc15354d06f4a776d1d6532ee9a2f161553",
+              "accountStop": false
+            },
+            {
+              "model": "gpt-6.2-sol",
+              "reasoningEffort": "low",
+              "exit": 0,
+              "threadId": "01a2ae4a-3c95-77c1-9929-5e006f016c71",
+              "usage": {
+                "input_tokens": 25183,
+                "cached_input_tokens": 23040,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 274,
+                "reasoning_output_tokens": 173
+              },
+              "startedAt": "2026-12-25T17:40:30.046256+00:00",
+              "seconds": 9.501010999985738,
+              "messages": 1,
+              "unexpectedTools": [],
+              "promptSha256": "5f99dc4e43b6e022a3a8331e0424e97c123a789e4d1b2bebc9bdffbe7ae04a0a",
+              "responseSha256": "d8b4107d6db73eadedd082aaee347a33132b85be16d32b53c71f6858f7fe9ddf",
+              "accountStop": false
+            }
+          ],
+          "commonRequirementBytes": 693,
+          "discoveryInstructionBytes": 343,
+          "retrieval": {
+            "seconds": 0.0022886999940965325,
+            "lookupSeconds": 0.0008896999934222549,
+            "reads": [
+              "source/air/policies/pearl.json",
+              "source/air/consumers/q_02d20bb.json",
+              "source/air/reports/q_02d20bb.json"
+            ],
+            "fileBytes": 2685,
+            "commands": [],
+            "indexBytes": 30295,
+            "totalSeconds": 0.0022886999940965325,
+            "sourceBytes": 2685,
+            "contractBytes": 0,
+            "searchSeconds": 0.0008896999934222549,
+            "closure": 100
+          },
+          "toolResponseBytes": 2664,
+          "editingInstructionBytes": 605,
+          "requestedDirect": 100,
+          "missing": [],
+          "overEdited": [],
+          "queueSeconds": 32.367734800005564,
+          "verificationWallSeconds": 23.569851800013566,
+          "compiled": 100,
+          "approved": 100,
+          "changedMatched": 7900,
+          "compileSeconds": 52.339704300044104,
+          "linkSeconds": 0.6859719999483787,
+          "isolationSeconds": 86.5115959001705,
+          "archived": 300,
+          "regressionMatched": 237,
+          "regressionSeconds": 1.5975360000156797,
+          "policyEdits": 1,
+          "directChanged": 100,
+          "indirectAffected": 100,
+          "seconds": 70.4766999000276
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "id": "s100-r1-cs",
+      "scale": 100,
+      "repeat": 1,
+      "position": 2,
+      "mode": "cs",
+      "label": "Helvetia",
+      "startedAt": "2026-12-25T17:40:28.443627+00:00",
+      "seconds": 43.47523249997175,
+      "secondsWithQueue": 43.475234099983936,
+      "queueSeconds": 1.600012183189392e-06,
+      "attempts": [
+        {
+          "number": 1,
+          "step": "passed",
+          "status": "passed",
+          "inferences": [
+            {
+              "model": "gpt-6.2-sol",
+              "reasoningEffort": "low",
+              "exit": 0,
+              "threadId": "01a2ae4a-367d-7d33-8297-1dd81de01977",
+              "usage": {
+                "input_tokens": 23621,
+                "cached_input_tokens": 23040,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 15,
+                "reasoning_output_tokens": 0
+              },
+              "startedAt": "2026-12-25T17:40:28.446637+00:00",
+              "seconds": 4.401326399995014,
+              "messages": 1,
+              "unexpectedTools": [],
+              "promptSha256": "de96ae1a7326b58f822694983391315704924bf15c2fcf27e4f4cb1097947a5e",
+              "responseSha256": "e8566a5f26085a90b884d4f8d569cb32134228286315289c11b51b6da3ebf3ba",
+              "accountStop": false
+            },
+            {
+              "model": "gpt-6.2-sol",
+              "reasoningEffort": "low",
+              "exit": 0,
+              "threadId": "01a2ae4a-4729-7a20-972c-3a8e74e9b611",
+              "usage": {
+                "input_tokens": 25233,
+                "cached_input_tokens": 23040,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 66,
+                "reasoning_output_tokens": 0
+              },
+              "startedAt": "2026-12-25T17:40:32.927943+00:00",
+              "seconds": 5.134875799994916,
+              "messages": 1,
+              "unexpectedTools": [],
+              "promptSha256": "70c07ac0850be124642fb8ad0f0192618c4bfc040358b78f8cc3a1e8a2be49f2",
+              "responseSha256": "514a202e5a044b0cd0269c27bcadcd1149a94ac8bfad20142d3ac9bb660c7121",
+              "accountStop": false
+            }
+          ],
+          "commonRequirementBytes": 693,
+          "discoveryInstructionBytes": 334,
+          "retrieval": {
+            "seconds": 0.07715489997644909,
+            "lookupSeconds": 0.07652279999456368,
+            "reads": [
+              "source/cs/policies/pearl.cs",
+              "source/cs/consumers/q_02d20bb.cs",
+              "source/cs/reports/q_02d20bb.cs"
+            ],
+            "fileBytes": 379,
+            "commands": [
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "// Desk policy label Helvetia",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\cs\\policies"
+                ],
+                "stdoutBytes": 86
+              },
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "Pearl(",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\cs\\consumers"
+                ],
+                "stdoutBytes": 9100
+              },
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "// Consumer ",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\cs\\reports"
+                ],
+                "stdoutBytes": 10680
+              }
+            ],
+            "indexBytes": 0,
+            "totalSeconds": 0.07715489997644909,
+            "sourceBytes": 379,
+            "contractBytes": 0,
+            "searchSeconds": 0.07652279999456368,
+            "closure": 100,
+            "searchCommand": [
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "// Desk policy label Helvetia",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\cs\\policies"
+                ],
+                "stdoutBytes": 86
+              },
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "Pearl(",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\cs\\consumers"
+                ],
+                "stdoutBytes": 9100
+              },
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "// Consumer ",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\cs\\reports"
+                ],
+                "stdoutBytes": 10680
+              }
+            ]
+          },
+          "toolResponseBytes": 2951,
+          "editingInstructionBytes": 580,
+          "requestedDirect": 100,
+          "missing": [],
+          "overEdited": [],
+          "queueSeconds": 1.600012183189392e-06,
+          "verificationWallSeconds": 33.2742292000039,
+          "compiled": 100,
+          "approved": 100,
+          "changedMatched": 7900,
+          "compileSeconds": 113.0448021000193,
+          "linkSeconds": 0.249979900137987,
+          "isolationSeconds": 82.91495669994038,
+          "archived": 300,
+          "regressionMatched": 237,
+          "regressionSeconds": 1.6249498999968637,
+          "policyEdits": 1,
+          "directChanged": 100,
+          "indirectAffected": 100,
+          "seconds": 43.472398699988844
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "id": "s100-r1-air",
+      "scale": 100,
+      "repeat": 1,
+      "position": 3,
+      "mode": "air",
+      "label": "Helvetia",
+      "startedAt": "2026-12-25T17:40:31.501599+00:00",
+      "seconds": 35.87097849996644,
+      "secondsWithQueue": 90.35112519998802,
+      "queueSeconds": 54.48014670002158,
+      "attempts": [
+        {
+          "number": 1,
+          "step": "passed",
+          "status": "passed",
+          "inferences": [
+            {
+              "model": "gpt-6.2-sol",
+              "reasoningEffort": "low",
+              "exit": 0,
+              "threadId": "01a2ae4a-4191-7560-96dc-6a41055c416e",
+              "usage": {
+                "input_tokens": 23620,
+                "cached_input_tokens": 23040,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 15,
+                "reasoning_output_tokens": 0
+              },
+              "startedAt": "2026-12-25T17:40:31.502490+00:00",
+              "seconds": 4.3868859999929555,
+              "messages": 1,
+              "unexpectedTools": [],
+              "promptSha256": "5b431e246aaeebff0ccb0c836a3a756973baaf552e42b2d7b56f6ecf6426d5ee",
+              "responseSha256": "e8566a5f26085a90b884d4f8d569cb32134228286315289c11b51b6da3ebf3ba",
+              "accountStop": false
+            },
+            {
+              "model": "gpt-6.2-sol",
+              "reasoningEffort": "low",
+              "exit": 0,
+              "threadId": "01a2ae4a-52d7-7311-a8bb-329891d00e07",
+              "usage": {
+                "input_tokens": 25183,
+                "cached_input_tokens": 23040,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 69,
+                "reasoning_output_tokens": 0
+              },
+              "startedAt": "2026-12-25T17:40:35.968257+00:00",
+              "seconds": 5.581136499997228,
+              "messages": 1,
+              "unexpectedTools": [],
+              "promptSha256": "5f99dc4e43b6e022a3a8331e0424e97c123a789e4d1b2bebc9bdffbe7ae04a0a",
+              "responseSha256": "c34c2f65432a507e88c811533e1c42b0d94c561e1a255bbefdff059e1bc2b79c",
+              "accountStop": false
+            }
+          ],
+          "commonRequirementBytes": 693,
+          "discoveryInstructionBytes": 335,
+          "retrieval": {
+            "seconds": 0.07586700000683777,
+            "lookupSeconds": 0.07493750000139698,
+            "reads": [
+              "source/air/policies/pearl.json",
+              "source/air/consumers/q_02d20bb.json",
+              "source/air/reports/q_02d20bb.json"
+            ],
+            "fileBytes": 2685,
+            "commands": [
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "\"label\": \"Helvetia\"",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\air\\policies"
+                ],
+                "stdoutBytes": 89
+              },
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "\"function\": \"pearl\"",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\air\\consumers"
+                ],
+                "stdoutBytes": 9400
+              },
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "\"consumer\": \"",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\air\\reports"
+                ],
+                "stdoutBytes": 11040
+              }
+            ],
+            "indexBytes": 0,
+            "totalSeconds": 0.07586700000683777,
+            "sourceBytes": 2685,
+            "contractBytes": 0,
+            "searchSeconds": 0.07493750000139698,
+            "closure": 100,
+            "searchCommand": [
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "\"label\": \"Helvetia\"",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\air\\policies"
+                ],
+                "stdoutBytes": 89
+              },
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "\"function\": \"pearl\"",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\air\\consumers"
+                ],
+                "stdoutBytes": 9400
+              },
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "\"consumer\": \"",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\air\\reports"
+                ],
+                "stdoutBytes": 11040
+              }
+            ]
+          },
+          "toolResponseBytes": 2664,
+          "editingInstructionBytes": 605,
+          "requestedDirect": 100,
+          "missing": [],
+          "overEdited": [],
+          "queueSeconds": 54.48014670002158,
+          "verificationWallSeconds": 25.329041699995287,
+          "compiled": 100,
+          "approved": 100,
+          "changedMatched": 7900,
+          "compileSeconds": 56.439174499944784,
+          "linkSeconds": 0.4245101999840699,
+          "isolationSeconds": 91.6399712000566,
+          "archived": 300,
+          "regressionMatched": 237,
+          "regressionSeconds": 1.4161168999562506,
+          "policyEdits": 1,
+          "directChanged": 100,
+          "indirectAffected": 100,
+          "seconds": 90.34871310001472
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "id": "s10-r2-index",
+      "scale": 10,
+      "repeat": 2,
+      "position": 1,
+      "mode": "index",
+      "label": "Rhone",
+      "startedAt": "2026-12-25T17:41:11.921248+00:00",
+      "seconds": 19.210259199986467,
+      "secondsWithQueue": 53.04800629999954,
+      "queueSeconds": 33.837747100013075,
+      "attempts": [
+        {
+          "number": 1,
+          "step": "passed",
+          "status": "passed",
+          "inferences": [
+            {
+              "model": "gpt-6.2-sol",
+              "reasoningEffort": "low",
+              "exit": 0,
+              "threadId": "01a2ae4a-e14b-7b03-b002-58e7dbb81cf3",
+              "usage": {
+                "input_tokens": 23627,
+                "cached_input_tokens": 23040,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 14,
+                "reasoning_output_tokens": 0
+              },
+              "startedAt": "2026-12-25T17:41:11.924807+00:00",
+              "seconds": 4.82059560000198,
+              "messages": 1,
+              "unexpectedTools": [],
+              "promptSha256": "91d6683a53ca463a1d6a44eccc6c24a09c2a4605313e54e066bc47341a86dd1e",
+              "responseSha256": "43134142853fabcb7c2501384f94def7dd6846cddc9d35fdb46f7ec58fcd0757",
+              "accountStop": false
+            },
+            {
+              "model": "gpt-6.2-sol",
+              "reasoningEffort": "low",
+              "exit": 0,
+              "threadId": "01a2ae4a-f374-7092-8cfb-75613f5a3c77",
+              "usage": {
+                "input_tokens": 23928,
+                "cached_input_tokens": 23040,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 337,
+                "reasoning_output_tokens": 249
+              },
+              "startedAt": "2026-12-25T17:41:16.752655+00:00",
+              "seconds": 11.257688599987887,
+              "messages": 1,
+              "unexpectedTools": [],
+              "promptSha256": "178dc4a64833dc43e72e4901ee843acadb744d7343d40cddafb0319733d86fa4",
+              "responseSha256": "6cacbe6c6071f84cc63c4a8443c9b98aa7d5fd38620d50e3c20a79c45c277b32",
+              "accountStop": false
+            }
+          ],
+          "commonRequirementBytes": 690,
+          "discoveryInstructionBytes": 340,
+          "retrieval": {
+            "seconds": 0.0028840999875683337,
+            "lookupSeconds": 0.0016827000072225928,
+            "reads": [
+              "source/air/policies/cedar.json",
+              "source/air/consumers/q_108c995.json",
+              "source/air/reports/q_108c995.json"
+            ],
+            "fileBytes": 2683,
+            "commands": [],
+            "indexBytes": 30295,
+            "totalSeconds": 0.0028840999875683337,
+            "sourceBytes": 2683,
+            "contractBytes": 0,
+            "searchSeconds": 0.0016827000072225928,
+            "closure": 10
+          },
+          "toolResponseBytes": 500,
+          "editingInstructionBytes": 605,
+          "requestedDirect": 10,
+          "missing": [],
+          "overEdited": [],
+          "queueSeconds": 33.837747100013075,
+          "verificationWallSeconds": 2.60202899997239,
+          "compiled": 10,
+          "approved": 10,
+          "changedMatched": 790,
+          "compileSeconds": 4.906778599921381,
+          "linkSeconds": 0.09074080002028495,
+          "isolationSeconds": 8.295405400072923,
+          "archived": 30,
+          "regressionMatched": 237,
+          "regressionSeconds": 1.4944466000015382,
+          "policyEdits": 1,
+          "directChanged": 10,
+          "indirectAffected": 10,
+          "seconds": 53.04497600000468
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "id": "s10-r2-cs",
+      "scale": 10,
+      "repeat": 2,
+      "position": 2,
+      "mode": "cs",
+      "label": "Rhone",
+      "startedAt": "2026-12-25T17:41:36.039284+00:00",
+      "seconds": 15.551307400019141,
+      "secondsWithQueue": 33.48069610001403,
+      "queueSeconds": 17.929388699994888,
+      "attempts": [
+        {
+          "number": 1,
+          "step": "passed",
+          "status": "passed",
+          "inferences": [
+            {
+              "model": "gpt-6.2-sol",
+              "reasoningEffort": "low",
+              "exit": 0,
+              "threadId": "01a2ae4b-3eac-7a13-8d41-e888b10cefa4",
+              "usage": {
+                "input_tokens": 23617,
+                "cached_input_tokens": 23040,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 21,
+                "reasoning_output_tokens": 0
+              },
+              "startedAt": "2026-12-25T17:41:36.042930+00:00",
+              "seconds": 5.029590999998618,
+              "messages": 1,
+              "unexpectedTools": [],
+              "promptSha256": "1ca1b58404d4687b57debbc53a0dc9fc503d3d050f1fd7fac8f4a349f32b3c24",
+              "responseSha256": "595ec2f323afbbe9b3a326bb4d0e33ba8603a01d99b4eee5a17071490edb43aa",
+              "accountStop": false
+            },
+            {
+              "model": "gpt-6.2-sol",
+              "reasoningEffort": "low",
+              "exit": 0,
+              "threadId": "01a2ae4b-536c-7451-8848-3522d106a261",
+              "usage": {
+                "input_tokens": 23980,
+                "cached_input_tokens": 23040,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 69,
+                "reasoning_output_tokens": 0
+              },
+              "startedAt": "2026-12-25T17:41:41.283371+00:00",
+              "seconds": 5.753609400009736,
+              "messages": 1,
+              "unexpectedTools": [],
+              "promptSha256": "f36382f13d84e425bc095fe633b0ce178791caf0f48f0f3f6e26870e87da3886",
+              "responseSha256": "2705886386231e670b9001ab045c559b9f05898e7022ed8d36c89998a8b99bab",
+              "accountStop": false
+            }
+          ],
+          "commonRequirementBytes": 690,
+          "discoveryInstructionBytes": 331,
+          "retrieval": {
+            "seconds": 0.20019840000895783,
+            "lookupSeconds": 0.1990341999917291,
+            "reads": [
+              "source/cs/policies/cedar.cs",
+              "source/cs/consumers/q_108c995.cs",
+              "source/cs/reports/q_108c995.cs"
+            ],
+            "fileBytes": 377,
+            "commands": [
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "// Desk policy label Rhone",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\cs\\policies"
+                ],
+                "stdoutBytes": 86
+              },
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "Cedar(",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\cs\\consumers"
+                ],
+                "stdoutBytes": 910
+              },
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "// Consumer ",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\cs\\reports"
+                ],
+                "stdoutBytes": 10680
+              }
+            ],
+            "indexBytes": 0,
+            "totalSeconds": 0.20019840000895783,
+            "sourceBytes": 377,
+            "contractBytes": 0,
+            "searchSeconds": 0.1990341999917291,
+            "closure": 10,
+            "searchCommand": [
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "// Desk policy label Rhone",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\cs\\policies"
+                ],
+                "stdoutBytes": 86
+              },
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "Cedar(",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\cs\\consumers"
+                ],
+                "stdoutBytes": 910
+              },
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "// Consumer ",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\cs\\reports"
+                ],
+                "stdoutBytes": 10680
+              }
+            ]
+          },
+          "toolResponseBytes": 784,
+          "editingInstructionBytes": 580,
+          "requestedDirect": 10,
+          "missing": [],
+          "overEdited": [],
+          "queueSeconds": 17.929388699994888,
+          "verificationWallSeconds": 4.030824399989797,
+          "compiled": 10,
+          "approved": 10,
+          "changedMatched": 790,
+          "compileSeconds": 12.541189599956851,
+          "linkSeconds": 0.042220400035148486,
+          "isolationSeconds": 8.04584230002365,
+          "archived": 30,
+          "regressionMatched": 237,
+          "regressionSeconds": 1.5180914000084158,
+          "policyEdits": 1,
+          "directChanged": 10,
+          "indirectAffected": 10,
+          "seconds": 33.479823500005296
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "id": "s10-r2-air",
+      "scale": 10,
+      "repeat": 2,
+      "position": 3,
+      "mode": "air",
+      "label": "Rhone",
+      "startedAt": "2026-12-25T17:42:01.856820+00:00",
+      "seconds": 16.074700299999677,
+      "secondsWithQueue": 16.074702400015667,
+      "queueSeconds": 2.100015990436077e-06,
+      "attempts": [
+        {
+          "number": 1,
+          "step": "passed",
+          "status": "passed",
+          "inferences": [
+            {
+              "model": "gpt-6.2-sol",
+              "reasoningEffort": "low",
+              "exit": 0,
+              "threadId": "01a2ae4b-a383-74e3-9452-6c4b53311477",
+              "usage": {
+                "input_tokens": 23622,
+                "cached_input_tokens": 23040,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 14,
+                "reasoning_output_tokens": 0
+              },
+              "startedAt": "2026-12-25T17:42:01.860347+00:00",
+              "seconds": 4.281834199995501,
+              "messages": 1,
+              "unexpectedTools": [],
+              "promptSha256": "e7c6a2e6f39d7ea282a3913ecfd3fca0647a12dfb5c53c26cefd8ac1dd037acb",
+              "responseSha256": "43134142853fabcb7c2501384f94def7dd6846cddc9d35fdb46f7ec58fcd0757",
+              "accountStop": false
+            },
+            {
+              "model": "gpt-6.2-sol",
+              "reasoningEffort": "low",
+              "exit": 0,
+              "threadId": "01a2ae4b-b56e-7193-9694-9b410d4b7dac",
+              "usage": {
+                "input_tokens": 23928,
+                "cached_input_tokens": 23040,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 258,
+                "reasoning_output_tokens": 157
+              },
+              "startedAt": "2026-12-25T17:42:06.383640+00:00",
+              "seconds": 9.616189000022132,
+              "messages": 1,
+              "unexpectedTools": [],
+              "promptSha256": "178dc4a64833dc43e72e4901ee843acadb744d7343d40cddafb0319733d86fa4",
+              "responseSha256": "d8b4107d6db73eadedd082aaee347a33132b85be16d32b53c71f6858f7fe9ddf",
+              "accountStop": false
+            }
+          ],
+          "commonRequirementBytes": 690,
+          "discoveryInstructionBytes": 332,
+          "retrieval": {
+            "seconds": 0.23270600000978447,
+            "lookupSeconds": 0.2315346999967005,
+            "reads": [
+              "source/air/policies/cedar.json",
+              "source/air/consumers/q_108c995.json",
+              "source/air/reports/q_108c995.json"
+            ],
+            "fileBytes": 2683,
+            "commands": [
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "\"label\": \"Rhone\"",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\air\\policies"
+                ],
+                "stdoutBytes": 89
+              },
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "\"function\": \"cedar\"",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\air\\consumers"
+                ],
+                "stdoutBytes": 940
+              },
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "\"consumer\": \"",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\air\\reports"
+                ],
+                "stdoutBytes": 11040
+              }
+            ],
+            "indexBytes": 0,
+            "totalSeconds": 0.23270600000978447,
+            "sourceBytes": 2683,
+            "contractBytes": 0,
+            "searchSeconds": 0.2315346999967005,
+            "closure": 10,
+            "searchCommand": [
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "\"label\": \"Rhone\"",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\air\\policies"
+                ],
+                "stdoutBytes": 89
+              },
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "\"function\": \"cedar\"",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\air\\consumers"
+                ],
+                "stdoutBytes": 940
+              },
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "\"consumer\": \"",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\air\\reports"
+                ],
+                "stdoutBytes": 11040
+              }
+            ]
+          },
+          "toolResponseBytes": 500,
+          "editingInstructionBytes": 605,
+          "requestedDirect": 10,
+          "missing": [],
+          "overEdited": [],
+          "queueSeconds": 2.100015990436077e-06,
+          "verificationWallSeconds": 1.5206216000078712,
+          "compiled": 10,
+          "approved": 10,
+          "changedMatched": 790,
+          "compileSeconds": 2.7743090000294615,
+          "linkSeconds": 0.0420733000501059,
+          "isolationSeconds": 4.975646999984747,
+          "archived": 30,
+          "regressionMatched": 237,
+          "regressionSeconds": 1.1304018000082579,
+          "policyEdits": 1,
+          "directChanged": 10,
+          "indirectAffected": 10,
+          "seconds": 16.072099300014088
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "id": "s100-r2-cs",
+      "scale": 100,
+      "repeat": 2,
+      "position": 1,
+      "mode": "cs",
+      "label": "Helvetia",
+      "startedAt": "2026-12-25T17:42:04.971081+00:00",
+      "seconds": 39.87430769999628,
+      "secondsWithQueue": 41.679638200002955,
+      "queueSeconds": 1.8053305000066757,
+      "attempts": [
+        {
+          "number": 1,
+          "step": "passed",
+          "status": "passed",
+          "inferences": [
+            {
+              "model": "gpt-6.2-sol",
+              "reasoningEffort": "low",
+              "exit": 0,
+              "threadId": "01a2ae4b-afdc-7381-a4d2-7ad6a29ca68d",
+              "usage": {
+                "input_tokens": 23621,
+                "cached_input_tokens": 23040,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 15,
+                "reasoning_output_tokens": 0
+              },
+              "startedAt": "2026-12-25T17:42:04.973944+00:00",
+              "seconds": 5.065057899977546,
+              "messages": 1,
+              "unexpectedTools": [],
+              "promptSha256": "de96ae1a7326b58f822694983391315704924bf15c2fcf27e4f4cb1097947a5e",
+              "responseSha256": "e8566a5f26085a90b884d4f8d569cb32134228286315289c11b51b6da3ebf3ba",
+              "accountStop": false
+            },
+            {
+              "model": "gpt-6.2-sol",
+              "reasoningEffort": "low",
+              "exit": 0,
+              "threadId": "01a2ae4b-c33b-7152-b9e4-5f6e4d42a1c7",
+              "usage": {
+                "input_tokens": 25237,
+                "cached_input_tokens": 23040,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 68,
+                "reasoning_output_tokens": 0
+              },
+              "startedAt": "2026-12-25T17:42:10.141172+00:00",
+              "seconds": 5.982731600000989,
+              "messages": 1,
+              "unexpectedTools": [],
+              "promptSha256": "70c07ac0850be124642fb8ad0f0192618c4bfc040358b78f8cc3a1e8a2be49f2",
+              "responseSha256": "d76da583200c81fbc51c0c753b9615913f117225da104ccbde6a22ad73ae9b3a",
+              "accountStop": false
+            }
+          ],
+          "commonRequirementBytes": 693,
+          "discoveryInstructionBytes": 334,
+          "retrieval": {
+            "seconds": 0.09877079998841509,
+            "lookupSeconds": 0.0978363000031095,
+            "reads": [
+              "source/cs/policies/pearl.cs",
+              "source/cs/consumers/q_02d20bb.cs",
+              "source/cs/reports/q_02d20bb.cs"
+            ],
+            "fileBytes": 379,
+            "commands": [
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "// Desk policy label Helvetia",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\cs\\policies"
+                ],
+                "stdoutBytes": 86
+              },
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "Pearl(",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\cs\\consumers"
+                ],
+                "stdoutBytes": 9100
+              },
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "// Consumer ",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\cs\\reports"
+                ],
+                "stdoutBytes": 10680
+              }
+            ],
+            "indexBytes": 0,
+            "totalSeconds": 0.09877079998841509,
+            "sourceBytes": 379,
+            "contractBytes": 0,
+            "searchSeconds": 0.0978363000031095,
+            "closure": 100,
+            "searchCommand": [
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "// Desk policy label Helvetia",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\cs\\policies"
+                ],
+                "stdoutBytes": 86
+              },
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "Pearl(",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\cs\\consumers"
+                ],
+                "stdoutBytes": 9100
+              },
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "// Consumer ",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\cs\\reports"
+                ],
+                "stdoutBytes": 10680
+              }
+            ]
+          },
+          "toolResponseBytes": 2951,
+          "editingInstructionBytes": 580,
+          "requestedDirect": 100,
+          "missing": [],
+          "overEdited": [],
+          "queueSeconds": 1.8053305000066757,
+          "verificationWallSeconds": 28.22254449999309,
+          "compiled": 100,
+          "approved": 100,
+          "changedMatched": 7900,
+          "compileSeconds": 94.8322077000339,
+          "linkSeconds": 0.24401799991028383,
+          "isolationSeconds": 71.06449540005997,
+          "archived": 300,
+          "regressionMatched": 237,
+          "regressionSeconds": 1.4467833999951836,
+          "policyEdits": 1,
+          "directChanged": 100,
+          "indirectAffected": 100,
+          "seconds": 41.67516099999193
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "id": "s100-r2-air",
+      "scale": 100,
+      "repeat": 2,
+      "position": 2,
+      "mode": "air",
+      "label": "Helvetia",
+      "startedAt": "2026-12-25T17:42:09.521408+00:00",
+      "seconds": 34.48260270000901,
+      "secondsWithQueue": 60.6444138000079,
+      "queueSeconds": 26.161811099998886,
+      "attempts": [
+        {
+          "number": 1,
+          "step": "passed",
+          "status": "passed",
+          "inferences": [
+            {
+              "model": "gpt-6.2-sol",
+              "reasoningEffort": "low",
+              "exit": 0,
+              "threadId": "01a2ae4b-c08e-7711-8dfe-ee5db1105a42",
+              "usage": {
+                "input_tokens": 23618,
+                "cached_input_tokens": 23040,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 15,
+                "reasoning_output_tokens": 0
+              },
+              "startedAt": "2026-12-25T17:42:09.522396+00:00",
+              "seconds": 4.159420199983288,
+              "messages": 1,
+              "unexpectedTools": [],
+              "promptSha256": "5b431e246aaeebff0ccb0c836a3a756973baaf552e42b2d7b56f6ecf6426d5ee",
+              "responseSha256": "e8566a5f26085a90b884d4f8d569cb32134228286315289c11b51b6da3ebf3ba",
+              "accountStop": false
+            },
+            {
+              "model": "gpt-6.2-sol",
+              "reasoningEffort": "low",
+              "exit": 0,
+              "threadId": "01a2ae4b-d131-7ea3-8e44-03e77f29d843",
+              "usage": {
+                "input_tokens": 25185,
+                "cached_input_tokens": 23040,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 116,
+                "reasoning_output_tokens": 45
+              },
+              "startedAt": "2026-12-25T17:42:13.752696+00:00",
+              "seconds": 6.731288800016046,
+              "messages": 1,
+              "unexpectedTools": [],
+              "promptSha256": "5f99dc4e43b6e022a3a8331e0424e97c123a789e4d1b2bebc9bdffbe7ae04a0a",
+              "responseSha256": "c34c2f65432a507e88c811533e1c42b0d94c561e1a255bbefdff059e1bc2b79c",
+              "accountStop": false
+            }
+          ],
+          "commonRequirementBytes": 693,
+          "discoveryInstructionBytes": 335,
+          "retrieval": {
+            "seconds": 0.06825360000948422,
+            "lookupSeconds": 0.06759010002133437,
+            "reads": [
+              "source/air/policies/pearl.json",
+              "source/air/consumers/q_02d20bb.json",
+              "source/air/reports/q_02d20bb.json"
+            ],
+            "fileBytes": 2685,
+            "commands": [
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "\"label\": \"Helvetia\"",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\air\\policies"
+                ],
+                "stdoutBytes": 89
+              },
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "\"function\": \"pearl\"",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\air\\consumers"
+                ],
+                "stdoutBytes": 9400
+              },
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "\"consumer\": \"",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\air\\reports"
+                ],
+                "stdoutBytes": 11040
+              }
+            ],
+            "indexBytes": 0,
+            "totalSeconds": 0.06825360000948422,
+            "sourceBytes": 2685,
+            "contractBytes": 0,
+            "searchSeconds": 0.06759010002133437,
+            "closure": 100,
+            "searchCommand": [
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "\"label\": \"Helvetia\"",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\air\\policies"
+                ],
+                "stdoutBytes": 89
+              },
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "\"function\": \"pearl\"",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\air\\consumers"
+                ],
+                "stdoutBytes": 9400
+              },
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "\"consumer\": \"",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\air\\reports"
+                ],
+                "stdoutBytes": 11040
+              }
+            ]
+          },
+          "toolResponseBytes": 2664,
+          "editingInstructionBytes": 605,
+          "requestedDirect": 100,
+          "missing": [],
+          "overEdited": [],
+          "queueSeconds": 26.161811099998886,
+          "verificationWallSeconds": 23.055855700018583,
+          "compiled": 100,
+          "approved": 100,
+          "changedMatched": 7900,
+          "compileSeconds": 53.043349199870136,
+          "linkSeconds": 0.3644800999609288,
+          "isolationSeconds": 82.40033179981401,
+          "archived": 300,
+          "regressionMatched": 237,
+          "regressionSeconds": 1.351787499996135,
+          "policyEdits": 1,
+          "directChanged": 100,
+          "indirectAffected": 100,
+          "seconds": 60.63950789999217
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "id": "s100-r2-index",
+      "scale": 100,
+      "repeat": 2,
+      "position": 3,
+      "mode": "index",
+      "label": "Helvetia",
+      "startedAt": "2026-12-25T17:42:17.933286+00:00",
+      "seconds": 35.71900569999707,
+      "secondsWithQueue": 74.22068239998771,
+      "queueSeconds": 38.50167669999064,
+      "attempts": [
+        {
+          "number": 1,
+          "step": "passed",
+          "status": "passed",
+          "inferences": [
+            {
+              "model": "gpt-6.2-sol",
+              "reasoningEffort": "low",
+              "exit": 0,
+              "threadId": "01a2ae4b-e1e3-7761-b776-ca5af1307127",
+              "usage": {
+                "input_tokens": 23625,
+                "cached_input_tokens": 23040,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 15,
+                "reasoning_output_tokens": 0
+              },
+              "startedAt": "2026-12-25T17:42:17.935626+00:00",
+              "seconds": 4.891139099985594,
+              "messages": 1,
+              "unexpectedTools": [],
+              "promptSha256": "85ade3a49ae22f4acb19cb1548990d8d8aa4c9bf159a667632f4cde759e5bf0e",
+              "responseSha256": "e8566a5f26085a90b884d4f8d569cb32134228286315289c11b51b6da3ebf3ba",
+              "accountStop": false
+            },
+            {
+              "model": "gpt-6.2-sol",
+              "reasoningEffort": "low",
+              "exit": 0,
+              "threadId": "01a2ae4b-f5b5-7981-9362-99487fcfcbcc",
+              "usage": {
+                "input_tokens": 25179,
+                "cached_input_tokens": 23040,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 230,
+                "reasoning_output_tokens": 142
+              },
+              "startedAt": "2026-12-25T17:42:22.833876+00:00",
+              "seconds": 8.824615199991968,
+              "messages": 1,
+              "unexpectedTools": [],
+              "promptSha256": "5f99dc4e43b6e022a3a8331e0424e97c123a789e4d1b2bebc9bdffbe7ae04a0a",
+              "responseSha256": "9a11adb0920b1476bef8709258a8165776d7879eb016b134cc71175d95284dbe",
+              "accountStop": false
+            }
+          ],
+          "commonRequirementBytes": 693,
+          "discoveryInstructionBytes": 343,
+          "retrieval": {
+            "seconds": 0.002355200005695224,
+            "lookupSeconds": 0.0009279999940190464,
+            "reads": [
+              "source/air/policies/pearl.json",
+              "source/air/consumers/q_02d20bb.json",
+              "source/air/reports/q_02d20bb.json"
+            ],
+            "fileBytes": 2685,
+            "commands": [],
+            "indexBytes": 30295,
+            "totalSeconds": 0.002355200005695224,
+            "sourceBytes": 2685,
+            "contractBytes": 0,
+            "searchSeconds": 0.0009279999940190464,
+            "closure": 100
+          },
+          "toolResponseBytes": 2664,
+          "editingInstructionBytes": 605,
+          "requestedDirect": 100,
+          "missing": [],
+          "overEdited": [],
+          "queueSeconds": 38.50167669999064,
+          "verificationWallSeconds": 21.487654500000644,
+          "compiled": 100,
+          "approved": 100,
+          "changedMatched": 7900,
+          "compileSeconds": 49.26005580002675,
+          "linkSeconds": 0.6096444998984225,
+          "isolationSeconds": 75.2952048999723,
+          "archived": 300,
+          "regressionMatched": 237,
+          "regressionSeconds": 1.4547259000537451,
+          "policyEdits": 1,
+          "directChanged": 100,
+          "indirectAffected": 100,
+          "seconds": 74.21926610000082
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "id": "s1-r2-air",
+      "scale": 1,
+      "repeat": 2,
+      "position": 1,
+      "mode": "air",
+      "label": "Alpine",
+      "startedAt": "2026-12-25T17:42:46.655440+00:00",
+      "seconds": 19.371761000016704,
+      "secondsWithQueue": 46.96635360000073,
+      "queueSeconds": 27.594592599984026,
+      "attempts": [
+        {
+          "number": 1,
+          "step": "passed",
+          "status": "passed",
+          "inferences": [
+            {
+              "model": "gpt-6.2-sol",
+              "reasoningEffort": "low",
+              "exit": 0,
+              "threadId": "01a2ae4c-52e1-7cf0-ac0a-8e099148e8e8",
+              "usage": {
+                "input_tokens": 23615,
+                "cached_input_tokens": 23040,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 33,
+                "reasoning_output_tokens": 10
+              },
+              "startedAt": "2026-12-25T17:42:46.659181+00:00",
+              "seconds": 5.30865660001291,
+              "messages": 1,
+              "unexpectedTools": [],
+              "promptSha256": "1cef1ec4f23d00bb19705e2d764c2a68890b5b7368f65bdf3b0c4d7345ac060f",
+              "responseSha256": "3f52801e70a2f3418449affee477b76bf203b66bf5519c89b86d1122c9cfe3e7",
+              "accountStop": false
+            },
+            {
+              "model": "gpt-6.2-sol",
+              "reasoningEffort": "low",
+              "exit": 0,
+              "threadId": "01a2ae4c-6865-7c52-885d-2fb49ee7beb3",
+              "usage": {
+                "input_tokens": 23802,
+                "cached_input_tokens": 23040,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 321,
+                "reasoning_output_tokens": 220
+              },
+              "startedAt": "2026-12-25T17:42:52.156831+00:00",
+              "seconds": 12.39838579998468,
+              "messages": 1,
+              "unexpectedTools": [],
+              "promptSha256": "d54c21bfd74af7ee2fc2dcd228c6806adbd96a66bf0e64615e3616b78295b8cb",
+              "responseSha256": "d8b4107d6db73eadedd082aaee347a33132b85be16d32b53c71f6858f7fe9ddf",
+              "accountStop": false
+            }
+          ],
+          "commonRequirementBytes": 691,
+          "discoveryInstructionBytes": 333,
+          "retrieval": {
+            "seconds": 0.1856924000021536,
+            "lookupSeconds": 0.18261329998495057,
+            "reads": [
+              "source/air/policies/sable.json",
+              "source/air/consumers/q_4ec9599.json",
+              "source/air/reports/q_4ec9599.json"
+            ],
+            "fileBytes": 2683,
+            "commands": [
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "\"label\": \"Alpine\"",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\air\\policies"
+                ],
+                "stdoutBytes": 89
+              },
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "\"function\": \"sable\"",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\air\\consumers"
+                ],
+                "stdoutBytes": 94
+              },
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "\"consumer\": \"",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\air\\reports"
+                ],
+                "stdoutBytes": 11040
+              }
+            ],
+            "indexBytes": 0,
+            "totalSeconds": 0.1856924000021536,
+            "sourceBytes": 2683,
+            "contractBytes": 0,
+            "searchSeconds": 0.18261329998495057,
+            "closure": 1,
+            "searchCommand": [
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "\"label\": \"Alpine\"",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\air\\policies"
+                ],
+                "stdoutBytes": 89
+              },
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "\"function\": \"sable\"",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\air\\consumers"
+                ],
+                "stdoutBytes": 94
+              },
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "\"consumer\": \"",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\air\\reports"
+                ],
+                "stdoutBytes": 11040
+              }
+            ]
+          },
+          "toolResponseBytes": 282,
+          "editingInstructionBytes": 605,
+          "requestedDirect": 1,
+          "missing": [],
+          "overEdited": [],
+          "queueSeconds": 27.594592599984026,
+          "verificationWallSeconds": 0.8781601999944542,
+          "compiled": 1,
+          "approved": 1,
+          "changedMatched": 79,
+          "compileSeconds": 0.35104179999325424,
+          "linkSeconds": 0.0029152999923098832,
+          "isolationSeconds": 0.5198873999761418,
+          "archived": 3,
+          "regressionMatched": 237,
+          "regressionSeconds": 1.6795717000495642,
+          "policyEdits": 1,
+          "directChanged": 1,
+          "indirectAffected": 1,
+          "seconds": 46.963128100003814
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "id": "s1-r2-index",
+      "scale": 1,
+      "repeat": 2,
+      "position": 2,
+      "mode": "index",
+      "label": "Alpine",
+      "startedAt": "2026-12-25T17:43:10.173213+00:00",
+      "seconds": 13.907618699973682,
+      "secondsWithQueue": 24.54871869998169,
+      "queueSeconds": 10.64110000000801,
+      "attempts": [
+        {
+          "number": 1,
+          "step": "passed",
+          "status": "passed",
+          "inferences": [
+            {
+              "model": "gpt-6.2-sol",
+              "reasoningEffort": "low",
+              "exit": 0,
+              "threadId": "01a2ae4c-af07-7ab1-b12c-700ef243aaea",
+              "usage": {
+                "input_tokens": 23624,
+                "cached_input_tokens": 23040,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 14,
+                "reasoning_output_tokens": 0
+              },
+              "startedAt": "2026-12-25T17:43:10.176817+00:00",
+              "seconds": 4.641345099982573,
+              "messages": 1,
+              "unexpectedTools": [],
+              "promptSha256": "9eae87c676dde30978b8060d643d0cb00d427dfd02e594de018cabd626037ba0",
+              "responseSha256": "d1d2798caef706585039adbe66f6d3891bb40ecac5c0c2064423385668e754e1",
+              "accountStop": false
+            },
+            {
+              "model": "gpt-6.2-sol",
+              "reasoningEffort": "low",
+              "exit": 0,
+              "threadId": "01a2ae4c-c09a-7572-97c1-6395d41f1a95",
+              "usage": {
+                "input_tokens": 23798,
+                "cached_input_tokens": 23040,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 199,
+                "reasoning_output_tokens": 98
+              },
+              "startedAt": "2026-12-25T17:43:14.836497+00:00",
+              "seconds": 8.140359499986516,
+              "messages": 1,
+              "unexpectedTools": [],
+              "promptSha256": "d54c21bfd74af7ee2fc2dcd228c6806adbd96a66bf0e64615e3616b78295b8cb",
+              "responseSha256": "d8b4107d6db73eadedd082aaee347a33132b85be16d32b53c71f6858f7fe9ddf",
+              "accountStop": false
+            }
+          ],
+          "commonRequirementBytes": 691,
+          "discoveryInstructionBytes": 341,
+          "retrieval": {
+            "seconds": 0.004032800003187731,
+            "lookupSeconds": 0.0007027999963611364,
+            "reads": [
+              "source/air/policies/sable.json",
+              "source/air/consumers/q_4ec9599.json",
+              "source/air/reports/q_4ec9599.json"
+            ],
+            "fileBytes": 2683,
+            "commands": [],
+            "indexBytes": 30295,
+            "totalSeconds": 0.004032800003187731,
+            "sourceBytes": 2683,
+            "contractBytes": 0,
+            "searchSeconds": 0.0007027999963611364,
+            "closure": 1
+          },
+          "toolResponseBytes": 282,
+          "editingInstructionBytes": 605,
+          "requestedDirect": 1,
+          "missing": [],
+          "overEdited": [],
+          "queueSeconds": 10.64110000000801,
+          "verificationWallSeconds": 0.6703337000217289,
+          "compiled": 1,
+          "approved": 1,
+          "changedMatched": 79,
+          "compileSeconds": 0.28259080002317205,
+          "linkSeconds": 0.004886099981376901,
+          "isolationSeconds": 0.3793778000108432,
+          "archived": 3,
+          "regressionMatched": 237,
+          "regressionSeconds": 1.23660520001431,
+          "policyEdits": 1,
+          "directChanged": 1,
+          "indirectAffected": 1,
+          "seconds": 24.54748410001048
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "id": "s1-r2-cs",
+      "scale": 1,
+      "repeat": 2,
+      "position": 3,
+      "mode": "cs",
+      "label": "Alpine",
+      "startedAt": "2026-12-25T17:43:32.155233+00:00",
+      "seconds": 11.699428199994145,
+      "secondsWithQueue": 11.69942949997494,
+      "queueSeconds": 1.2999807950109243e-06,
+      "attempts": [
+        {
+          "number": 1,
+          "step": "passed",
+          "status": "passed",
+          "inferences": [
+            {
+              "model": "gpt-6.2-sol",
+              "reasoningEffort": "low",
+              "exit": 0,
+              "threadId": "01a2ae4d-038c-7370-90d1-c0f4efc709d1",
+              "usage": {
+                "input_tokens": 23620,
+                "cached_input_tokens": 23040,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 14,
+                "reasoning_output_tokens": 0
+              },
+              "startedAt": "2026-12-25T17:43:32.156544+00:00",
+              "seconds": 4.466124699974898,
+              "messages": 1,
+              "unexpectedTools": [],
+              "promptSha256": "24965af10f9c07a1f6a630e5520128fc0ff98af5dd8125c3d1ce8d8987f1a206",
+              "responseSha256": "d1d2798caef706585039adbe66f6d3891bb40ecac5c0c2064423385668e754e1",
+              "accountStop": false
+            },
+            {
+              "model": "gpt-6.2-sol",
+              "reasoningEffort": "low",
+              "exit": 0,
+              "threadId": "01a2ae4d-14de-7121-8bc5-fae205618204",
+              "usage": {
+                "input_tokens": 23850,
+                "cached_input_tokens": 23040,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 70,
+                "reasoning_output_tokens": 0
+              },
+              "startedAt": "2026-12-25T17:43:36.689626+00:00",
+              "seconds": 6.0013314000098035,
+              "messages": 1,
+              "unexpectedTools": [],
+              "promptSha256": "7888ed7962a305130521bc30333d948b9c2c601fb0d5edc488c7b3fad4e27812",
+              "responseSha256": "2998a61a8ecdaf396b8e104e9d709cc6fb36ff7eb56570a77494a10ec986d279",
+              "accountStop": false
+            }
+          ],
+          "commonRequirementBytes": 691,
+          "discoveryInstructionBytes": 332,
+          "retrieval": {
+            "seconds": 0.06470049999188632,
+            "lookupSeconds": 0.06398790000821464,
+            "reads": [
+              "source/cs/policies/sable.cs",
+              "source/cs/consumers/q_4ec9599.cs",
+              "source/cs/reports/q_4ec9599.cs"
+            ],
+            "fileBytes": 377,
+            "commands": [
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "// Desk policy label Alpine",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\cs\\policies"
+                ],
+                "stdoutBytes": 86
+              },
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "Sable(",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\cs\\consumers"
+                ],
+                "stdoutBytes": 91
+              },
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "// Consumer ",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\cs\\reports"
+                ],
+                "stdoutBytes": 10680
+              }
+            ],
+            "indexBytes": 0,
+            "totalSeconds": 0.06470049999188632,
+            "sourceBytes": 377,
+            "contractBytes": 0,
+            "searchSeconds": 0.06398790000821464,
+            "closure": 1,
+            "searchCommand": [
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "// Desk policy label Alpine",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\cs\\policies"
+                ],
+                "stdoutBytes": 86
+              },
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "Sable(",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\cs\\consumers"
+                ],
+                "stdoutBytes": 91
+              },
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "// Consumer ",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\cs\\reports"
+                ],
+                "stdoutBytes": 10680
+              }
+            ]
+          },
+          "toolResponseBytes": 567,
+          "editingInstructionBytes": 580,
+          "requestedDirect": 1,
+          "missing": [],
+          "overEdited": [],
+          "queueSeconds": 1.2999807950109243e-06,
+          "verificationWallSeconds": 0.8078048000170384,
+          "compiled": 1,
+          "approved": 1,
+          "changedMatched": 79,
+          "compileSeconds": 0.5329183000139892,
+          "linkSeconds": 0.001213300012750551,
+          "isolationSeconds": 0.2710816999897361,
+          "archived": 3,
+          "regressionMatched": 237,
+          "regressionSeconds": 1.0143213999981526,
+          "policyEdits": 1,
+          "directChanged": 1,
+          "indirectAffected": 1,
+          "seconds": 11.697256300016306
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "id": "s100-r3-air",
+      "scale": 100,
+      "repeat": 3,
+      "position": 1,
+      "mode": "air",
+      "label": "Helvetia",
+      "startedAt": "2026-12-25T17:43:33.622751+00:00",
+      "seconds": 31.31801750001614,
+      "secondsWithQueue": 32.0507665000041,
+      "queueSeconds": 0.7327489999879617,
+      "attempts": [
+        {
+          "number": 1,
+          "step": "passed",
+          "status": "passed",
+          "inferences": [
+            {
+              "model": "gpt-6.2-sol",
+              "reasoningEffort": "low",
+              "exit": 0,
+              "threadId": "01a2ae4d-0921-7dd1-931c-f4ffd3601919",
+              "usage": {
+                "input_tokens": 23620,
+                "cached_input_tokens": 23040,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 15,
+                "reasoning_output_tokens": 0
+              },
+              "startedAt": "2026-12-25T17:43:33.623645+00:00",
+              "seconds": 4.132986199983861,
+              "messages": 1,
+              "unexpectedTools": [],
+              "promptSha256": "5b431e246aaeebff0ccb0c836a3a756973baaf552e42b2d7b56f6ecf6426d5ee",
+              "responseSha256": "e8566a5f26085a90b884d4f8d569cb32134228286315289c11b51b6da3ebf3ba",
+              "accountStop": false
+            },
+            {
+              "model": "gpt-6.2-sol",
+              "reasoningEffort": "low",
+              "exit": 0,
+              "threadId": "01a2ae4d-195c-7c61-a8c6-faa71b66e335",
+              "usage": {
+                "input_tokens": 25181,
+                "cached_input_tokens": 23040,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 69,
+                "reasoning_output_tokens": 0
+              },
+              "startedAt": "2026-12-25T17:43:37.823337+00:00",
+              "seconds": 5.29583040002035,
+              "messages": 1,
+              "unexpectedTools": [],
+              "promptSha256": "5f99dc4e43b6e022a3a8331e0424e97c123a789e4d1b2bebc9bdffbe7ae04a0a",
+              "responseSha256": "7c9690d0579a8f5aa3edddde77886be11574c2dbfe5c3f2ef2c093ea2c1e4aff",
+              "accountStop": false
+            }
+          ],
+          "commonRequirementBytes": 693,
+          "discoveryInstructionBytes": 335,
+          "retrieval": {
+            "seconds": 0.0637593999854289,
+            "lookupSeconds": 0.06309009998221882,
+            "reads": [
+              "source/air/policies/pearl.json",
+              "source/air/consumers/q_02d20bb.json",
+              "source/air/reports/q_02d20bb.json"
+            ],
+            "fileBytes": 2685,
+            "commands": [
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "\"label\": \"Helvetia\"",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\air\\policies"
+                ],
+                "stdoutBytes": 89
+              },
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "\"function\": \"pearl\"",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\air\\consumers"
+                ],
+                "stdoutBytes": 9400
+              },
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "\"consumer\": \"",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\air\\reports"
+                ],
+                "stdoutBytes": 11040
+              }
+            ],
+            "indexBytes": 0,
+            "totalSeconds": 0.0637593999854289,
+            "sourceBytes": 2685,
+            "contractBytes": 0,
+            "searchSeconds": 0.06309009998221882,
+            "closure": 100,
+            "searchCommand": [
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "\"label\": \"Helvetia\"",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\air\\policies"
+                ],
+                "stdoutBytes": 89
+              },
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "\"function\": \"pearl\"",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\air\\consumers"
+                ],
+                "stdoutBytes": 9400
+              },
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "\"consumer\": \"",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\air\\reports"
+                ],
+                "stdoutBytes": 11040
+              }
+            ]
+          },
+          "toolResponseBytes": 2664,
+          "editingInstructionBytes": 605,
+          "requestedDirect": 100,
+          "missing": [],
+          "overEdited": [],
+          "queueSeconds": 0.7327489999879617,
+          "verificationWallSeconds": 21.367843099986203,
+          "compiled": 100,
+          "approved": 100,
+          "changedMatched": 7900,
+          "compileSeconds": 48.8786844999122,
+          "linkSeconds": 0.31429260002914816,
+          "isolationSeconds": 77.56016919997637,
+          "archived": 300,
+          "regressionMatched": 237,
+          "regressionSeconds": 1.2769944000174291,
+          "policyEdits": 1,
+          "directChanged": 100,
+          "indirectAffected": 100,
+          "seconds": 32.04822550000972
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "id": "s100-r3-index",
+      "scale": 100,
+      "repeat": 3,
+      "position": 2,
+      "mode": "index",
+      "label": "Helvetia",
+      "startedAt": "2026-12-25T17:43:34.722704+00:00",
+      "seconds": 32.41983319999417,
+      "secondsWithQueue": 53.4236006999854,
+      "queueSeconds": 21.003767499991227,
+      "attempts": [
+        {
+          "number": 1,
+          "step": "passed",
+          "status": "passed",
+          "inferences": [
+            {
+              "model": "gpt-6.2-sol",
+              "reasoningEffort": "low",
+              "exit": 0,
+              "threadId": "01a2ae4d-0d2e-73c3-a45f-0d201f322348",
+              "usage": {
+                "input_tokens": 23629,
+                "cached_input_tokens": 23040,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 15,
+                "reasoning_output_tokens": 0
+              },
+              "startedAt": "2026-12-25T17:43:34.723644+00:00",
+              "seconds": 3.877484500000719,
+              "messages": 1,
+              "unexpectedTools": [],
+              "promptSha256": "85ade3a49ae22f4acb19cb1548990d8d8aa4c9bf159a667632f4cde759e5bf0e",
+              "responseSha256": "e8566a5f26085a90b884d4f8d569cb32134228286315289c11b51b6da3ebf3ba",
+              "accountStop": false
+            },
+            {
+              "model": "gpt-6.2-sol",
+              "reasoningEffort": "low",
+              "exit": 0,
+              "threadId": "01a2ae4d-1c32-7621-874c-be57ba763571",
+              "usage": {
+                "input_tokens": 25183,
+                "cached_input_tokens": 23040,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 95,
+                "reasoning_output_tokens": 24
+              },
+              "startedAt": "2026-12-25T17:43:38.604187+00:00",
+              "seconds": 6.060893399990164,
+              "messages": 1,
+              "unexpectedTools": [],
+              "promptSha256": "5f99dc4e43b6e022a3a8331e0424e97c123a789e4d1b2bebc9bdffbe7ae04a0a",
+              "responseSha256": "c34c2f65432a507e88c811533e1c42b0d94c561e1a255bbefdff059e1bc2b79c",
+              "accountStop": false
+            }
+          ],
+          "commonRequirementBytes": 693,
+          "discoveryInstructionBytes": 343,
+          "retrieval": {
+            "seconds": 0.0010511000000406057,
+            "lookupSeconds": 0.0003640000068116933,
+            "reads": [
+              "source/air/policies/pearl.json",
+              "source/air/consumers/q_02d20bb.json",
+              "source/air/reports/q_02d20bb.json"
+            ],
+            "fileBytes": 2685,
+            "commands": [],
+            "indexBytes": 30295,
+            "totalSeconds": 0.0010511000000406057,
+            "sourceBytes": 2685,
+            "contractBytes": 0,
+            "searchSeconds": 0.0003640000068116933,
+            "closure": 100
+          },
+          "toolResponseBytes": 2664,
+          "editingInstructionBytes": 605,
+          "requestedDirect": 100,
+          "missing": [],
+          "overEdited": [],
+          "queueSeconds": 21.003767499991227,
+          "verificationWallSeconds": 21.933221599989338,
+          "compiled": 100,
+          "approved": 100,
+          "changedMatched": 7900,
+          "compileSeconds": 49.99050240020733,
+          "linkSeconds": 0.570445299934363,
+          "isolationSeconds": 77.5579651001317,
+          "archived": 300,
+          "regressionMatched": 237,
+          "regressionSeconds": 1.5486639000300784,
+          "policyEdits": 1,
+          "directChanged": 100,
+          "indirectAffected": 100,
+          "seconds": 53.41990780000924
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "id": "s100-r3-cs",
+      "scale": 100,
+      "repeat": 3,
+      "position": 3,
+      "mode": "cs",
+      "label": "Helvetia",
+      "startedAt": "2026-12-25T17:43:43.858301+00:00",
+      "seconds": 43.66619420002098,
+      "secondsWithQueue": 78.05038600001717,
+      "queueSeconds": 34.38419179999619,
+      "attempts": [
+        {
+          "number": 1,
+          "step": "passed",
+          "status": "passed",
+          "inferences": [
+            {
+              "model": "gpt-6.2-sol",
+              "reasoningEffort": "low",
+              "exit": 0,
+              "threadId": "01a2ae4d-3161-7521-b3a1-2f458fda0d55",
+              "usage": {
+                "input_tokens": 23619,
+                "cached_input_tokens": 23040,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 15,
+                "reasoning_output_tokens": 0
+              },
+              "startedAt": "2026-12-25T17:43:43.861609+00:00",
+              "seconds": 4.096869800006971,
+              "messages": 1,
+              "unexpectedTools": [],
+              "promptSha256": "de96ae1a7326b58f822694983391315704924bf15c2fcf27e4f4cb1097947a5e",
+              "responseSha256": "e8566a5f26085a90b884d4f8d569cb32134228286315289c11b51b6da3ebf3ba",
+              "accountStop": false
+            },
+            {
+              "model": "gpt-6.2-sol",
+              "reasoningEffort": "low",
+              "exit": 0,
+              "threadId": "01a2ae4d-4229-70b2-9c69-3ebbc84d7571",
+              "usage": {
+                "input_tokens": 25233,
+                "cached_input_tokens": 23040,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 67,
+                "reasoning_output_tokens": 0
+              },
+              "startedAt": "2026-12-25T17:43:48.093062+00:00",
+              "seconds": 5.664664099982474,
+              "messages": 1,
+              "unexpectedTools": [],
+              "promptSha256": "70c07ac0850be124642fb8ad0f0192618c4bfc040358b78f8cc3a1e8a2be49f2",
+              "responseSha256": "fee938f4d6f9f9e17046c140422fea0bddb7716ad34e00f43a49e44fb4bfdffe",
+              "accountStop": false
+            }
+          ],
+          "commonRequirementBytes": 693,
+          "discoveryInstructionBytes": 334,
+          "retrieval": {
+            "seconds": 0.12633339999592863,
+            "lookupSeconds": 0.12547780000022613,
+            "reads": [
+              "source/cs/policies/pearl.cs",
+              "source/cs/consumers/q_02d20bb.cs",
+              "source/cs/reports/q_02d20bb.cs"
+            ],
+            "fileBytes": 379,
+            "commands": [
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "// Desk policy label Helvetia",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\cs\\policies"
+                ],
+                "stdoutBytes": 86
+              },
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "Pearl(",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\cs\\consumers"
+                ],
+                "stdoutBytes": 9100
+              },
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "// Consumer ",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\cs\\reports"
+                ],
+                "stdoutBytes": 10680
+              }
+            ],
+            "indexBytes": 0,
+            "totalSeconds": 0.12633339999592863,
+            "sourceBytes": 379,
+            "contractBytes": 0,
+            "searchSeconds": 0.12547780000022613,
+            "closure": 100,
+            "searchCommand": [
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "// Desk policy label Helvetia",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\cs\\policies"
+                ],
+                "stdoutBytes": 86
+              },
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "Pearl(",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\cs\\consumers"
+                ],
+                "stdoutBytes": 9100
+              },
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "// Consumer ",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\cs\\reports"
+                ],
+                "stdoutBytes": 10680
+              }
+            ]
+          },
+          "toolResponseBytes": 2951,
+          "editingInstructionBytes": 580,
+          "requestedDirect": 100,
+          "missing": [],
+          "overEdited": [],
+          "queueSeconds": 34.38419179999619,
+          "verificationWallSeconds": 33.295163900009356,
+          "compiled": 100,
+          "approved": 100,
+          "changedMatched": 7900,
+          "compileSeconds": 113.28937229988514,
+          "linkSeconds": 0.2760657000471838,
+          "isolationSeconds": 81.23969079996459,
+          "archived": 300,
+          "regressionMatched": 237,
+          "regressionSeconds": 1.381437800009735,
+          "policyEdits": 1,
+          "directChanged": 100,
+          "indirectAffected": 100,
+          "seconds": 78.04913539998233
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "id": "s1-r3-index",
+      "scale": 1,
+      "repeat": 3,
+      "position": 1,
+      "mode": "index",
+      "label": "Alpine",
+      "startedAt": "2026-12-25T17:44:05.678502+00:00",
+      "seconds": 13.105461300030584,
+      "secondsWithQueue": 57.54344150001998,
+      "queueSeconds": 44.4379801999894,
+      "attempts": [
+        {
+          "number": 1,
+          "step": "passed",
+          "status": "passed",
+          "inferences": [
+            {
+              "model": "gpt-6.2-sol",
+              "reasoningEffort": "low",
+              "exit": 0,
+              "threadId": "01a2ae4d-8710-7161-a2b2-a92e952b282d",
+              "usage": {
+                "input_tokens": 23624,
+                "cached_input_tokens": 23040,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 14,
+                "reasoning_output_tokens": 0
+              },
+              "startedAt": "2026-12-25T17:44:05.681923+00:00",
+              "seconds": 5.7113753000157885,
+              "messages": 1,
+              "unexpectedTools": [],
+              "promptSha256": "9eae87c676dde30978b8060d643d0cb00d427dfd02e594de018cabd626037ba0",
+              "responseSha256": "d1d2798caef706585039adbe66f6d3891bb40ecac5c0c2064423385668e754e1",
+              "accountStop": false
+            },
+            {
+              "model": "gpt-6.2-sol",
+              "reasoningEffort": "low",
+              "exit": 0,
+              "threadId": "01a2ae4d-9da5-7020-9efc-d2a0bc1583e5",
+              "usage": {
+                "input_tokens": 23798,
+                "cached_input_tokens": 23040,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 86,
+                "reasoning_output_tokens": 0
+              },
+              "startedAt": "2026-12-25T17:44:11.402076+00:00",
+              "seconds": 6.0661882999993395,
+              "messages": 1,
+              "unexpectedTools": [],
+              "promptSha256": "d54c21bfd74af7ee2fc2dcd228c6806adbd96a66bf0e64615e3616b78295b8cb",
+              "responseSha256": "9a11adb0920b1476bef8709258a8165776d7879eb016b134cc71175d95284dbe",
+              "accountStop": false
+            }
+          ],
+          "commonRequirementBytes": 691,
+          "discoveryInstructionBytes": 341,
+          "retrieval": {
+            "seconds": 0.0027261000068392605,
+            "lookupSeconds": 0.0008759000047575682,
+            "reads": [
+              "source/air/policies/sable.json",
+              "source/air/consumers/q_4ec9599.json",
+              "source/air/reports/q_4ec9599.json"
+            ],
+            "fileBytes": 2683,
+            "commands": [],
+            "indexBytes": 30295,
+            "totalSeconds": 0.0027261000068392605,
+            "sourceBytes": 2683,
+            "contractBytes": 0,
+            "searchSeconds": 0.0008759000047575682,
+            "closure": 1
+          },
+          "toolResponseBytes": 282,
+          "editingInstructionBytes": 605,
+          "requestedDirect": 1,
+          "missing": [],
+          "overEdited": [],
+          "queueSeconds": 44.4379801999894,
+          "verificationWallSeconds": 0.7493422999978065,
+          "compiled": 1,
+          "approved": 1,
+          "changedMatched": 79,
+          "compileSeconds": 0.30435469999792986,
+          "linkSeconds": 0.005178899999009445,
+          "isolationSeconds": 0.43557840000721626,
+          "archived": 3,
+          "regressionMatched": 237,
+          "regressionSeconds": 1.625215300009586,
+          "policyEdits": 1,
+          "directChanged": 1,
+          "indirectAffected": 1,
+          "seconds": 57.54168570000911
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "id": "s1-r3-cs",
+      "scale": 1,
+      "repeat": 3,
+      "position": 2,
+      "mode": "cs",
+      "label": "Alpine",
+      "startedAt": "2026-12-25T17:44:28.148061+00:00",
+      "seconds": 13.512554799992358,
+      "secondsWithQueue": 36.65595270000631,
+      "queueSeconds": 23.14339790001395,
+      "attempts": [
+        {
+          "number": 1,
+          "step": "passed",
+          "status": "passed",
+          "inferences": [
+            {
+              "model": "gpt-6.2-sol",
+              "reasoningEffort": "low",
+              "exit": 0,
+              "threadId": "01a2ae4d-df35-7dd2-9ab9-7b65aa3ea756",
+              "usage": {
+                "input_tokens": 23620,
+                "cached_input_tokens": 23040,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 14,
+                "reasoning_output_tokens": 0
+              },
+              "startedAt": "2026-12-25T17:44:28.151373+00:00",
+              "seconds": 5.184511200000998,
+              "messages": 1,
+              "unexpectedTools": [],
+              "promptSha256": "24965af10f9c07a1f6a630e5520128fc0ff98af5dd8125c3d1ce8d8987f1a206",
+              "responseSha256": "d1d2798caef706585039adbe66f6d3891bb40ecac5c0c2064423385668e754e1",
+              "accountStop": false
+            },
+            {
+              "model": "gpt-6.2-sol",
+              "reasoningEffort": "low",
+              "exit": 0,
+              "threadId": "01a2ae4d-f39e-7cd0-8f64-f6d4733abad8",
+              "usage": {
+                "input_tokens": 23852,
+                "cached_input_tokens": 0,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 69,
+                "reasoning_output_tokens": 0
+              },
+              "startedAt": "2026-12-25T17:44:33.509681+00:00",
+              "seconds": 6.566951399989193,
+              "messages": 1,
+              "unexpectedTools": [],
+              "promptSha256": "7888ed7962a305130521bc30333d948b9c2c601fb0d5edc488c7b3fad4e27812",
+              "responseSha256": "6b7b343c5afd367d13153b8b2649b6413bd66b67b28a7ad060b68d77ff291f9d",
+              "accountStop": false
+            }
+          ],
+          "commonRequirementBytes": 691,
+          "discoveryInstructionBytes": 332,
+          "retrieval": {
+            "seconds": 0.16186979998019524,
+            "lookupSeconds": 0.16100970000843517,
+            "reads": [
+              "source/cs/policies/sable.cs",
+              "source/cs/consumers/q_4ec9599.cs",
+              "source/cs/reports/q_4ec9599.cs"
+            ],
+            "fileBytes": 377,
+            "commands": [
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "// Desk policy label Alpine",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\cs\\policies"
+                ],
+                "stdoutBytes": 86
+              },
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "Sable(",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\cs\\consumers"
+                ],
+                "stdoutBytes": 91
+              },
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "// Consumer ",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\cs\\reports"
+                ],
+                "stdoutBytes": 10680
+              }
+            ],
+            "indexBytes": 0,
+            "totalSeconds": 0.16186979998019524,
+            "sourceBytes": 377,
+            "contractBytes": 0,
+            "searchSeconds": 0.16100970000843517,
+            "closure": 1,
+            "searchCommand": [
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "// Desk policy label Alpine",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\cs\\policies"
+                ],
+                "stdoutBytes": 86
+              },
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "Sable(",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\cs\\consumers"
+                ],
+                "stdoutBytes": 91
+              },
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "// Consumer ",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\cs\\reports"
+                ],
+                "stdoutBytes": 10680
+              }
+            ]
+          },
+          "toolResponseBytes": 567,
+          "editingInstructionBytes": 580,
+          "requestedDirect": 1,
+          "missing": [],
+          "overEdited": [],
+          "queueSeconds": 23.14339790001395,
+          "verificationWallSeconds": 1.1270574000081979,
+          "compiled": 1,
+          "approved": 1,
+          "changedMatched": 79,
+          "compileSeconds": 0.7203141000063624,
+          "linkSeconds": 0.0023706000065431,
+          "isolationSeconds": 0.4005602999823168,
+          "archived": 3,
+          "regressionMatched": 237,
+          "regressionSeconds": 1.3064626000123098,
+          "policyEdits": 1,
+          "directChanged": 1,
+          "indirectAffected": 1,
+          "seconds": 36.65395139998873
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "id": "s1-r3-air",
+      "scale": 1,
+      "repeat": 3,
+      "position": 3,
+      "mode": "air",
+      "label": "Alpine",
+      "startedAt": "2026-12-25T17:45:01.910438+00:00",
+      "seconds": 13.312781299988274,
+      "secondsWithQueue": 16.698171600000933,
+      "queueSeconds": 3.3853903000126593,
+      "attempts": [
+        {
+          "number": 1,
+          "step": "passed",
+          "status": "passed",
+          "inferences": [
+            {
+              "model": "gpt-6.2-sol",
+              "reasoningEffort": "low",
+              "exit": 0,
+              "threadId": "01a2ae4e-61fe-75d1-a7d8-ef9c947d571a",
+              "usage": {
+                "input_tokens": 23619,
+                "cached_input_tokens": 23040,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 14,
+                "reasoning_output_tokens": 0
+              },
+              "startedAt": "2026-12-25T17:45:01.912389+00:00",
+              "seconds": 4.214441400021315,
+              "messages": 1,
+              "unexpectedTools": [],
+              "promptSha256": "1cef1ec4f23d00bb19705e2d764c2a68890b5b7368f65bdf3b0c4d7345ac060f",
+              "responseSha256": "d1d2798caef706585039adbe66f6d3891bb40ecac5c0c2064423385668e754e1",
+              "accountStop": false
+            },
+            {
+              "model": "gpt-6.2-sol",
+              "reasoningEffort": "low",
+              "exit": 0,
+              "threadId": "01a2ae4e-72c1-7642-928c-9b85482985a9",
+              "usage": {
+                "input_tokens": 23796,
+                "cached_input_tokens": 23040,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 145,
+                "reasoning_output_tokens": 44
+              },
+              "startedAt": "2026-12-25T17:45:06.206254+00:00",
+              "seconds": 7.366341000015382,
+              "messages": 1,
+              "unexpectedTools": [],
+              "promptSha256": "d54c21bfd74af7ee2fc2dcd228c6806adbd96a66bf0e64615e3616b78295b8cb",
+              "responseSha256": "9a4882b893723552ceb24214740fd7b6ef075094e2ed870359de7f2df7c6df16",
+              "accountStop": false
+            }
+          ],
+          "commonRequirementBytes": 691,
+          "discoveryInstructionBytes": 333,
+          "retrieval": {
+            "seconds": 0.07631839998066425,
+            "lookupSeconds": 0.07544600000255741,
+            "reads": [
+              "source/air/policies/sable.json",
+              "source/air/consumers/q_4ec9599.json",
+              "source/air/reports/q_4ec9599.json"
+            ],
+            "fileBytes": 2683,
+            "commands": [
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "\"label\": \"Alpine\"",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\air\\policies"
+                ],
+                "stdoutBytes": 89
+              },
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "\"function\": \"sable\"",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\air\\consumers"
+                ],
+                "stdoutBytes": 94
+              },
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "\"consumer\": \"",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\air\\reports"
+                ],
+                "stdoutBytes": 11040
+              }
+            ],
+            "indexBytes": 0,
+            "totalSeconds": 0.07631839998066425,
+            "sourceBytes": 2683,
+            "contractBytes": 0,
+            "searchSeconds": 0.07544600000255741,
+            "closure": 1,
+            "searchCommand": [
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "\"label\": \"Alpine\"",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\air\\policies"
+                ],
+                "stdoutBytes": 89
+              },
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "\"function\": \"sable\"",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\air\\consumers"
+                ],
+                "stdoutBytes": 94
+              },
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "\"consumer\": \"",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\air\\reports"
+                ],
+                "stdoutBytes": 11040
+              }
+            ]
+          },
+          "toolResponseBytes": 282,
+          "editingInstructionBytes": 605,
+          "requestedDirect": 1,
+          "missing": [],
+          "overEdited": [],
+          "queueSeconds": 3.3853903000126593,
+          "verificationWallSeconds": 0.9703419000143185,
+          "compiled": 1,
+          "approved": 1,
+          "changedMatched": 79,
+          "compileSeconds": 0.37855039999703877,
+          "linkSeconds": 0.003113399987341836,
+          "isolationSeconds": 0.5835952000052202,
+          "archived": 3,
+          "regressionMatched": 237,
+          "regressionSeconds": 1.9661712999804877,
+          "policyEdits": 1,
+          "directChanged": 1,
+          "indirectAffected": 1,
+          "seconds": 16.696793000010075
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "id": "s10-r3-cs",
+      "scale": 10,
+      "repeat": 3,
+      "position": 1,
+      "mode": "cs",
+      "label": "Rhone",
+      "startedAt": "2026-12-25T17:45:03.223023+00:00",
+      "seconds": 13.74010769999586,
+      "secondsWithQueue": 13.740109200007282,
+      "queueSeconds": 1.500011421740055e-06,
+      "attempts": [
+        {
+          "number": 1,
+          "step": "passed",
+          "status": "passed",
+          "inferences": [
+            {
+              "model": "gpt-6.2-sol",
+              "reasoningEffort": "low",
+              "exit": 0,
+              "threadId": "01a2ae4e-671f-7b72-8d24-e04b2f257ce2",
+              "usage": {
+                "input_tokens": 23617,
+                "cached_input_tokens": 23040,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 14,
+                "reasoning_output_tokens": 0
+              },
+              "startedAt": "2026-12-25T17:45:03.224495+00:00",
+              "seconds": 4.02264730000752,
+              "messages": 1,
+              "unexpectedTools": [],
+              "promptSha256": "1ca1b58404d4687b57debbc53a0dc9fc503d3d050f1fd7fac8f4a349f32b3c24",
+              "responseSha256": "43134142853fabcb7c2501384f94def7dd6846cddc9d35fdb46f7ec58fcd0757",
+              "accountStop": false
+            },
+            {
+              "model": "gpt-6.2-sol",
+              "reasoningEffort": "low",
+              "exit": 0,
+              "threadId": "01a2ae4e-7721-7853-ab3c-887947c1039e",
+              "usage": {
+                "input_tokens": 23974,
+                "cached_input_tokens": 23040,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 69,
+                "reasoning_output_tokens": 0
+              },
+              "startedAt": "2026-12-25T17:45:07.329826+00:00",
+              "seconds": 5.151293800008716,
+              "messages": 1,
+              "unexpectedTools": [],
+              "promptSha256": "f36382f13d84e425bc095fe633b0ce178791caf0f48f0f3f6e26870e87da3886",
+              "responseSha256": "6b7b343c5afd367d13153b8b2649b6413bd66b67b28a7ad060b68d77ff291f9d",
+              "accountStop": false
+            }
+          ],
+          "commonRequirementBytes": 690,
+          "discoveryInstructionBytes": 331,
+          "retrieval": {
+            "seconds": 0.07930159999523312,
+            "lookupSeconds": 0.07827410000027157,
+            "reads": [
+              "source/cs/policies/cedar.cs",
+              "source/cs/consumers/q_108c995.cs",
+              "source/cs/reports/q_108c995.cs"
+            ],
+            "fileBytes": 377,
+            "commands": [
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "// Desk policy label Rhone",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\cs\\policies"
+                ],
+                "stdoutBytes": 86
+              },
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "Cedar(",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\cs\\consumers"
+                ],
+                "stdoutBytes": 910
+              },
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "// Consumer ",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\cs\\reports"
+                ],
+                "stdoutBytes": 10680
+              }
+            ],
+            "indexBytes": 0,
+            "totalSeconds": 0.07930159999523312,
+            "sourceBytes": 377,
+            "contractBytes": 0,
+            "searchSeconds": 0.07827410000027157,
+            "closure": 10,
+            "searchCommand": [
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "// Desk policy label Rhone",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\cs\\policies"
+                ],
+                "stdoutBytes": 86
+              },
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "Cedar(",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\cs\\consumers"
+                ],
+                "stdoutBytes": 910
+              },
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "// Consumer ",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\cs\\reports"
+                ],
+                "stdoutBytes": 10680
+              }
+            ]
+          },
+          "toolResponseBytes": 784,
+          "editingInstructionBytes": 580,
+          "requestedDirect": 10,
+          "missing": [],
+          "overEdited": [],
+          "queueSeconds": 1.500011421740055e-06,
+          "verificationWallSeconds": 3.7061087999900337,
+          "compiled": 10,
+          "approved": 10,
+          "changedMatched": 790,
+          "compileSeconds": 9.357463199994527,
+          "linkSeconds": 0.02424619998782873,
+          "isolationSeconds": 8.412948999961372,
+          "archived": 30,
+          "regressionMatched": 237,
+          "regressionSeconds": 2.272796400007792,
+          "policyEdits": 1,
+          "directChanged": 10,
+          "indirectAffected": 10,
+          "seconds": 13.735638799989829
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "id": "s10-r3-air",
+      "scale": 10,
+      "repeat": 3,
+      "position": 2,
+      "mode": "air",
+      "label": "Rhone",
+      "startedAt": "2026-12-25T17:45:04.805134+00:00",
+      "seconds": 17.999521799996728,
+      "secondsWithQueue": 17.999523500009673,
+      "queueSeconds": 1.700012944638729e-06,
+      "attempts": [
+        {
+          "number": 1,
+          "step": "passed",
+          "status": "passed",
+          "inferences": [
+            {
+              "model": "gpt-6.2-sol",
+              "reasoningEffort": "low",
+              "exit": 0,
+              "threadId": "01a2ae4e-6d53-71e0-a8ac-88c1e3bd05da",
+              "usage": {
+                "input_tokens": 23622,
+                "cached_input_tokens": 23040,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 24,
+                "reasoning_output_tokens": 8
+              },
+              "startedAt": "2026-12-25T17:45:04.806059+00:00",
+              "seconds": 4.3969559999823105,
+              "messages": 1,
+              "unexpectedTools": [],
+              "promptSha256": "e7c6a2e6f39d7ea282a3913ecfd3fca0647a12dfb5c53c26cefd8ac1dd037acb",
+              "responseSha256": "43134142853fabcb7c2501384f94def7dd6846cddc9d35fdb46f7ec58fcd0757",
+              "accountStop": false
+            },
+            {
+              "model": "gpt-6.2-sol",
+              "reasoningEffort": "low",
+              "exit": 0,
+              "threadId": "01a2ae4e-7ee2-7fd2-83b2-124dd7e561ce",
+              "usage": {
+                "input_tokens": 23926,
+                "cached_input_tokens": 23040,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 301,
+                "reasoning_output_tokens": 200
+              },
+              "startedAt": "2026-12-25T17:45:09.297319+00:00",
+              "seconds": 10.489894899976207,
+              "messages": 1,
+              "unexpectedTools": [],
+              "promptSha256": "178dc4a64833dc43e72e4901ee843acadb744d7343d40cddafb0319733d86fa4",
+              "responseSha256": "556523dc1e20519a2187dbf2547f5a9aac7cbe641a023c8c0a930ff8a51cd2fa",
+              "accountStop": false
+            }
+          ],
+          "commonRequirementBytes": 690,
+          "discoveryInstructionBytes": 332,
+          "retrieval": {
+            "seconds": 0.09124989999691024,
+            "lookupSeconds": 0.08997970001655631,
+            "reads": [
+              "source/air/policies/cedar.json",
+              "source/air/consumers/q_108c995.json",
+              "source/air/reports/q_108c995.json"
+            ],
+            "fileBytes": 2683,
+            "commands": [
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "\"label\": \"Rhone\"",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\air\\policies"
+                ],
+                "stdoutBytes": 89
+              },
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "\"function\": \"cedar\"",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\air\\consumers"
+                ],
+                "stdoutBytes": 940
+              },
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "\"consumer\": \"",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\air\\reports"
+                ],
+                "stdoutBytes": 11040
+              }
+            ],
+            "indexBytes": 0,
+            "totalSeconds": 0.09124989999691024,
+            "sourceBytes": 2683,
+            "contractBytes": 0,
+            "searchSeconds": 0.08997970001655631,
+            "closure": 10,
+            "searchCommand": [
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "\"label\": \"Rhone\"",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\air\\policies"
+                ],
+                "stdoutBytes": 89
+              },
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "\"function\": \"cedar\"",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\air\\consumers"
+                ],
+                "stdoutBytes": 940
+              },
+              {
+                "command": [
+                  "C:\\Users\\rkttu\\AppData\\Local\\Microsoft\\WinGet\\Links\\rg.exe",
+                  "-l",
+                  "-F",
+                  "--",
+                  "\"consumer\": \"",
+                  "D:\\Projects\\AIRSharp\\artifacts\\maintenance-fanout-013-run\\source\\air\\reports"
+                ],
+                "stdoutBytes": 11040
+              }
+            ]
+          },
+          "toolResponseBytes": 500,
+          "editingInstructionBytes": 605,
+          "requestedDirect": 10,
+          "missing": [],
+          "overEdited": [],
+          "queueSeconds": 1.700012944638729e-06,
+          "verificationWallSeconds": 2.4822869999916293,
+          "compiled": 10,
+          "approved": 10,
+          "changedMatched": 790,
+          "compileSeconds": 4.489751900022384,
+          "linkSeconds": 0.049317400029394776,
+          "isolationSeconds": 8.280301799997687,
+          "archived": 30,
+          "regressionMatched": 237,
+          "regressionSeconds": 1.518627599987667,
+          "policyEdits": 1,
+          "directChanged": 10,
+          "indirectAffected": 10,
+          "seconds": 17.998617700010072
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "id": "s10-r3-index",
+      "scale": 10,
+      "repeat": 3,
+      "position": 3,
+      "mode": "index",
+      "label": "Rhone",
+      "startedAt": "2026-12-25T17:45:16.964423+00:00",
+      "seconds": 13.315236700000241,
+      "secondsWithQueue": 13.315238200011663,
+      "queueSeconds": 1.500011421740055e-06,
+      "attempts": [
+        {
+          "number": 1,
+          "step": "passed",
+          "status": "passed",
+          "inferences": [
+            {
+              "model": "gpt-6.2-sol",
+              "reasoningEffort": "low",
+              "exit": 0,
+              "threadId": "01a2ae4e-9d39-7233-8382-c495f2423391",
+              "usage": {
+                "input_tokens": 23623,
+                "cached_input_tokens": 23040,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 14,
+                "reasoning_output_tokens": 0
+              },
+              "startedAt": "2026-12-25T17:45:16.965517+00:00",
+              "seconds": 4.5932620000094175,
+              "messages": 1,
+              "unexpectedTools": [],
+              "promptSha256": "91d6683a53ca463a1d6a44eccc6c24a09c2a4605313e54e066bc47341a86dd1e",
+              "responseSha256": "43134142853fabcb7c2501384f94def7dd6846cddc9d35fdb46f7ec58fcd0757",
+              "accountStop": false
+            },
+            {
+              "model": "gpt-6.2-sol",
+              "reasoningEffort": "low",
+              "exit": 0,
+              "threadId": "01a2ae4e-afe0-78e2-9bd2-5a04a56c26cc",
+              "usage": {
+                "input_tokens": 23926,
+                "cached_input_tokens": 23040,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 119,
+                "reasoning_output_tokens": 31
+              },
+              "startedAt": "2026-12-25T17:45:21.566560+00:00",
+              "seconds": 6.208279400016181,
+              "messages": 1,
+              "unexpectedTools": [],
+              "promptSha256": "178dc4a64833dc43e72e4901ee843acadb744d7343d40cddafb0319733d86fa4",
+              "responseSha256": "9a11adb0920b1476bef8709258a8165776d7879eb016b134cc71175d95284dbe",
+              "accountStop": false
+            }
+          ],
+          "commonRequirementBytes": 690,
+          "discoveryInstructionBytes": 340,
+          "retrieval": {
+            "seconds": 0.0024472999793943018,
+            "lookupSeconds": 0.0007153000042308122,
+            "reads": [
+              "source/air/policies/cedar.json",
+              "source/air/consumers/q_108c995.json",
+              "source/air/reports/q_108c995.json"
+            ],
+            "fileBytes": 2683,
+            "commands": [],
+            "indexBytes": 30295,
+            "totalSeconds": 0.0024472999793943018,
+            "sourceBytes": 2683,
+            "contractBytes": 0,
+            "searchSeconds": 0.0007153000042308122,
+            "closure": 10
+          },
+          "toolResponseBytes": 500,
+          "editingInstructionBytes": 605,
+          "requestedDirect": 10,
+          "missing": [],
+          "overEdited": [],
+          "queueSeconds": 1.500011421740055e-06,
+          "verificationWallSeconds": 1.9013740999798756,
+          "compiled": 10,
+          "approved": 10,
+          "changedMatched": 790,
+          "compileSeconds": 3.406485499930568,
+          "linkSeconds": 0.06190990001778118,
+          "isolationSeconds": 6.112572099984391,
+          "archived": 30,
+          "regressionMatched": 237,
+          "regressionSeconds": 1.7496089999913238,
+          "policyEdits": 1,
+          "directChanged": 10,
+          "indirectAffected": 10,
+          "seconds": 13.312163900001906
+        }
+      ],
+      "status": "passed"
+    }
+  ],
+  "seconds": 330.3115116000117,
+  "accountStop": false
+}

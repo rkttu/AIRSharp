@@ -1,0 +1,109 @@
+{
+  "sameScope1": {
+    "direct": 1,
+    "indirect": 1,
+    "same": true,
+    "first": "q_4ec9599"
+  },
+  "sameScope10": {
+    "direct": 10,
+    "indirect": 10,
+    "same": true,
+    "first": "q_108c995"
+  },
+  "sameScope100": {
+    "direct": 100,
+    "indirect": 100,
+    "same": true,
+    "first": "q_02d20bb"
+  },
+  "wrongIndex": {
+    "rejected": true,
+    "error": "Unapproved dependency index"
+  },
+  "unapprovedLabel": {
+    "rejected": true,
+    "error": "Specify the exact policy label and a supported detail"
+  },
+  "unknownPolicy": {
+    "rejected": true,
+    "error": "Unknown policy label"
+  },
+  "arbitraryCSharp": {
+    "rejected": true,
+    "error": "Unsupported C# expression"
+  },
+  "badForward": {
+    "rejected": true,
+    "error": "Expected two approved boolean operands"
+  },
+  "omitted": {
+    "rejected": true,
+    "error": "Caller selection did not match the independently frozen scope",
+    "missing": [
+      "q_108c995"
+    ],
+    "extra": []
+  },
+  "overEdit": {
+    "rejected": true,
+    "error": "Caller selection did not match the independently frozen scope",
+    "missing": [],
+    "extra": [
+      "q_4ec9599"
+    ]
+  },
+  "Alpine/cs": {
+    "checked": 79,
+    "sha256": "31b94e918e775d7d16af934653b4a4e74c06bb457bec14bc9c675288d70fbca7"
+  },
+  "Rhone/cs": {
+    "checked": 79,
+    "sha256": "88967c47931e5c040aa31ad96951ee351815f3d31465b738e6731d42f2cc90f2"
+  },
+  "Helvetia/cs": {
+    "checked": 79,
+    "sha256": "f5583e27cba5f8960c882798d090d9b25668a14f0b9656c80aa215820d84f0ac"
+  },
+  "Alpine/air": {
+    "checked": 79,
+    "sha256": "b6dfbf6d6c3119c508c7f36b7524e37b4cf5f946e9bb35e3dbb3249492916e48"
+  },
+  "Rhone/air": {
+    "checked": 79,
+    "sha256": "e8febd03b4dcca2073bbae2608ffe3d24b0ce6c8345ea1384425c3bdb76ca256"
+  },
+  "Helvetia/air": {
+    "checked": 79,
+    "sha256": "cdfc2b795b1bf1ab92ca60d32167940a3693a13fc1145d6737d52fd7c918f644"
+  },
+  "Alpine/index": {
+    "checked": 79,
+    "sha256": "b6dfbf6d6c3119c508c7f36b7524e37b4cf5f946e9bb35e3dbb3249492916e48"
+  },
+  "Rhone/index": {
+    "checked": 79,
+    "sha256": "e8febd03b4dcca2073bbae2608ffe3d24b0ce6c8345ea1384425c3bdb76ca256"
+  },
+  "Helvetia/index": {
+    "checked": 79,
+    "sha256": "cdfc2b795b1bf1ab92ca60d32167940a3693a13fc1145d6737d52fd7c918f644"
+  },
+  "incorrectPropagation": {
+    "rejected": true,
+    "matches": 50,
+    "mismatches": 29
+  },
+  "unchangedCallerRejected/cs": {
+    "exit": 1,
+    "stdout": "",
+    "stderr": "(6,82): error CS7036: 'AirExports.Cedar(int, int, bool, bool)'의 필수 매개 변수 'cash'에 해당하는 인수가 없습니다.\r\n",
+    "seconds": 0.6005698000080884
+  },
+  "unchangedCallerRejected/air": {
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Incorrect call arity.\r\n",
+    "seconds": 0.15420750001794659
+  }
+}

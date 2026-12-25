@@ -1,0 +1,1886 @@
+{
+  "wallSeconds": 330.3115116000117,
+  "accountStop": false,
+  "sizes": {
+    "seconds": 0.051732300024013966,
+    "size": 30295,
+    "modules": 244,
+    "sourceBytes": {
+      "cs": 31687,
+      "air": 233586
+    }
+  },
+  "rates": [
+    2.0,
+    0.1,
+    2.5,
+    10.0
+  ],
+  "equalCache": 23040,
+  "baseline": {
+    "modules": 240,
+    "passed": 240,
+    "seconds": 57.50606119999429,
+    "matched": 18960,
+    "images": {
+      "cs/q_4ec9599": "2cb0dfe65fd17101691bf6d2a061f44ddead61e0b977c435493e41868ef39bd4",
+      "cs/q_7688b6e": "ea456b808e32d9de3212eb5bb4d34660b8d179385496dd7ed7fc1c00ef54c7c1",
+      "cs/q_9bdb2af": "0ed1080868b339442db51e6392ec0f347c8571030d7ddc873968b146992ac609",
+      "cs/q_8527a89": "1a18a9e1ac7856d4b7cb8d5dbd10fd433f6cf21fa3bf0fcc6e5f337ea9bf6842",
+      "cs/q_96061e9": "7eb9204a9c6582e29010e4c0f9200e2d292e70720100fe76c814b8ffdac37942",
+      "cs/q_28dae7c": "dfbb1cd270dc94dabac83cdd5efa7b92a6bf9d375a7fe6bcb75ad1afef21a23e",
+      "cs/q_41cfc0d": "e4cf95435e8e0abef4980a38477bbc3919b31a1a5d2fcbdc93f63ef47b6a58d8",
+      "cs/q_670671c": "570dd3bfbfd62a2d8d91f1bb51f4f62cd9d090507cbd71ab6944839fb79081ae",
+      "cs/q_81b8a03": "9af73e8cc59a9307b4843bf16b96378ba72bd6d9e7adeb71afe08a94bc41139e",
+      "cs/q_d029fa3": "b1fb178407108ecb2140abb51d6afb47f4a7e41f4d44d8b9d56aaa96b4bbe2bc",
+      "cs/q_108c995": "cbdd47b53c4c9d5732e1d47e161d60918e327a35339702dd131edf236fa753f8",
+      "cs/q_8c1f104": "422390c124a12917df87c855a3886db238a11a92d32febcf418821174ed1cf30",
+      "cs/q_48449a1": "5d4e0614758ef2d15776d6b6c2b8595069f2219d8d5bb57e4d75384b218c530e",
+      "cs/q_73475cb": "7183f280588eb75ec4ce5d2edb2d8ef4cbc5a7f880dcbb6500a6ba856f77e5b8",
+      "cs/q_cd70bea": "eee95188ab0439320786c48155555f07a03647304631584cca9cd117bc903a95",
+      "cs/q_8b940be": "9bb7c300ec50f5434db5a6cab29e7476d01dd8ee61ba89dc309c8e8ec103b338",
+      "cs/q_85daaf6": "5b668f680de3207ba34edb1a9dbd1a6d80928b08c3203b0ae78ae8cc0ef99482",
+      "cs/q_f369cb8": "737335bb72eccd88b2db88c3c0ac516ff7b2a2586a40ff4e6e7e9b70cfe02f2d",
+      "cs/q_6f4b661": "cc2515b8522f59370d68abd5637a5e7f136ef272b8e0eb80e6ca74791d79f0ca",
+      "cs/q_5ef6fdf": "e7a7e126c5b3eb1ac03c8aee3a979d45f7cc255ee8a52cf3c6937e8025fcdb3a",
+      "cs/q_ef2d127": "38e41af17dd197f1d91de6ec7c9775ec2ce2de73caf4ac001f4102d9a3d05825",
+      "cs/q_2c62423": "92eecf960c474dd0e6e6d91c8d6a084be362b338319196d14bac488ca71625f7",
+      "cs/q_a46e376": "316ddb6f10723f134b5f28d3bd259535fe3f06d0a4d6b13249c4dc8fb3f2e6a3",
+      "cs/q_f6e0a1e": "d9ae9be6bd88b937e1278ae7f79e58d7ffe6366f00044db466200a1e754e49eb",
+      "cs/q_3038bfb": "422390c124a12917df87c855a3886db238a11a92d32febcf418821174ed1cf30",
+      "cs/q_785f3ec": "5d4e0614758ef2d15776d6b6c2b8595069f2219d8d5bb57e4d75384b218c530e",
+      "cs/q_b7a5687": "7183f280588eb75ec4ce5d2edb2d8ef4cbc5a7f880dcbb6500a6ba856f77e5b8",
+      "cs/q_aea9213": "eee95188ab0439320786c48155555f07a03647304631584cca9cd117bc903a95",
+      "cs/q_3346f2b": "9bb7c300ec50f5434db5a6cab29e7476d01dd8ee61ba89dc309c8e8ec103b338",
+      "cs/q_eb1e33e": "5b668f680de3207ba34edb1a9dbd1a6d80928b08c3203b0ae78ae8cc0ef99482",
+      "cs/q_ad48ff9": "737335bb72eccd88b2db88c3c0ac516ff7b2a2586a40ff4e6e7e9b70cfe02f2d",
+      "cs/q_bdd2d3a": "cc2515b8522f59370d68abd5637a5e7f136ef272b8e0eb80e6ca74791d79f0ca",
+      "cs/q_f5ca38f": "e7a7e126c5b3eb1ac03c8aee3a979d45f7cc255ee8a52cf3c6937e8025fcdb3a",
+      "cs/q_02d20bb": "38e41af17dd197f1d91de6ec7c9775ec2ce2de73caf4ac001f4102d9a3d05825",
+      "cs/q_4523540": "92eecf960c474dd0e6e6d91c8d6a084be362b338319196d14bac488ca71625f7",
+      "cs/q_44cb730": "316ddb6f10723f134b5f28d3bd259535fe3f06d0a4d6b13249c4dc8fb3f2e6a3",
+      "cs/q_3e1e967": "d9ae9be6bd88b937e1278ae7f79e58d7ffe6366f00044db466200a1e754e49eb",
+      "cs/q_ad57366": "422390c124a12917df87c855a3886db238a11a92d32febcf418821174ed1cf30",
+      "cs/q_59e1970": "5d4e0614758ef2d15776d6b6c2b8595069f2219d8d5bb57e4d75384b218c530e",
+      "cs/q_a21855d": "7183f280588eb75ec4ce5d2edb2d8ef4cbc5a7f880dcbb6500a6ba856f77e5b8",
+      "cs/q_1da51b8": "eee95188ab0439320786c48155555f07a03647304631584cca9cd117bc903a95",
+      "cs/q_5feceb6": "9bb7c300ec50f5434db5a6cab29e7476d01dd8ee61ba89dc309c8e8ec103b338",
+      "cs/q_5316ca1": "5b668f680de3207ba34edb1a9dbd1a6d80928b08c3203b0ae78ae8cc0ef99482",
+      "cs/q_e5b861a": "737335bb72eccd88b2db88c3c0ac516ff7b2a2586a40ff4e6e7e9b70cfe02f2d",
+      "cs/q_4a44dc1": "cc2515b8522f59370d68abd5637a5e7f136ef272b8e0eb80e6ca74791d79f0ca",
+      "cs/q_19581e2": "e7a7e126c5b3eb1ac03c8aee3a979d45f7cc255ee8a52cf3c6937e8025fcdb3a",
+      "cs/q_4e07408": "38e41af17dd197f1d91de6ec7c9775ec2ce2de73caf4ac001f4102d9a3d05825",
+      "cs/q_482d967": "92eecf960c474dd0e6e6d91c8d6a084be362b338319196d14bac488ca71625f7",
+      "cs/q_7902699": "316ddb6f10723f134b5f28d3bd259535fe3f06d0a4d6b13249c4dc8fb3f2e6a3",
+      "cs/q_37834f2": "d9ae9be6bd88b937e1278ae7f79e58d7ffe6366f00044db466200a1e754e49eb",
+      "cs/q_76a5088": "422390c124a12917df87c855a3886db238a11a92d32febcf418821174ed1cf30",
+      "cs/q_9f1f9dc": "5d4e0614758ef2d15776d6b6c2b8595069f2219d8d5bb57e4d75384b218c530e",
+      "cs/q_434c9b5": "7183f280588eb75ec4ce5d2edb2d8ef4cbc5a7f880dcbb6500a6ba856f77e5b8",
+      "cs/q_f74efab": "eee95188ab0439320786c48155555f07a03647304631584cca9cd117bc903a95",
+      "cs/q_d6d824a": "9bb7c300ec50f5434db5a6cab29e7476d01dd8ee61ba89dc309c8e8ec103b338",
+      "cs/q_031b4af": "5b668f680de3207ba34edb1a9dbd1a6d80928b08c3203b0ae78ae8cc0ef99482",
+      "cs/q_98a3ab7": "737335bb72eccd88b2db88c3c0ac516ff7b2a2586a40ff4e6e7e9b70cfe02f2d",
+      "cs/q_25fc0e7": "cc2515b8522f59370d68abd5637a5e7f136ef272b8e0eb80e6ca74791d79f0ca",
+      "cs/q_454f63a": "e7a7e126c5b3eb1ac03c8aee3a979d45f7cc255ee8a52cf3c6937e8025fcdb3a",
+      "cs/q_44c8031": "38e41af17dd197f1d91de6ec7c9775ec2ce2de73caf4ac001f4102d9a3d05825",
+      "cs/q_a68b412": "92eecf960c474dd0e6e6d91c8d6a084be362b338319196d14bac488ca71625f7",
+      "cs/q_811786a": "316ddb6f10723f134b5f28d3bd259535fe3f06d0a4d6b13249c4dc8fb3f2e6a3",
+      "cs/q_6208ef0": "d9ae9be6bd88b937e1278ae7f79e58d7ffe6366f00044db466200a1e754e49eb",
+      "cs/q_bbb965a": "422390c124a12917df87c855a3886db238a11a92d32febcf418821174ed1cf30",
+      "cs/q_7b1a278": "5d4e0614758ef2d15776d6b6c2b8595069f2219d8d5bb57e4d75384b218c530e",
+      "cs/q_e3d6c4d": "7183f280588eb75ec4ce5d2edb2d8ef4cbc5a7f880dcbb6500a6ba856f77e5b8",
+      "cs/q_e7f6c01": "eee95188ab0439320786c48155555f07a03647304631584cca9cd117bc903a95",
+      "cs/q_7a61b53": "9bb7c300ec50f5434db5a6cab29e7476d01dd8ee61ba89dc309c8e8ec103b338",
+      "cs/q_c6f3ac5": "5b668f680de3207ba34edb1a9dbd1a6d80928b08c3203b0ae78ae8cc0ef99482",
+      "cs/q_86e5014": "737335bb72eccd88b2db88c3c0ac516ff7b2a2586a40ff4e6e7e9b70cfe02f2d",
+      "cs/q_6b86b27": "cc2515b8522f59370d68abd5637a5e7f136ef272b8e0eb80e6ca74791d79f0ca",
+      "cs/q_c75cb66": "e7a7e126c5b3eb1ac03c8aee3a979d45f7cc255ee8a52cf3c6937e8025fcdb3a",
+      "cs/q_49d180e": "38e41af17dd197f1d91de6ec7c9775ec2ce2de73caf4ac001f4102d9a3d05825",
+      "cs/q_1253e93": "92eecf960c474dd0e6e6d91c8d6a084be362b338319196d14bac488ca71625f7",
+      "cs/q_8722616": "316ddb6f10723f134b5f28d3bd259535fe3f06d0a4d6b13249c4dc8fb3f2e6a3",
+      "cs/q_a88a790": "d9ae9be6bd88b937e1278ae7f79e58d7ffe6366f00044db466200a1e754e49eb",
+      "cs/q_0b91894": "422390c124a12917df87c855a3886db238a11a92d32febcf418821174ed1cf30",
+      "cs/q_1a65625": "5d4e0614758ef2d15776d6b6c2b8595069f2219d8d5bb57e4d75384b218c530e",
+      "cs/q_c837649": "7183f280588eb75ec4ce5d2edb2d8ef4cbc5a7f880dcbb6500a6ba856f77e5b8",
+      "cs/q_2fca346": "eee95188ab0439320786c48155555f07a03647304631584cca9cd117bc903a95",
+      "cs/q_535fa30": "9bb7c300ec50f5434db5a6cab29e7476d01dd8ee61ba89dc309c8e8ec103b338",
+      "cs/q_6c658ee": "5b668f680de3207ba34edb1a9dbd1a6d80928b08c3203b0ae78ae8cc0ef99482",
+      "cs/q_9537f32": "737335bb72eccd88b2db88c3c0ac516ff7b2a2586a40ff4e6e7e9b70cfe02f2d",
+      "cs/q_71ee45a": "cc2515b8522f59370d68abd5637a5e7f136ef272b8e0eb80e6ca74791d79f0ca",
+      "cs/q_d4735e3": "e7a7e126c5b3eb1ac03c8aee3a979d45f7cc255ee8a52cf3c6937e8025fcdb3a",
+      "cs/q_c235606": "38e41af17dd197f1d91de6ec7c9775ec2ce2de73caf4ac001f4102d9a3d05825",
+      "cs/q_b17ef6d": "92eecf960c474dd0e6e6d91c8d6a084be362b338319196d14bac488ca71625f7",
+      "cs/q_29db0c6": "316ddb6f10723f134b5f28d3bd259535fe3f06d0a4d6b13249c4dc8fb3f2e6a3",
+      "cs/q_3ada92f": "d9ae9be6bd88b937e1278ae7f79e58d7ffe6366f00044db466200a1e754e49eb",
+      "cs/q_6b51d43": "422390c124a12917df87c855a3886db238a11a92d32febcf418821174ed1cf30",
+      "cs/q_35135aa": "5d4e0614758ef2d15776d6b6c2b8595069f2219d8d5bb57e4d75384b218c530e",
+      "cs/q_2858dcd": "7183f280588eb75ec4ce5d2edb2d8ef4cbc5a7f880dcbb6500a6ba856f77e5b8",
+      "cs/q_da4ea2a": "eee95188ab0439320786c48155555f07a03647304631584cca9cd117bc903a95",
+      "cs/q_4b22777": "9bb7c300ec50f5434db5a6cab29e7476d01dd8ee61ba89dc309c8e8ec103b338",
+      "cs/q_39fa9ec": "5b668f680de3207ba34edb1a9dbd1a6d80928b08c3203b0ae78ae8cc0ef99482",
+      "cs/q_ff5a1ae": "737335bb72eccd88b2db88c3c0ac516ff7b2a2586a40ff4e6e7e9b70cfe02f2d",
+      "cs/q_eb624db": "cc2515b8522f59370d68abd5637a5e7f136ef272b8e0eb80e6ca74791d79f0ca",
+      "cs/q_b1556de": "e7a7e126c5b3eb1ac03c8aee3a979d45f7cc255ee8a52cf3c6937e8025fcdb3a",
+      "cs/q_3d914f9": "38e41af17dd197f1d91de6ec7c9775ec2ce2de73caf4ac001f4102d9a3d05825",
+      "cs/q_624b60c": "92eecf960c474dd0e6e6d91c8d6a084be362b338319196d14bac488ca71625f7",
+      "cs/q_9400f1b": "316ddb6f10723f134b5f28d3bd259535fe3f06d0a4d6b13249c4dc8fb3f2e6a3",
+      "cs/q_16dc368": "d9ae9be6bd88b937e1278ae7f79e58d7ffe6366f00044db466200a1e754e49eb",
+      "cs/q_4fc82b2": "422390c124a12917df87c855a3886db238a11a92d32febcf418821174ed1cf30",
+      "cs/q_e29c9c1": "5d4e0614758ef2d15776d6b6c2b8595069f2219d8d5bb57e4d75384b218c530e",
+      "cs/q_98010bd": "7183f280588eb75ec4ce5d2edb2d8ef4cbc5a7f880dcbb6500a6ba856f77e5b8",
+      "cs/q_349c412": "eee95188ab0439320786c48155555f07a03647304631584cca9cd117bc903a95",
+      "cs/q_69f59c2": "9bb7c300ec50f5434db5a6cab29e7476d01dd8ee61ba89dc309c8e8ec103b338",
+      "cs/q_0fd42b3": "5b668f680de3207ba34edb1a9dbd1a6d80928b08c3203b0ae78ae8cc0ef99482",
+      "cs/q_9f14025": "737335bb72eccd88b2db88c3c0ac516ff7b2a2586a40ff4e6e7e9b70cfe02f2d",
+      "cs/q_d59eced": "cc2515b8522f59370d68abd5637a5e7f136ef272b8e0eb80e6ca74791d79f0ca",
+      "cs/q_3148905": "e7a7e126c5b3eb1ac03c8aee3a979d45f7cc255ee8a52cf3c6937e8025fcdb3a",
+      "cs/q_6e40018": "ed69271d041ee3857a2d3741e5761d97a265b8bbf27ca68769b78063dfe3b3bd",
+      "cs/q_3fdba35": "dc4b28b49e541591859bc136dec5a24442b8ca5f9f1d808163b42e7739155905",
+      "cs/q_2ac878b": "0f5955b4daea079f0e92b6bbf1391fb70d2965c597be1838ee2a7a955c9dd486",
+      "cs/q_e629fa6": "b932f802bb57860f1c5ae3516abc053a272a466a68f799275836e7d4259b19f5",
+      "cs/q_5f9c4ab": "14292ad7b59ebbd78bf9ad48ca9df0f41adf81e8724438fd308cd900372bd71a",
+      "cs/q_b4944c6": "4814a5c6aa85f2ede648cceb3778e4b0d96972aea0feedaa4691b6a526466851",
+      "cs/q_7f2253d": "c1b13b6006b900240f006797e6444896536675e64a7d9ee31879af033bdf5cc1",
+      "cs/q_8241649": "a04da0fc494cd24ea90902751b6e5eb5829d99e6c01e4b9eda2e279999fc4aa2",
+      "cs/q_0e17dac": "15fdf42bb4fa911ccb90eb4d3553e83eb4bba4557c523af160a7f5ee0aecd0b3",
+      "air/q_4ec9599": "188f7eb68a8090545aa08dcdf6e3edbaf1bc49bd0c48760ef73fd3b20bd1e3ba",
+      "air/q_7688b6e": "7e6589f4ab0ae554304cbfc7ba482381629caba9760dd29c7b4834634d1ac0fa",
+      "air/q_9bdb2af": "b7b811c53bd9b6983f6a1b5f84fd8b6150f69c0715ff5ecbf0fd44fd9e734dc2",
+      "air/q_8527a89": "fbd5776b36f728d61a683bd66456817fb4f4b1f36d5b35414a0a4becb2543e84",
+      "air/q_96061e9": "a8baca3a609f8ed9a4a534452d451af5dfea3ce8526cbd97f66b7ce41af640ae",
+      "air/q_28dae7c": "43615a0d597d6e69eddfed9ccf0c4db17760181252a075903ea1b3ac256526e9",
+      "air/q_41cfc0d": "58f8b2f2aa4232f89d52ca4aaf42401818d4a341f561b21443787bb4dc00bbd7",
+      "air/q_670671c": "1983b49a99289f13d1f8135818609ffb7fc15eab6c72a3d00485fbb94f48769d",
+      "air/q_81b8a03": "10b224617e76a3ed5783116e713487f008713bbb01e93e1875697763adbf4843",
+      "air/q_d029fa3": "7e1015b9ccd170d72b52867c8cf8689789ddb9fc9456d7404a302af73d0de0af",
+      "air/q_108c995": "8b82e8954b8a0a8b1d993571ba87b7467f3a99277302dbe31bbbd17eb6196846",
+      "air/q_8c1f104": "2d5d5c1e6da132380e90d7ff3df4faac1b60391869c75c1dabec9281b172e358",
+      "air/q_48449a1": "42150d8ab766b32e262140176fd8d97c729474489d6eefad0c4bc9d8afa16672",
+      "air/q_73475cb": "d8d7b2f23b6facf3814043e4afbe673eecbc2bbc09c86a3ff9424e2a459db47c",
+      "air/q_cd70bea": "b49671f45ea9af0be2f5d88761310a692c68059296511396fae270763a31216a",
+      "air/q_8b940be": "750b0f8f297865745a95c4652984868785aa27af68c0e3c228a4f62156604156",
+      "air/q_85daaf6": "a77e49257a496e495ffc81bdc4cbcd68019f6ac0299b0856ed01d6f184f88ba9",
+      "air/q_f369cb8": "7f3d136f3870ae722c5b529e137665bdbb7bab0e82ae362b55c2d3f9cdb024be",
+      "air/q_6f4b661": "eaeb7c93db962b03af80d36d36927d8b5a54c4919704eba0cdbb893f7379d753",
+      "air/q_5ef6fdf": "78be1b187827806b9106c5dfc6f4719f18b50b24c888d8adba0e40269062c810",
+      "air/q_ef2d127": "20e406b2042a33700ee4681da10ad42de11716cefeea4edaf366e8586f932b5d",
+      "air/q_2c62423": "c7c3ecb2ae2b0c9016770a753cf12dbecc084066c9b0eba9baad74140ebdfc6a",
+      "air/q_a46e376": "42ffb283f171ba3283a55a0db63b1a91c471f580c6d14e9817dec262df35c62c",
+      "air/q_f6e0a1e": "a3b26e1506bdbf257aad11cf5fc6be5bcb9abd40c1eb5aae7af313578f419223",
+      "air/q_3038bfb": "2d5d5c1e6da132380e90d7ff3df4faac1b60391869c75c1dabec9281b172e358",
+      "air/q_785f3ec": "42150d8ab766b32e262140176fd8d97c729474489d6eefad0c4bc9d8afa16672",
+      "air/q_b7a5687": "d8d7b2f23b6facf3814043e4afbe673eecbc2bbc09c86a3ff9424e2a459db47c",
+      "air/q_aea9213": "b49671f45ea9af0be2f5d88761310a692c68059296511396fae270763a31216a",
+      "air/q_3346f2b": "750b0f8f297865745a95c4652984868785aa27af68c0e3c228a4f62156604156",
+      "air/q_eb1e33e": "a77e49257a496e495ffc81bdc4cbcd68019f6ac0299b0856ed01d6f184f88ba9",
+      "air/q_ad48ff9": "7f3d136f3870ae722c5b529e137665bdbb7bab0e82ae362b55c2d3f9cdb024be",
+      "air/q_bdd2d3a": "eaeb7c93db962b03af80d36d36927d8b5a54c4919704eba0cdbb893f7379d753",
+      "air/q_f5ca38f": "78be1b187827806b9106c5dfc6f4719f18b50b24c888d8adba0e40269062c810",
+      "air/q_02d20bb": "20e406b2042a33700ee4681da10ad42de11716cefeea4edaf366e8586f932b5d",
+      "air/q_4523540": "c7c3ecb2ae2b0c9016770a753cf12dbecc084066c9b0eba9baad74140ebdfc6a",
+      "air/q_44cb730": "42ffb283f171ba3283a55a0db63b1a91c471f580c6d14e9817dec262df35c62c",
+      "air/q_3e1e967": "a3b26e1506bdbf257aad11cf5fc6be5bcb9abd40c1eb5aae7af313578f419223",
+      "air/q_ad57366": "2d5d5c1e6da132380e90d7ff3df4faac1b60391869c75c1dabec9281b172e358",
+      "air/q_59e1970": "42150d8ab766b32e262140176fd8d97c729474489d6eefad0c4bc9d8afa16672",
+      "air/q_a21855d": "d8d7b2f23b6facf3814043e4afbe673eecbc2bbc09c86a3ff9424e2a459db47c",
+      "air/q_1da51b8": "b49671f45ea9af0be2f5d88761310a692c68059296511396fae270763a31216a",
+      "air/q_5feceb6": "750b0f8f297865745a95c4652984868785aa27af68c0e3c228a4f62156604156",
+      "air/q_5316ca1": "a77e49257a496e495ffc81bdc4cbcd68019f6ac0299b0856ed01d6f184f88ba9",
+      "air/q_e5b861a": "7f3d136f3870ae722c5b529e137665bdbb7bab0e82ae362b55c2d3f9cdb024be",
+      "air/q_4a44dc1": "eaeb7c93db962b03af80d36d36927d8b5a54c4919704eba0cdbb893f7379d753",
+      "air/q_19581e2": "78be1b187827806b9106c5dfc6f4719f18b50b24c888d8adba0e40269062c810",
+      "air/q_4e07408": "20e406b2042a33700ee4681da10ad42de11716cefeea4edaf366e8586f932b5d",
+      "air/q_482d967": "c7c3ecb2ae2b0c9016770a753cf12dbecc084066c9b0eba9baad74140ebdfc6a",
+      "air/q_7902699": "42ffb283f171ba3283a55a0db63b1a91c471f580c6d14e9817dec262df35c62c",
+      "air/q_37834f2": "a3b26e1506bdbf257aad11cf5fc6be5bcb9abd40c1eb5aae7af313578f419223",
+      "air/q_76a5088": "2d5d5c1e6da132380e90d7ff3df4faac1b60391869c75c1dabec9281b172e358",
+      "air/q_9f1f9dc": "42150d8ab766b32e262140176fd8d97c729474489d6eefad0c4bc9d8afa16672",
+      "air/q_434c9b5": "d8d7b2f23b6facf3814043e4afbe673eecbc2bbc09c86a3ff9424e2a459db47c",
+      "air/q_f74efab": "b49671f45ea9af0be2f5d88761310a692c68059296511396fae270763a31216a",
+      "air/q_d6d824a": "750b0f8f297865745a95c4652984868785aa27af68c0e3c228a4f62156604156",
+      "air/q_031b4af": "a77e49257a496e495ffc81bdc4cbcd68019f6ac0299b0856ed01d6f184f88ba9",
+      "air/q_98a3ab7": "7f3d136f3870ae722c5b529e137665bdbb7bab0e82ae362b55c2d3f9cdb024be",
+      "air/q_25fc0e7": "eaeb7c93db962b03af80d36d36927d8b5a54c4919704eba0cdbb893f7379d753",
+      "air/q_454f63a": "78be1b187827806b9106c5dfc6f4719f18b50b24c888d8adba0e40269062c810",
+      "air/q_44c8031": "20e406b2042a33700ee4681da10ad42de11716cefeea4edaf366e8586f932b5d",
+      "air/q_a68b412": "c7c3ecb2ae2b0c9016770a753cf12dbecc084066c9b0eba9baad74140ebdfc6a",
+      "air/q_811786a": "42ffb283f171ba3283a55a0db63b1a91c471f580c6d14e9817dec262df35c62c",
+      "air/q_6208ef0": "a3b26e1506bdbf257aad11cf5fc6be5bcb9abd40c1eb5aae7af313578f419223",
+      "air/q_bbb965a": "2d5d5c1e6da132380e90d7ff3df4faac1b60391869c75c1dabec9281b172e358",
+      "air/q_7b1a278": "42150d8ab766b32e262140176fd8d97c729474489d6eefad0c4bc9d8afa16672",
+      "air/q_e3d6c4d": "d8d7b2f23b6facf3814043e4afbe673eecbc2bbc09c86a3ff9424e2a459db47c",
+      "air/q_e7f6c01": "b49671f45ea9af0be2f5d88761310a692c68059296511396fae270763a31216a",
+      "air/q_7a61b53": "750b0f8f297865745a95c4652984868785aa27af68c0e3c228a4f62156604156",
+      "air/q_c6f3ac5": "a77e49257a496e495ffc81bdc4cbcd68019f6ac0299b0856ed01d6f184f88ba9",
+      "air/q_86e5014": "7f3d136f3870ae722c5b529e137665bdbb7bab0e82ae362b55c2d3f9cdb024be",
+      "air/q_6b86b27": "eaeb7c93db962b03af80d36d36927d8b5a54c4919704eba0cdbb893f7379d753",
+      "air/q_c75cb66": "78be1b187827806b9106c5dfc6f4719f18b50b24c888d8adba0e40269062c810",
+      "air/q_49d180e": "20e406b2042a33700ee4681da10ad42de11716cefeea4edaf366e8586f932b5d",
+      "air/q_1253e93": "c7c3ecb2ae2b0c9016770a753cf12dbecc084066c9b0eba9baad74140ebdfc6a",
+      "air/q_8722616": "42ffb283f171ba3283a55a0db63b1a91c471f580c6d14e9817dec262df35c62c",
+      "air/q_a88a790": "a3b26e1506bdbf257aad11cf5fc6be5bcb9abd40c1eb5aae7af313578f419223",
+      "air/q_0b91894": "2d5d5c1e6da132380e90d7ff3df4faac1b60391869c75c1dabec9281b172e358",
+      "air/q_1a65625": "42150d8ab766b32e262140176fd8d97c729474489d6eefad0c4bc9d8afa16672",
+      "air/q_c837649": "d8d7b2f23b6facf3814043e4afbe673eecbc2bbc09c86a3ff9424e2a459db47c",
+      "air/q_2fca346": "b49671f45ea9af0be2f5d88761310a692c68059296511396fae270763a31216a",
+      "air/q_535fa30": "750b0f8f297865745a95c4652984868785aa27af68c0e3c228a4f62156604156",
+      "air/q_6c658ee": "a77e49257a496e495ffc81bdc4cbcd68019f6ac0299b0856ed01d6f184f88ba9",
+      "air/q_9537f32": "7f3d136f3870ae722c5b529e137665bdbb7bab0e82ae362b55c2d3f9cdb024be",
+      "air/q_71ee45a": "eaeb7c93db962b03af80d36d36927d8b5a54c4919704eba0cdbb893f7379d753",
+      "air/q_d4735e3": "78be1b187827806b9106c5dfc6f4719f18b50b24c888d8adba0e40269062c810",
+      "air/q_c235606": "20e406b2042a33700ee4681da10ad42de11716cefeea4edaf366e8586f932b5d",
+      "air/q_b17ef6d": "c7c3ecb2ae2b0c9016770a753cf12dbecc084066c9b0eba9baad74140ebdfc6a",
+      "air/q_29db0c6": "42ffb283f171ba3283a55a0db63b1a91c471f580c6d14e9817dec262df35c62c",
+      "air/q_3ada92f": "a3b26e1506bdbf257aad11cf5fc6be5bcb9abd40c1eb5aae7af313578f419223",
+      "air/q_6b51d43": "2d5d5c1e6da132380e90d7ff3df4faac1b60391869c75c1dabec9281b172e358",
+      "air/q_35135aa": "42150d8ab766b32e262140176fd8d97c729474489d6eefad0c4bc9d8afa16672",
+      "air/q_2858dcd": "d8d7b2f23b6facf3814043e4afbe673eecbc2bbc09c86a3ff9424e2a459db47c",
+      "air/q_da4ea2a": "b49671f45ea9af0be2f5d88761310a692c68059296511396fae270763a31216a",
+      "air/q_4b22777": "750b0f8f297865745a95c4652984868785aa27af68c0e3c228a4f62156604156",
+      "air/q_39fa9ec": "a77e49257a496e495ffc81bdc4cbcd68019f6ac0299b0856ed01d6f184f88ba9",
+      "air/q_ff5a1ae": "7f3d136f3870ae722c5b529e137665bdbb7bab0e82ae362b55c2d3f9cdb024be",
+      "air/q_eb624db": "eaeb7c93db962b03af80d36d36927d8b5a54c4919704eba0cdbb893f7379d753",
+      "air/q_b1556de": "78be1b187827806b9106c5dfc6f4719f18b50b24c888d8adba0e40269062c810",
+      "air/q_3d914f9": "20e406b2042a33700ee4681da10ad42de11716cefeea4edaf366e8586f932b5d",
+      "air/q_624b60c": "c7c3ecb2ae2b0c9016770a753cf12dbecc084066c9b0eba9baad74140ebdfc6a",
+      "air/q_9400f1b": "42ffb283f171ba3283a55a0db63b1a91c471f580c6d14e9817dec262df35c62c",
+      "air/q_16dc368": "a3b26e1506bdbf257aad11cf5fc6be5bcb9abd40c1eb5aae7af313578f419223",
+      "air/q_4fc82b2": "2d5d5c1e6da132380e90d7ff3df4faac1b60391869c75c1dabec9281b172e358",
+      "air/q_e29c9c1": "42150d8ab766b32e262140176fd8d97c729474489d6eefad0c4bc9d8afa16672",
+      "air/q_98010bd": "d8d7b2f23b6facf3814043e4afbe673eecbc2bbc09c86a3ff9424e2a459db47c",
+      "air/q_349c412": "b49671f45ea9af0be2f5d88761310a692c68059296511396fae270763a31216a",
+      "air/q_69f59c2": "750b0f8f297865745a95c4652984868785aa27af68c0e3c228a4f62156604156",
+      "air/q_0fd42b3": "a77e49257a496e495ffc81bdc4cbcd68019f6ac0299b0856ed01d6f184f88ba9",
+      "air/q_9f14025": "7f3d136f3870ae722c5b529e137665bdbb7bab0e82ae362b55c2d3f9cdb024be",
+      "air/q_d59eced": "eaeb7c93db962b03af80d36d36927d8b5a54c4919704eba0cdbb893f7379d753",
+      "air/q_3148905": "78be1b187827806b9106c5dfc6f4719f18b50b24c888d8adba0e40269062c810",
+      "air/q_6e40018": "f0a51b6fb5e10598ba9c2d068f85e2b7aac59add7ead14f9b1d36fb8a270129e",
+      "air/q_3fdba35": "ca4c140438e4f34cc0631e5faa680bd66d4fb0bb64e0afbe1d9b53aa5f75d0c9",
+      "air/q_2ac878b": "853fdff4ea374c43f9400df1f1888d2989a0f57e21350b4040b15c066e12fa7d",
+      "air/q_e629fa6": "204fcfe8d2087176d31ce6b5d190cacbc1007e6c4328e13c6999145a8aa5830b",
+      "air/q_5f9c4ab": "8b15b74ca2bf961afaa061ea8587d4e3bc31d2be2da249d62af1b079b10a67ce",
+      "air/q_b4944c6": "61e6e177d15efa169b38381781fd5f13e4d79e36a9ebccbcbcabb19c91e20510",
+      "air/q_7f2253d": "cf4f43908a555a48809fc42ca6fa93a51069894287caf002241a172a51a04133",
+      "air/q_8241649": "6b7ccd02a8b3a2ffbfe12fd70229f180ae350e0e644d25964aa92231c4f8b70b",
+      "air/q_0e17dac": "60b2cef469d37671d9f4b03603aac7ac1265c9ef95a6d6ea43bc3594da535501"
+    }
+  },
+  "total": {
+    "assigned": 27,
+    "started": 27,
+    "first": 27,
+    "passed": 27,
+    "retries": 0,
+    "attempts": 27,
+    "failures": {},
+    "threads": 54,
+    "turns": 54,
+    "missingTokenReceipts": 0,
+    "tokens": {
+      "input_tokens": 1294412,
+      "cached_input_tokens": 1198080,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 4344,
+      "reasoning_output_tokens": 1695
+    },
+    "tokenPerAccepted": 48102.07407407407,
+    "costsPerAccepted": {
+      "observed": 0.013181925925925927,
+      "cold": 0.09749125925925926,
+      "equal": 0.009939259259259259
+    },
+    "observedDoubleOutputPerAccepted": 0.014790814814814814,
+    "totalCosts": {
+      "observed": 0.355912,
+      "cold": 2.632264,
+      "equal": 0.26836
+    },
+    "secPerAccepted": 22.06828900370251,
+    "allTrialSeconds": {
+      "n": 27,
+      "mean": 22.06828900370251,
+      "sampleSD": 11.366223405450636,
+      "min": 11.511726999975508,
+      "max": 43.66619420002098
+    },
+    "allTrialTokens": {
+      "n": 27,
+      "mean": 48102.07407407407,
+      "sampleSD": 623.3503722704323,
+      "min": 47522,
+      "max": 49104
+    },
+    "inferenceSeconds": {
+      "n": 54,
+      "mean": 5.876455842591692,
+      "sampleSD": 1.9930274379932125,
+      "min": 3.5780317000171635,
+      "max": 12.39838579998468
+    },
+    "retrievals": 27,
+    "retrievalSeconds": {
+      "n": 27,
+      "mean": 0.0757435740713306,
+      "sampleSD": 0.0677797378541921,
+      "min": 0.0010511000000406057,
+      "max": 0.23270600000978447
+    },
+    "rgSeconds": {
+      "n": 18,
+      "mean": 0.11146653888863511,
+      "sampleSD": 0.05210349409297415,
+      "min": 0.06309009998221882,
+      "max": 0.2315346999967005
+    },
+    "sourceBytes": {
+      "n": 27,
+      "mean": 1915,
+      "sampleSD": 1107.7669846622493,
+      "min": 377,
+      "max": 2685
+    },
+    "contractBytes": {
+      "n": 27,
+      "mean": 0,
+      "sampleSD": 0.0,
+      "min": 0,
+      "max": 0
+    },
+    "indexBytes": {
+      "n": 27,
+      "mean": 10098.333333333334,
+      "sampleSD": 14553.247258575344,
+      "min": 0,
+      "max": 30295
+    },
+    "responseBytes": {
+      "n": 27,
+      "mean": 1243.7777777777778,
+      "sampleSD": 1104.5989990571006,
+      "min": 282,
+      "max": 2951
+    },
+    "rootCount": {
+      "n": 27,
+      "mean": 37,
+      "sampleSD": 45.55047918349656,
+      "min": 1,
+      "max": 100
+    },
+    "instructionsBytes": 25173,
+    "requiredTextBytes": 37332,
+    "changedAssertions": 78921,
+    "regressionAssertions": 6399,
+    "applications": {
+      "requestedDirect": 999,
+      "compiled": 999,
+      "approved": 999,
+      "archived": 2997,
+      "policyEdits": 27,
+      "directChanged": 999,
+      "indirectAffected": 999
+    },
+    "stages": {
+      "linkSeconds": 0.1578546259261202,
+      "compileSeconds": 25.507089251845308,
+      "isolationSeconds": 29.47138539630234,
+      "regressionSeconds": 1.4494674333394937,
+      "verificationWallSeconds": 9.728169677776922
+    },
+    "retrievalPerAccepted": 0.0757435740713306,
+    "inferencePerAccepted": 11.752911685183385,
+    "secWithQueuePerAccepted": 35.97516381111173,
+    "queueSeconds": {
+      "n": 27,
+      "mean": 13.906874807409217,
+      "sampleSD": 16.941802086786627,
+      "min": 1.2999807950109243e-06,
+      "max": 54.48014670002158
+    },
+    "scopeChecked": 27,
+    "missing": 0,
+    "extra": 0
+  },
+  "cells": {
+    "1/cs": {
+      "assigned": 3,
+      "started": 3,
+      "first": 3,
+      "passed": 3,
+      "retries": 0,
+      "attempts": 3,
+      "failures": {},
+      "threads": 6,
+      "turns": 6,
+      "missingTokenReceipts": 0,
+      "tokens": {
+        "input_tokens": 142410,
+        "cached_input_tokens": 115200,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 250,
+        "reasoning_output_tokens": 0
+      },
+      "tokenPerAccepted": 47553.333333333336,
+      "costsPerAccepted": {
+        "observed": 0.022813333333333335,
+        "cold": 0.09577333333333334,
+        "equal": 0.008221333333333332
+      },
+      "observedDoubleOutputPerAccepted": 0.023646666666666667,
+      "totalCosts": {
+        "observed": 0.06844,
+        "cold": 0.28732,
+        "equal": 0.024664
+      },
+      "secPerAccepted": 12.241236666654004,
+      "allTrialSeconds": {
+        "n": 3,
+        "mean": 12.241236666654004,
+        "sampleSD": 1.1049865529671832,
+        "min": 11.511726999975508,
+        "max": 13.512554799992358
+      },
+      "allTrialTokens": {
+        "n": 3,
+        "mean": 47553.333333333336,
+        "sampleSD": 2.0816659994661326,
+        "min": 47551,
+        "max": 47555
+      },
+      "inferenceSeconds": {
+        "n": 6,
+        "mean": 5.400418583332794,
+        "sampleSD": 0.7598480699961049,
+        "min": 4.466124699974898,
+        "max": 6.566951399989193
+      },
+      "retrievals": 3,
+      "retrievalSeconds": {
+        "n": 3,
+        "mean": 0.10117463332911332,
+        "sampleSD": 0.052919392061395086,
+        "min": 0.06470049999188632,
+        "max": 0.16186979998019524
+      },
+      "rgSeconds": {
+        "n": 3,
+        "mean": 0.10045686667823854,
+        "sampleSD": 0.05280465787976884,
+        "min": 0.06398790000821464,
+        "max": 0.16100970000843517
+      },
+      "sourceBytes": {
+        "n": 3,
+        "mean": 377,
+        "sampleSD": 0.0,
+        "min": 377,
+        "max": 377
+      },
+      "contractBytes": {
+        "n": 3,
+        "mean": 0,
+        "sampleSD": 0.0,
+        "min": 0,
+        "max": 0
+      },
+      "indexBytes": {
+        "n": 3,
+        "mean": 0,
+        "sampleSD": 0.0,
+        "min": 0,
+        "max": 0
+      },
+      "responseBytes": {
+        "n": 3,
+        "mean": 567,
+        "sampleSD": 0.0,
+        "min": 567,
+        "max": 567
+      },
+      "rootCount": {
+        "n": 3,
+        "mean": 1,
+        "sampleSD": 0.0,
+        "min": 1,
+        "max": 1
+      },
+      "instructionsBytes": 2736,
+      "requiredTextBytes": 4146,
+      "changedAssertions": 237,
+      "regressionAssertions": 711,
+      "applications": {
+        "requestedDirect": 3,
+        "compiled": 3,
+        "approved": 3,
+        "archived": 9,
+        "policyEdits": 3,
+        "directChanged": 3,
+        "indirectAffected": 3
+      },
+      "stages": {
+        "linkSeconds": 0.0015936333414477606,
+        "compileSeconds": 0.5859734333353117,
+        "isolationSeconds": 0.34251826665907475,
+        "regressionSeconds": 1.1400636000131879,
+        "verificationWallSeconds": 0.93420393334236
+      },
+      "retrievalPerAccepted": 0.10117463332911332,
+      "inferencePerAccepted": 10.800837166665588,
+      "secWithQueuePerAccepted": 19.95570356665606,
+      "queueSeconds": {
+        "n": 3,
+        "mean": 7.714466900002056,
+        "sampleSD": 13.361846199247545,
+        "min": 1.2999807950109243e-06,
+        "max": 23.14339790001395
+      },
+      "scopeChecked": 3,
+      "missing": 0,
+      "extra": 0
+    },
+    "1/air": {
+      "assigned": 3,
+      "started": 3,
+      "first": 3,
+      "passed": 3,
+      "retries": 0,
+      "attempts": 3,
+      "failures": {},
+      "threads": 6,
+      "turns": 6,
+      "missingTokenReceipts": 0,
+      "tokens": {
+        "input_tokens": 142251,
+        "cached_input_tokens": 138240,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 672,
+        "reasoning_output_tokens": 348
+      },
+      "tokenPerAccepted": 47641.0,
+      "costsPerAccepted": {
+        "observed": 0.009522000000000001,
+        "cold": 0.097074,
+        "equal": 0.009522000000000001
+      },
+      "observedDoubleOutputPerAccepted": 0.011762,
+      "totalCosts": {
+        "observed": 0.028566,
+        "cold": 0.291222,
+        "equal": 0.028566
+      },
+      "secPerAccepted": 15.251567366659097,
+      "allTrialSeconds": {
+        "n": 3,
+        "mean": 15.251567366659097,
+        "sampleSD": 3.570253909785397,
+        "min": 13.070159799972316,
+        "max": 19.371761000016704
+      },
+      "allTrialTokens": {
+        "n": 3,
+        "mean": 47641,
+        "sampleSD": 112.60106571431729,
+        "min": 47574,
+        "max": 47771
+      },
+      "inferenceSeconds": {
+        "n": 6,
+        "mean": 6.869661083338239,
+        "sampleSD": 2.9928083988183793,
+        "min": 4.214441400021315,
+        "max": 12.39838579998468
+      },
+      "retrievals": 3,
+      "retrievalSeconds": {
+        "n": 3,
+        "mean": 0.12971116665479107,
+        "sampleSD": 0.054732925099651185,
+        "min": 0.07631839998066425,
+        "max": 0.1856924000021536
+      },
+      "rgSeconds": {
+        "n": 3,
+        "mean": 0.12811479998830086,
+        "sampleSD": 0.053607074141166236,
+        "min": 0.07544600000255741,
+        "max": 0.18261329998495057
+      },
+      "sourceBytes": {
+        "n": 3,
+        "mean": 2683,
+        "sampleSD": 0.0,
+        "min": 2683,
+        "max": 2683
+      },
+      "contractBytes": {
+        "n": 3,
+        "mean": 0,
+        "sampleSD": 0.0,
+        "min": 0,
+        "max": 0
+      },
+      "indexBytes": {
+        "n": 3,
+        "mean": 0,
+        "sampleSD": 0.0,
+        "min": 0,
+        "max": 0
+      },
+      "responseBytes": {
+        "n": 3,
+        "mean": 282,
+        "sampleSD": 0.0,
+        "min": 282,
+        "max": 282
+      },
+      "rootCount": {
+        "n": 3,
+        "mean": 1,
+        "sampleSD": 0.0,
+        "min": 1,
+        "max": 1
+      },
+      "instructionsBytes": 2814,
+      "requiredTextBytes": 4146,
+      "changedAssertions": 237,
+      "regressionAssertions": 711,
+      "applications": {
+        "requestedDirect": 3,
+        "compiled": 3,
+        "approved": 3,
+        "archived": 9,
+        "policyEdits": 3,
+        "directChanged": 3,
+        "indirectAffected": 3
+      },
+      "stages": {
+        "linkSeconds": 0.002602399996249005,
+        "compileSeconds": 0.329970633329746,
+        "isolationSeconds": 0.488051066660167,
+        "regressionSeconds": 1.5804945333414555,
+        "verificationWallSeconds": 0.8249316666721521
+      },
+      "retrievalPerAccepted": 0.12971116665479107,
+      "inferencePerAccepted": 13.739322166676478,
+      "secWithQueuePerAccepted": 25.735088133330766,
+      "queueSeconds": {
+        "n": 3,
+        "mean": 10.483520766671669,
+        "sampleSD": 14.890118035437565,
+        "min": 0.4705794000183232,
+        "max": 27.594592599984026
+      },
+      "scopeChecked": 3,
+      "missing": 0,
+      "extra": 0
+    },
+    "1/index": {
+      "assigned": 3,
+      "started": 3,
+      "first": 3,
+      "passed": 3,
+      "retries": 0,
+      "attempts": 3,
+      "failures": {},
+      "threads": 6,
+      "turns": 6,
+      "missingTokenReceipts": 0,
+      "tokens": {
+        "input_tokens": 142266,
+        "cached_input_tokens": 138240,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 439,
+        "reasoning_output_tokens": 122
+      },
+      "tokenPerAccepted": 47568.333333333336,
+      "costsPerAccepted": {
+        "observed": 0.008755333333333334,
+        "cold": 0.09630733333333334,
+        "equal": 0.008755333333333334
+      },
+      "observedDoubleOutputPerAccepted": 0.010218666666666666,
+      "totalCosts": {
+        "observed": 0.026266,
+        "cold": 0.288922,
+        "equal": 0.026266
+      },
+      "secPerAccepted": 13.008151133341016,
+      "allTrialSeconds": {
+        "n": 3,
+        "mean": 13.008151133341016,
+        "sampleSD": 0.9518605521851005,
+        "min": 12.011373400018783,
+        "max": 13.907618699973682
+      },
+      "allTrialTokens": {
+        "n": 3,
+        "mean": 47568.333333333336,
+        "sampleSD": 59.18051481132395,
+        "min": 47522,
+        "max": 47635
+      },
+      "inferenceSeconds": {
+        "n": 6,
+        "mean": 5.923444533327711,
+        "sampleSD": 1.2178960965902481,
+        "min": 4.641345099982573,
+        "max": 8.140359499986516
+      },
+      "retrievals": 3,
+      "retrievalSeconds": {
+        "n": 3,
+        "mean": 0.0027687000013732663,
+        "sampleSD": 0.0012433474658975641,
+        "min": 0.0015471999940928072,
+        "max": 0.004032800003187731
+      },
+      "rgSeconds": {
+        "n": 0,
+        "mean": null,
+        "sampleSD": null,
+        "min": null,
+        "max": null
+      },
+      "sourceBytes": {
+        "n": 3,
+        "mean": 2683,
+        "sampleSD": 0.0,
+        "min": 2683,
+        "max": 2683
+      },
+      "contractBytes": {
+        "n": 3,
+        "mean": 0,
+        "sampleSD": 0.0,
+        "min": 0,
+        "max": 0
+      },
+      "indexBytes": {
+        "n": 3,
+        "mean": 30295,
+        "sampleSD": 0.0,
+        "min": 30295,
+        "max": 30295
+      },
+      "responseBytes": {
+        "n": 3,
+        "mean": 282,
+        "sampleSD": 0.0,
+        "min": 282,
+        "max": 282
+      },
+      "rootCount": {
+        "n": 3,
+        "mean": 1,
+        "sampleSD": 0.0,
+        "min": 1,
+        "max": 1
+      },
+      "instructionsBytes": 2838,
+      "requiredTextBytes": 4146,
+      "changedAssertions": 237,
+      "regressionAssertions": 711,
+      "applications": {
+        "requestedDirect": 3,
+        "compiled": 3,
+        "approved": 3,
+        "archived": 9,
+        "policyEdits": 3,
+        "directChanged": 3,
+        "indirectAffected": 3
+      },
+      "stages": {
+        "linkSeconds": 0.004870466664821531,
+        "compileSeconds": 0.27540883334586397,
+        "isolationSeconds": 0.3963172000076156,
+        "regressionSeconds": 1.335398133349372,
+        "verificationWallSeconds": 0.6804139333350273
+      },
+      "retrievalPerAccepted": 0.0027687000013732663,
+      "inferencePerAccepted": 11.846889066655422,
+      "secWithQueuePerAccepted": 31.54176673333859,
+      "queueSeconds": {
+        "n": 3,
+        "mean": 18.533615599997574,
+        "sampleSD": 22.99733258689223,
+        "min": 0.5217665999953169,
+        "max": 44.4379801999894
+      },
+      "scopeChecked": 3,
+      "missing": 0,
+      "extra": 0
+    },
+    "10/cs": {
+      "assigned": 3,
+      "started": 3,
+      "first": 3,
+      "passed": 3,
+      "retries": 0,
+      "attempts": 3,
+      "failures": {},
+      "threads": 6,
+      "turns": 6,
+      "missingTokenReceipts": 0,
+      "tokens": {
+        "input_tokens": 142789,
+        "cached_input_tokens": 115200,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 256,
+        "reasoning_output_tokens": 0
+      },
+      "tokenPerAccepted": 47681.666666666664,
+      "costsPerAccepted": {
+        "observed": 0.023086,
+        "cold": 0.096046,
+        "equal": 0.008494
+      },
+      "observedDoubleOutputPerAccepted": 0.023939333333333337,
+      "totalCosts": {
+        "observed": 0.069258,
+        "cold": 0.288138,
+        "equal": 0.025481999999999998
+      },
+      "secPerAccepted": 13.732741133348705,
+      "allTrialSeconds": {
+        "n": 3,
+        "mean": 13.732741133348705,
+        "sampleSD": 1.8222607174006429,
+        "min": 11.906808300031116,
+        "max": 15.551307400019141
+      },
+      "allTrialTokens": {
+        "n": 3,
+        "mean": 47681.666666666664,
+        "sampleSD": 6.8068592855540455,
+        "min": 47674,
+        "max": 47687
+      },
+      "inferenceSeconds": {
+        "n": 6,
+        "mean": 4.7776748333417345,
+        "sampleSD": 0.8111057035891007,
+        "min": 3.5780317000171635,
+        "max": 5.753609400009736
+      },
+      "retrievals": 3,
+      "retrievalSeconds": {
+        "n": 3,
+        "mean": 0.1418973333396328,
+        "sampleSD": 0.06056271282544347,
+        "min": 0.07930159999523312,
+        "max": 0.20019840000895783
+      },
+      "rgSeconds": {
+        "n": 3,
+        "mean": 0.1408859666553326,
+        "sampleSD": 0.06050366480048398,
+        "min": 0.07827410000027157,
+        "max": 0.1990341999917291
+      },
+      "sourceBytes": {
+        "n": 3,
+        "mean": 377,
+        "sampleSD": 0.0,
+        "min": 377,
+        "max": 377
+      },
+      "contractBytes": {
+        "n": 3,
+        "mean": 0,
+        "sampleSD": 0.0,
+        "min": 0,
+        "max": 0
+      },
+      "indexBytes": {
+        "n": 3,
+        "mean": 0,
+        "sampleSD": 0.0,
+        "min": 0,
+        "max": 0
+      },
+      "responseBytes": {
+        "n": 3,
+        "mean": 784,
+        "sampleSD": 0.0,
+        "min": 784,
+        "max": 784
+      },
+      "rootCount": {
+        "n": 3,
+        "mean": 10,
+        "sampleSD": 0.0,
+        "min": 10,
+        "max": 10
+      },
+      "instructionsBytes": 2733,
+      "requiredTextBytes": 4140,
+      "changedAssertions": 2370,
+      "regressionAssertions": 711,
+      "applications": {
+        "requestedDirect": 30,
+        "compiled": 30,
+        "approved": 30,
+        "archived": 90,
+        "policyEdits": 3,
+        "directChanged": 30,
+        "indirectAffected": 30
+      },
+      "stages": {
+        "linkSeconds": 0.03302113333484158,
+        "compileSeconds": 9.86690436663533,
+        "isolationSeconds": 7.400600533330969,
+        "regressionSeconds": 1.6567643000065193,
+        "verificationWallSeconds": 3.459464733323936
+      },
+      "retrievalPerAccepted": 0.1418973333396328,
+      "inferencePerAccepted": 9.555349666683469,
+      "secWithQueuePerAccepted": 19.70920520001285,
+      "queueSeconds": {
+        "n": 3,
+        "mean": 5.976464066664145,
+        "sampleSD": 10.351536381985223,
+        "min": 1.500011421740055e-06,
+        "max": 17.929388699994888
+      },
+      "scopeChecked": 3,
+      "missing": 0,
+      "extra": 0
+    },
+    "10/air": {
+      "assigned": 3,
+      "started": 3,
+      "first": 3,
+      "passed": 3,
+      "retries": 0,
+      "attempts": 3,
+      "failures": {},
+      "threads": 6,
+      "turns": 6,
+      "missingTokenReceipts": 0,
+      "tokens": {
+        "input_tokens": 142644,
+        "cached_input_tokens": 138240,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 816,
+        "reasoning_output_tokens": 469
+      },
+      "tokenPerAccepted": 47820.0,
+      "costsPerAccepted": {
+        "observed": 0.010264,
+        "cold": 0.097816,
+        "equal": 0.010264
+      },
+      "observedDoubleOutputPerAccepted": 0.012984,
+      "totalCosts": {
+        "observed": 0.030792,
+        "cold": 0.293448,
+        "equal": 0.030792
+      },
+      "secPerAccepted": 16.68424656667048,
+      "allTrialSeconds": {
+        "n": 3,
+        "mean": 16.68424656667048,
+        "sampleSD": 1.140076524841707,
+        "min": 15.978517600015039,
+        "max": 17.999521799996728
+      },
+      "allTrialTokens": {
+        "n": 3,
+        "mean": 47820,
+        "sampleSD": 54.0277706369604,
+        "min": 47765,
+        "max": 47873
+      },
+      "inferenceSeconds": {
+        "n": 6,
+        "mean": 6.965788966665666,
+        "sampleSD": 2.93745257751615,
+        "min": 4.281834199995501,
+        "max": 10.489894899976207
+      },
+      "retrievals": 3,
+      "retrievalSeconds": {
+        "n": 3,
+        "mean": 0.13190603333835801,
+        "sampleSD": 0.08783744972067019,
+        "min": 0.0717622000083793,
+        "max": 0.23270600000978447
+      },
+      "rgSeconds": {
+        "n": 3,
+        "mean": 0.1308567333423222,
+        "sampleSD": 0.0877015862175509,
+        "min": 0.07105580001370981,
+        "max": 0.2315346999967005
+      },
+      "sourceBytes": {
+        "n": 3,
+        "mean": 2683,
+        "sampleSD": 0.0,
+        "min": 2683,
+        "max": 2683
+      },
+      "contractBytes": {
+        "n": 3,
+        "mean": 0,
+        "sampleSD": 0.0,
+        "min": 0,
+        "max": 0
+      },
+      "indexBytes": {
+        "n": 3,
+        "mean": 0,
+        "sampleSD": 0.0,
+        "min": 0,
+        "max": 0
+      },
+      "responseBytes": {
+        "n": 3,
+        "mean": 500,
+        "sampleSD": 0.0,
+        "min": 500,
+        "max": 500
+      },
+      "rootCount": {
+        "n": 3,
+        "mean": 10,
+        "sampleSD": 0.0,
+        "min": 10,
+        "max": 10
+      },
+      "instructionsBytes": 2811,
+      "requiredTextBytes": 4140,
+      "changedAssertions": 2370,
+      "regressionAssertions": 711,
+      "applications": {
+        "requestedDirect": 30,
+        "compiled": 30,
+        "approved": 30,
+        "archived": 90,
+        "policyEdits": 3,
+        "directChanged": 30,
+        "indirectAffected": 30
+      },
+      "stages": {
+        "linkSeconds": 0.05020526668522507,
+        "compileSeconds": 3.8676224333563973,
+        "isolationSeconds": 7.011226166650886,
+        "regressionSeconds": 1.3781377666552241,
+        "verificationWallSeconds": 2.126439333330685
+      },
+      "retrievalPerAccepted": 0.13190603333835801,
+      "inferencePerAccepted": 13.931577933331331,
+      "secWithQueuePerAccepted": 16.966363733343314,
+      "queueSeconds": {
+        "n": 3,
+        "mean": 0.28211716667283326,
+        "sampleSD": 0.48863797544317245,
+        "min": 1.700012944638729e-06,
+        "max": 0.8463476999895647
+      },
+      "scopeChecked": 3,
+      "missing": 0,
+      "extra": 0
+    },
+    "10/index": {
+      "assigned": 3,
+      "started": 3,
+      "first": 3,
+      "passed": 3,
+      "retries": 0,
+      "attempts": 3,
+      "failures": {},
+      "threads": 6,
+      "turns": 6,
+      "missingTokenReceipts": 0,
+      "tokens": {
+        "input_tokens": 142657,
+        "cached_input_tokens": 138240,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 715,
+        "reasoning_output_tokens": 372
+      },
+      "tokenPerAccepted": 47790.666666666664,
+      "costsPerAccepted": {
+        "observed": 0.009936,
+        "cold": 0.097488,
+        "equal": 0.009936
+      },
+      "observedDoubleOutputPerAccepted": 0.012319333333333333,
+      "totalCosts": {
+        "observed": 0.029808,
+        "cold": 0.292464,
+        "equal": 0.029808
+      },
+      "secPerAccepted": 16.050245133325614,
+      "allTrialSeconds": {
+        "n": 3,
+        "mean": 16.050245133325614,
+        "sampleSD": 2.970403156157617,
+        "min": 13.315236700000241,
+        "max": 19.210259199986467
+      },
+      "allTrialTokens": {
+        "n": 3,
+        "mean": 47790.666666666664,
+        "sampleSD": 112.14871079657284,
+        "min": 47682,
+        "max": 47906
+      },
+      "inferenceSeconds": {
+        "n": 6,
+        "mean": 6.572473950000131,
+        "sampleSD": 2.8179079373847937,
+        "min": 3.9907224999915343,
+        "max": 11.257688599987887
+      },
+      "retrievals": 3,
+      "retrievalSeconds": {
+        "n": 3,
+        "mean": 0.0022895999912483,
+        "sampleSD": 0.0006870605317279093,
+        "min": 0.0015374000067822635,
+        "max": 0.0028840999875683337
+      },
+      "rgSeconds": {
+        "n": 0,
+        "mean": null,
+        "sampleSD": null,
+        "min": null,
+        "max": null
+      },
+      "sourceBytes": {
+        "n": 3,
+        "mean": 2683,
+        "sampleSD": 0.0,
+        "min": 2683,
+        "max": 2683
+      },
+      "contractBytes": {
+        "n": 3,
+        "mean": 0,
+        "sampleSD": 0.0,
+        "min": 0,
+        "max": 0
+      },
+      "indexBytes": {
+        "n": 3,
+        "mean": 30295,
+        "sampleSD": 0.0,
+        "min": 30295,
+        "max": 30295
+      },
+      "responseBytes": {
+        "n": 3,
+        "mean": 500,
+        "sampleSD": 0.0,
+        "min": 500,
+        "max": 500
+      },
+      "rootCount": {
+        "n": 3,
+        "mean": 10,
+        "sampleSD": 0.0,
+        "min": 10,
+        "max": 10
+      },
+      "instructionsBytes": 2835,
+      "requiredTextBytes": 4140,
+      "changedAssertions": 2370,
+      "regressionAssertions": 711,
+      "applications": {
+        "requestedDirect": 30,
+        "compiled": 30,
+        "approved": 30,
+        "archived": 90,
+        "policyEdits": 3,
+        "directChanged": 30,
+        "indirectAffected": 30
+      },
+      "stages": {
+        "linkSeconds": 0.08192930002890837,
+        "compileSeconds": 4.265305966623903,
+        "isolationSeconds": 7.542295000050217,
+        "regressionSeconds": 1.5880166666659836,
+        "verificationWallSeconds": 2.3496048333181534
+      },
+      "retrievalPerAccepted": 0.0022895999912483,
+      "inferencePerAccepted": 13.144947900000261,
+      "secWithQueuePerAccepted": 28.40946399999666,
+      "queueSeconds": {
+        "n": 3,
+        "mean": 12.359218866671048,
+        "sampleSD": 18.671358542832433,
+        "min": 1.500011421740055e-06,
+        "max": 33.837747100013075
+      },
+      "scopeChecked": 3,
+      "missing": 0,
+      "extra": 0
+    },
+    "100/cs": {
+      "assigned": 3,
+      "started": 3,
+      "first": 3,
+      "passed": 3,
+      "retries": 0,
+      "attempts": 3,
+      "failures": {},
+      "threads": 6,
+      "turns": 6,
+      "missingTokenReceipts": 0,
+      "tokens": {
+        "input_tokens": 146564,
+        "cached_input_tokens": 138240,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 246,
+        "reasoning_output_tokens": 0
+      },
+      "tokenPerAccepted": 48936.666666666664,
+      "costsPerAccepted": {
+        "observed": 0.010977333333333334,
+        "cold": 0.09852933333333332,
+        "equal": 0.010977333333333334
+      },
+      "observedDoubleOutputPerAccepted": 0.011797333333333333,
+      "totalCosts": {
+        "observed": 0.032932,
+        "cold": 0.29558799999999996,
+        "equal": 0.032932
+      },
+      "secPerAccepted": 42.33857813332967,
+      "allTrialSeconds": {
+        "n": 3,
+        "mean": 42.33857813332967,
+        "sampleSD": 2.1362556422798,
+        "min": 39.87430769999628,
+        "max": 43.66619420002098
+      },
+      "allTrialTokens": {
+        "n": 3,
+        "mean": 48936.666666666664,
+        "sampleSD": 3.7859388972001824,
+        "min": 48934,
+        "max": 48941
+      },
+      "inferenceSeconds": {
+        "n": 6,
+        "mean": 5.057587599992985,
+        "sampleSD": 0.7189047256298207,
+        "min": 4.096869800006971,
+        "max": 5.982731600000989
+      },
+      "retrievals": 3,
+      "retrievalSeconds": {
+        "n": 3,
+        "mean": 0.10075303332026427,
+        "sampleSD": 0.024649100445612773,
+        "min": 0.07715489997644909,
+        "max": 0.12633339999592863
+      },
+      "rgSeconds": {
+        "n": 3,
+        "mean": 0.09994563333263311,
+        "sampleSD": 0.024545569288771482,
+        "min": 0.07652279999456368,
+        "max": 0.12547780000022613
+      },
+      "sourceBytes": {
+        "n": 3,
+        "mean": 379,
+        "sampleSD": 0.0,
+        "min": 379,
+        "max": 379
+      },
+      "contractBytes": {
+        "n": 3,
+        "mean": 0,
+        "sampleSD": 0.0,
+        "min": 0,
+        "max": 0
+      },
+      "indexBytes": {
+        "n": 3,
+        "mean": 0,
+        "sampleSD": 0.0,
+        "min": 0,
+        "max": 0
+      },
+      "responseBytes": {
+        "n": 3,
+        "mean": 2951,
+        "sampleSD": 0.0,
+        "min": 2951,
+        "max": 2951
+      },
+      "rootCount": {
+        "n": 3,
+        "mean": 100,
+        "sampleSD": 0.0,
+        "min": 100,
+        "max": 100
+      },
+      "instructionsBytes": 2742,
+      "requiredTextBytes": 4158,
+      "changedAssertions": 23700,
+      "regressionAssertions": 711,
+      "applications": {
+        "requestedDirect": 300,
+        "compiled": 300,
+        "approved": 300,
+        "archived": 900,
+        "policyEdits": 3,
+        "directChanged": 300,
+        "indirectAffected": 300
+      },
+      "stages": {
+        "linkSeconds": 0.25668786669848487,
+        "compileSeconds": 107.05546069997945,
+        "isolationSeconds": 78.40638096665498,
+        "regressionSeconds": 1.4843903666672607,
+        "verificationWallSeconds": 31.59731253333545
+      },
+      "retrievalPerAccepted": 0.10075303332026427,
+      "inferencePerAccepted": 10.11517519998597,
+      "secWithQueuePerAccepted": 54.40175276666802,
+      "queueSeconds": {
+        "n": 3,
+        "mean": 12.063174633338349,
+        "sampleSD": 19.351631936996018,
+        "min": 1.600012183189392e-06,
+        "max": 34.38419179999619
+      },
+      "scopeChecked": 3,
+      "missing": 0,
+      "extra": 0
+    },
+    "100/air": {
+      "assigned": 3,
+      "started": 3,
+      "first": 3,
+      "passed": 3,
+      "retries": 0,
+      "attempts": 3,
+      "failures": {},
+      "threads": 6,
+      "turns": 6,
+      "missingTokenReceipts": 0,
+      "tokens": {
+        "input_tokens": 146407,
+        "cached_input_tokens": 138240,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 299,
+        "reasoning_output_tokens": 45
+      },
+      "tokenPerAccepted": 48902.0,
+      "costsPerAccepted": {
+        "observed": 0.011049333333333333,
+        "cold": 0.09860133333333333,
+        "equal": 0.011049333333333333
+      },
+      "observedDoubleOutputPerAccepted": 0.012046000000000001,
+      "totalCosts": {
+        "observed": 0.033148,
+        "cold": 0.295804,
+        "equal": 0.033148
+      },
+      "secPerAccepted": 33.8905328999972,
+      "allTrialSeconds": {
+        "n": 3,
+        "mean": 33.8905328999972,
+        "sampleSD": 2.333510971225898,
+        "min": 31.31801750001614,
+        "max": 35.87097849996644
+      },
+      "allTrialTokens": {
+        "n": 3,
+        "mean": 48902,
+        "sampleSD": 27.730849247724095,
+        "min": 48885,
+        "max": 48934
+      },
+      "inferenceSeconds": {
+        "n": 6,
+        "mean": 5.047924683332288,
+        "sampleSD": 1.024012853557066,
+        "min": 4.132986199983861,
+        "max": 6.731288800016046
+      },
+      "retrievals": 3,
+      "retrievalSeconds": {
+        "n": 3,
+        "mean": 0.06929333333391696,
+        "sampleSD": 0.006120398566192973,
+        "min": 0.0637593999854289,
+        "max": 0.07586700000683777
+      },
+      "rgSeconds": {
+        "n": 3,
+        "mean": 0.0685392333349834,
+        "sampleSD": 0.0059804566998611815,
+        "min": 0.06309009998221882,
+        "max": 0.07493750000139698
+      },
+      "sourceBytes": {
+        "n": 3,
+        "mean": 2685,
+        "sampleSD": 0.0,
+        "min": 2685,
+        "max": 2685
+      },
+      "contractBytes": {
+        "n": 3,
+        "mean": 0,
+        "sampleSD": 0.0,
+        "min": 0,
+        "max": 0
+      },
+      "indexBytes": {
+        "n": 3,
+        "mean": 0,
+        "sampleSD": 0.0,
+        "min": 0,
+        "max": 0
+      },
+      "responseBytes": {
+        "n": 3,
+        "mean": 2664,
+        "sampleSD": 0.0,
+        "min": 2664,
+        "max": 2664
+      },
+      "rootCount": {
+        "n": 3,
+        "mean": 100,
+        "sampleSD": 0.0,
+        "min": 100,
+        "max": 100
+      },
+      "instructionsBytes": 2820,
+      "requiredTextBytes": 4158,
+      "changedAssertions": 23700,
+      "regressionAssertions": 711,
+      "applications": {
+        "requestedDirect": 300,
+        "compiled": 300,
+        "approved": 300,
+        "archived": 900,
+        "policyEdits": 3,
+        "directChanged": 300,
+        "indirectAffected": 300
+      },
+      "stages": {
+        "linkSeconds": 0.36776096665804897,
+        "compileSeconds": 52.787069399909036,
+        "isolationSeconds": 83.86682406661566,
+        "regressionSeconds": 1.3482995999899383,
+        "verificationWallSeconds": 23.250913500000024
+      },
+      "retrievalPerAccepted": 0.06929333333391696,
+      "inferencePerAccepted": 10.095849366664575,
+      "secWithQueuePerAccepted": 61.01543516666667,
+      "queueSeconds": {
+        "n": 3,
+        "mean": 27.124902266669476,
+        "sampleSD": 26.886638844003613,
+        "min": 0.7327489999879617,
+        "max": 54.48014670002158
+      },
+      "scopeChecked": 3,
+      "missing": 0,
+      "extra": 0
+    },
+    "100/index": {
+      "assigned": 3,
+      "started": 3,
+      "first": 3,
+      "passed": 3,
+      "retries": 0,
+      "attempts": 3,
+      "failures": {},
+      "threads": 6,
+      "turns": 6,
+      "missingTokenReceipts": 0,
+      "tokens": {
+        "input_tokens": 146424,
+        "cached_input_tokens": 138240,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 651,
+        "reasoning_output_tokens": 339
+      },
+      "tokenPerAccepted": 49025.0,
+      "costsPerAccepted": {
+        "observed": 0.012234,
+        "cold": 0.099786,
+        "equal": 0.012234
+      },
+      "observedDoubleOutputPerAccepted": 0.014404,
+      "totalCosts": {
+        "observed": 0.036702,
+        "cold": 0.299358,
+        "equal": 0.036702
+      },
+      "secPerAccepted": 35.4173019999968,
+      "allTrialSeconds": {
+        "n": 3,
+        "mean": 35.4173019999968,
+        "sampleSD": 2.8585830234553127,
+        "min": 32.41983319999417,
+        "max": 38.11306709999917
+      },
+      "allTrialTokens": {
+        "n": 3,
+        "mean": 49025,
+        "sampleSD": 93.34345183246653,
+        "min": 48922,
+        "max": 49104
+      },
+      "inferenceSeconds": {
+        "n": 6,
+        "mean": 6.273128349993688,
+        "sampleSD": 2.359053810513231,
+        "min": 3.877484500000719,
+        "max": 9.501010999985738
+      },
+      "retrievals": 3,
+      "retrievalSeconds": {
+        "n": 3,
+        "mean": 0.001898333333277454,
+        "sampleSD": 0.0007344785930143722,
+        "min": 0.0010511000000406057,
+        "max": 0.002355200005695224
+      },
+      "rgSeconds": {
+        "n": 0,
+        "mean": null,
+        "sampleSD": null,
+        "min": null,
+        "max": null
+      },
+      "sourceBytes": {
+        "n": 3,
+        "mean": 2685,
+        "sampleSD": 0.0,
+        "min": 2685,
+        "max": 2685
+      },
+      "contractBytes": {
+        "n": 3,
+        "mean": 0,
+        "sampleSD": 0.0,
+        "min": 0,
+        "max": 0
+      },
+      "indexBytes": {
+        "n": 3,
+        "mean": 30295,
+        "sampleSD": 0.0,
+        "min": 30295,
+        "max": 30295
+      },
+      "responseBytes": {
+        "n": 3,
+        "mean": 2664,
+        "sampleSD": 0.0,
+        "min": 2664,
+        "max": 2664
+      },
+      "rootCount": {
+        "n": 3,
+        "mean": 100,
+        "sampleSD": 0.0,
+        "min": 100,
+        "max": 100
+      },
+      "instructionsBytes": 2844,
+      "requiredTextBytes": 4158,
+      "changedAssertions": 23700,
+      "regressionAssertions": 711,
+      "applications": {
+        "requestedDirect": 300,
+        "compiled": 300,
+        "approved": 300,
+        "archived": 900,
+        "policyEdits": 3,
+        "directChanged": 300,
+        "indirectAffected": 300
+      },
+      "stages": {
+        "linkSeconds": 0.6220205999270547,
+        "compileSeconds": 50.530087500092726,
+        "isolationSeconds": 79.7882553000915,
+        "regressionSeconds": 1.533641933366501,
+        "verificationWallSeconds": 22.330242633334517
+      },
+      "retrievalPerAccepted": 0.001898333333277454,
+      "inferencePerAccepted": 12.546256699987376,
+      "secWithQueuePerAccepted": 66.04169499999261,
+      "queueSeconds": {
+        "n": 3,
+        "mean": 30.62439299999581,
+        "sampleSD": 8.878267683878537,
+        "min": 21.003767499991227,
+        "max": 38.50167669999064
+      },
+      "scopeChecked": 3,
+      "missing": 0,
+      "extra": 0
+    }
+  },
+  "growth": {
+    "cs": {
+      "10": {
+        "secPerAccepted": 1.1218426297367214,
+        "tokenPerAccepted": 1.0026987242394503,
+        "costRatios": {
+          "observed": 1.0119520748100526,
+          "cold": 1.0028469998607825,
+          "equal": 1.0331657476483946
+        }
+      },
+      "100": {
+        "secPerAccepted": 3.4586847135030854,
+        "tokenPerAccepted": 1.0290901443992708,
+        "costRatios": {
+          "observed": 0.48118059614260666,
+          "cold": 1.0287762773214533,
+          "equal": 1.3352254297761923
+        }
+      }
+    },
+    "air": {
+      "10": {
+        "secPerAccepted": 1.093936522428725,
+        "tokenPerAccepted": 1.0037572678994984,
+        "costRatios": {
+          "observed": 1.0779248057130855,
+          "cold": 1.0076436532954243,
+          "equal": 1.0779248057130855
+        }
+      },
+      "100": {
+        "secPerAccepted": 2.2221016427520803,
+        "tokenPerAccepted": 1.0264687978841753,
+        "costRatios": {
+          "observed": 1.160400476090457,
+          "cold": 1.0157337014373915,
+          "equal": 1.160400476090457
+        }
+      }
+    },
+    "index": {
+      "10": {
+        "secPerAccepted": 1.233860597774533,
+        "tokenPerAccepted": 1.0046739777863423,
+        "costRatios": {
+          "observed": 1.1348511383537654,
+          "cold": 1.0122593641190356,
+          "equal": 1.1348511383537654
+        }
+      },
+      "100": {
+        "secPerAccepted": 2.722700684897425,
+        "tokenPerAccepted": 1.0306226130829332,
+        "costRatios": {
+          "observed": 1.3973197289271302,
+          "cold": 1.0361204754224322,
+          "equal": 1.3973197289271302
+        }
+      }
+    }
+  },
+  "breaksEven": {
+    "1/cs": {
+      "allSecondsSaved": -0.7669144666870125,
+      "lookupSecondsSaved": 0.09840593332774006,
+      "editsTime": null,
+      "editsLookup": 1,
+      "estimates": {
+        "observed": {
+          "delta": -0.014058000000000001,
+          "edits": {
+            "30": 1,
+            "60": 1,
+            "120": 1
+          }
+        },
+        "cold": {
+          "delta": 0.0005340000000000067,
+          "edits": {
+            "30": null,
+            "60": null,
+            "120": null
+          }
+        },
+        "equal": {
+          "delta": 0.0005340000000000015,
+          "edits": {
+            "30": null,
+            "60": null,
+            "120": null
+          }
+        }
+      }
+    },
+    "1/air": {
+      "allSecondsSaved": 2.243416233318081,
+      "lookupSecondsSaved": 0.1269424666534178,
+      "editsTime": 1,
+      "editsLookup": 1,
+      "estimates": {
+        "observed": {
+          "delta": -0.0007666666666666672,
+          "edits": {
+            "30": 1,
+            "60": 2,
+            "120": 3
+          }
+        },
+        "cold": {
+          "delta": -0.0007666666666666516,
+          "edits": {
+            "30": 1,
+            "60": 2,
+            "120": 3
+          }
+        },
+        "equal": {
+          "delta": -0.0007666666666666672,
+          "edits": {
+            "30": 1,
+            "60": 2,
+            "120": 3
+          }
+        }
+      }
+    },
+    "10/cs": {
+      "allSecondsSaved": -2.3175039999769087,
+      "lookupSecondsSaved": 0.1396077333483845,
+      "editsTime": null,
+      "editsLookup": 1,
+      "estimates": {
+        "observed": {
+          "delta": -0.013149999999999998,
+          "edits": {
+            "30": 1,
+            "60": 1,
+            "120": 1
+          }
+        },
+        "cold": {
+          "delta": 0.0014419999999999988,
+          "edits": {
+            "30": null,
+            "60": null,
+            "120": null
+          }
+        },
+        "equal": {
+          "delta": 0.0014420000000000006,
+          "edits": {
+            "30": null,
+            "60": null,
+            "120": null
+          }
+        }
+      }
+    },
+    "10/air": {
+      "allSecondsSaved": 0.6340014333448671,
+      "lookupSecondsSaved": 0.1296164333471097,
+      "editsTime": 1,
+      "editsLookup": 1,
+      "estimates": {
+        "observed": {
+          "delta": -0.00032800000000000017,
+          "edits": {
+            "30": 2,
+            "60": 3,
+            "120": 6
+          }
+        },
+        "cold": {
+          "delta": -0.00032799999999999496,
+          "edits": {
+            "30": 2,
+            "60": 3,
+            "120": 6
+          }
+        },
+        "equal": {
+          "delta": -0.00032800000000000017,
+          "edits": {
+            "30": 2,
+            "60": 3,
+            "120": 6
+          }
+        }
+      }
+    },
+    "100/cs": {
+      "allSecondsSaved": 6.921276133332867,
+      "lookupSecondsSaved": 0.09885469998698682,
+      "editsTime": 1,
+      "editsLookup": 1,
+      "estimates": {
+        "observed": {
+          "delta": 0.0012566666666666663,
+          "edits": {
+            "30": null,
+            "60": null,
+            "120": null
+          }
+        },
+        "cold": {
+          "delta": 0.0012566666666666837,
+          "edits": {
+            "30": null,
+            "60": null,
+            "120": null
+          }
+        },
+        "equal": {
+          "delta": 0.0012566666666666663,
+          "edits": {
+            "30": null,
+            "60": null,
+            "120": null
+          }
+        }
+      }
+    },
+    "100/air": {
+      "allSecondsSaved": -1.5267690999996049,
+      "lookupSecondsSaved": 0.06739500000063951,
+      "editsTime": null,
+      "editsLookup": 1,
+      "estimates": {
+        "observed": {
+          "delta": 0.0011846666666666672,
+          "edits": {
+            "30": null,
+            "60": null,
+            "120": null
+          }
+        },
+        "cold": {
+          "delta": 0.0011846666666666672,
+          "edits": {
+            "30": null,
+            "60": null,
+            "120": null
+          }
+        },
+        "equal": {
+          "delta": 0.0011846666666666672,
+          "edits": {
+            "30": null,
+            "60": null,
+            "120": null
+          }
+        }
+      }
+    }
+  }
+}

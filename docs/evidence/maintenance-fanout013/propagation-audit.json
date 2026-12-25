@@ -1,0 +1,229 @@
+{
+  "frozenInputs": 1091,
+  "frozenBaselineImages": 240,
+  "totals": {
+    "consumerModules": 999,
+    "observedIndirectModules": 999,
+    "issuedRows": 2997,
+    "changedConsumerResults": 8991,
+    "changedOutputResults": 8991
+  },
+  "trials": [
+    {
+      "trial": "s1-r1-cs",
+      "consumerModules": 1,
+      "observedIndirectModules": 1,
+      "issuedRows": 3,
+      "changedConsumerResults": 9,
+      "changedOutputResults": 9
+    },
+    {
+      "trial": "s1-r1-air",
+      "consumerModules": 1,
+      "observedIndirectModules": 1,
+      "issuedRows": 3,
+      "changedConsumerResults": 9,
+      "changedOutputResults": 9
+    },
+    {
+      "trial": "s1-r1-index",
+      "consumerModules": 1,
+      "observedIndirectModules": 1,
+      "issuedRows": 3,
+      "changedConsumerResults": 9,
+      "changedOutputResults": 9
+    },
+    {
+      "trial": "s10-r1-air",
+      "consumerModules": 10,
+      "observedIndirectModules": 10,
+      "issuedRows": 30,
+      "changedConsumerResults": 90,
+      "changedOutputResults": 90
+    },
+    {
+      "trial": "s10-r1-index",
+      "consumerModules": 10,
+      "observedIndirectModules": 10,
+      "issuedRows": 30,
+      "changedConsumerResults": 90,
+      "changedOutputResults": 90
+    },
+    {
+      "trial": "s10-r1-cs",
+      "consumerModules": 10,
+      "observedIndirectModules": 10,
+      "issuedRows": 30,
+      "changedConsumerResults": 90,
+      "changedOutputResults": 90
+    },
+    {
+      "trial": "s100-r1-index",
+      "consumerModules": 100,
+      "observedIndirectModules": 100,
+      "issuedRows": 300,
+      "changedConsumerResults": 900,
+      "changedOutputResults": 900
+    },
+    {
+      "trial": "s100-r1-cs",
+      "consumerModules": 100,
+      "observedIndirectModules": 100,
+      "issuedRows": 300,
+      "changedConsumerResults": 900,
+      "changedOutputResults": 900
+    },
+    {
+      "trial": "s100-r1-air",
+      "consumerModules": 100,
+      "observedIndirectModules": 100,
+      "issuedRows": 300,
+      "changedConsumerResults": 900,
+      "changedOutputResults": 900
+    },
+    {
+      "trial": "s10-r2-index",
+      "consumerModules": 10,
+      "observedIndirectModules": 10,
+      "issuedRows": 30,
+      "changedConsumerResults": 90,
+      "changedOutputResults": 90
+    },
+    {
+      "trial": "s10-r2-cs",
+      "consumerModules": 10,
+      "observedIndirectModules": 10,
+      "issuedRows": 30,
+      "changedConsumerResults": 90,
+      "changedOutputResults": 90
+    },
+    {
+      "trial": "s10-r2-air",
+      "consumerModules": 10,
+      "observedIndirectModules": 10,
+      "issuedRows": 30,
+      "changedConsumerResults": 90,
+      "changedOutputResults": 90
+    },
+    {
+      "trial": "s100-r2-cs",
+      "consumerModules": 100,
+      "observedIndirectModules": 100,
+      "issuedRows": 300,
+      "changedConsumerResults": 900,
+      "changedOutputResults": 900
+    },
+    {
+      "trial": "s100-r2-air",
+      "consumerModules": 100,
+      "observedIndirectModules": 100,
+      "issuedRows": 300,
+      "changedConsumerResults": 900,
+      "changedOutputResults": 900
+    },
+    {
+      "trial": "s100-r2-index",
+      "consumerModules": 100,
+      "observedIndirectModules": 100,
+      "issuedRows": 300,
+      "changedConsumerResults": 900,
+      "changedOutputResults": 900
+    },
+    {
+      "trial": "s1-r2-air",
+      "consumerModules": 1,
+      "observedIndirectModules": 1,
+      "issuedRows": 3,
+      "changedConsumerResults": 9,
+      "changedOutputResults": 9
+    },
+    {
+      "trial": "s1-r2-index",
+      "consumerModules": 1,
+      "observedIndirectModules": 1,
+      "issuedRows": 3,
+      "changedConsumerResults": 9,
+      "changedOutputResults": 9
+    },
+    {
+      "trial": "s1-r2-cs",
+      "consumerModules": 1,
+      "observedIndirectModules": 1,
+      "issuedRows": 3,
+      "changedConsumerResults": 9,
+      "changedOutputResults": 9
+    },
+    {
+      "trial": "s100-r3-air",
+      "consumerModules": 100,
+      "observedIndirectModules": 100,
+      "issuedRows": 300,
+      "changedConsumerResults": 900,
+      "changedOutputResults": 900
+    },
+    {
+      "trial": "s100-r3-index",
+      "consumerModules": 100,
+      "observedIndirectModules": 100,
+      "issuedRows": 300,
+      "changedConsumerResults": 900,
+      "changedOutputResults": 900
+    },
+    {
+      "trial": "s100-r3-cs",
+      "consumerModules": 100,
+      "observedIndirectModules": 100,
+      "issuedRows": 300,
+      "changedConsumerResults": 900,
+      "changedOutputResults": 900
+    },
+    {
+      "trial": "s1-r3-index",
+      "consumerModules": 1,
+      "observedIndirectModules": 1,
+      "issuedRows": 3,
+      "changedConsumerResults": 9,
+      "changedOutputResults": 9
+    },
+    {
+      "trial": "s1-r3-cs",
+      "consumerModules": 1,
+      "observedIndirectModules": 1,
+      "issuedRows": 3,
+      "changedConsumerResults": 9,
+      "changedOutputResults": 9
+    },
+    {
+      "trial": "s1-r3-air",
+      "consumerModules": 1,
+      "observedIndirectModules": 1,
+      "issuedRows": 3,
+      "changedConsumerResults": 9,
+      "changedOutputResults": 9
+    },
+    {
+      "trial": "s10-r3-cs",
+      "consumerModules": 10,
+      "observedIndirectModules": 10,
+      "issuedRows": 30,
+      "changedConsumerResults": 90,
+      "changedOutputResults": 90
+    },
+    {
+      "trial": "s10-r3-air",
+      "consumerModules": 10,
+      "observedIndirectModules": 10,
+      "issuedRows": 30,
+      "changedConsumerResults": 90,
+      "changedOutputResults": 90
+    },
+    {
+      "trial": "s10-r3-index",
+      "consumerModules": 10,
+      "observedIndirectModules": 10,
+      "issuedRows": 30,
+      "changedConsumerResults": 90,
+      "changedOutputResults": 90
+    }
+  ]
+}

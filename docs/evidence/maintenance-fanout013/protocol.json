@@ -1,0 +1,53 @@
+{
+  "revision": "5e63114633ea952fa8fb67daf861919da3b571aa",
+  "model": "gpt-6.2-sol",
+  "flags": [
+    "exec",
+    "--model",
+    "gpt-6.2-sol",
+    "-c",
+    "forced_login_method=\"chatgpt\"",
+    "-c",
+    "model_provider=\"openai\"",
+    "-c",
+    "model_reasoning_effort=\"low\"",
+    "-c",
+    "web_search=\"disabled\"",
+    "-c",
+    "hide_agent_reasoning=true",
+    "-c",
+    "project_doc_max_bytes=0",
+    "--disable",
+    "memories",
+    "--disable",
+    "shell_tool",
+    "--disable",
+    "plugins",
+    "--disable",
+    "multi_agent_v2",
+    "--ephemeral",
+    "--sandbox",
+    "read-only",
+    "--ignore-user-config",
+    "--ignore-rules",
+    "--skip-git-repo-check",
+    "--color",
+    "never",
+    "--json"
+  ],
+  "startedAt": "2026-12-25T17:39:47.507368+00:00",
+  "software": [
+    "codex-cli 0.168.0",
+    "10.0.405",
+    "ripgrep 16.0.0 (rev 669cb4c755)\n\nfeatures:+pcre2\nsimd(compile):+SSE2,-SSSE3,-AVX2\nsimd(runtime):+SSE2,+SSSE3,+AVX2\n\nPCRE2 10.45 is available (JIT is available)",
+    "6.18.58.1-microsoft-standard-WSL2"
+  ],
+  "workers": 3,
+  "compilers": 6,
+  "scripts": {
+    "scripts\\experiments\\maintenance-fanout\\baseline.py": "e745593cb303a4540a0b689bdc61a7560361ab60fce36d8d8e81038098e92960",
+    "scripts\\experiments\\maintenance-fanout\\fixture.py": "8da97f8d87c982886d9c0244d5312616557d2a5ef66c96d6da3f96b49d5fcdeb",
+    "scripts\\experiments\\maintenance-fanout\\study.py": "33c4c2128b2aa00fb1194fd8df5ac553279cf097395ee76be3ce63a352d5e90e",
+    "scripts\\experiments\\maintenance-fanout\\workspace.py": "7c4f5216029b816b560f0b08f4b2ea4634651716a911f3751036f2fbbb4e2263"
+  }
+}
