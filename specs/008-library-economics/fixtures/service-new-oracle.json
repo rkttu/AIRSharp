@@ -1,0 +1,691 @@
+[
+  {
+    "caseId": "case_1",
+    "function": "evaluate",
+    "arguments": [
+      -2147483648,
+      false,
+      false
+    ],
+    "expected": {
+      "value": 0
+    },
+    "unchanged": true
+  },
+  {
+    "caseId": "case_2",
+    "function": "evaluate",
+    "arguments": [
+      -1,
+      true,
+      true
+    ],
+    "expected": {
+      "value": 0
+    },
+    "unchanged": true
+  },
+  {
+    "caseId": "case_3",
+    "function": "evaluate",
+    "arguments": [
+      0,
+      false,
+      false
+    ],
+    "expected": {
+      "value": 0
+    },
+    "unchanged": true
+  },
+  {
+    "caseId": "case_4",
+    "function": "evaluate",
+    "arguments": [
+      0,
+      false,
+      true
+    ],
+    "expected": {
+      "value": 0
+    },
+    "unchanged": true
+  },
+  {
+    "caseId": "case_5",
+    "function": "evaluate",
+    "arguments": [
+      0,
+      true,
+      false
+    ],
+    "expected": {
+      "value": 0
+    },
+    "unchanged": true
+  },
+  {
+    "caseId": "case_6",
+    "function": "evaluate",
+    "arguments": [
+      0,
+      true,
+      true
+    ],
+    "expected": {
+      "value": 0
+    },
+    "unchanged": true
+  },
+  {
+    "caseId": "case_7",
+    "function": "evaluate",
+    "arguments": [
+      1,
+      false,
+      false
+    ],
+    "expected": {
+      "value": 1101
+    },
+    "unchanged": true
+  },
+  {
+    "caseId": "case_8",
+    "function": "evaluate",
+    "arguments": [
+      1,
+      false,
+      true
+    ],
+    "expected": {
+      "value": 1101
+    },
+    "unchanged": true
+  },
+  {
+    "caseId": "case_9",
+    "function": "evaluate",
+    "arguments": [
+      1,
+      true,
+      false
+    ],
+    "expected": {
+      "value": 1101
+    },
+    "unchanged": true
+  },
+  {
+    "caseId": "case_10",
+    "function": "evaluate",
+    "arguments": [
+      1,
+      true,
+      true
+    ],
+    "expected": {
+      "value": 1101
+    },
+    "unchanged": true
+  },
+  {
+    "caseId": "case_11",
+    "function": "evaluate",
+    "arguments": [
+      30000,
+      false,
+      false
+    ],
+    "expected": {
+      "value": 31100
+    },
+    "unchanged": true
+  },
+  {
+    "caseId": "case_12",
+    "function": "evaluate",
+    "arguments": [
+      30000,
+      false,
+      true
+    ],
+    "expected": {
+      "value": 31100
+    },
+    "unchanged": true
+  },
+  {
+    "caseId": "case_13",
+    "function": "evaluate",
+    "arguments": [
+      30000,
+      true,
+      false
+    ],
+    "expected": {
+      "value": 31100
+    },
+    "unchanged": true
+  },
+  {
+    "caseId": "case_14",
+    "function": "evaluate",
+    "arguments": [
+      30000,
+      true,
+      true
+    ],
+    "expected": {
+      "value": 31100
+    },
+    "unchanged": true
+  },
+  {
+    "caseId": "case_15",
+    "function": "evaluate",
+    "arguments": [
+      30001,
+      false,
+      false
+    ],
+    "expected": {
+      "value": 30001
+    },
+    "unchanged": false
+  },
+  {
+    "caseId": "case_16",
+    "function": "evaluate",
+    "arguments": [
+      30001,
+      false,
+      true
+    ],
+    "expected": {
+      "value": 30001
+    },
+    "unchanged": false
+  },
+  {
+    "caseId": "case_17",
+    "function": "evaluate",
+    "arguments": [
+      30001,
+      true,
+      false
+    ],
+    "expected": {
+      "value": 30001
+    },
+    "unchanged": false
+  },
+  {
+    "caseId": "case_18",
+    "function": "evaluate",
+    "arguments": [
+      30001,
+      true,
+      true
+    ],
+    "expected": {
+      "value": 30001
+    },
+    "unchanged": false
+  },
+  {
+    "caseId": "case_19",
+    "function": "evaluate",
+    "arguments": [
+      32000,
+      false,
+      false
+    ],
+    "expected": {
+      "value": 32000
+    },
+    "unchanged": false
+  },
+  {
+    "caseId": "case_20",
+    "function": "evaluate",
+    "arguments": [
+      32000,
+      false,
+      true
+    ],
+    "expected": {
+      "value": 32000
+    },
+    "unchanged": false
+  },
+  {
+    "caseId": "case_21",
+    "function": "evaluate",
+    "arguments": [
+      32000,
+      true,
+      false
+    ],
+    "expected": {
+      "value": 32000
+    },
+    "unchanged": false
+  },
+  {
+    "caseId": "case_22",
+    "function": "evaluate",
+    "arguments": [
+      32000,
+      true,
+      true
+    ],
+    "expected": {
+      "value": 32000
+    },
+    "unchanged": false
+  },
+  {
+    "caseId": "case_23",
+    "function": "evaluate",
+    "arguments": [
+      32001,
+      false,
+      false
+    ],
+    "expected": {
+      "value": 32001
+    },
+    "unchanged": true
+  },
+  {
+    "caseId": "case_24",
+    "function": "evaluate",
+    "arguments": [
+      32001,
+      false,
+      true
+    ],
+    "expected": {
+      "value": 32001
+    },
+    "unchanged": true
+  },
+  {
+    "caseId": "case_25",
+    "function": "evaluate",
+    "arguments": [
+      32001,
+      true,
+      false
+    ],
+    "expected": {
+      "value": 32001
+    },
+    "unchanged": true
+  },
+  {
+    "caseId": "case_26",
+    "function": "evaluate",
+    "arguments": [
+      32001,
+      true,
+      true
+    ],
+    "expected": {
+      "value": 32001
+    },
+    "unchanged": true
+  },
+  {
+    "caseId": "case_27",
+    "function": "evaluate",
+    "arguments": [
+      39999,
+      false,
+      true
+    ],
+    "expected": {
+      "value": 39999
+    },
+    "unchanged": true
+  },
+  {
+    "caseId": "case_28",
+    "function": "evaluate",
+    "arguments": [
+      39999,
+      true,
+      true
+    ],
+    "expected": {
+      "value": 39999
+    },
+    "unchanged": true
+  },
+  {
+    "caseId": "case_29",
+    "function": "evaluate",
+    "arguments": [
+      40000,
+      false,
+      true
+    ],
+    "expected": {
+      "value": 38200
+    },
+    "unchanged": false
+  },
+  {
+    "caseId": "case_30",
+    "function": "evaluate",
+    "arguments": [
+      40000,
+      true,
+      true
+    ],
+    "expected": {
+      "value": 38200
+    },
+    "unchanged": false
+  },
+  {
+    "caseId": "case_31",
+    "function": "evaluate",
+    "arguments": [
+      41999,
+      false,
+      true
+    ],
+    "expected": {
+      "value": 40199
+    },
+    "unchanged": false
+  },
+  {
+    "caseId": "case_32",
+    "function": "evaluate",
+    "arguments": [
+      41999,
+      true,
+      true
+    ],
+    "expected": {
+      "value": 40199
+    },
+    "unchanged": false
+  },
+  {
+    "caseId": "case_33",
+    "function": "evaluate",
+    "arguments": [
+      42000,
+      false,
+      true
+    ],
+    "expected": {
+      "value": 40200
+    },
+    "unchanged": true
+  },
+  {
+    "caseId": "case_34",
+    "function": "evaluate",
+    "arguments": [
+      42000,
+      true,
+      true
+    ],
+    "expected": {
+      "value": 40200
+    },
+    "unchanged": true
+  },
+  {
+    "caseId": "case_35",
+    "function": "evaluate",
+    "arguments": [
+      59999,
+      false,
+      false
+    ],
+    "expected": {
+      "value": 59999
+    },
+    "unchanged": true
+  },
+  {
+    "caseId": "case_36",
+    "function": "evaluate",
+    "arguments": [
+      59999,
+      false,
+      true
+    ],
+    "expected": {
+      "value": 58199
+    },
+    "unchanged": true
+  },
+  {
+    "caseId": "case_37",
+    "function": "evaluate",
+    "arguments": [
+      59999,
+      true,
+      false
+    ],
+    "expected": {
+      "value": 59999
+    },
+    "unchanged": true
+  },
+  {
+    "caseId": "case_38",
+    "function": "evaluate",
+    "arguments": [
+      59999,
+      true,
+      true
+    ],
+    "expected": {
+      "value": 58199
+    },
+    "unchanged": true
+  },
+  {
+    "caseId": "case_39",
+    "function": "evaluate",
+    "arguments": [
+      60000,
+      false,
+      false
+    ],
+    "expected": {
+      "value": 60000
+    },
+    "unchanged": true
+  },
+  {
+    "caseId": "case_40",
+    "function": "evaluate",
+    "arguments": [
+      60000,
+      false,
+      true
+    ],
+    "expected": {
+      "value": 58200
+    },
+    "unchanged": true
+  },
+  {
+    "caseId": "case_41",
+    "function": "evaluate",
+    "arguments": [
+      60000,
+      true,
+      false
+    ],
+    "expected": {
+      "value": 54000
+    },
+    "unchanged": true
+  },
+  {
+    "caseId": "case_42",
+    "function": "evaluate",
+    "arguments": [
+      60000,
+      true,
+      true
+    ],
+    "expected": {
+      "value": 52200
+    },
+    "unchanged": true
+  },
+  {
+    "caseId": "case_43",
+    "function": "evaluate",
+    "arguments": [
+      99999,
+      false,
+      false
+    ],
+    "expected": {
+      "value": 99999
+    },
+    "unchanged": true
+  },
+  {
+    "caseId": "case_44",
+    "function": "evaluate",
+    "arguments": [
+      99999,
+      false,
+      true
+    ],
+    "expected": {
+      "value": 98199
+    },
+    "unchanged": true
+  },
+  {
+    "caseId": "case_45",
+    "function": "evaluate",
+    "arguments": [
+      99999,
+      true,
+      false
+    ],
+    "expected": {
+      "value": 93999
+    },
+    "unchanged": true
+  },
+  {
+    "caseId": "case_46",
+    "function": "evaluate",
+    "arguments": [
+      99999,
+      true,
+      true
+    ],
+    "expected": {
+      "value": 92199
+    },
+    "unchanged": true
+  },
+  {
+    "caseId": "case_47",
+    "function": "evaluate",
+    "arguments": [
+      100000,
+      false,
+      false
+    ],
+    "expected": {
+      "value": 100000
+    },
+    "unchanged": true
+  },
+  {
+    "caseId": "case_48",
+    "function": "evaluate",
+    "arguments": [
+      100000,
+      false,
+      true
+    ],
+    "expected": {
+      "value": 98200
+    },
+    "unchanged": true
+  },
+  {
+    "caseId": "case_49",
+    "function": "evaluate",
+    "arguments": [
+      100000,
+      true,
+      false
+    ],
+    "expected": {
+      "value": 88000
+    },
+    "unchanged": true
+  },
+  {
+    "caseId": "case_50",
+    "function": "evaluate",
+    "arguments": [
+      100000,
+      true,
+      true
+    ],
+    "expected": {
+      "value": 86200
+    },
+    "unchanged": true
+  },
+  {
+    "caseId": "case_51",
+    "function": "evaluate",
+    "arguments": [
+      2000000000,
+      true,
+      false
+    ],
+    "expected": {
+      "value": 1999988000
+    },
+    "unchanged": true
+  },
+  {
+    "caseId": "case_52",
+    "function": "evaluate",
+    "arguments": [
+      2000000001,
+      false,
+      false
+    ],
+    "expected": {
+      "failure": "overflow"
+    },
+    "unchanged": true
+  },
+  {
+    "caseId": "case_53",
+    "function": "evaluate",
+    "arguments": [
+      2147483647,
+      true,
+      true
+    ],
+    "expected": {
+      "failure": "overflow"
+    },
+    "unchanged": true
+  }
+]

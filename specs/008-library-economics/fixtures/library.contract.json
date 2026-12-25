@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "0.1",
+  "moduleId": "economy_study",
+  "functions": [
+    {
+      "id": "credit",
+      "name": "Credit",
+      "parameters": [
+        {
+          "id": "amount",
+          "type": "i32"
+        },
+        {
+          "id": "member",
+          "type": "bool"
+        }
+      ],
+      "returns": "i32",
+      "effects": [],
+      "allowedFailures": []
+    }
+  ]
+}

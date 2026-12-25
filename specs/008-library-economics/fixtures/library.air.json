@@ -1,0 +1,94 @@
+{
+  "schemaVersion": "0.1",
+  "moduleId": "economy_study",
+  "functions": [
+    {
+      "id": "credit",
+      "name": "Credit",
+      "parameters": [
+        {
+          "id": "amount",
+          "type": "i32"
+        },
+        {
+          "id": "member",
+          "type": "bool"
+        }
+      ],
+      "returns": "i32",
+      "effects": [],
+      "failures": [],
+      "body": {
+        "id": "n14",
+        "op": "if",
+        "condition": {
+          "id": "n12",
+          "op": "arg",
+          "parameter": "member"
+        },
+        "then": {
+          "id": "n11",
+          "op": "if",
+          "condition": {
+            "id": "n3",
+            "op": "le",
+            "left": {
+              "id": "n1",
+              "op": "const",
+              "type": "i32",
+              "value": 100000
+            },
+            "right": {
+              "id": "n2",
+              "op": "arg",
+              "parameter": "amount"
+            }
+          },
+          "then": {
+            "id": "n4",
+            "op": "const",
+            "type": "i32",
+            "value": 12000
+          },
+          "else": {
+            "id": "n10",
+            "op": "if",
+            "condition": {
+              "id": "n7",
+              "op": "le",
+              "left": {
+                "id": "n5",
+                "op": "const",
+                "type": "i32",
+                "value": 60000
+              },
+              "right": {
+                "id": "n6",
+                "op": "arg",
+                "parameter": "amount"
+              }
+            },
+            "then": {
+              "id": "n8",
+              "op": "const",
+              "type": "i32",
+              "value": 6000
+            },
+            "else": {
+              "id": "n9",
+              "op": "const",
+              "type": "i32",
+              "value": 0
+            }
+          }
+        },
+        "else": {
+          "id": "n13",
+          "op": "const",
+          "type": "i32",
+          "value": 0
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "dependencies": {
+    "net10.0": {
+      "Company.Study.Credits": {
+        "type": "Direct",
+        "requested": "[1.0.0, 1.0.0]",
+        "resolved": "1.0.0",
+        "contentHash": "5K+EQQrzYUm+4fNPUVespQBjGru8BgKUx9w+9HOUUn0B1cV1kAidMGKr8zULQocFN7U9YfXuXcatP5T6ys+Anw=="
+      }
+    }
+  }
+}
