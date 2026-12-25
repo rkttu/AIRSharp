@@ -1,0 +1,10 @@
+{
+  "stage-1/function-cases.json": "e2b55477afebf19d8f9bb45848d212376e4aeca248e0413e92d2f8ce7484a323",
+  "stage-1/host-cases.json": "22737d1202a86a68797105d031f06b0504e3d607a8f72b0fa349b3cb8878c45e",
+  "stage-2/function-cases.json": "32e1da4446e17a957b8d041286448b1d6a4af95491cbdebb22b490fb29c36d44",
+  "stage-2/host-cases.json": "f8825f913ca3abee8bb865ed56a36747611df6408650d4bb6c489de619fcf9f6",
+  "stage-3/function-cases.json": "e39a49beac2b37b77b76d65feb4647f977c6cfc40216996c70748c194f4ff9af",
+  "stage-3/host-cases.json": "a53a7c55943b0d21d2176dd9193e764215747079e5e834e0dc40a3b931248842",
+  "stage-4/function-cases.json": "5796a261c47ead4950b8ea579ba6b82258db12a9ba7413c1877727525b37f9a2",
+  "stage-4/host-cases.json": "9d367707c8fa57f44364300134f59e650de0864e5d72fdf4db80bd7372eb721b"
+}
