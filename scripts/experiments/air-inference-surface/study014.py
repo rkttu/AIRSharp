@@ -7,7 +7,7 @@ import subprocess
 import time
 
 from common import BLOCKED, HERE, MODEL, ROOT, now, read, rg_path, sha, write
-from codex_exec import ask, flags
+from codex_exec import BOUND_SCHEMA, SCHEMA, ask, flags
 from baseline import verify_locks
 from air_policy import parse_json
 from study import GRAMMAR, RULE, score
@@ -22,7 +22,7 @@ INSTRUCTIONS = (
 )
 
 
-def user_prompt(mode,label,note,context=None):
+def user_prompt(mode,label,note,context=None,host_bound=False):
     general=mode!="index"
     syntax=GRAMMAR["cs" if mode=="cs" else "air"]
     requirement=RULE.format(label=label)
@@ -35,7 +35,11 @@ def user_prompt(mode,label,note,context=None):
         )
     else:
         instructions="아래 조회 결과에 근거해 JSON 명령을 생성합니다."
-    base=requirement+"\n"+instructions+"\n"+syntax+"\n"+INSTRUCTIONS+note
+    format_=INSTRUCTIONS
+    if host_bound:
+        format_=format_.replace("policy는 실제 정책 ID, ","")
+        instructions+=" 정책 선택은 로컬 도구가 고정합니다. 답에는 정책 ID를 넣지 않습니다."
+    base=requirement+"\n"+instructions+"\n"+syntax+"\n"+format_+note
     visible=json.dumps(context,ensure_ascii=False,separators=(",",":")) if context else ""
     return base+("\n"+visible if visible else ""),dict(commonRequirementBytes=len(requirement.encode()),
               instructionBytes=len(base.encode())-len(requirement.encode()),contextBytes=len(visible.encode()))
@@ -44,15 +48,18 @@ def user_prompt(mode,label,note,context=None):
 def request_surface(original,row,step,stamp,note,receipt):
     mode,label=row["mode"],row["label"]
     general=mode!="index"
+    host_bound=row.get("hostBound",False)
     context,callers,local=None,None,None
     if not general:
         context,callers,local=prepare(original,label,stamp)
         write(step/"context.json",context)
         receipt["contextPreparationSeconds"]=local["seconds"]
-    prompt,byte_stats=user_prompt(mode,label,note,context)
+    presented={key:val for key,val in context.items() if key!="policy"} if host_bound else context
+    prompt,byte_stats=user_prompt(mode,label,note,presented,host_bound)
     receipt.update(byte_stats,toolResponseBytes=byte_stats["contextBytes"])
     receipt["step"]="inference"
-    text,meta,tools=ask(step/"codex",prompt,False,original/"source"/mode if general else None,mcp=general)
+    schema=BOUND_SCHEMA if host_bound else SCHEMA
+    text,meta,tools=ask(step/"codex",prompt,False,original/"source"/mode if general else None,mcp=general,schema=schema)
     receipt["inferences"].append(meta)
     receipt["nativeTools"]=meta["toolCalls"]
     receipt["nativeOutputBytes"]=meta["toolOutputBytes"]
@@ -61,7 +68,7 @@ def request_surface(original,row,step,stamp,note,receipt):
             or text is None or len(text.encode())>16000):
         raise ValueError("One isolated complete approved inference was required")
     proposal=parse_json(text.strip().encode())
-    if type(proposal) is not dict or set(proposal)!={"policy","implementation","forward","select"}:
+    if type(proposal) is not dict or set(proposal)!=set(schema["required"]):
         raise ValueError("Incomplete structured editing command")
     receipt["step"]="retrieval"
     if general:
@@ -85,7 +92,7 @@ def request_surface(original,row,step,stamp,note,receipt):
                 closure=len(callers),sourceBytes=local["sourceBytes"],contractBytes=0,indexBytes=local["indexBytes"],
                 **({"searchCommand":local["commands"]} if general else {}))
     write(step/"scope-resolution.json",dict(policy=policy,callers=callers,reads=local))
-    if policy!=proposal.pop("policy"):
+    if not host_bound and policy!=proposal.pop("policy"):
         raise ValueError("The proposed policy identity is outside the approved change")
     receipt["step"]="apply"
     expr,forward,selection=validate_response(proposal,mode)
@@ -121,14 +128,15 @@ def trial(original,output,row,stamp,record,compilers):
             break
     raw=time.perf_counter()-start
     queue=sum(a.get("queueSeconds",0) for a in attempts)
-    result=dict(**row,arm=ARMS[row["mode"]],startedAt=started,seconds=raw-queue,secondsWithQueue=raw,
+    result=dict(**row,arm="C-prime" if row.get("hostBound") else ARMS[row["mode"]],
+                startedAt=started,seconds=raw-queue,secondsWithQueue=raw,
                 queueSeconds=queue,attempts=attempts,status=attempts[-1]["status"] if attempts else "not-run")
     print(result["id"],result["status"],[(a["step"],a.get("message")) for a in attempts],flush=True)
     write(path/"trial.json",result)
     return result
 
 
-def study(original,output,workers,batch):
+def study(original,output,workers,batch,host_bound=False):
     manifest=verify_locks(original)
     canonical=ROOT/"docs/evidence/maintenance-fanout013/input-manifest.json"
     reference=read(canonical)
@@ -140,17 +148,25 @@ def study(original,output,workers,batch):
     for entry,stamp in baseline["images"].items():
         if sha(original/"baseline"/entry/"candidate.dll")!=stamp:
             raise ValueError("A feature 013 baseline DLL has changed")
-    if (output/"protocol.json").exists() or not read(output/"control-readonly"/"native-probe.json")["ok"]:
-        raise ValueError("Require a fresh protocol and a passing MCP discovery probe")
+    if (output/"protocol.json").exists():
+        raise ValueError("Require a fresh protocol")
+    if host_bound:
+        if read(output.parent/"ledger.json")["accountStop"]:
+            raise ValueError("The primary study stopped for account access")
+    elif not read(output/"control-readonly"/"native-probe.json")["ok"]:
+        raise ValueError("Require a passing MCP discovery probe")
     prepare_start=time.perf_counter()
     scenario=read(original/"schedule.json")
+    if host_bound:
+        scenario=[dict(row,hostBound=True) for row in scenario if row["mode"]=="index"]
     record=read(original/"hidden-targets.json")
     prep=time.perf_counter()-prepare_start
     protocol=dict(revision=subprocess.check_output(["git","rev-parse","HEAD"],cwd=ROOT,text=True).strip(),
         model=MODEL,reasoningEffort="low",startedAt=now(),source=str(original.relative_to(ROOT)),
         baselineSha256=sha(original/"baseline.json"),inputSha256=sha(original/"inputs.json"),
         tools={f.relative_to(ROOT).as_posix():sha(f) for f in sorted(HERE.glob("*.py"))},
-        flags={mode:flags(False) for mode in ARMS},readOnlyMcp=dict(cs=True,air=True,index=False),
+        flags={mode:flags(False) for mode in ARMS},readOnlyMcp=dict(cs=not host_bound,air=not host_bound,index=False),
+        hostBound=host_bound,
         workers=workers,verificationSlots=batch,
         reusedIndexPreparationSeconds=manifest["sizes"]["seconds"],loadScheduleSeconds=prep,
         codexVersion=subprocess.check_output(["codex","--version"],text=True).strip())
@@ -168,8 +184,9 @@ if __name__=="__main__":
     args.add_argument("output",type=Path)
     args.add_argument("--workers",type=int,default=3)
     args.add_argument("--compilers",type=int,default=6)
+    args.add_argument("--host-bound",action="store_true")
     cfg=args.parse_args()
     out=cfg.output.resolve()
     if not out.is_relative_to(ROOT/"artifacts") or out==cfg.original.resolve():
         args.error("Use separate experiment artifacts.")
-    study(cfg.original.resolve(),out,cfg.workers,cfg.compilers)
+    study(cfg.original.resolve(),out,cfg.workers,cfg.compilers,cfg.host_bound)

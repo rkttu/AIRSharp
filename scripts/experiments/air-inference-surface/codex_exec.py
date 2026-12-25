@@ -17,6 +17,8 @@ SCHEMA = dict(type="object", additionalProperties=False,
     properties=dict(policy=dict(type="string"),implementation=dict(type="string"),
         forward=dict(type="array",items=dict(type="string")),
         select=dict(anyOf=[dict(type="string"),dict(type="array",items=dict(type="string"))])))
+BOUND_SCHEMA = dict(SCHEMA,required=[key for key in SCHEMA["required"] if key!="policy"],
+                    properties={key:value for key,value in SCHEMA["properties"].items() if key!="policy"})
 OVERRIDES = {"OPENAI_API_KEY","CODEX_API_KEY","AZURE_OPENAI_API_KEY","OPENAI_BASE_URL","OPENAI_API_BASE"}
 SHELL_FLAG = FLAGS.index("shell_tool")-1
 
@@ -36,10 +38,10 @@ def collect(proc,start,rows):
         rows.append((time.perf_counter()-start,event))
 
 
-def ask(path,prompt,shell,source=None,mcp=False):
+def ask(path,prompt,shell,source=None,mcp=False,schema=SCHEMA):
     path.mkdir(parents=True)
     (path/"prompt.txt").write_text(prompt,encoding="utf8",newline="\n")
-    write(path/"response-schema.json",SCHEMA)
+    write(path/"response-schema.json",schema)
     env={k:v for k,v in os.environ.items() if k not in OVERRIDES}
     link=Path(env["LOCALAPPDATA"])/"Microsoft/WinGet/Links"
     if (link/"rg.exe").exists():
