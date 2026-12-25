@@ -1,0 +1,148 @@
+{
+  "receiptVersion": "0.1",
+  "status": "pass",
+  "executionEnvironment": {
+    "name": "WSL Ubuntu / bwrap / systemd user cgroup",
+    "runtime": "10.0.15",
+    "memoryBytes": 268435456,
+    "swapBytes": 0,
+    "maxTasks": 32,
+    "timePerInvocationSeconds": 2,
+    "networkNamespace": "isolated",
+    "uid": 65534
+  },
+  "corpusSha256": "0271e5ab689cfcf5ca291268face0106f55dc11e8a1c45946cc2bed7e34a126f",
+  "contractSha256": "8515ed32a12e4d3076f37f2e75ed0bfc1a85951dd57e12f8c8de39a2c33c5f8b",
+  "irSha256": "09be0238708581924749d48580c7b8709f84167e6ef2d8c499e2cff1deb85294",
+  "caseCount": 8,
+  "cases": [
+    {
+      "caseId": "equal_operands",
+      "function": "probe",
+      "expected": {
+        "value": 42
+      },
+      "reference": {
+        "value": 42
+      },
+      "csharp": {
+        "value": 42
+      },
+      "cil": {
+        "value": 42
+      }
+    },
+    {
+      "caseId": "below_operands",
+      "function": "probe",
+      "expected": {
+        "value": 42
+      },
+      "reference": {
+        "value": 42
+      },
+      "csharp": {
+        "value": 42
+      },
+      "cil": {
+        "value": 42
+      }
+    },
+    {
+      "caseId": "selected_overflow",
+      "function": "probe",
+      "expected": {
+        "failure": "overflow"
+      },
+      "reference": {
+        "failure": "overflow"
+      },
+      "csharp": {
+        "failure": "overflow"
+      },
+      "cil": {
+        "failure": "overflow"
+      }
+    },
+    {
+      "caseId": "left_overflow",
+      "function": "probe",
+      "expected": {
+        "failure": "overflow"
+      },
+      "reference": {
+        "failure": "overflow"
+      },
+      "csharp": {
+        "failure": "overflow"
+      },
+      "cil": {
+        "failure": "overflow"
+      }
+    },
+    {
+      "caseId": "right_underflow",
+      "function": "probe",
+      "expected": {
+        "failure": "overflow"
+      },
+      "reference": {
+        "failure": "overflow"
+      },
+      "csharp": {
+        "failure": "overflow"
+      },
+      "cil": {
+        "failure": "overflow"
+      }
+    },
+    {
+      "caseId": "signed_low",
+      "function": "signed",
+      "expected": {
+        "value": -2147483648
+      },
+      "reference": {
+        "value": -2147483648
+      },
+      "csharp": {
+        "value": -2147483648
+      },
+      "cil": {
+        "value": -2147483648
+      }
+    },
+    {
+      "caseId": "signed_high",
+      "function": "signed",
+      "expected": {
+        "value": -2147483648
+      },
+      "reference": {
+        "value": -2147483648
+      },
+      "csharp": {
+        "value": -2147483648
+      },
+      "cil": {
+        "value": -2147483648
+      }
+    },
+    {
+      "caseId": "signed_equal",
+      "function": "signed",
+      "expected": {
+        "value": -1
+      },
+      "reference": {
+        "value": -1
+      },
+      "csharp": {
+        "value": -1
+      },
+      "cil": {
+        "value": -1
+      }
+    }
+  ]
+}

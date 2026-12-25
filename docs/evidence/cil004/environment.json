@@ -1,0 +1,16 @@
+{
+  "preparedAt": "2026-12-25T11:27:01.175161+00:00",
+  "repoHead": "3c8ac79c6b954b328a71cd2124d665111c6b4217",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.13",
+  "dotnet": "10.0.405",
+  "ilspy": "ilspycmd: 9.1.0.7988\nICSharpCode.Decompiler: 9.1.0.7988",
+  "guest": "Linux 6.18.58.1-microsoft-standard-WSL2 x86_64\nPRETTY_NAME=\"Ubuntu 26.04.1 LTS\"\nNAME=\"Ubuntu\"\nbubblewrap 0.11.1\nsystemd 259 (259.9-0ubuntu0.1)\n",
+  "airSha256": "e56fb1fc07c059a8555f897ed1f88f62c35275ef27cfba42bdc15d9c24e77acb",
+  "cilBackendSha256": "036ea050059d6393683326ce73c4e663e8d18620b0732d7dd3b196c4fb756e0f",
+  "isolatedRunnerSha256": "c272f5993072ea7474b079995028ce9e4703fef8f7c77fa4d900b90aa815d9ad",
+  "isolationScriptSha256": "01889f2fec708fcab3c5de6c437774cbfeb28ac5280d306044eca9b147ae2836",
+  "approvedContractSha256": "526784616441f6599fd52c8e3afca15cb5117c0e1d8a2cd32f8509b00f686b9a",
+  "controlAirSha256": "f59f84881c0751af31dee2656a1ad2d372b87ca2e34db58757a833f33e6ef091",
+  "corpusSha256": "ccd240b99665c13ab9ad6a6626345e566e8fbe47eab5411efe12e85f008842d1"
+}

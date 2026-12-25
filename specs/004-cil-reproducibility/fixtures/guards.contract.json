@@ -1,0 +1,82 @@
+{
+  "schemaVersion": "0.1",
+  "moduleId": "cil_guards",
+  "functions": [
+    {
+      "id": "probe",
+      "name": "Probe",
+      "parameters": [
+        {
+          "id": "x",
+          "type": "i32"
+        },
+        {
+          "id": "y",
+          "type": "i32"
+        }
+      ],
+      "returns": "i32",
+      "effects": [],
+      "allowedFailures": [
+        "overflow"
+      ]
+    },
+    {
+      "id": "signed",
+      "name": "Signed",
+      "parameters": [
+        {
+          "id": "x",
+          "type": "i32"
+        },
+        {
+          "id": "y",
+          "type": "i32"
+        }
+      ],
+      "returns": "i32",
+      "effects": [],
+      "allowedFailures": []
+    },
+    {
+      "id": "left",
+      "name": "Left",
+      "parameters": [
+        {
+          "id": "value",
+          "type": "i32"
+        }
+      ],
+      "returns": "i32",
+      "effects": [],
+      "allowedFailures": [
+        "overflow"
+      ]
+    },
+    {
+      "id": "right",
+      "name": "Right",
+      "parameters": [
+        {
+          "id": "value",
+          "type": "i32"
+        }
+      ],
+      "returns": "i32",
+      "effects": [],
+      "allowedFailures": [
+        "overflow"
+      ]
+    },
+    {
+      "id": "fail",
+      "name": "Fail",
+      "parameters": [],
+      "returns": "i32",
+      "effects": [],
+      "allowedFailures": [
+        "overflow"
+      ]
+    }
+  ]
+}

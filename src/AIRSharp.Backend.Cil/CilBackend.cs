@@ -1,5 +1,7 @@
+using System.Collections.Immutable;
 using System.Reflection;
-using System.Reflection.Emit;
+using System.Reflection.Metadata;
+using System.Reflection.Metadata.Ecma335;
 
 namespace AIRSharp;
 
@@ -9,96 +11,135 @@ public static class CilBackend
         Func<ExternalMethod, MethodInfo>? resolveExternal = null, Assembly? targetCoreAssembly = null)
     {
         var module = approved.Validated;
-        var core = targetCoreAssembly ?? typeof(object).Assembly;
-        var assembly = new PersistedAssemblyBuilder(new AssemblyName("module"), core);
-        Type ClrType(AirType type) => core.GetType(type == AirType.I32 ? "System.Int32" : "System.Boolean", throwOnError: true)!;
-        var exports = assembly.DefineDynamicModule("module.dll").DefineType(
-            $"{AirFormat.ExportNamespace}.{AirFormat.ExportType}",
-            TypeAttributes.Public | TypeAttributes.Abstract | TypeAttributes.Sealed);
+        var image = new CilImage((targetCoreAssembly ?? typeof(object).Assembly).GetName());
+        var methods = module.Module.Functions.Select((function, index) =>
+            (function.Signature.Id, Handle: MetadataTokens.MethodDefinitionHandle(index + 1)))
+            .ToDictionary(method => method.Id, method => method.Handle, StringComparer.Ordinal);
+        var external = new Dictionary<(string, string), MemberReferenceHandle>();
 
-        var methods = new Dictionary<string, MethodBuilder>(StringComparer.Ordinal);
-        var external = module.ExternalMethods.ToDictionary(pair => pair.Key, pair =>
-            resolveExternal?.Invoke(pair.Value) ?? throw new InvalidOperationException("Missing external metadata resolver."));
-        foreach (var function in module.Module.Functions)
+        MemberReferenceHandle Resolve(ExternalCall call)
         {
-            var sig = function.Signature;
-            methods[sig.Id] = exports.DefineMethod(sig.Name,
-                MethodAttributes.Public | MethodAttributes.Static | MethodAttributes.HideBySig,
-                ClrType(sig.Returns), sig.Parameters.Select(p => ClrType(p.Type)).ToArray());
+            var key = (call.Reference, call.Api);
+            if (!external.TryGetValue(key, out var reference))
+            {
+                var method = module.ExternalMethods[key];
+                var target = resolveExternal?.Invoke(method)
+                    ?? throw new InvalidOperationException("Missing external metadata resolver.");
+                reference = image.AddExternalMethod(method, target);
+                external.Add(key, reference);
+            }
+            return reference;
         }
 
         foreach (var function in module.Module.Functions)
         {
-            var parameters = function.Signature.Parameters.Select((parameter, index) => (parameter.Id, index))
-                .ToDictionary(parameter => parameter.Id, parameter => parameter.index, StringComparer.Ordinal);
-            var il = methods[function.Signature.Id].GetILGenerator();
-            EmitExpression(function.Body, il, parameters, methods, external);
-            il.Emit(OpCodes.Ret);
+            var emitter = new Emitter(function.Signature, methods, Resolve);
+            int maxStack = emitter.Emit(function.Body);
+            emitter.Instructions.OpCode(ILOpCode.Ret);
+            image.AddMethod(function.Signature, emitter.Instructions, maxStack);
         }
 
-        exports.CreateType();
-        assembly.Save(assemblyPath);
+        image.Write(assemblyPath);
     }
 
-    private static void EmitExpression(Expression expression, ILGenerator il, Dictionary<string, int> parameters,
-        Dictionary<string, MethodBuilder> methods, Dictionary<(string, string), MethodInfo> external)
+    private sealed class Emitter(Signature signature, Dictionary<string, MethodDefinitionHandle> methods,
+        Func<ExternalCall, MemberReferenceHandle> resolveExternal)
     {
-        switch (expression)
+        private readonly Dictionary<string, int> parameters = signature.Parameters.Select((parameter, index) =>
+            (parameter.Id, index)).ToDictionary(parameter => parameter.Id, parameter => parameter.index, StringComparer.Ordinal);
+
+        public InstructionEncoder Instructions { get; } = new(new BlobBuilder(), new ControlFlowBuilder());
+
+        // Return the peak stack usage above the incoming height. Every expression leaves one value.
+        public int Emit(Expression expression)
         {
-            case Constant constant:
-                int value = constant.Value.Type == AirType.I32 ? constant.Value.Integer : constant.Value.Boolean ? 1 : 0;
-                il.Emit(OpCodes.Ldc_I4, value);
-                break;
-            case Argument argument:
-                il.Emit(OpCodes.Ldarg, (short)parameters[argument.ParameterId]);
-                break;
-            case Binary binary:
-                EmitExpression(binary.Left, il, parameters, methods, external);
-                EmitExpression(binary.Right, il, parameters, methods, external);
-                EmitBinaryOperator(binary.Operator, il);
-                break;
-            case Conditional conditional:
-                var otherwise = il.DefineLabel();
-                var end = il.DefineLabel();
-                EmitExpression(conditional.Condition, il, parameters, methods, external);
-                il.Emit(OpCodes.Brfalse, otherwise);
-                EmitExpression(conditional.Then, il, parameters, methods, external);
-                il.Emit(OpCodes.Br, end);
-                il.MarkLabel(otherwise);
-                EmitExpression(conditional.Else, il, parameters, methods, external);
-                il.MarkLabel(end);
-                break;
-            case Call call:
-                foreach (var argument in call.Arguments)
-                    EmitExpression(argument, il, parameters, methods, external);
-                il.Emit(OpCodes.Call, methods[call.FunctionId]);
-                break;
-            case ExternalCall call:
-                foreach (var argument in call.Arguments)
-                    EmitExpression(argument, il, parameters, methods, external);
-                il.Emit(OpCodes.Call, external[(call.Reference, call.Api)]);
-                break;
-            default:
-                throw new InvalidOperationException("Unknown AIR expression.");
+            switch (expression)
+            {
+                case Constant constant:
+                    int value = constant.Value.Type == AirType.I32 ? constant.Value.Integer : constant.Value.Boolean ? 1 : 0;
+                    Instructions.OpCode(ILOpCode.Ldc_i4);
+                    Instructions.CodeBuilder.WriteInt32(value);
+                    return 1;
+                case Argument argument:
+                    Instructions.OpCode(ILOpCode.Ldarg);
+                    Instructions.CodeBuilder.WriteUInt16((ushort)parameters[argument.ParameterId]);
+                    return 1;
+                case Binary binary:
+                    int peak = EmitPair(binary.Left, binary.Right);
+                    EmitBinaryOperator(binary.Operator);
+                    return peak;
+                case Conditional conditional:
+                    return EmitConditional(conditional);
+                case Call call:
+                    int callPeak = EmitArguments(call.Arguments);
+                    Instructions.Call(methods[call.FunctionId]);
+                    return callPeak;
+                case ExternalCall call:
+                    int externalPeak = EmitArguments(call.Arguments);
+                    Instructions.Call(resolveExternal(call));
+                    return externalPeak;
+                default:
+                    throw new InvalidOperationException("Unknown AIR expression.");
+            }
         }
-    }
 
-    private static void EmitBinaryOperator(BinaryOperator operation, ILGenerator il)
-    {
-        il.Emit(operation switch
+        private int EmitPair(Expression left, Expression right) => Math.Max(Emit(left), 1 + Emit(right));
+
+        private int EmitArguments(ImmutableArray<Expression> arguments)
         {
-            BinaryOperator.Add => OpCodes.Add_Ovf,
-            BinaryOperator.Sub => OpCodes.Sub_Ovf,
-            BinaryOperator.Mul => OpCodes.Mul_Ovf,
-            BinaryOperator.Eq => OpCodes.Ceq,
-            BinaryOperator.Lt => OpCodes.Clt,
-            BinaryOperator.Le => OpCodes.Cgt,
-            _ => throw new InvalidOperationException("Unknown AIR operator.")
-        });
-        if (operation == BinaryOperator.Le)
+            int peak = 1;
+            for (int index = 0; index < arguments.Length; index++)
+                peak = Math.Max(peak, index + Emit(arguments[index]));
+            return peak;
+        }
+
+        private int EmitConditional(Conditional conditional)
         {
-            il.Emit(OpCodes.Ldc_I4_0);
-            il.Emit(OpCodes.Ceq);
+            var whenTrue = conditional.Then;
+            var whenFalse = conditional.Else;
+            int peak;
+            if (conditional.Condition is Binary { Operator: BinaryOperator.Le } comparison)
+            {
+                // Only local primitive loads are interchangeable. Compound operands and calls must
+                // still evaluate left-to-right even when the conditional tests the complement.
+                bool canReverse = comparison.Left is Argument or Constant && comparison.Right is Argument or Constant;
+                peak = canReverse ? EmitPair(comparison.Right, comparison.Left) : EmitPair(comparison.Left, comparison.Right);
+                Instructions.OpCode(canReverse ? ILOpCode.Clt : ILOpCode.Cgt);
+                (whenTrue, whenFalse) = (whenFalse, whenTrue);
+            }
+            else
+            {
+                peak = Emit(conditional.Condition);
+            }
+
+            var otherwise = Instructions.DefineLabel();
+            var end = Instructions.DefineLabel();
+            Instructions.Branch(ILOpCode.Brfalse, otherwise);
+            peak = Math.Max(peak, Emit(whenTrue));
+            Instructions.Branch(ILOpCode.Br, end);
+            Instructions.MarkLabel(otherwise);
+            peak = Math.Max(peak, Emit(whenFalse));
+            Instructions.MarkLabel(end);
+            return peak;
+        }
+
+        private void EmitBinaryOperator(BinaryOperator operation)
+        {
+            Instructions.OpCode(operation switch
+            {
+                BinaryOperator.Add => ILOpCode.Add_ovf,
+                BinaryOperator.Sub => ILOpCode.Sub_ovf,
+                BinaryOperator.Mul => ILOpCode.Mul_ovf,
+                BinaryOperator.Eq => ILOpCode.Ceq,
+                BinaryOperator.Lt => ILOpCode.Clt,
+                BinaryOperator.Le => ILOpCode.Cgt,
+                _ => throw new InvalidOperationException("Unknown AIR operator.")
+            });
+            if (operation == BinaryOperator.Le)
+            {
+                Instructions.OpCode(ILOpCode.Ldc_i4_0);
+                Instructions.OpCode(ILOpCode.Ceq);
+            }
         }
     }
 }

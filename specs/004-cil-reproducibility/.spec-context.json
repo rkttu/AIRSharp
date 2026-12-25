@@ -1,0 +1,277 @@
+{
+  "workflow": "companion",
+  "specName": "기능 004. 직접 CIL 분기 정규화와 결정적 PE",
+  "branch": "004-cil-reproducibility",
+  "currentStep": "implement",
+  "status": "implemented",
+  "history": [
+    {
+      "step": "specify",
+      "substep": null,
+      "kind": "start",
+      "by": "extension",
+      "at": "2026-12-25T11:22:45.676Z"
+    },
+    {
+      "step": "specify",
+      "substep": null,
+      "kind": "complete",
+      "by": "extension",
+      "at": "2026-12-25T11:23:32.245Z"
+    },
+    {
+      "step": "plan",
+      "substep": null,
+      "kind": "start",
+      "by": "extension",
+      "at": "2026-12-25T11:23:32.549Z"
+    },
+    {
+      "step": "plan",
+      "substep": null,
+      "kind": "complete",
+      "by": "extension",
+      "at": "2026-12-25T11:23:33.837Z"
+    },
+    {
+      "step": "tasks",
+      "substep": null,
+      "kind": "start",
+      "by": "extension",
+      "at": "2026-12-25T11:23:34.249Z"
+    },
+    {
+      "step": "tasks",
+      "substep": null,
+      "kind": "complete",
+      "by": "extension",
+      "at": "2026-12-25T11:23:35.124Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "kind": "start",
+      "by": "extension",
+      "at": "2026-12-25T11:23:35.496Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T001",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-25T11:33:13.886Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T002",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-25T11:33:13.887Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T003",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-25T11:33:13.887Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T004",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-25T11:33:28.015Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T005",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-25T11:33:28.016Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-25T11:33:28.096Z"
+    }
+  ],
+  "telemetryInstanceId": "4943859e-3d5b-45b3-8f08-435f43877052",
+  "currentTask": "T005",
+  "task_summaries": {
+    "T001": {
+      "status": "DONE",
+      "did": "조건식 하향 변환과 PE 콘텐츠 ID를 구현하고 회귀 및 경계 조건을 실행했습니다.",
+      "files": [
+        "src/AIRSharp.Backend.Cil",
+        "tests/AIRSharp.IntegrationTests"
+      ],
+      "wave": "T001-T003"
+    },
+    "T002": {
+      "status": "DONE",
+      "did": "조건식 하향 변환과 PE 콘텐츠 ID를 구현하고 회귀 및 경계 조건을 실행했습니다.",
+      "files": [
+        "src/AIRSharp.Backend.Cil",
+        "tests/AIRSharp.IntegrationTests"
+      ],
+      "wave": "T001-T003"
+    },
+    "T003": {
+      "status": "DONE",
+      "did": "조건식 하향 변환과 PE 콘텐츠 ID를 구현하고 회귀 및 경계 조건을 실행했습니다.",
+      "files": [
+        "src/AIRSharp.Backend.Cil",
+        "tests/AIRSharp.IntegrationTests"
+      ],
+      "wave": "T001-T003"
+    },
+    "T004": {
+      "status": "DONE",
+      "did": "기존 실험 재생, 기능 001과 003의 회귀와 증거 보관을 완료했습니다.",
+      "files": [
+        "scripts/replay-cil-study.py",
+        "docs/CIL004-REPRODUCIBILITY.md",
+        "docs/evidence/cil004"
+      ],
+      "wave": "T004-T005"
+    },
+    "T005": {
+      "status": "DONE",
+      "did": "기존 실험 재생, 기능 001과 003의 회귀와 증거 보관을 완료했습니다.",
+      "files": [
+        "scripts/replay-cil-study.py",
+        "docs/CIL004-REPRODUCIBILITY.md",
+        "docs/evidence/cil004"
+      ],
+      "wave": "T004-T005"
+    }
+  },
+  "verified": [
+    {
+      "what": "Release build",
+      "command": "dotnet build AIRSharp.sln -c Release --no-restore -v:q",
+      "source": "derived",
+      "exitCode": 0,
+      "durationSeconds": 2.0,
+      "result": "    0 Warning(s) ·     0 Error(s) · Time Elapsed 00:00:01.49",
+      "commit": "3c8ac79",
+      "tree": "eb2f38cfa42651fe31090491adf2314268c0c0e5"
+    },
+    {
+      "what": "Release regression",
+      "command": "dotnet test AIRSharp.sln -c Release --no-build --no-restore",
+      "source": "derived",
+      "exitCode": 0,
+      "durationSeconds": 9.6,
+      "result": "A total of 1 test files matched the specified pattern. · Passed!  - Failed:     0, Passed:    20, Skipped:     0, Total:    20, Duration: 96 ms - AIRSharp.UnitTests.dll (net10.0) · Passed!  - Failed:     0, Passed:    16, Skipped:     0, Total:    16, Duration: 6 s - AIRSharp.IntegrationTests.dll (net10.0)",
+      "commit": "3c8ac79",
+      "tree": "eb2f38cfa42651fe31090491adf2314268c0c0e5"
+    },
+    {
+      "what": "Core 001 stored evidence audit",
+      "command": ".tooling\\specify\\Scripts\\python.exe -B tests/acceptance/audit_evidence.py",
+      "source": "derived",
+      "exitCode": 0,
+      "durationSeconds": 0.2,
+      "result": "{\"positive\": 22, \"negative\": 35, \"differential\": 148}",
+      "commit": "3c8ac79",
+      "tree": "eb2f38cfa42651fe31090491adf2314268c0c0e5"
+    },
+    {
+      "command": "python -B scripts/replay-cil-study.py --output artifacts/cil-repro-004-verified",
+      "result": "320/320 경계 검사 및 대조 빌드 20회, 원본 이전 파일 771개 보존",
+      "exitCode": 0,
+      "what": "Frozen AIR replay"
+    },
+    {
+      "command": "air conformance guards.air.json",
+      "result": "signed, checked, 비교 및 지연 분기 8건의 세 경로 일치",
+      "exitCode": 0,
+      "what": "New guards conformance"
+    },
+    {
+      "command": "python -B tests/acceptance/acceptance.py --phase all --output artifacts/cil-repro-004-core001",
+      "result": "102개 게이트, 148개 차분, 3회 반복 생성, 결함 주입 2건 통과",
+      "exitCode": 0,
+      "what": "Core 001 current acceptance"
+    },
+    {
+      "command": "pwsh -File scripts/test-external-references.ps1 -Output artifacts/cil-repro-004-external-verified -IncludeRejections",
+      "result": "양성 결과 30개 및 음성 사례 20개 통과",
+      "exitCode": 0,
+      "what": "Feature 003 external acceptance"
+    }
+  ],
+  "decisions": [
+    {
+      "rejected": "고정 GUID와 비교 시 바이트 생략",
+      "decision": "공개 .NET 명령 및 PE 직렬화 인코더 사용",
+      "why": "무작위 MVID가 없는 이미지에 콘텐츠 ID를 기록",
+      "by": "agent",
+      "at": "2026-12-25T11:33:27.209Z"
+    }
+  ],
+  "concerns": [
+    {
+      "kind": "open",
+      "note": "교차 SDK 및 운영체제 빌드 재현과 독립 검토는 수행하지 않았습니다.",
+      "step": "implement"
+    }
+  ],
+  "coverage": {
+    "FR-401": {
+      "tasks": [
+        "T001",
+        "T003"
+      ],
+      "tests": [
+        "CilReproducibilityTests",
+        "guards.cases.json"
+      ]
+    },
+    "FR-402": {
+      "tasks": [
+        "T002",
+        "T004"
+      ],
+      "tests": [
+        "CilReproducibilityTests",
+        "replay-summary.json"
+      ]
+    },
+    "FR-403": {
+      "tasks": [
+        "T003",
+        "T005"
+      ],
+      "tests": [
+        "guard-conformance.json",
+        "core-regression.json",
+        "external-regression.json"
+      ]
+    },
+    "FR-404": {
+      "tasks": [
+        "T004",
+        "T005"
+      ],
+      "tests": [
+        "corpus-lock.json",
+        "replay-summary.json"
+      ]
+    }
+  },
+  "step_summaries": {
+    "implement": {
+      "summary": "원본 AIR 40건과 통제 빌드 20회에서 전체 DLL 재현, 회귀 통과"
+    }
+  },
+  "last_action": "docs/evidence/cil004에 인수 증거를 기록했습니다."
+}

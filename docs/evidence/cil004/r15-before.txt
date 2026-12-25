@@ -1,0 +1,12 @@
+IL_0000: ldc.i4 50000
+IL_0005: ldarg 0
+IL_0009: cgt
+IL_000b: ldc.i4.0
+IL_000c: ceq
+IL_000e: brfalse IL_001c
+IL_0013: ldarg 0
+IL_0017: br IL_0026
+IL_001c: ldarg 0
+IL_0020: ldc.i4 1500
+IL_0025: add.ovf
+IL_0026: ret

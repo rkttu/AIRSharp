@@ -1,0 +1,272 @@
+{
+  "old": {
+    "repeat": {
+      "il": {
+        "sample": 20,
+        "unique": 2,
+        "equalPairs": 154,
+        "totalPairs": 190
+      },
+      "mvid": {
+        "sample": 20,
+        "unique": 20,
+        "equalPairs": 0,
+        "totalPairs": 190
+      },
+      "dll": {
+        "sample": 20,
+        "unique": 20,
+        "equalPairs": 0,
+        "totalPairs": 190
+      }
+    },
+    "paraphrase": {
+      "il": {
+        "sample": 20,
+        "unique": 2,
+        "equalPairs": 171,
+        "totalPairs": 190
+      },
+      "mvid": {
+        "sample": 20,
+        "unique": 20,
+        "equalPairs": 0,
+        "totalPairs": 190
+      },
+      "dll": {
+        "sample": 20,
+        "unique": 20,
+        "equalPairs": 0,
+        "totalPairs": 190
+      }
+    },
+    "control": {
+      "il": {
+        "sample": 20,
+        "unique": 1,
+        "equalPairs": 190,
+        "totalPairs": 190
+      },
+      "mvid": {
+        "sample": 20,
+        "unique": 20,
+        "equalPairs": 0,
+        "totalPairs": 190
+      },
+      "dll": {
+        "sample": 20,
+        "unique": 20,
+        "equalPairs": 0,
+        "totalPairs": 190
+      }
+    },
+    "all": {
+      "il": {
+        "sample": 40,
+        "unique": 2,
+        "equalPairs": 669,
+        "totalPairs": 780
+      },
+      "mvid": {
+        "sample": 40,
+        "unique": 40,
+        "equalPairs": 0,
+        "totalPairs": 780
+      },
+      "dll": {
+        "sample": 40,
+        "unique": 40,
+        "equalPairs": 0,
+        "totalPairs": 780
+      }
+    },
+    "betweenArms": {
+      "il": {
+        "uniqueTogether": 2,
+        "equalPairs": 344,
+        "totalPairs": 400
+      },
+      "mvid": {
+        "uniqueTogether": 40,
+        "equalPairs": 0,
+        "totalPairs": 400
+      },
+      "dll": {
+        "uniqueTogether": 40,
+        "equalPairs": 0,
+        "totalPairs": 400
+      }
+    }
+  },
+  "new": {
+    "repeat": {
+      "il": {
+        "sample": 20,
+        "unique": 1,
+        "equalPairs": 190,
+        "totalPairs": 190
+      },
+      "mvid": {
+        "sample": 20,
+        "unique": 1,
+        "equalPairs": 190,
+        "totalPairs": 190
+      },
+      "dll": {
+        "sample": 20,
+        "unique": 1,
+        "equalPairs": 190,
+        "totalPairs": 190
+      }
+    },
+    "paraphrase": {
+      "il": {
+        "sample": 20,
+        "unique": 1,
+        "equalPairs": 190,
+        "totalPairs": 190
+      },
+      "mvid": {
+        "sample": 20,
+        "unique": 1,
+        "equalPairs": 190,
+        "totalPairs": 190
+      },
+      "dll": {
+        "sample": 20,
+        "unique": 1,
+        "equalPairs": 190,
+        "totalPairs": 190
+      }
+    },
+    "control": {
+      "il": {
+        "sample": 20,
+        "unique": 1,
+        "equalPairs": 190,
+        "totalPairs": 190
+      },
+      "mvid": {
+        "sample": 20,
+        "unique": 1,
+        "equalPairs": 190,
+        "totalPairs": 190
+      },
+      "dll": {
+        "sample": 20,
+        "unique": 1,
+        "equalPairs": 190,
+        "totalPairs": 190
+      }
+    },
+    "all": {
+      "il": {
+        "sample": 40,
+        "unique": 1,
+        "equalPairs": 780,
+        "totalPairs": 780
+      },
+      "mvid": {
+        "sample": 40,
+        "unique": 1,
+        "equalPairs": 780,
+        "totalPairs": 780
+      },
+      "dll": {
+        "sample": 40,
+        "unique": 1,
+        "equalPairs": 780,
+        "totalPairs": 780
+      }
+    },
+    "betweenArms": {
+      "il": {
+        "uniqueTogether": 1,
+        "equalPairs": 400,
+        "totalPairs": 400
+      },
+      "mvid": {
+        "uniqueTogether": 1,
+        "equalPairs": 400,
+        "totalPairs": 400
+      },
+      "dll": {
+        "uniqueTogether": 1,
+        "equalPairs": 400,
+        "totalPairs": 400
+      }
+    }
+  },
+  "verifiedCopies": 60,
+  "replayCases": 320,
+  "replayCasesPassed": 320,
+  "representative": {
+    "R01": {
+      "old": {
+        "id": "R01",
+        "methodName": "AIRSharp.Generated.AirExports::FeeTotal",
+        "methodILSha256": "dd799a86d08a2607241e9c7e27750f5d5b9924141c396bf638837bc5fc52ba00",
+        "methodILHex": "fe0900002050c30000fe04390f000000fe09000020dc050000d63804000000fe0900002a",
+        "methodILLength": 36,
+        "methodRva": 8272,
+        "maxStack": 8,
+        "localsInitialized": false,
+        "mvid": "398a5200-c5d6-4bc4-ac3a-3ccd47eaf199",
+        "mvidLittleEndianHex": "00528a39d6c5c44bac3a3ccd47eaf199",
+        "coffTimestamp": 1798197262,
+        "fileLength": 2048,
+        "dllSha256": "0a44cc0379e7b0c8a04f4b61fdcac1cd5ed05e139fcf16385b31a9409919f620"
+      },
+      "new": {
+        "id": "R01",
+        "methodName": "AIRSharp.Generated.AirExports::FeeTotal",
+        "methodILSha256": "dd799a86d08a2607241e9c7e27750f5d5b9924141c396bf638837bc5fc52ba00",
+        "methodILHex": "fe0900002050c30000fe04390f000000fe09000020dc050000d63804000000fe0900002a",
+        "methodILLength": 36,
+        "methodRva": 8272,
+        "maxStack": 8,
+        "localsInitialized": false,
+        "mvid": "fe789547-2a93-471e-a989-4da9ccf43fa8",
+        "mvidLittleEndianHex": "479578fe932a1e47a9894da9ccf43fa8",
+        "coffTimestamp": -1180950054,
+        "fileLength": 2048,
+        "dllSha256": "a26d78b3b15231fd4e4f961572b9d52da3baec81c75eb954a378ee686d64ffa5"
+      }
+    },
+    "R15": {
+      "old": {
+        "id": "R15",
+        "methodName": "AIRSharp.Generated.AirExports::FeeTotal",
+        "methodILSha256": "705cc48bc5067f684ca383c7e5713fc3999ab445a53450eb4cdfb3c79861a556",
+        "methodILHex": "2050c30000fe090000fe0216fe013909000000fe090000380a000000fe09000020dc050000d62a",
+        "methodILLength": 39,
+        "methodRva": 8272,
+        "maxStack": 8,
+        "localsInitialized": false,
+        "mvid": "621cb202-d687-4d11-a230-c258aba960cf",
+        "mvidLittleEndianHex": "02b21c6287d6114da230c258aba960cf",
+        "coffTimestamp": 1798197258,
+        "fileLength": 2048,
+        "dllSha256": "a95f82ec2111a75ebb50318113e3d07197612347da89a48db31233bf98561f33"
+      },
+      "new": {
+        "id": "R15",
+        "methodName": "AIRSharp.Generated.AirExports::FeeTotal",
+        "methodILSha256": "dd799a86d08a2607241e9c7e27750f5d5b9924141c396bf638837bc5fc52ba00",
+        "methodILHex": "fe0900002050c30000fe04390f000000fe09000020dc050000d63804000000fe0900002a",
+        "methodILLength": 36,
+        "methodRva": 8272,
+        "maxStack": 8,
+        "localsInitialized": false,
+        "mvid": "fe789547-2a93-471e-a989-4da9ccf43fa8",
+        "mvidLittleEndianHex": "479578fe932a1e47a9894da9ccf43fa8",
+        "coffTimestamp": -1180950054,
+        "fileLength": 2048,
+        "dllSha256": "a26d78b3b15231fd4e4f961572b9d52da3baec81c75eb954a378ee686d64ffa5"
+      }
+    }
+  },
+  "source": "D:\\Projects\\AIRSharp\\artifacts\\prompt-study-20261225",
+  "sourceFilesPreserved": 771,
+  "noInference": true
+}

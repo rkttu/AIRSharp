@@ -1,0 +1,134 @@
+{
+  "nuget": {
+    "cases": 5,
+    "results": 15,
+    "cilSha256": "80f675ee959860be814e031377e095b7a90d3300e533d2b2a4170bf6ca3e6fa4"
+  },
+  "dll": {
+    "cases": 5,
+    "results": 15,
+    "cilSha256": "80f675ee959860be814e031377e095b7a90d3300e533d2b2a4170bf6ca3e6fa4"
+  },
+  "negative": [
+    {
+      "case": "reject-dll-hash",
+      "exitStatus": 3,
+      "diagnostic": "AIR3001",
+      "message": "The trusted SHA-256 is missing, malformed, or does not match."
+    },
+    {
+      "case": "reject-missing-transitive-dll",
+      "exitStatus": 3,
+      "diagnostic": "AIR3004",
+      "message": "Dependency input is missing, malformed, or ambiguous."
+    },
+    {
+      "case": "reject-dependency-collision",
+      "exitStatus": 3,
+      "diagnostic": "AIR3004",
+      "message": "Dependency assembly names collide."
+    },
+    {
+      "case": "reject-dll-identity",
+      "exitStatus": 3,
+      "diagnostic": "AIR3004",
+      "message": "Assembly identity differs from the approved identity."
+    },
+    {
+      "case": "reject-dll-unlocked-transitive-edge",
+      "exitStatus": 3,
+      "diagnostic": "AIR3005",
+      "message": "Assembly reference 'Company.Billing.Rates' is missing, duplicated, or differs from its pinned identity."
+    },
+    {
+      "case": "reject-missing-transitive-package",
+      "exitStatus": 3,
+      "diagnostic": "AIR3004",
+      "message": "A locked NuGet package is missing or ambiguous in the approved feed."
+    },
+    {
+      "case": "reject-package-hash",
+      "exitStatus": 3,
+      "diagnostic": "AIR3004",
+      "message": "NuGet package bytes differ from the locked package."
+    },
+    {
+      "case": "reject-lock-hash",
+      "exitStatus": 3,
+      "diagnostic": "AIR3001",
+      "message": "The trusted SHA-256 is missing, malformed, or does not match."
+    },
+    {
+      "case": "reject-lock-missing-graph-node",
+      "exitStatus": 3,
+      "diagnostic": "AIR3004",
+      "message": "A transitive dependency is missing from the NuGet lock."
+    },
+    {
+      "case": "reject-unapproved-api",
+      "exitStatus": 3,
+      "diagnostic": "AIR3004",
+      "message": "The external call is not approved."
+    },
+    {
+      "case": "reject-unapproved-alias",
+      "exitStatus": 3,
+      "diagnostic": "AIR3004",
+      "message": "Reference alias is duplicate or absent from the trusted manifest."
+    },
+    {
+      "case": "reject-unapproved-overload",
+      "exitStatus": 2,
+      "diagnostic": "AIR2001",
+      "message": "Incorrect external call argument type."
+    },
+    {
+      "case": "reject-missing-approved-signature",
+      "exitStatus": 3,
+      "diagnostic": "AIR3005",
+      "message": "Approved API is missing or is not publicly callable with that exact signature."
+    },
+    {
+      "case": "reject-declared-effect",
+      "exitStatus": 3,
+      "diagnostic": "AIR3004",
+      "message": "External effects must be empty."
+    },
+    {
+      "case": "reject-environment-effect",
+      "exitStatus": 3,
+      "diagnostic": "AIR3005",
+      "message": "External IL calls outside the approved managed closure."
+    },
+    {
+      "case": "reject-unapproved-overflow",
+      "exitStatus": 3,
+      "diagnostic": "AIR3005",
+      "message": "Approved API can produce an unapproved failure (overflow)."
+    },
+    {
+      "case": "reject-oracle-mismatch",
+      "exitStatus": 5,
+      "diagnostic": "AIR5001",
+      "message": "An external invocation differed in result or dependency binding."
+    },
+    {
+      "case": "reject-missing-isolation",
+      "exitStatus": 5,
+      "diagnostic": "AIR5002",
+      "message": "No verified isolated assembly runner is configured."
+    },
+    {
+      "case": "reject-sandbox-timeout",
+      "exitStatus": 5,
+      "diagnostic": "AIR5002",
+      "message": "The isolated systemd unit exceeded its two-second runtime limit."
+    },
+    {
+      "case": "reject-external-candidate-in-v01",
+      "exitStatus": 2,
+      "diagnostic": "AIR1001",
+      "message": "Unknown JSON property."
+    }
+  ]
+}

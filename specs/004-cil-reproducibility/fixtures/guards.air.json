@@ -1,0 +1,200 @@
+{
+  "schemaVersion": "0.1",
+  "moduleId": "cil_guards",
+  "functions": [
+    {
+      "id": "probe",
+      "name": "Probe",
+      "parameters": [
+        {
+          "id": "x",
+          "type": "i32"
+        },
+        {
+          "id": "y",
+          "type": "i32"
+        }
+      ],
+      "returns": "i32",
+      "effects": [],
+      "failures": [
+        "overflow"
+      ],
+      "body": {
+        "id": "select",
+        "op": "if",
+        "condition": {
+          "id": "compare",
+          "op": "le",
+          "left": {
+            "id": "compute_left",
+            "op": "call",
+            "function": "left",
+            "args": [
+              {
+                "id": "x_value",
+                "op": "arg",
+                "parameter": "x"
+              }
+            ]
+          },
+          "right": {
+            "id": "compute_right",
+            "op": "call",
+            "function": "right",
+            "args": [
+              {
+                "id": "y_value",
+                "op": "arg",
+                "parameter": "y"
+              }
+            ]
+          }
+        },
+        "then": {
+          "id": "safe",
+          "op": "const",
+          "type": "i32",
+          "value": 42
+        },
+        "else": {
+          "id": "unchosen_overflow",
+          "op": "call",
+          "function": "fail",
+          "args": []
+        }
+      }
+    },
+    {
+      "id": "signed",
+      "name": "Signed",
+      "parameters": [
+        {
+          "id": "x",
+          "type": "i32"
+        },
+        {
+          "id": "y",
+          "type": "i32"
+        }
+      ],
+      "returns": "i32",
+      "effects": [],
+      "failures": [],
+      "body": {
+        "id": "select",
+        "op": "if",
+        "condition": {
+          "id": "compare",
+          "op": "le",
+          "left": {
+            "id": "compare_x",
+            "op": "arg",
+            "parameter": "x"
+          },
+          "right": {
+            "id": "compare_y",
+            "op": "arg",
+            "parameter": "y"
+          }
+        },
+        "then": {
+          "id": "select_x",
+          "op": "arg",
+          "parameter": "x"
+        },
+        "else": {
+          "id": "select_y",
+          "op": "arg",
+          "parameter": "y"
+        }
+      }
+    },
+    {
+      "id": "left",
+      "name": "Left",
+      "parameters": [
+        {
+          "id": "value",
+          "type": "i32"
+        }
+      ],
+      "returns": "i32",
+      "effects": [],
+      "failures": [
+        "overflow"
+      ],
+      "body": {
+        "id": "increment",
+        "op": "add",
+        "left": {
+          "id": "input",
+          "op": "arg",
+          "parameter": "value"
+        },
+        "right": {
+          "id": "one",
+          "op": "const",
+          "type": "i32",
+          "value": 1
+        }
+      }
+    },
+    {
+      "id": "right",
+      "name": "Right",
+      "parameters": [
+        {
+          "id": "value",
+          "type": "i32"
+        }
+      ],
+      "returns": "i32",
+      "effects": [],
+      "failures": [
+        "overflow"
+      ],
+      "body": {
+        "id": "decrement",
+        "op": "sub",
+        "left": {
+          "id": "input",
+          "op": "arg",
+          "parameter": "value"
+        },
+        "right": {
+          "id": "one",
+          "op": "const",
+          "type": "i32",
+          "value": 1
+        }
+      }
+    },
+    {
+      "id": "fail",
+      "name": "Fail",
+      "parameters": [],
+      "returns": "i32",
+      "effects": [],
+      "failures": [
+        "overflow"
+      ],
+      "body": {
+        "id": "overflow",
+        "op": "add",
+        "left": {
+          "id": "max",
+          "op": "const",
+          "type": "i32",
+          "value": 2147483647
+        },
+        "right": {
+          "id": "one",
+          "op": "const",
+          "type": "i32",
+          "value": 1
+        }
+      }
+    }
+  ]
+}
