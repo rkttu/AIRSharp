@@ -1,0 +1,59 @@
+{
+  "workflow": "speckit",
+  "specName": "기능 008. AIR 모듈 재사용의 작성 및 변경 비용",
+  "branch": "008-library-economics",
+  "currentStep": "implement",
+  "status": "implementing",
+  "history": [
+    {
+      "step": "specify",
+      "substep": null,
+      "kind": "start",
+      "by": "extension",
+      "at": "2026-12-25T12:35:00.191Z"
+    },
+    {
+      "step": "specify",
+      "substep": null,
+      "kind": "complete",
+      "by": "extension",
+      "at": "2026-12-25T12:36:29.872Z"
+    },
+    {
+      "step": "plan",
+      "substep": null,
+      "kind": "start",
+      "by": "extension",
+      "at": "2026-12-25T12:36:30.163Z"
+    },
+    {
+      "step": "plan",
+      "substep": null,
+      "kind": "complete",
+      "by": "extension",
+      "at": "2026-12-25T12:36:30.524Z"
+    },
+    {
+      "step": "tasks",
+      "substep": null,
+      "kind": "start",
+      "by": "extension",
+      "at": "2026-12-25T12:36:30.867Z"
+    },
+    {
+      "step": "tasks",
+      "substep": null,
+      "kind": "complete",
+      "by": "extension",
+      "at": "2026-12-25T12:36:31.225Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "kind": "start",
+      "by": "extension",
+      "at": "2026-12-25T12:36:31.510Z"
+    }
+  ],
+  "telemetryInstanceId": "22ac8e56-d411-46f1-bdb8-c698ab833c5f"
+}
