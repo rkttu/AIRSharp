@@ -1,9 +1,9 @@
 {
-  "workflow": "speckit",
+  "workflow": "companion",
   "specName": "기능 008. AIR 모듈 재사용의 작성 및 변경 비용",
   "branch": "008-library-economics",
   "currentStep": "implement",
-  "status": "implementing",
+  "status": "implemented",
   "history": [
     {
       "step": "specify",
@@ -53,7 +53,66 @@
       "kind": "start",
       "by": "extension",
       "at": "2026-12-25T12:36:31.510Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T001",
+      "kind": "complete",
+      "by": "extension",
+      "at": "2026-12-25T13:02:02.007Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T002",
+      "kind": "complete",
+      "by": "extension",
+      "at": "2026-12-25T13:02:02.417Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T003",
+      "kind": "complete",
+      "by": "extension",
+      "at": "2026-12-25T13:02:02.739Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T004",
+      "kind": "complete",
+      "by": "extension",
+      "at": "2026-12-25T13:02:03.030Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "kind": "complete",
+      "by": "extension",
+      "at": "2026-12-25T13:02:03.102Z"
     }
   ],
-  "telemetryInstanceId": "22ac8e56-d411-46f1-bdb8-c698ab833c5f"
+  "telemetryInstanceId": "22ac8e56-d411-46f1-bdb8-c698ab833c5f",
+  "currentTask": "T004",
+  "task_summaries": {
+    "T001": {
+      "status": "DONE"
+    },
+    "T002": {
+      "status": "DONE"
+    },
+    "T003": {
+      "status": "DONE"
+    },
+    "T004": {
+      "status": "DONE"
+    }
+  },
+  "verified": [
+    {
+      "what": "Two frozen cohorts, 101 distinct Codex sessions, 25 successful initial implementations and 25 successful revisions after schema annotation, 2650 isolated .NET cases and 159 supplementary Wasmtime cases; matched NuGet and AIR library checkpoints"
+    }
+  ]
 }

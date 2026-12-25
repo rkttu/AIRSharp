@@ -1,0 +1,72 @@
+[
+  {
+    "amount": 59999,
+    "member": true,
+    "expected": 0,
+    "nuget": {
+      "value": 0
+    },
+    "air": {
+      "value": 0
+    },
+    "loaded": {
+      "Company.Study.Credits.dll": "935e5fc2ebae6fbd86eaa8fef32a3dd65569c094f6e1ea10fd5b4f579b9ecb76"
+    }
+  },
+  {
+    "amount": 60000,
+    "member": true,
+    "expected": 6000,
+    "nuget": {
+      "value": 6000
+    },
+    "air": {
+      "value": 6000
+    },
+    "loaded": {
+      "Company.Study.Credits.dll": "935e5fc2ebae6fbd86eaa8fef32a3dd65569c094f6e1ea10fd5b4f579b9ecb76"
+    }
+  },
+  {
+    "amount": 99999,
+    "member": true,
+    "expected": 6000,
+    "nuget": {
+      "value": 6000
+    },
+    "air": {
+      "value": 6000
+    },
+    "loaded": {
+      "Company.Study.Credits.dll": "935e5fc2ebae6fbd86eaa8fef32a3dd65569c094f6e1ea10fd5b4f579b9ecb76"
+    }
+  },
+  {
+    "amount": 100000,
+    "member": true,
+    "expected": 12000,
+    "nuget": {
+      "value": 12000
+    },
+    "air": {
+      "value": 12000
+    },
+    "loaded": {
+      "Company.Study.Credits.dll": "935e5fc2ebae6fbd86eaa8fef32a3dd65569c094f6e1ea10fd5b4f579b9ecb76"
+    }
+  },
+  {
+    "amount": 100000,
+    "member": false,
+    "expected": 0,
+    "nuget": {
+      "value": 0
+    },
+    "air": {
+      "value": 0
+    },
+    "loaded": {
+      "Company.Study.Credits.dll": "935e5fc2ebae6fbd86eaa8fef32a3dd65569c094f6e1ea10fd5b4f579b9ecb76"
+    }
+  }
+]

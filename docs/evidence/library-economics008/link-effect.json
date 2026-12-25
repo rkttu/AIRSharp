@@ -1,0 +1,13 @@
+{
+  "input": [
+    100000,
+    true,
+    false
+  ],
+  "originalLibrary": {
+    "value": 88000
+  },
+  "zeroCreditControl": {
+    "value": 100000
+  }
+}

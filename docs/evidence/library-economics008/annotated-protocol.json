@@ -1,0 +1,283 @@
+{
+  "revision": "1bba83d01a8bd376fe242dd89792b01488009491",
+  "model": "gpt-6.2-sol",
+  "reasoningEffort": "low",
+  "flags": [
+    "exec",
+    "--model",
+    "gpt-6.2-sol",
+    "-c",
+    "forced_login_method=\"chatgpt\"",
+    "-c",
+    "model_provider=\"openai\"",
+    "-c",
+    "model_reasoning_effort=\"low\"",
+    "-c",
+    "web_search=\"disabled\"",
+    "-c",
+    "hide_agent_reasoning=true",
+    "-c",
+    "project_doc_max_bytes=0",
+    "--disable",
+    "memories",
+    "--disable",
+    "shell_tool",
+    "--disable",
+    "plugins",
+    "--disable",
+    "multi_agent_v2",
+    "--ephemeral",
+    "--sandbox",
+    "read-only",
+    "--ignore-user-config",
+    "--ignore-rules",
+    "--skip-git-repo-check",
+    "--color",
+    "never",
+    "--json"
+  ],
+  "frozenAt": "2026-12-25T12:45:16.333338+00:00",
+  "version": "codex-cli 0.168.0",
+  "schedule": [
+    {
+      "id": "01-A",
+      "block": 1,
+      "position": 1,
+      "arm": "A",
+      "task": "order"
+    },
+    {
+      "id": "01-B",
+      "block": 1,
+      "position": 2,
+      "arm": "B",
+      "task": "order"
+    },
+    {
+      "id": "01-C",
+      "block": 1,
+      "position": 3,
+      "arm": "C",
+      "task": "order"
+    },
+    {
+      "id": "01-D",
+      "block": 1,
+      "position": 4,
+      "arm": "D",
+      "task": "order"
+    },
+    {
+      "id": "01-E",
+      "block": 1,
+      "position": 5,
+      "arm": "E",
+      "task": "order"
+    },
+    {
+      "id": "02-B",
+      "block": 2,
+      "position": 1,
+      "arm": "B",
+      "task": "service"
+    },
+    {
+      "id": "02-C",
+      "block": 2,
+      "position": 2,
+      "arm": "C",
+      "task": "service"
+    },
+    {
+      "id": "02-D",
+      "block": 2,
+      "position": 3,
+      "arm": "D",
+      "task": "service"
+    },
+    {
+      "id": "02-E",
+      "block": 2,
+      "position": 4,
+      "arm": "E",
+      "task": "service"
+    },
+    {
+      "id": "02-A",
+      "block": 2,
+      "position": 5,
+      "arm": "A",
+      "task": "service"
+    },
+    {
+      "id": "03-C",
+      "block": 3,
+      "position": 1,
+      "arm": "C",
+      "task": "order"
+    },
+    {
+      "id": "03-D",
+      "block": 3,
+      "position": 2,
+      "arm": "D",
+      "task": "order"
+    },
+    {
+      "id": "03-E",
+      "block": 3,
+      "position": 3,
+      "arm": "E",
+      "task": "order"
+    },
+    {
+      "id": "03-A",
+      "block": 3,
+      "position": 4,
+      "arm": "A",
+      "task": "order"
+    },
+    {
+      "id": "03-B",
+      "block": 3,
+      "position": 5,
+      "arm": "B",
+      "task": "order"
+    },
+    {
+      "id": "04-D",
+      "block": 4,
+      "position": 1,
+      "arm": "D",
+      "task": "service"
+    },
+    {
+      "id": "04-E",
+      "block": 4,
+      "position": 2,
+      "arm": "E",
+      "task": "service"
+    },
+    {
+      "id": "04-A",
+      "block": 4,
+      "position": 3,
+      "arm": "A",
+      "task": "service"
+    },
+    {
+      "id": "04-B",
+      "block": 4,
+      "position": 4,
+      "arm": "B",
+      "task": "service"
+    },
+    {
+      "id": "04-C",
+      "block": 4,
+      "position": 5,
+      "arm": "C",
+      "task": "service"
+    },
+    {
+      "id": "05-E",
+      "block": 5,
+      "position": 1,
+      "arm": "E",
+      "task": "order"
+    },
+    {
+      "id": "05-A",
+      "block": 5,
+      "position": 2,
+      "arm": "A",
+      "task": "order"
+    },
+    {
+      "id": "05-B",
+      "block": 5,
+      "position": 3,
+      "arm": "B",
+      "task": "order"
+    },
+    {
+      "id": "05-C",
+      "block": 5,
+      "position": 4,
+      "arm": "C",
+      "task": "order"
+    },
+    {
+      "id": "05-D",
+      "block": 5,
+      "position": 5,
+      "arm": "D",
+      "task": "order"
+    }
+  ],
+  "locks": {
+    "scripts/experiments/library-economics/annotated.py": "f4801ea4d3b46df60cc22809b7eead81505cdcc5b78dd58ca381b690b13a0bf7",
+    "scripts/experiments/library-economics/harness.py": "89fd76a4285ff1729736d8c8fca61abe5cccc76379ffc2f67dd289e0657cd881",
+    "scripts/experiments/library-economics/protocol.py": "9ba53f648f2b9c2c3e0e857ceffd417c4c7ca308d178cd9d51b00c114eee6855",
+    "scripts/experiments/library-economics/run.py": "2083bff6ef5a38b92ae0fc8ef4223d320ad9a69e80689813dac18ed0171b0657",
+    "specs/008-library-economics/plan.md": "6db3a852754378b6b56f51cce1ed7306098e67a02cec28b5c8d3e45b379f2c6c",
+    "specs/008-library-economics/schema-annotation-amendment.md": "9d70122fd6ee807d496306cd5376dae8112b855c7bfc08400b8488c4a3e91a08",
+    "specs/008-library-economics/spec.md": "6724ae60c3399d43dc04b812308c7d1bd238f5638aa699d880323b6deb42668c",
+    "specs/008-library-economics/tasks.md": "1acab9e640cbe78b3ae9823f2172d71cdd369337ce3698f5ba60e2e2c735d069",
+    "src/AIRSharp.Cli/bin/Release/net10.0/air.exe": "cdbf6850d5b15f6d70c945fd363879f7ca3bfd8bd04fc018b255cfe54edf963e",
+    "scripts/run-isolated.sh": "01889f2fec708fcab3c5de6c437774cbfeb28ac5280d306044eca9b147ae2836",
+    "src/AIRSharp.SandboxRunner/bin/Release/net10.0/AIRSharp.SandboxRunner.dll": "26cb22d4287c955ab1924ac4082f377aed197c50bb164c0d419fb7a089f09f11",
+    "src/AIRSharp.Cli/bin/Release/net10.0/air.dll": "e74d245a08cc863bee55edc7acfea879b3e4d5dae5b22725778eec6a345a5247",
+    "src/AIRSharp.Cli/bin/Release/net10.0/AIRSharp.Backend.Cil.dll": "ba61232ea879623a1b23961c5687c8397d0c6a7cb8d6a73aa06bef27651bb18d",
+    "src/AIRSharp.Cli/bin/Release/net10.0/AIRSharp.Backend.CSharp.dll": "24e2a4aa5cc6ad85fea7fc9fd8f0d20f2e7bde25ffa375b4f606b34dfd02dfdf",
+    "src/AIRSharp.Cli/bin/Release/net10.0/AIRSharp.Backend.Wasm.dll": "1726ee1afd317d9598065e8f90b048482f17a0218f6cdd2b61a02a3d8eb1428f",
+    "src/AIRSharp.Cli/bin/Release/net10.0/AIRSharp.Core.dll": "8b48b35970c65b7f217e07424b6ca0b59e79abd6114706a1bffc6d57e8cb6e5b",
+    "src/AIRSharp.Cli/bin/Release/net10.0/AIRSharp.Encoding.Json.dll": "643738fe455f888d86f3ca6c9535159ee74835b97b71926c73f8901ffd954b39",
+    "src/AIRSharp.Cli/bin/Release/net10.0/AIRSharp.Interpreter.dll": "a72e632901d389ce5aa24031eb0544a8e9678ed94799ed727b0c13b35ee0ac73",
+    "src/AIRSharp.Cli/bin/Release/net10.0/AIRSharp.Validation.dll": "f820d417b91f9130c38881e7982ea7ddf16182350bed5277db39fa57f4122427",
+    "src/AIRSharp.Cli/bin/Release/net10.0/AIRSharp.Verification.dll": "6e1a5631b2e9e83cebe226859473befb41e4fe6b54d6ed97e8831fe81cb24dde",
+    "artifacts/library-economics-008-annotated/order-edit-oracle.json": "14072205b4849188e098775dbef220c8ce473c32a73cd52653211167f822e8de",
+    "artifacts/library-economics-008-annotated/order-new-oracle.json": "3736e92c86bbaa5dbbd9f2c624754519393f348242303f7fe5813296b499a464",
+    "artifacts/library-economics-008-annotated/service-edit-oracle.json": "abae9ae1bf5e394d03ca8bf2ca4b73ef70929b1c72e611e2391ac99e4eb79ae2",
+    "artifacts/library-economics-008-annotated/service-new-oracle.json": "f5e7ff96e36c5d43c5b5c20b0f8ea36ce2d0956f936db3655e1c8b54c496c2a9",
+    "artifacts/library-economics-008-annotated/order-edit-cli.json": "37014ae27fa0c2cc31bfcbd57505abd47519abede4bce314cda1076a31412136",
+    "artifacts/library-economics-008-annotated/order-new-cli.json": "d2064c29fc323383c113889a151ee59023763324a57eb14849abe3481cf41120",
+    "artifacts/library-economics-008-annotated/service-edit-cli.json": "322321944336de311881b3be6c23b0284f30ec49f7b66597144cce36ff80b406",
+    "artifacts/library-economics-008-annotated/service-new-cli.json": "edc6f89ee712a8c2b12175645222d9f4104ff35cf7e10da65135f025f5832a79",
+    "artifacts/library-economics-008-annotated/direct.contract.json": "e30040deadcca825fb12522b2dfe2246d3e4c3be3c587d30244562c7da01270e",
+    "artifacts/library-economics-008-annotated/library.contract.json": "fa98cf158def8caefd24c0f60eb60b969435dddb78dd194e5371ea687642c24d",
+    "artifacts/library-economics-008-annotated/linked.contract.json": "47daa119975c5a77554bf9fb3a82e8b50cd6d7098a263912a3996b873d9544a1",
+    "artifacts/library-economics-008-annotated/feed/Company.Study.Credits.1.0.0.nupkg": "b7a31751b42c9781ccc2426deb606d413733a49d5f96e7c0d50a5e6858eecb28",
+    "artifacts/library-economics-008-annotated/assets/assets.json": "245bee1a943ce627f545292f1a0d9a155b70c8feef126e3a0f004cf2860b07b1",
+    "artifacts/library-economics-008-annotated/assets/Company.Study.Credits.dll": "935e5fc2ebae6fbd86eaa8fef32a3dd65569c094f6e1ea10fd5b4f579b9ecb76",
+    "artifacts/library-economics-008-annotated/library.air.json": "2db218e55ebd286bcbaae89db23f1194ba03fbad56da9281720905b6cf65c4dd",
+    "artifacts/library-economics-008-annotated/NuGet.Config": "59833ecbd9b4f84fc93d085c85a6ff600fcaccadd3b416b1c2a993947c7301a4",
+    "artifacts/library-economics-008-annotated/template-A/packages.lock.json": "a4364d81a6de2707d66fbced18fbbc926c882ab96e1d1aebbb17e871285b9d75",
+    "artifacts/library-economics-008-annotated/template-B/packages.lock.json": "5e20a502dd99d207d2e1ad315a5c248e9a75061ffd91b6a3efb430d3d91271dc",
+    "artifacts/library-economics-008-annotated/prompts/01-A.txt": "d4946ca8d94994660fa9af110fc0bb18d271196b0fe0cadf1f5787c549810a16",
+    "artifacts/library-economics-008-annotated/prompts/01-B.txt": "802bb8008daa20baed5133619b65f4d91a79a8598031392f69b35e3f66dc4b72",
+    "artifacts/library-economics-008-annotated/prompts/01-C.txt": "a5f1b8140a7b9aab69fa11fdd48539f0a5253ae1032d32c5c1fa58c7d46fce5b",
+    "artifacts/library-economics-008-annotated/prompts/01-D.txt": "9f90dd773d7f5f68c98b88a3809d1f4bcff6cca9b0d42ae4f67da1eb182ffb26",
+    "artifacts/library-economics-008-annotated/prompts/01-E.txt": "45bc11851d67f8203f66f9de9d711035cda872c7d1a5e8082e5b30c9d3f0f13a",
+    "artifacts/library-economics-008-annotated/prompts/02-B.txt": "a57ca274ce686bcffdd99336b53e5708b5ef3d09e85f535f638a22e0d61c58df",
+    "artifacts/library-economics-008-annotated/prompts/02-C.txt": "555ebc7eeb81394d9b777adf0aab354fcc225008aae078479db503236a230524",
+    "artifacts/library-economics-008-annotated/prompts/02-D.txt": "7c9dca726d88a4d21647ade92ea860cfc8c99a6be42454795186f9802ace0527",
+    "artifacts/library-economics-008-annotated/prompts/02-E.txt": "f3b2d1e5c9f88b68af409051759767eed279feab559441d7336614f64d4e38e3",
+    "artifacts/library-economics-008-annotated/prompts/02-A.txt": "6d713b68f6ac0297704cc365450a4accda53d7fd76302fa0129d0d78376f6758",
+    "artifacts/library-economics-008-annotated/prompts/03-C.txt": "a5f1b8140a7b9aab69fa11fdd48539f0a5253ae1032d32c5c1fa58c7d46fce5b",
+    "artifacts/library-economics-008-annotated/prompts/03-D.txt": "9f90dd773d7f5f68c98b88a3809d1f4bcff6cca9b0d42ae4f67da1eb182ffb26",
+    "artifacts/library-economics-008-annotated/prompts/03-E.txt": "45bc11851d67f8203f66f9de9d711035cda872c7d1a5e8082e5b30c9d3f0f13a",
+    "artifacts/library-economics-008-annotated/prompts/03-A.txt": "d4946ca8d94994660fa9af110fc0bb18d271196b0fe0cadf1f5787c549810a16",
+    "artifacts/library-economics-008-annotated/prompts/03-B.txt": "802bb8008daa20baed5133619b65f4d91a79a8598031392f69b35e3f66dc4b72",
+    "artifacts/library-economics-008-annotated/prompts/04-D.txt": "7c9dca726d88a4d21647ade92ea860cfc8c99a6be42454795186f9802ace0527",
+    "artifacts/library-economics-008-annotated/prompts/04-E.txt": "f3b2d1e5c9f88b68af409051759767eed279feab559441d7336614f64d4e38e3",
+    "artifacts/library-economics-008-annotated/prompts/04-A.txt": "6d713b68f6ac0297704cc365450a4accda53d7fd76302fa0129d0d78376f6758",
+    "artifacts/library-economics-008-annotated/prompts/04-B.txt": "a57ca274ce686bcffdd99336b53e5708b5ef3d09e85f535f638a22e0d61c58df",
+    "artifacts/library-economics-008-annotated/prompts/04-C.txt": "555ebc7eeb81394d9b777adf0aab354fcc225008aae078479db503236a230524",
+    "artifacts/library-economics-008-annotated/prompts/05-E.txt": "45bc11851d67f8203f66f9de9d711035cda872c7d1a5e8082e5b30c9d3f0f13a",
+    "artifacts/library-economics-008-annotated/prompts/05-A.txt": "d4946ca8d94994660fa9af110fc0bb18d271196b0fe0cadf1f5787c549810a16",
+    "artifacts/library-economics-008-annotated/prompts/05-B.txt": "802bb8008daa20baed5133619b65f4d91a79a8598031392f69b35e3f66dc4b72",
+    "artifacts/library-economics-008-annotated/prompts/05-C.txt": "a5f1b8140a7b9aab69fa11fdd48539f0a5253ae1032d32c5c1fa58c7d46fce5b",
+    "artifacts/library-economics-008-annotated/prompts/05-D.txt": "9f90dd773d7f5f68c98b88a3809d1f4bcff6cca9b0d42ae4f67da1eb182ffb26"
+  }
+}
