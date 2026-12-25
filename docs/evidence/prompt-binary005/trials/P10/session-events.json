@@ -1,0 +1,24 @@
+[
+  {
+    "type": "thread.started",
+    "thread_id": "01a2ad0a-2a68-7773-bb2f-7ce577aebfb7"
+  },
+  {
+    "type": "turn.started"
+  },
+  {
+    "type": "item.completed",
+    "item_type": "agent_message",
+    "messageIndex": 1
+  },
+  {
+    "type": "turn.completed",
+    "usage": {
+      "input_tokens": 25404,
+      "cached_input_tokens": 23040,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 2488,
+      "reasoning_output_tokens": 24
+    }
+  }
+]

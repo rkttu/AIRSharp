@@ -1,0 +1,5 @@
+{
+  "exit": 0,
+  "stdout": "{\"status\":\"ok\",\"diagnostics\":[],\"ir\":{\"rawSha256\":\"c61a6a87c65bc5549bedef10df58db1fad2e991a99fc5f19ad5f7653af9faf30\",\"canonicalSha256\":\"effed44fe4bf79e518540aee426fba621a6d96c716d1014c6b96b9708e2c29c8\",\"bodies\":{\"order_total\":\"5c71f8ef547b7488d64c43e6006120890705c7782ef8f755db9620af25e417ce\"}},\"contract\":{\"contractRawSha256\":\"d637cf9366e67768daf26dc8195408b81145f13579442efff9043d08b935d69f\",\"contractCanonicalSha256\":\"593519c4c2ea62a0f813697fca1c76471793624fe9bdd668b4eca7cec738e43b\",\"expectedSha256\":\"d637cf9366e67768daf26dc8195408b81145f13579442efff9043d08b935d69f\"}}\n",
+  "stderr": ""
+}

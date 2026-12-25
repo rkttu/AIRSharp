@@ -1,0 +1,25 @@
+{
+  "id": "R14",
+  "group": "repeat",
+  "model": "gpt-6.2-sol",
+  "reasoningEffort": "low",
+  "threadId": "01a2ad0c-0246-76e3-a587-02a78bc160ab",
+  "returncode": 0,
+  "timeout": false,
+  "startedAt": "2026-12-25T11:52:54.914070+00:00",
+  "turns": [
+    "turn.started",
+    "turn.completed"
+  ],
+  "seconds": 50.047,
+  "usage": {
+    "input_tokens": 25385,
+    "cached_input_tokens": 23040,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 2324,
+    "reasoning_output_tokens": 65
+  },
+  "unexpectedTools": [],
+  "messageCount": 1,
+  "responseSha256": "2f417ffe98f35f105506d54e8a5c5b9b305d8b2151320551eea48d75b85949c7"
+}

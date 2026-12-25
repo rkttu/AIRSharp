@@ -1,9 +1,9 @@
 {
-  "workflow": "speckit",
+  "workflow": "companion",
   "specName": "기능 005. 프롬프트에서 바이너리까지의 재현성 평가",
   "branch": "005-prompt-binary-reproducibility",
   "currentStep": "implement",
-  "status": "implementing",
+  "status": "implemented",
   "history": [
     {
       "step": "specify",
@@ -53,7 +53,102 @@
       "kind": "start",
       "by": "extension",
       "at": "2026-12-25T11:41:17.485Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T001",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-25T11:57:22.804Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T002",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-25T11:57:22.804Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T003",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-25T11:57:23.087Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T004",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-25T11:57:23.087Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-25T11:57:23.165Z"
     }
   ],
-  "telemetryInstanceId": "ba6ca15d-7fbf-447a-bdb4-c02b009fddd5"
+  "telemetryInstanceId": "ba6ca15d-7fbf-447a-bdb4-c02b009fddd5",
+  "currentTask": "T004",
+  "task_summaries": {
+    "T001": {
+      "status": "DONE",
+      "did": "사전 등록 커밋 da29009 및 독립 추론 첫 응답 40개",
+      "files": [
+        "specs/005-prompt-binary-reproducibility",
+        "docs/evidence/prompt-binary005"
+      ],
+      "wave": "T001-T002"
+    },
+    "T002": {
+      "status": "DONE",
+      "did": "사전 등록 커밋 da29009 및 독립 추론 첫 응답 40개",
+      "files": [
+        "specs/005-prompt-binary-reproducibility",
+        "docs/evidence/prompt-binary005"
+      ],
+      "wave": "T001-T002"
+    },
+    "T003": {
+      "status": "DONE",
+      "did": "격리 3200/3200, 반복 빌드 20회와 메타모픽 대조 및 보고 완료",
+      "files": [
+        "docs/PROMPT-BINARY005-ACCEPTANCE.md",
+        "docs/evidence/prompt-binary005"
+      ],
+      "wave": "T003-T004"
+    },
+    "T004": {
+      "status": "DONE",
+      "did": "격리 3200/3200, 반복 빌드 20회와 메타모픽 대조 및 보고 완료",
+      "files": [
+        "docs/PROMPT-BINARY005-ACCEPTANCE.md",
+        "docs/evidence/prompt-binary005"
+      ],
+      "wave": "T003-T004"
+    }
+  },
+  "verified": [
+    {
+      "result": "40/40 first outputs accepted, 3200/3200 case matches with CIL and reference",
+      "what": "Frozen CIL experiment",
+      "exitCode": 0
+    },
+    {
+      "result": "36 checks passed",
+      "what": "Release regression",
+      "exitCode": 0
+    }
+  ],
+  "step_summaries": {
+    "implement": {
+      "summary": "40 first responses, 3200 isolated outcomes, and 20 control builds recorded"
+    }
+  }
 }

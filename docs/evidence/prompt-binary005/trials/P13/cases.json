@@ -1,0 +1,1522 @@
+[
+  {
+    "caseId": "case_01",
+    "function": "order_total",
+    "arguments": [
+      -2147483648,
+      false,
+      false
+    ],
+    "expected": {
+      "value": 0
+    },
+    "actual": {
+      "value": 0
+    },
+    "reference": {
+      "value": 0
+    },
+    "error": null
+  },
+  {
+    "caseId": "case_02",
+    "function": "order_total",
+    "arguments": [
+      -1,
+      false,
+      false
+    ],
+    "expected": {
+      "value": 0
+    },
+    "actual": {
+      "value": 0
+    },
+    "reference": {
+      "value": 0
+    },
+    "error": null
+  },
+  {
+    "caseId": "case_03",
+    "function": "order_total",
+    "arguments": [
+      0,
+      false,
+      false
+    ],
+    "expected": {
+      "value": 0
+    },
+    "actual": {
+      "value": 0
+    },
+    "reference": {
+      "value": 0
+    },
+    "error": null
+  },
+  {
+    "caseId": "case_04",
+    "function": "order_total",
+    "arguments": [
+      1,
+      false,
+      false
+    ],
+    "expected": {
+      "value": 2501
+    },
+    "actual": {
+      "value": 2501
+    },
+    "reference": {
+      "value": 2501
+    },
+    "error": null
+  },
+  {
+    "caseId": "case_05",
+    "function": "order_total",
+    "arguments": [
+      54999,
+      false,
+      false
+    ],
+    "expected": {
+      "value": 57499
+    },
+    "actual": {
+      "value": 57499
+    },
+    "reference": {
+      "value": 57499
+    },
+    "error": null
+  },
+  {
+    "caseId": "case_06",
+    "function": "order_total",
+    "arguments": [
+      55000,
+      false,
+      false
+    ],
+    "expected": {
+      "value": 55000
+    },
+    "actual": {
+      "value": 55000
+    },
+    "reference": {
+      "value": 55000
+    },
+    "error": null
+  },
+  {
+    "caseId": "case_07",
+    "function": "order_total",
+    "arguments": [
+      55001,
+      false,
+      false
+    ],
+    "expected": {
+      "value": 55001
+    },
+    "actual": {
+      "value": 55001
+    },
+    "reference": {
+      "value": 55001
+    },
+    "error": null
+  },
+  {
+    "caseId": "case_08",
+    "function": "order_total",
+    "arguments": [
+      59999,
+      false,
+      false
+    ],
+    "expected": {
+      "value": 59999
+    },
+    "actual": {
+      "value": 59999
+    },
+    "reference": {
+      "value": 59999
+    },
+    "error": null
+  },
+  {
+    "caseId": "case_09",
+    "function": "order_total",
+    "arguments": [
+      60000,
+      false,
+      false
+    ],
+    "expected": {
+      "value": 60000
+    },
+    "actual": {
+      "value": 60000
+    },
+    "reference": {
+      "value": 60000
+    },
+    "error": null
+  },
+  {
+    "caseId": "case_10",
+    "function": "order_total",
+    "arguments": [
+      60001,
+      false,
+      false
+    ],
+    "expected": {
+      "value": 60001
+    },
+    "actual": {
+      "value": 60001
+    },
+    "reference": {
+      "value": 60001
+    },
+    "error": null
+  },
+  {
+    "caseId": "case_11",
+    "function": "order_total",
+    "arguments": [
+      60999,
+      false,
+      false
+    ],
+    "expected": {
+      "value": 60999
+    },
+    "actual": {
+      "value": 60999
+    },
+    "reference": {
+      "value": 60999
+    },
+    "error": null
+  },
+  {
+    "caseId": "case_12",
+    "function": "order_total",
+    "arguments": [
+      61000,
+      false,
+      false
+    ],
+    "expected": {
+      "value": 61000
+    },
+    "actual": {
+      "value": 61000
+    },
+    "reference": {
+      "value": 61000
+    },
+    "error": null
+  },
+  {
+    "caseId": "case_13",
+    "function": "order_total",
+    "arguments": [
+      61001,
+      false,
+      false
+    ],
+    "expected": {
+      "value": 61001
+    },
+    "actual": {
+      "value": 61001
+    },
+    "reference": {
+      "value": 61001
+    },
+    "error": null
+  },
+  {
+    "caseId": "case_14",
+    "function": "order_total",
+    "arguments": [
+      74999,
+      false,
+      false
+    ],
+    "expected": {
+      "value": 74999
+    },
+    "actual": {
+      "value": 74999
+    },
+    "reference": {
+      "value": 74999
+    },
+    "error": null
+  },
+  {
+    "caseId": "case_15",
+    "function": "order_total",
+    "arguments": [
+      75000,
+      false,
+      false
+    ],
+    "expected": {
+      "value": 75000
+    },
+    "actual": {
+      "value": 75000
+    },
+    "reference": {
+      "value": 75000
+    },
+    "error": null
+  },
+  {
+    "caseId": "case_16",
+    "function": "order_total",
+    "arguments": [
+      75001,
+      false,
+      false
+    ],
+    "expected": {
+      "value": 75001
+    },
+    "actual": {
+      "value": 75001
+    },
+    "reference": {
+      "value": 75001
+    },
+    "error": null
+  },
+  {
+    "caseId": "case_17",
+    "function": "order_total",
+    "arguments": [
+      99999,
+      false,
+      false
+    ],
+    "expected": {
+      "value": 99999
+    },
+    "actual": {
+      "value": 99999
+    },
+    "reference": {
+      "value": 99999
+    },
+    "error": null
+  },
+  {
+    "caseId": "case_18",
+    "function": "order_total",
+    "arguments": [
+      100000,
+      false,
+      false
+    ],
+    "expected": {
+      "value": 96000
+    },
+    "actual": {
+      "value": 96000
+    },
+    "reference": {
+      "value": 96000
+    },
+    "error": null
+  },
+  {
+    "caseId": "case_19",
+    "function": "order_total",
+    "arguments": [
+      100001,
+      false,
+      false
+    ],
+    "expected": {
+      "value": 96001
+    },
+    "actual": {
+      "value": 96001
+    },
+    "reference": {
+      "value": 96001
+    },
+    "error": null
+  },
+  {
+    "caseId": "case_20",
+    "function": "order_total",
+    "arguments": [
+      2147483647,
+      false,
+      false
+    ],
+    "expected": {
+      "value": 2147479647
+    },
+    "actual": {
+      "value": 2147479647
+    },
+    "reference": {
+      "value": 2147479647
+    },
+    "error": null
+  },
+  {
+    "caseId": "case_21",
+    "function": "order_total",
+    "arguments": [
+      -2147483648,
+      false,
+      true
+    ],
+    "expected": {
+      "value": 0
+    },
+    "actual": {
+      "value": 0
+    },
+    "reference": {
+      "value": 0
+    },
+    "error": null
+  },
+  {
+    "caseId": "case_22",
+    "function": "order_total",
+    "arguments": [
+      -1,
+      false,
+      true
+    ],
+    "expected": {
+      "value": 0
+    },
+    "actual": {
+      "value": 0
+    },
+    "reference": {
+      "value": 0
+    },
+    "error": null
+  },
+  {
+    "caseId": "case_23",
+    "function": "order_total",
+    "arguments": [
+      0,
+      false,
+      true
+    ],
+    "expected": {
+      "value": 0
+    },
+    "actual": {
+      "value": 0
+    },
+    "reference": {
+      "value": 0
+    },
+    "error": null
+  },
+  {
+    "caseId": "case_24",
+    "function": "order_total",
+    "arguments": [
+      1,
+      false,
+      true
+    ],
+    "expected": {
+      "value": 2501
+    },
+    "actual": {
+      "value": 2501
+    },
+    "reference": {
+      "value": 2501
+    },
+    "error": null
+  },
+  {
+    "caseId": "case_25",
+    "function": "order_total",
+    "arguments": [
+      54999,
+      false,
+      true
+    ],
+    "expected": {
+      "value": 57499
+    },
+    "actual": {
+      "value": 57499
+    },
+    "reference": {
+      "value": 57499
+    },
+    "error": null
+  },
+  {
+    "caseId": "case_26",
+    "function": "order_total",
+    "arguments": [
+      55000,
+      false,
+      true
+    ],
+    "expected": {
+      "value": 55000
+    },
+    "actual": {
+      "value": 55000
+    },
+    "reference": {
+      "value": 55000
+    },
+    "error": null
+  },
+  {
+    "caseId": "case_27",
+    "function": "order_total",
+    "arguments": [
+      55001,
+      false,
+      true
+    ],
+    "expected": {
+      "value": 55001
+    },
+    "actual": {
+      "value": 55001
+    },
+    "reference": {
+      "value": 55001
+    },
+    "error": null
+  },
+  {
+    "caseId": "case_28",
+    "function": "order_total",
+    "arguments": [
+      59999,
+      false,
+      true
+    ],
+    "expected": {
+      "value": 59999
+    },
+    "actual": {
+      "value": 59999
+    },
+    "reference": {
+      "value": 59999
+    },
+    "error": null
+  },
+  {
+    "caseId": "case_29",
+    "function": "order_total",
+    "arguments": [
+      60000,
+      false,
+      true
+    ],
+    "expected": {
+      "value": 60000
+    },
+    "actual": {
+      "value": 60000
+    },
+    "reference": {
+      "value": 60000
+    },
+    "error": null
+  },
+  {
+    "caseId": "case_30",
+    "function": "order_total",
+    "arguments": [
+      60001,
+      false,
+      true
+    ],
+    "expected": {
+      "value": 60001
+    },
+    "actual": {
+      "value": 60001
+    },
+    "reference": {
+      "value": 60001
+    },
+    "error": null
+  },
+  {
+    "caseId": "case_31",
+    "function": "order_total",
+    "arguments": [
+      60999,
+      false,
+      true
+    ],
+    "expected": {
+      "value": 60999
+    },
+    "actual": {
+      "value": 60999
+    },
+    "reference": {
+      "value": 60999
+    },
+    "error": null
+  },
+  {
+    "caseId": "case_32",
+    "function": "order_total",
+    "arguments": [
+      61000,
+      false,
+      true
+    ],
+    "expected": {
+      "value": 61000
+    },
+    "actual": {
+      "value": 61000
+    },
+    "reference": {
+      "value": 61000
+    },
+    "error": null
+  },
+  {
+    "caseId": "case_33",
+    "function": "order_total",
+    "arguments": [
+      61001,
+      false,
+      true
+    ],
+    "expected": {
+      "value": 61001
+    },
+    "actual": {
+      "value": 61001
+    },
+    "reference": {
+      "value": 61001
+    },
+    "error": null
+  },
+  {
+    "caseId": "case_34",
+    "function": "order_total",
+    "arguments": [
+      74999,
+      false,
+      true
+    ],
+    "expected": {
+      "value": 74999
+    },
+    "actual": {
+      "value": 74999
+    },
+    "reference": {
+      "value": 74999
+    },
+    "error": null
+  },
+  {
+    "caseId": "case_35",
+    "function": "order_total",
+    "arguments": [
+      75000,
+      false,
+      true
+    ],
+    "expected": {
+      "value": 72000
+    },
+    "actual": {
+      "value": 72000
+    },
+    "reference": {
+      "value": 72000
+    },
+    "error": null
+  },
+  {
+    "caseId": "case_36",
+    "function": "order_total",
+    "arguments": [
+      75001,
+      false,
+      true
+    ],
+    "expected": {
+      "value": 72001
+    },
+    "actual": {
+      "value": 72001
+    },
+    "reference": {
+      "value": 72001
+    },
+    "error": null
+  },
+  {
+    "caseId": "case_37",
+    "function": "order_total",
+    "arguments": [
+      99999,
+      false,
+      true
+    ],
+    "expected": {
+      "value": 96999
+    },
+    "actual": {
+      "value": 96999
+    },
+    "reference": {
+      "value": 96999
+    },
+    "error": null
+  },
+  {
+    "caseId": "case_38",
+    "function": "order_total",
+    "arguments": [
+      100000,
+      false,
+      true
+    ],
+    "expected": {
+      "value": 93000
+    },
+    "actual": {
+      "value": 93000
+    },
+    "reference": {
+      "value": 93000
+    },
+    "error": null
+  },
+  {
+    "caseId": "case_39",
+    "function": "order_total",
+    "arguments": [
+      100001,
+      false,
+      true
+    ],
+    "expected": {
+      "value": 93001
+    },
+    "actual": {
+      "value": 93001
+    },
+    "reference": {
+      "value": 93001
+    },
+    "error": null
+  },
+  {
+    "caseId": "case_40",
+    "function": "order_total",
+    "arguments": [
+      2147483647,
+      false,
+      true
+    ],
+    "expected": {
+      "value": 2147476647
+    },
+    "actual": {
+      "value": 2147476647
+    },
+    "reference": {
+      "value": 2147476647
+    },
+    "error": null
+  },
+  {
+    "caseId": "case_41",
+    "function": "order_total",
+    "arguments": [
+      -2147483648,
+      true,
+      false
+    ],
+    "expected": {
+      "value": 0
+    },
+    "actual": {
+      "value": 0
+    },
+    "reference": {
+      "value": 0
+    },
+    "error": null
+  },
+  {
+    "caseId": "case_42",
+    "function": "order_total",
+    "arguments": [
+      -1,
+      true,
+      false
+    ],
+    "expected": {
+      "value": 0
+    },
+    "actual": {
+      "value": 0
+    },
+    "reference": {
+      "value": 0
+    },
+    "error": null
+  },
+  {
+    "caseId": "case_43",
+    "function": "order_total",
+    "arguments": [
+      0,
+      true,
+      false
+    ],
+    "expected": {
+      "value": 0
+    },
+    "actual": {
+      "value": 0
+    },
+    "reference": {
+      "value": 0
+    },
+    "error": null
+  },
+  {
+    "caseId": "case_44",
+    "function": "order_total",
+    "arguments": [
+      1,
+      true,
+      false
+    ],
+    "expected": {
+      "value": 2501
+    },
+    "actual": {
+      "value": 2501
+    },
+    "reference": {
+      "value": 2501
+    },
+    "error": null
+  },
+  {
+    "caseId": "case_45",
+    "function": "order_total",
+    "arguments": [
+      54999,
+      true,
+      false
+    ],
+    "expected": {
+      "value": 57499
+    },
+    "actual": {
+      "value": 57499
+    },
+    "reference": {
+      "value": 57499
+    },
+    "error": null
+  },
+  {
+    "caseId": "case_46",
+    "function": "order_total",
+    "arguments": [
+      55000,
+      true,
+      false
+    ],
+    "expected": {
+      "value": 55000
+    },
+    "actual": {
+      "value": 55000
+    },
+    "reference": {
+      "value": 55000
+    },
+    "error": null
+  },
+  {
+    "caseId": "case_47",
+    "function": "order_total",
+    "arguments": [
+      55001,
+      true,
+      false
+    ],
+    "expected": {
+      "value": 55001
+    },
+    "actual": {
+      "value": 55001
+    },
+    "reference": {
+      "value": 55001
+    },
+    "error": null
+  },
+  {
+    "caseId": "case_48",
+    "function": "order_total",
+    "arguments": [
+      59999,
+      true,
+      false
+    ],
+    "expected": {
+      "value": 59999
+    },
+    "actual": {
+      "value": 59999
+    },
+    "reference": {
+      "value": 59999
+    },
+    "error": null
+  },
+  {
+    "caseId": "case_49",
+    "function": "order_total",
+    "arguments": [
+      60000,
+      true,
+      false
+    ],
+    "expected": {
+      "value": 56500
+    },
+    "actual": {
+      "value": 56500
+    },
+    "reference": {
+      "value": 56500
+    },
+    "error": null
+  },
+  {
+    "caseId": "case_50",
+    "function": "order_total",
+    "arguments": [
+      60001,
+      true,
+      false
+    ],
+    "expected": {
+      "value": 56501
+    },
+    "actual": {
+      "value": 56501
+    },
+    "reference": {
+      "value": 56501
+    },
+    "error": null
+  },
+  {
+    "caseId": "case_51",
+    "function": "order_total",
+    "arguments": [
+      60999,
+      true,
+      false
+    ],
+    "expected": {
+      "value": 57499
+    },
+    "actual": {
+      "value": 57499
+    },
+    "reference": {
+      "value": 57499
+    },
+    "error": null
+  },
+  {
+    "caseId": "case_52",
+    "function": "order_total",
+    "arguments": [
+      61000,
+      true,
+      false
+    ],
+    "expected": {
+      "value": 55000
+    },
+    "actual": {
+      "value": 55000
+    },
+    "reference": {
+      "value": 55000
+    },
+    "error": null
+  },
+  {
+    "caseId": "case_53",
+    "function": "order_total",
+    "arguments": [
+      61001,
+      true,
+      false
+    ],
+    "expected": {
+      "value": 55001
+    },
+    "actual": {
+      "value": 55001
+    },
+    "reference": {
+      "value": 55001
+    },
+    "error": null
+  },
+  {
+    "caseId": "case_54",
+    "function": "order_total",
+    "arguments": [
+      74999,
+      true,
+      false
+    ],
+    "expected": {
+      "value": 68999
+    },
+    "actual": {
+      "value": 68999
+    },
+    "reference": {
+      "value": 68999
+    },
+    "error": null
+  },
+  {
+    "caseId": "case_55",
+    "function": "order_total",
+    "arguments": [
+      75000,
+      true,
+      false
+    ],
+    "expected": {
+      "value": 69000
+    },
+    "actual": {
+      "value": 69000
+    },
+    "reference": {
+      "value": 69000
+    },
+    "error": null
+  },
+  {
+    "caseId": "case_56",
+    "function": "order_total",
+    "arguments": [
+      75001,
+      true,
+      false
+    ],
+    "expected": {
+      "value": 69001
+    },
+    "actual": {
+      "value": 69001
+    },
+    "reference": {
+      "value": 69001
+    },
+    "error": null
+  },
+  {
+    "caseId": "case_57",
+    "function": "order_total",
+    "arguments": [
+      99999,
+      true,
+      false
+    ],
+    "expected": {
+      "value": 93999
+    },
+    "actual": {
+      "value": 93999
+    },
+    "reference": {
+      "value": 93999
+    },
+    "error": null
+  },
+  {
+    "caseId": "case_58",
+    "function": "order_total",
+    "arguments": [
+      100000,
+      true,
+      false
+    ],
+    "expected": {
+      "value": 88000
+    },
+    "actual": {
+      "value": 88000
+    },
+    "reference": {
+      "value": 88000
+    },
+    "error": null
+  },
+  {
+    "caseId": "case_59",
+    "function": "order_total",
+    "arguments": [
+      100001,
+      true,
+      false
+    ],
+    "expected": {
+      "value": 88001
+    },
+    "actual": {
+      "value": 88001
+    },
+    "reference": {
+      "value": 88001
+    },
+    "error": null
+  },
+  {
+    "caseId": "case_60",
+    "function": "order_total",
+    "arguments": [
+      2147483647,
+      true,
+      false
+    ],
+    "expected": {
+      "value": 2147471647
+    },
+    "actual": {
+      "value": 2147471647
+    },
+    "reference": {
+      "value": 2147471647
+    },
+    "error": null
+  },
+  {
+    "caseId": "case_61",
+    "function": "order_total",
+    "arguments": [
+      -2147483648,
+      true,
+      true
+    ],
+    "expected": {
+      "value": 0
+    },
+    "actual": {
+      "value": 0
+    },
+    "reference": {
+      "value": 0
+    },
+    "error": null
+  },
+  {
+    "caseId": "case_62",
+    "function": "order_total",
+    "arguments": [
+      -1,
+      true,
+      true
+    ],
+    "expected": {
+      "value": 0
+    },
+    "actual": {
+      "value": 0
+    },
+    "reference": {
+      "value": 0
+    },
+    "error": null
+  },
+  {
+    "caseId": "case_63",
+    "function": "order_total",
+    "arguments": [
+      0,
+      true,
+      true
+    ],
+    "expected": {
+      "value": 0
+    },
+    "actual": {
+      "value": 0
+    },
+    "reference": {
+      "value": 0
+    },
+    "error": null
+  },
+  {
+    "caseId": "case_64",
+    "function": "order_total",
+    "arguments": [
+      1,
+      true,
+      true
+    ],
+    "expected": {
+      "value": 2501
+    },
+    "actual": {
+      "value": 2501
+    },
+    "reference": {
+      "value": 2501
+    },
+    "error": null
+  },
+  {
+    "caseId": "case_65",
+    "function": "order_total",
+    "arguments": [
+      54999,
+      true,
+      true
+    ],
+    "expected": {
+      "value": 57499
+    },
+    "actual": {
+      "value": 57499
+    },
+    "reference": {
+      "value": 57499
+    },
+    "error": null
+  },
+  {
+    "caseId": "case_66",
+    "function": "order_total",
+    "arguments": [
+      55000,
+      true,
+      true
+    ],
+    "expected": {
+      "value": 55000
+    },
+    "actual": {
+      "value": 55000
+    },
+    "reference": {
+      "value": 55000
+    },
+    "error": null
+  },
+  {
+    "caseId": "case_67",
+    "function": "order_total",
+    "arguments": [
+      55001,
+      true,
+      true
+    ],
+    "expected": {
+      "value": 55001
+    },
+    "actual": {
+      "value": 55001
+    },
+    "reference": {
+      "value": 55001
+    },
+    "error": null
+  },
+  {
+    "caseId": "case_68",
+    "function": "order_total",
+    "arguments": [
+      59999,
+      true,
+      true
+    ],
+    "expected": {
+      "value": 59999
+    },
+    "actual": {
+      "value": 59999
+    },
+    "reference": {
+      "value": 59999
+    },
+    "error": null
+  },
+  {
+    "caseId": "case_69",
+    "function": "order_total",
+    "arguments": [
+      60000,
+      true,
+      true
+    ],
+    "expected": {
+      "value": 56500
+    },
+    "actual": {
+      "value": 56500
+    },
+    "reference": {
+      "value": 56500
+    },
+    "error": null
+  },
+  {
+    "caseId": "case_70",
+    "function": "order_total",
+    "arguments": [
+      60001,
+      true,
+      true
+    ],
+    "expected": {
+      "value": 56501
+    },
+    "actual": {
+      "value": 56501
+    },
+    "reference": {
+      "value": 56501
+    },
+    "error": null
+  },
+  {
+    "caseId": "case_71",
+    "function": "order_total",
+    "arguments": [
+      60999,
+      true,
+      true
+    ],
+    "expected": {
+      "value": 57499
+    },
+    "actual": {
+      "value": 57499
+    },
+    "reference": {
+      "value": 57499
+    },
+    "error": null
+  },
+  {
+    "caseId": "case_72",
+    "function": "order_total",
+    "arguments": [
+      61000,
+      true,
+      true
+    ],
+    "expected": {
+      "value": 55000
+    },
+    "actual": {
+      "value": 55000
+    },
+    "reference": {
+      "value": 55000
+    },
+    "error": null
+  },
+  {
+    "caseId": "case_73",
+    "function": "order_total",
+    "arguments": [
+      61001,
+      true,
+      true
+    ],
+    "expected": {
+      "value": 55001
+    },
+    "actual": {
+      "value": 55001
+    },
+    "reference": {
+      "value": 55001
+    },
+    "error": null
+  },
+  {
+    "caseId": "case_74",
+    "function": "order_total",
+    "arguments": [
+      74999,
+      true,
+      true
+    ],
+    "expected": {
+      "value": 68999
+    },
+    "actual": {
+      "value": 68999
+    },
+    "reference": {
+      "value": 68999
+    },
+    "error": null
+  },
+  {
+    "caseId": "case_75",
+    "function": "order_total",
+    "arguments": [
+      75000,
+      true,
+      true
+    ],
+    "expected": {
+      "value": 69000
+    },
+    "actual": {
+      "value": 69000
+    },
+    "reference": {
+      "value": 69000
+    },
+    "error": null
+  },
+  {
+    "caseId": "case_76",
+    "function": "order_total",
+    "arguments": [
+      75001,
+      true,
+      true
+    ],
+    "expected": {
+      "value": 69001
+    },
+    "actual": {
+      "value": 69001
+    },
+    "reference": {
+      "value": 69001
+    },
+    "error": null
+  },
+  {
+    "caseId": "case_77",
+    "function": "order_total",
+    "arguments": [
+      99999,
+      true,
+      true
+    ],
+    "expected": {
+      "value": 93999
+    },
+    "actual": {
+      "value": 93999
+    },
+    "reference": {
+      "value": 93999
+    },
+    "error": null
+  },
+  {
+    "caseId": "case_78",
+    "function": "order_total",
+    "arguments": [
+      100000,
+      true,
+      true
+    ],
+    "expected": {
+      "value": 85000
+    },
+    "actual": {
+      "value": 85000
+    },
+    "reference": {
+      "value": 85000
+    },
+    "error": null
+  },
+  {
+    "caseId": "case_79",
+    "function": "order_total",
+    "arguments": [
+      100001,
+      true,
+      true
+    ],
+    "expected": {
+      "value": 85001
+    },
+    "actual": {
+      "value": 85001
+    },
+    "reference": {
+      "value": 85001
+    },
+    "error": null
+  },
+  {
+    "caseId": "case_80",
+    "function": "order_total",
+    "arguments": [
+      2147483647,
+      true,
+      true
+    ],
+    "expected": {
+      "value": 2147468647
+    },
+    "actual": {
+      "value": 2147468647
+    },
+    "reference": {
+      "value": 2147468647
+    },
+    "error": null
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "protocolCommit": "da29009801e8fc5336d870baab6b5f5daecfd067",
+  "frozenCompiler": "270e3dd",
+  "os": "Microsoft Windows 10.0.26300",
+  "sdk": "10.0.405",
+  "python": "Python 3.12.13",
+  "model": "gpt-6.2-sol",
+  "modelEffort": "low",
+  "auth": "Logged in using ChatGPT",
+  "guest": [
+    "Linux 6.18.58.1-microsoft-standard-WSL2 x86_64",
+    "PRETTY_NAME=\"Ubuntu 26.04.1 LTS\"",
+    "NAME=\"Ubuntu\"",
+    "bubblewrap 0.11.1",
+    "systemd 259 (259.9-0ubuntu0.1)"
+  ],
+  "ilVerify": "10.0.16",
+  "guestDotnet": "10.0.15",
+  "isolation": "per case WSL 2 / systemd user unit / bubblewrap",
+  "acquisitionWorkers": 4,
+  "executionWorkers": 8
+}

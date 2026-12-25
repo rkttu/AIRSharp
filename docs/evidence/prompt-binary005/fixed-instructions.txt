@@ -1,0 +1,280 @@
+AIRSharp Core 0.1 후보를 작성하세요. 응답 전체는 JSON 객체 하나여야 합니다.
+마크다운 코드 울타리, 설명, 도구 호출을 사용하지 마세요.
+고정 공개 시그니처는 moduleId=order_study, 함수 하나의 id=order_total 및 name=OrderTotal, 매개변수 amount:i32, member:bool, coupon:bool 순서, 반환 i32, effects=[]입니다.
+동일 함수에서 노드 ID가 중복되면 안 됩니다. 제공한 스키마의 닫힌 문법만 사용합니다. add/sub/mul은 checked이며 해당 산술을 쓰는 함수에는 overflow 실패 선언이 필요합니다. 예제 답안이나 기대값은 제공하지 않습니다.
+
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AIR# Core v0.1",
+  "type": "object",
+  "properties": {
+    "schemaVersion": {
+      "const": "0.1"
+    },
+    "moduleId": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_]{0,63}$(?![\\s\\S])"
+    },
+    "functions": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/function"
+      },
+      "minItems": 1,
+      "maxItems": 64
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "moduleId",
+    "functions"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "function": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_]{0,63}$(?![\\s\\S])"
+        },
+        "name": {
+          "type": "string",
+          "pattern": "^[A-Z][A-Za-z0-9]{0,63}$(?![\\s\\S])",
+          "not": {
+            "const": "AirExports"
+          }
+        },
+        "parameters": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9_]{0,63}$(?![\\s\\S])"
+              },
+              "type": {
+                "enum": [
+                  "i32",
+                  "bool"
+                ]
+              }
+            },
+            "required": [
+              "id",
+              "type"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 0,
+          "maxItems": 16
+        },
+        "returns": {
+          "enum": [
+            "i32",
+            "bool"
+          ]
+        },
+        "effects": {
+          "type": "array",
+          "maxItems": 0
+        },
+        "failures": {
+          "type": "array",
+          "items": {
+            "const": "overflow"
+          },
+          "minItems": 0,
+          "maxItems": 1,
+          "uniqueItems": true
+        },
+        "body": {
+          "$ref": "#/$defs/expression"
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "parameters",
+        "returns",
+        "effects",
+        "failures",
+        "body"
+      ],
+      "additionalProperties": false
+    },
+    "expression": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9_]{0,63}$(?![\\s\\S])"
+            },
+            "op": {
+              "const": "const"
+            },
+            "type": {
+              "const": "i32"
+            },
+            "value": {
+              "type": "integer",
+              "minimum": -2147483648,
+              "maximum": 2147483647
+            }
+          },
+          "required": [
+            "id",
+            "op",
+            "type",
+            "value"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9_]{0,63}$(?![\\s\\S])"
+            },
+            "op": {
+              "const": "const"
+            },
+            "type": {
+              "const": "bool"
+            },
+            "value": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "id",
+            "op",
+            "type",
+            "value"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9_]{0,63}$(?![\\s\\S])"
+            },
+            "op": {
+              "const": "arg"
+            },
+            "parameter": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9_]{0,63}$(?![\\s\\S])"
+            }
+          },
+          "required": [
+            "id",
+            "op",
+            "parameter"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9_]{0,63}$(?![\\s\\S])"
+            },
+            "op": {
+              "enum": [
+                "add",
+                "sub",
+                "mul",
+                "eq",
+                "lt",
+                "le"
+              ]
+            },
+            "left": {
+              "$ref": "#/$defs/expression"
+            },
+            "right": {
+              "$ref": "#/$defs/expression"
+            }
+          },
+          "required": [
+            "id",
+            "op",
+            "left",
+            "right"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9_]{0,63}$(?![\\s\\S])"
+            },
+            "op": {
+              "const": "if"
+            },
+            "condition": {
+              "$ref": "#/$defs/expression"
+            },
+            "then": {
+              "$ref": "#/$defs/expression"
+            },
+            "else": {
+              "$ref": "#/$defs/expression"
+            }
+          },
+          "required": [
+            "id",
+            "op",
+            "condition",
+            "then",
+            "else"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9_]{0,63}$(?![\\s\\S])"
+            },
+            "op": {
+              "const": "call"
+            },
+            "function": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9_]{0,63}$(?![\\s\\S])"
+            },
+            "args": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/expression"
+              },
+              "minItems": 0,
+              "maxItems": 16
+            }
+          },
+          "required": [
+            "id",
+            "op",
+            "function",
+            "args"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    }
+  }
+}
+
+업무 요청

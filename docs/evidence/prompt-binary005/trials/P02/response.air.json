@@ -1,0 +1,202 @@
+{
+  "schemaVersion": "0.1",
+  "moduleId": "order_study",
+  "functions": [
+    {
+      "id": "order_total",
+      "name": "OrderTotal",
+      "parameters": [
+        { "id": "amount", "type": "i32" },
+        { "id": "member", "type": "bool" },
+        { "id": "coupon", "type": "bool" }
+      ],
+      "returns": "i32",
+      "effects": [],
+      "failures": ["overflow"],
+      "body": {
+        "id": "total",
+        "op": "if",
+        "condition": {
+          "id": "nonpositive_amount",
+          "op": "le",
+          "left": { "id": "initial_amount", "op": "arg", "parameter": "amount" },
+          "right": { "id": "zero_threshold", "op": "const", "type": "i32", "value": 0 }
+        },
+        "then": { "id": "zero_total", "op": "const", "type": "i32", "value": 0 },
+        "else": {
+          "id": "total_with_shipping",
+          "op": "add",
+          "left": {
+            "id": "balance",
+            "op": "sub",
+            "left": {
+              "id": "balance_after_tier_discount",
+              "op": "sub",
+              "left": { "id": "principal", "op": "arg", "parameter": "amount" },
+              "right": {
+                "id": "tier_discount",
+                "op": "if",
+                "condition": {
+                  "id": "upper_tier_eligible",
+                  "op": "le",
+                  "left": { "id": "upper_tier_threshold", "op": "const", "type": "i32", "value": 100000 },
+                  "right": { "id": "upper_tier_amount", "op": "arg", "parameter": "amount" }
+                },
+                "then": {
+                  "id": "upper_tier_discount",
+                  "op": "if",
+                  "condition": { "id": "upper_tier_member", "op": "arg", "parameter": "member" },
+                  "then": { "id": "upper_member_discount", "op": "const", "type": "i32", "value": 12000 },
+                  "else": { "id": "upper_nonmember_discount", "op": "const", "type": "i32", "value": 4000 }
+                },
+                "else": {
+                  "id": "lower_tier_discount",
+                  "op": "if",
+                  "condition": {
+                    "id": "lower_tier_eligible",
+                    "op": "le",
+                    "left": { "id": "lower_tier_threshold", "op": "const", "type": "i32", "value": 60000 },
+                    "right": { "id": "lower_tier_amount", "op": "arg", "parameter": "amount" }
+                  },
+                  "then": {
+                    "id": "lower_tier_member_discount",
+                    "op": "if",
+                    "condition": { "id": "lower_tier_member", "op": "arg", "parameter": "member" },
+                    "then": { "id": "lower_member_discount", "op": "const", "type": "i32", "value": 6000 },
+                    "else": { "id": "lower_nonmember_discount", "op": "const", "type": "i32", "value": 0 }
+                  },
+                  "else": { "id": "below_tier_discount", "op": "const", "type": "i32", "value": 0 }
+                }
+              }
+            },
+            "right": {
+              "id": "coupon_discount",
+              "op": "if",
+              "condition": { "id": "coupon_present", "op": "arg", "parameter": "coupon" },
+              "then": {
+                "id": "coupon_discount_by_amount",
+                "op": "if",
+                "condition": {
+                  "id": "coupon_minimum_met",
+                  "op": "le",
+                  "left": { "id": "coupon_threshold", "op": "const", "type": "i32", "value": 75000 },
+                  "right": { "id": "coupon_amount", "op": "arg", "parameter": "amount" }
+                },
+                "then": {
+                  "id": "coupon_discount_by_membership",
+                  "op": "if",
+                  "condition": { "id": "coupon_member", "op": "arg", "parameter": "member" },
+                  "then": {
+                    "id": "member_coupon_discount",
+                    "op": "if",
+                    "condition": {
+                      "id": "member_coupon_minimum_met",
+                      "op": "le",
+                      "left": { "id": "member_coupon_threshold", "op": "const", "type": "i32", "value": 100000 },
+                      "right": { "id": "member_coupon_amount", "op": "arg", "parameter": "amount" }
+                    },
+                    "then": { "id": "member_coupon_value", "op": "const", "type": "i32", "value": 3000 },
+                    "else": { "id": "member_coupon_below_threshold", "op": "const", "type": "i32", "value": 0 }
+                  },
+                  "else": { "id": "nonmember_coupon_value", "op": "const", "type": "i32", "value": 3000 }
+                },
+                "else": { "id": "coupon_below_threshold", "op": "const", "type": "i32", "value": 0 }
+              },
+              "else": { "id": "coupon_absent_discount", "op": "const", "type": "i32", "value": 0 }
+            }
+          },
+          "right": {
+            "id": "shipping_fee",
+            "op": "if",
+            "condition": {
+              "id": "balance_below_shipping_threshold",
+              "op": "lt",
+              "left": {
+                "id": "shipping_balance",
+                "op": "sub",
+                "left": {
+                  "id": "shipping_balance_after_tier_discount",
+                  "op": "sub",
+                  "left": { "id": "shipping_principal", "op": "arg", "parameter": "amount" },
+                  "right": {
+                    "id": "shipping_tier_discount",
+                    "op": "if",
+                    "condition": {
+                      "id": "shipping_upper_tier_eligible",
+                      "op": "le",
+                      "left": { "id": "shipping_upper_tier_threshold", "op": "const", "type": "i32", "value": 100000 },
+                      "right": { "id": "shipping_upper_tier_amount", "op": "arg", "parameter": "amount" }
+                    },
+                    "then": {
+                      "id": "shipping_upper_tier_discount",
+                      "op": "if",
+                      "condition": { "id": "shipping_upper_tier_member", "op": "arg", "parameter": "member" },
+                      "then": { "id": "shipping_upper_member_discount", "op": "const", "type": "i32", "value": 12000 },
+                      "else": { "id": "shipping_upper_nonmember_discount", "op": "const", "type": "i32", "value": 4000 }
+                    },
+                    "else": {
+                      "id": "shipping_lower_tier_discount",
+                      "op": "if",
+                      "condition": {
+                        "id": "shipping_lower_tier_eligible",
+                        "op": "le",
+                        "left": { "id": "shipping_lower_tier_threshold", "op": "const", "type": "i32", "value": 60000 },
+                        "right": { "id": "shipping_lower_tier_amount", "op": "arg", "parameter": "amount" }
+                      },
+                      "then": {
+                        "id": "shipping_lower_tier_member_discount",
+                        "op": "if",
+                        "condition": { "id": "shipping_lower_tier_member", "op": "arg", "parameter": "member" },
+                        "then": { "id": "shipping_lower_member_discount", "op": "const", "type": "i32", "value": 6000 },
+                        "else": { "id": "shipping_lower_nonmember_discount", "op": "const", "type": "i32", "value": 0 }
+                      },
+                      "else": { "id": "shipping_below_tier_discount", "op": "const", "type": "i32", "value": 0 }
+                    }
+                  }
+                },
+                "right": {
+                  "id": "shipping_coupon_discount",
+                  "op": "if",
+                  "condition": { "id": "shipping_coupon_present", "op": "arg", "parameter": "coupon" },
+                  "then": {
+                    "id": "shipping_coupon_discount_by_amount",
+                    "op": "if",
+                    "condition": {
+                      "id": "shipping_coupon_minimum_met",
+                      "op": "le",
+                      "left": { "id": "shipping_coupon_threshold", "op": "const", "type": "i32", "value": 75000 },
+                      "right": { "id": "shipping_coupon_amount", "op": "arg", "parameter": "amount" }
+                    },
+                    "then": {
+                      "id": "shipping_coupon_discount_by_membership",
+                      "op": "if",
+                      "condition": { "id": "shipping_coupon_member", "op": "arg", "parameter": "member" },
+                      "then": {
+                        "id": "shipping_member_coupon_discount",
+                        "op": "if",
+                        "condition": {
+                          "id": "shipping_member_coupon_minimum_met",
+                          "op": "le",
+                          "left": { "id": "shipping_member_coupon_threshold", "op": "const", "type": "i32", "value": 100000 },
+                          "right": { "id": "shipping_member_coupon_amount", "op": "arg", "parameter": "amount" }
+                        },
+                        "then": { "id": "shipping_member_coupon_value", "op": "const", "type": "i32", "value": 3000 },
+                        "else": { "id": "shipping_member_coupon_below_threshold", "op": "const", "type": "i32", "value": 0 }
+                      },
+                      "else": { "id": "shipping_nonmember_coupon_value", "op": "const", "type": "i32", "value": 3000 }
+                    },
+                    "else": { "id": "shipping_coupon_below_threshold", "op": "const", "type": "i32", "value": 0 }
+                  },
+                  "else": { "id": "shipping_coupon_absent_discount", "op": "const", "type": "i32", "value": 0 }
+                }
+              },
+              "right": { "id": "shipping_threshold", "op": "const", "type": "i32", "value": 55000 }
+            },
+            "then": { "id": "paid_shipping", "op": "const", "type": "i32", "value": 2500 },
+            "else": { "id": "free_shipping", "op": "const", "type": "i32", "value": 0 }
+          }
+        }
+      }
+    }
+  ]
+}
