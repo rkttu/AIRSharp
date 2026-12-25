@@ -14,6 +14,8 @@
 
 세 번째 편집은 `if 100000 <= 할인후원금 then 5000 else 기존쿠폰식`을 기존 쿠폰 선택 분기에 삽입했습니다. 승인한 기존 `else` 구조가 그대로 들어 있음을 비교했습니다. 64건씩 두 화면에서 재시작 시 정책 1 발행본 145,200원과 정책 2 발행본 136,950원을 복원했습니다. 새로운 정책의 신규·복제·수정본은 132,800원이었습니다. 기존 견적 저장 응답 전체를 변경 전과 대조했습니다. PDF 네 건의 한글, 날짜, 품목과 금액을 렌더링해 확인했습니다. 검증에는 별도 저장 경로를 사용했습니다. [앱 검증과 DLL 해시](app-proof.json) [실제 분기 편집](stage-3-example.json) [대화형 수정 PDF](../../../artifacts/structured-maintenance-011/qa/conversation/revision-quote.pdf) [Spec Kit 수정 PDF](../../../artifacts/structured-maintenance-011/qa/speckit/revision-quote.pdf)
 
+기능 009에서 보존한 기존 실행 파일의 정책 1→2 흐름도 변경된 검증 도구로 다시 실행했습니다. 대화형과 Spec Kit 화면은 각각 28건을 통과했습니다. [기존 앱 회귀 영수증](legacy-app-qa.json)
+
 ## 권한과 실패 경계
 
 SetConstant, ReplaceExpression, ReplaceCondition, InsertBranch, ReplaceFunction의 대상 이름과 기존 구조를 별도의 SHA-256 승인 파일에 고정했습니다. 대상의 결과 타입을 비교한 뒤 정상 AIR 검증 및 격리 인수를 실행합니다. AddDependency는 실제 기능 003의 승인된 로컬 DLL 및 잠금 NuGet에 각각 연결해 케이스 5건씩을 통과했습니다. QuoteDesk 정책 3은 기존 승인 범위의 내부 AIR.dll을 사용합니다. UpdateContract는 해시가 고정된 새 계약으로 전이하며 공개 시그니처와 효과를 유지하고 실패 허용 범위를 좁힐 수 있습니다.
