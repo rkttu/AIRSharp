@@ -1,12 +1,12 @@
-"""Cross-check recorded evidence without re-running inference or assemblies."""
+"""Cross-check core acceptance evidence and optionally audit archived study results."""
 
+import argparse
 import json
 import tempfile
 from pathlib import Path
 
 from acceptance import FROZEN
 from corpus import ROOT, build, digest
-from study import PROTOCOL, summary
 
 EVIDENCE = ROOT / "docs/evidence/core001"
 
@@ -20,7 +20,7 @@ def require(condition, description):
         raise RuntimeError(description)
 
 
-def main():
+def audit_core():
     artifacts = ROOT / "artifacts"
     artifacts.mkdir(exist_ok=True)
     with tempfile.TemporaryDirectory(dir=artifacts) as temporary:
@@ -54,6 +54,12 @@ def main():
                     for arm in ("expected", "csharp", "cil", "reference")),
                 f"Independent result differs for {case['caseId']}.")
 
+    return manifest, dict(positive=len(positive), negative=len(negative), differential=len(expected))
+
+
+def audit_historical_study(manifest):
+    from study import PROTOCOL, summary
+
     study = read(EVIDENCE / "study-results.json")
     require(study["protocolSha256"] == digest(PROTOCOL.read_bytes()) and
             study["corpusSha256"] == digest(FROZEN.read_bytes()), "Study inputs differ from preregistration.")
@@ -69,8 +75,18 @@ def main():
             require(digest(attempt["content"].encode()) == attempt["verdict"]["candidateSha256"],
                     f"Raw response hash differs for {row['id']} {row['arm']}.")
     require(summary(study["trials"], study["probes"]) == study["summary"], "Study metrics do not recalculate.")
-    print(json.dumps(dict(positive=len(positive), negative=len(negative), differential=len(expected),
-                          pairedTasks=len(keys)//2, summary=study["summary"]), ensure_ascii=True))
+    return dict(pairedTasks=len(keys)//2, summary=study["summary"])
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--include-historical-study", action="store_true",
+                        help="Also check saved study data. This does not run model inference.")
+    args = parser.parse_args()
+    manifest, result = audit_core()
+    if args.include_historical_study:
+        result["historicalStudy"] = audit_historical_study(manifest)
+    print(json.dumps(result, ensure_ascii=True))
 
 
 if __name__ == "__main__":
