@@ -1,0 +1,36 @@
+[
+  {
+    "id": "missing_ilverify",
+    "exitCode": 4,
+    "expectedExitCode": 4,
+    "code": "AIR4002",
+    "expectedCode": "AIR4002",
+    "seconds": 0.656,
+    "passed": true,
+    "diagnostic": {
+      "code": "AIR4002",
+      "message": "ILVerify failed or was unavailable. Restore the pinned local .NET tool.",
+      "path": "",
+      "severity": "error"
+    },
+    "published": false
+  },
+  {
+    "id": "isolated_timeout",
+    "exitCode": 5,
+    "expectedExitCode": 5,
+    "code": "AIR5002",
+    "expectedCode": "AIR5002",
+    "seconds": 9.235,
+    "passed": true,
+    "diagnostic": {
+      "code": "AIR5002",
+      "message": "The isolated runner failed its checks or execution (exit 1).",
+      "path": "/executionEnvironment",
+      "severity": "error"
+    },
+    "enteredBoundedUnit": true,
+    "completedDelay": false,
+    "published": false
+  }
+]

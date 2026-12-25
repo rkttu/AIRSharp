@@ -1,0 +1,48 @@
+{
+  "receiptVersion": "0.1",
+  "backend": "cil",
+  "targetFramework": "net10.0",
+  "toolVersions": {
+    "air": "0.1.0-prototype",
+    "sdk": "10.0.405",
+    "ilVerify": "10.0.16"
+  },
+  "ir": {
+    "rawSha256": "1bb696eb2165d657dc06ed54430085920c2729832e3c2d2c6328350c11267767",
+    "canonicalSha256": "81e46a30fa7e342b94a95beb3076bb0e976c8548e5d9fa3361bf27b93ae80889",
+    "bodies": {
+      "forward_sub": "d32ef6567851b47ed6d213d96f636f8969ff192fa3228e76c5027757a1845ff6",
+      "call_guard": "7f68e9ce3dbcd121d08fb175e928a60e771d6b2b0e0174d0dcefd70dc99ab836",
+      "sum": "035f4bc04d691962bebb47d07e1b1d09a07170e6309f0b3f394204a56b103167",
+      "difference": "0b5c095527cdf331a609b5872260944cf697bf3e5f29ab3c717d810a7911bc18",
+      "product": "cab162bd91fc9eb09c515f57dbdc9317406ea994f9993f144b3601cb20238c1d",
+      "less": "e1dbddec57d56bd47e70cf4523b7a8b809faecef35da3e4b6302777e9c60da4f",
+      "at_most": "365357938e815e4a372f10c8365c23602f82867140ace91df799ca770031aadd",
+      "equal_int": "3b545a923174eb636401ead7c207ef9182b66b78559b9acebbfc1fde995b75fd",
+      "equal_bool": "3b545a923174eb636401ead7c207ef9182b66b78559b9acebbfc1fde995b75fd",
+      "guarded_sub": "c7f5a739b73efca7935e38a0685d2ba191a9413ee524e5f18f6d0fd13e71ad1e",
+      "signed_min": "e47d8082a5e04298e2ecbff9f72bf558f060e00ab4e8209b7144c9f81628fde9",
+      "pick_signed": "edb7d12e99e5ce9073856e5f02c14f048ce9f02a2a46d6ef0b612e3464829886"
+    }
+  },
+  "contract": {
+    "contractRawSha256": "83b28b4075098446aba97b8bc93d361bdea205247e4c8f32c739761caf1c280d",
+    "contractCanonicalSha256": "de1f82362c57775e9e21fe84131f2fca4a9edd2d90b02a2cdc042c1425a8c4f0",
+    "expectedSha256": "83b28b4075098446aba97b8bc93d361bdea205247e4c8f32c739761caf1c280d"
+  },
+  "phases": {
+    "validation": "pass",
+    "generation": "pass",
+    "metadata": "pass",
+    "ilVerify": "pass",
+    "conformance": "not-run"
+  },
+  "diagnostics": [],
+  "artifacts": [
+    {
+      "path": "module.dll",
+      "sha256": "9b1d1a69cd73da51f921ed0afee799a3867b88fb64f8c1e8b72e27b2af7cfbc9"
+    }
+  ],
+  "corpusSha256": null
+}

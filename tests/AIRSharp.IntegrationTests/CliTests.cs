@@ -1,4 +1,6 @@
 using System.Diagnostics;
+using System.Reflection;
+using System.Reflection.Emit;
 using System.Security.Cryptography;
 using System.Text.Json;
 using System.Text.Json.Nodes;
@@ -17,6 +19,29 @@ public sealed class CliTests : IDisposable
     {
         workspace = Path.Combine(root, "artifacts", "tests", Guid.NewGuid().ToString("N"));
         Directory.CreateDirectory(workspace);
+    }
+
+    [Fact]
+    public void IlVerifyRejectsAReturnWithNoValueOnTheEvaluationStack()
+    {
+        var assembly = new PersistedAssemblyBuilder(new AssemblyName("module"), typeof(object).Assembly);
+        var exports = assembly.DefineDynamicModule("module.dll").DefineType(
+            AirFormat.ExportNamespace + "." + AirFormat.ExportType,
+            TypeAttributes.Public | TypeAttributes.Abstract | TypeAttributes.Sealed);
+        var method = exports.DefineMethod("Result", MethodAttributes.Public | MethodAttributes.Static |
+            MethodAttributes.HideBySig, typeof(int), Type.EmptyTypes);
+        method.GetILGenerator().Emit(OpCodes.Ret);
+        exports.CreateType();
+        string path = Path.Combine(workspace, "invalid.module.dll");
+        assembly.Save(path);
+
+        var contract = new ApprovedContract("verification_probe",
+            [new(new("result", "Result", [], AirType.I32), false)]);
+        var toolchain = new Toolchain();
+        AssemblyVerifier.Verify(contract, path, toolchain.FrameworkAssembly("cil"));
+        var error = Assert.Throws<AirException>(() => toolchain.VerifyIl(path, "cil"));
+        Assert.Equal("AIR4002", error.Diagnostic.Code);
+        Assert.False(File.Exists(Path.Combine(workspace, "receipt.json")));
     }
 
     [Theory]

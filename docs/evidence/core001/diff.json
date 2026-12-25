@@ -1,0 +1,13 @@
+[
+  {
+    "id": "expanded_conformance",
+    "exitCode": 0,
+    "expectedExitCode": 0,
+    "code": null,
+    "expectedCode": null,
+    "seconds": 100.11,
+    "passed": true,
+    "cases": 148,
+    "mismatches": []
+  }
+]

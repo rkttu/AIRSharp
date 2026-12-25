@@ -5,6 +5,7 @@
   </PropertyGroup>
   <ItemGroup>
     <InternalsVisibleTo Include="AIRSharp.Experiment" />
+    <InternalsVisibleTo Include="AIRSharp.IntegrationTests" />
     <ProjectReference Include="../AIRSharp.Core/AIRSharp.Core.csproj" />
     <ProjectReference Include="../AIRSharp.Encoding.Json/AIRSharp.Encoding.Json.csproj" />
     <ProjectReference Include="../AIRSharp.Validation/AIRSharp.Validation.csproj" />

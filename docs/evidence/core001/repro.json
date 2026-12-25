@@ -1,0 +1,20 @@
+[
+  {
+    "id": "three_rebuilds",
+    "observations": [
+      {
+        "ir": "81e46a30fa7e342b94a95beb3076bb0e976c8548e5d9fa3361bf27b93ae80889",
+        "source": "121d0ff205a3d7bd045f933cf83c16602c83be9b7f2cff1151badc3401519d6e"
+      },
+      {
+        "ir": "81e46a30fa7e342b94a95beb3076bb0e976c8548e5d9fa3361bf27b93ae80889",
+        "source": "121d0ff205a3d7bd045f933cf83c16602c83be9b7f2cff1151badc3401519d6e"
+      },
+      {
+        "ir": "81e46a30fa7e342b94a95beb3076bb0e976c8548e5d9fa3361bf27b93ae80889",
+        "source": "121d0ff205a3d7bd045f933cf83c16602c83be9b7f2cff1151badc3401519d6e"
+      }
+    ],
+    "passed": true
+  }
+]

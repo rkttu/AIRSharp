@@ -1,0 +1,23 @@
+{
+  "configuration": "Release",
+  "sdk": "10.0.405",
+  "ilVerify": "10.0.16",
+  "buildWarnings": 0,
+  "buildErrors": 0,
+  "suites": [
+    {
+      "suite": "AIRSharp.UnitTests",
+      "total": 20,
+      "passed": 20,
+      "failed": 0,
+      "ilVerifyRejectsInvalidStack": false
+    },
+    {
+      "suite": "AIRSharp.IntegrationTests",
+      "total": 12,
+      "passed": 12,
+      "failed": 0,
+      "ilVerifyRejectsInvalidStack": true
+    }
+  ]
+}

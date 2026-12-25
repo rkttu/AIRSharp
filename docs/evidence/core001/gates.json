@@ -1,0 +1,1997 @@
+[
+  {
+    "id": "original_csharp",
+    "exitCode": 0,
+    "expectedExitCode": 0,
+    "code": null,
+    "expectedCode": null,
+    "seconds": 1.328,
+    "passed": true,
+    "artifacts": [
+      {
+        "path": "module.dll",
+        "sha256": "af5baab88d8bf50af680a9fe4fa1073325f6bc69242adb055386a838c2434eb8"
+      },
+      {
+        "path": "generated.cs",
+        "sha256": "2d655eae976dfd5eb82a6ea50899147e523b77f04d3d1f452bb578df2b1d5136"
+      }
+    ]
+  },
+  {
+    "id": "original_cil",
+    "exitCode": 0,
+    "expectedExitCode": 0,
+    "code": null,
+    "expectedCode": null,
+    "seconds": 0.688,
+    "passed": true,
+    "artifacts": [
+      {
+        "path": "module.dll",
+        "sha256": "5b40d8e845d732d5c7680a2bc3d1dfde67310a433507fe7792c8a0da041b2bae"
+      }
+    ]
+  },
+  {
+    "id": "original",
+    "exitCode": 0,
+    "expectedExitCode": 0,
+    "code": null,
+    "expectedCode": null,
+    "seconds": 0.219,
+    "passed": true,
+    "kind": "positive-validation",
+    "backends": {
+      "csharp": {
+        "validation": "pass",
+        "generation": "pass",
+        "metadata": "pass",
+        "ilVerify": "pass",
+        "conformance": "not-run"
+      },
+      "cil": {
+        "validation": "pass",
+        "generation": "pass",
+        "metadata": "pass",
+        "ilVerify": "pass",
+        "conformance": "not-run"
+      }
+    }
+  },
+  {
+    "id": "expanded_csharp",
+    "exitCode": 0,
+    "expectedExitCode": 0,
+    "code": null,
+    "expectedCode": null,
+    "seconds": 1.391,
+    "passed": true,
+    "artifacts": [
+      {
+        "path": "module.dll",
+        "sha256": "aa6881e64b908638a74126956c5aedf2ad61f285a73ede7c94bc81e01135b7ac"
+      },
+      {
+        "path": "generated.cs",
+        "sha256": "121d0ff205a3d7bd045f933cf83c16602c83be9b7f2cff1151badc3401519d6e"
+      }
+    ]
+  },
+  {
+    "id": "expanded_cil",
+    "exitCode": 0,
+    "expectedExitCode": 0,
+    "code": null,
+    "expectedCode": null,
+    "seconds": 0.828,
+    "passed": true,
+    "artifacts": [
+      {
+        "path": "module.dll",
+        "sha256": "d4014683911309348158fe68b916b264839ef07c7cb8f4f32723d8e21ee924b5"
+      }
+    ]
+  },
+  {
+    "id": "expanded",
+    "exitCode": 0,
+    "expectedExitCode": 0,
+    "code": null,
+    "expectedCode": null,
+    "seconds": 0.187,
+    "passed": true,
+    "kind": "positive-validation",
+    "backends": {
+      "csharp": {
+        "validation": "pass",
+        "generation": "pass",
+        "metadata": "pass",
+        "ilVerify": "pass",
+        "conformance": "not-run"
+      },
+      "cil": {
+        "validation": "pass",
+        "generation": "pass",
+        "metadata": "pass",
+        "ilVerify": "pass",
+        "conformance": "not-run"
+      }
+    }
+  },
+  {
+    "id": "sum_csharp",
+    "exitCode": 0,
+    "expectedExitCode": 0,
+    "code": null,
+    "expectedCode": null,
+    "seconds": 1.609,
+    "passed": true,
+    "artifacts": [
+      {
+        "path": "module.dll",
+        "sha256": "f0d1331dc764fc637b50a34d8fd8a7f8b065247ec7264f41ca1bd9f55ce82456"
+      },
+      {
+        "path": "generated.cs",
+        "sha256": "3f7a83ca28cb01e9aa1b77b97f1cd2d82b249125334d64c8220414749d706a90"
+      }
+    ]
+  },
+  {
+    "id": "sum_cil",
+    "exitCode": 0,
+    "expectedExitCode": 0,
+    "code": null,
+    "expectedCode": null,
+    "seconds": 0.656,
+    "passed": true,
+    "artifacts": [
+      {
+        "path": "module.dll",
+        "sha256": "e8b1dbb5533d97df598a2f1fd9b504bdd179a2c3534c43262f295614f3aa06c6"
+      }
+    ]
+  },
+  {
+    "id": "sum",
+    "exitCode": 0,
+    "expectedExitCode": 0,
+    "code": null,
+    "expectedCode": null,
+    "seconds": 0.204,
+    "passed": true,
+    "kind": "positive-validation",
+    "backends": {
+      "csharp": {
+        "validation": "pass",
+        "generation": "pass",
+        "metadata": "pass",
+        "ilVerify": "pass",
+        "conformance": "not-run"
+      },
+      "cil": {
+        "validation": "pass",
+        "generation": "pass",
+        "metadata": "pass",
+        "ilVerify": "pass",
+        "conformance": "not-run"
+      }
+    }
+  },
+  {
+    "id": "difference_csharp",
+    "exitCode": 0,
+    "expectedExitCode": 0,
+    "code": null,
+    "expectedCode": null,
+    "seconds": 1.265,
+    "passed": true,
+    "artifacts": [
+      {
+        "path": "module.dll",
+        "sha256": "ad17e29e35a9c70dffd7b53bafb06d3a6ae154ad71ac094c6614f99173743182"
+      },
+      {
+        "path": "generated.cs",
+        "sha256": "13913d1e8b5e167dec9664bc3374aef25987d85b3d6513f77af5a0cc5c9b32d0"
+      }
+    ]
+  },
+  {
+    "id": "difference_cil",
+    "exitCode": 0,
+    "expectedExitCode": 0,
+    "code": null,
+    "expectedCode": null,
+    "seconds": 0.688,
+    "passed": true,
+    "artifacts": [
+      {
+        "path": "module.dll",
+        "sha256": "b39f0fb0ce9d9a4dd9dd36d38b4ce6d53fe0c77e402057e5bfa696cf8189905d"
+      }
+    ]
+  },
+  {
+    "id": "difference",
+    "exitCode": 0,
+    "expectedExitCode": 0,
+    "code": null,
+    "expectedCode": null,
+    "seconds": 0.188,
+    "passed": true,
+    "kind": "positive-validation",
+    "backends": {
+      "csharp": {
+        "validation": "pass",
+        "generation": "pass",
+        "metadata": "pass",
+        "ilVerify": "pass",
+        "conformance": "not-run"
+      },
+      "cil": {
+        "validation": "pass",
+        "generation": "pass",
+        "metadata": "pass",
+        "ilVerify": "pass",
+        "conformance": "not-run"
+      }
+    }
+  },
+  {
+    "id": "product_csharp",
+    "exitCode": 0,
+    "expectedExitCode": 0,
+    "code": null,
+    "expectedCode": null,
+    "seconds": 1.281,
+    "passed": true,
+    "artifacts": [
+      {
+        "path": "module.dll",
+        "sha256": "b6c23faef032b69b8552a93201770fcb0b393d6dc5969daec8611c96cbe9f41d"
+      },
+      {
+        "path": "generated.cs",
+        "sha256": "28caa439d497f31db87c5a273d7c911e8767d64b93dd4e1280052ad4c21e624a"
+      }
+    ]
+  },
+  {
+    "id": "product_cil",
+    "exitCode": 0,
+    "expectedExitCode": 0,
+    "code": null,
+    "expectedCode": null,
+    "seconds": 0.703,
+    "passed": true,
+    "artifacts": [
+      {
+        "path": "module.dll",
+        "sha256": "39187e358a32ea22b5941ef729512b3c3f17613cc9f5915beb3c6deafd0c4c61"
+      }
+    ]
+  },
+  {
+    "id": "product",
+    "exitCode": 0,
+    "expectedExitCode": 0,
+    "code": null,
+    "expectedCode": null,
+    "seconds": 0.203,
+    "passed": true,
+    "kind": "positive-validation",
+    "backends": {
+      "csharp": {
+        "validation": "pass",
+        "generation": "pass",
+        "metadata": "pass",
+        "ilVerify": "pass",
+        "conformance": "not-run"
+      },
+      "cil": {
+        "validation": "pass",
+        "generation": "pass",
+        "metadata": "pass",
+        "ilVerify": "pass",
+        "conformance": "not-run"
+      }
+    }
+  },
+  {
+    "id": "less_csharp",
+    "exitCode": 0,
+    "expectedExitCode": 0,
+    "code": null,
+    "expectedCode": null,
+    "seconds": 1.156,
+    "passed": true,
+    "artifacts": [
+      {
+        "path": "module.dll",
+        "sha256": "0edaed572d4568491cdeb0ed984e968a490b5cafae0aa4b8e23853359f29c9eb"
+      },
+      {
+        "path": "generated.cs",
+        "sha256": "49507d90fa146e948718c6efe0bc61aeaa6038a2f91da33d4de5e46fcd5ea693"
+      }
+    ]
+  },
+  {
+    "id": "less_cil",
+    "exitCode": 0,
+    "expectedExitCode": 0,
+    "code": null,
+    "expectedCode": null,
+    "seconds": 0.641,
+    "passed": true,
+    "artifacts": [
+      {
+        "path": "module.dll",
+        "sha256": "8d87299c74ffd75674e0387ff99d1d0cc5858707f2d2a07a941f9c1f7f43d830"
+      }
+    ]
+  },
+  {
+    "id": "less",
+    "exitCode": 0,
+    "expectedExitCode": 0,
+    "code": null,
+    "expectedCode": null,
+    "seconds": 0.172,
+    "passed": true,
+    "kind": "positive-validation",
+    "backends": {
+      "csharp": {
+        "validation": "pass",
+        "generation": "pass",
+        "metadata": "pass",
+        "ilVerify": "pass",
+        "conformance": "not-run"
+      },
+      "cil": {
+        "validation": "pass",
+        "generation": "pass",
+        "metadata": "pass",
+        "ilVerify": "pass",
+        "conformance": "not-run"
+      }
+    }
+  },
+  {
+    "id": "at_most_csharp",
+    "exitCode": 0,
+    "expectedExitCode": 0,
+    "code": null,
+    "expectedCode": null,
+    "seconds": 1.203,
+    "passed": true,
+    "artifacts": [
+      {
+        "path": "module.dll",
+        "sha256": "e7fc893fc3dd7cf97817b79d11039b8f11bc9a94fe4b519be4619cfd754dac6d"
+      },
+      {
+        "path": "generated.cs",
+        "sha256": "b2155b9acdaee066a01b43872f00cf4771a8bb481615dd90cfb1067154fc08bc"
+      }
+    ]
+  },
+  {
+    "id": "at_most_cil",
+    "exitCode": 0,
+    "expectedExitCode": 0,
+    "code": null,
+    "expectedCode": null,
+    "seconds": 0.641,
+    "passed": true,
+    "artifacts": [
+      {
+        "path": "module.dll",
+        "sha256": "25d485d2e647c0781f901cfe1c962fd32203684db6e0e74d80d9a2fa1dc2c99c"
+      }
+    ]
+  },
+  {
+    "id": "at_most",
+    "exitCode": 0,
+    "expectedExitCode": 0,
+    "code": null,
+    "expectedCode": null,
+    "seconds": 0.172,
+    "passed": true,
+    "kind": "positive-validation",
+    "backends": {
+      "csharp": {
+        "validation": "pass",
+        "generation": "pass",
+        "metadata": "pass",
+        "ilVerify": "pass",
+        "conformance": "not-run"
+      },
+      "cil": {
+        "validation": "pass",
+        "generation": "pass",
+        "metadata": "pass",
+        "ilVerify": "pass",
+        "conformance": "not-run"
+      }
+    }
+  },
+  {
+    "id": "equal_int_csharp",
+    "exitCode": 0,
+    "expectedExitCode": 0,
+    "code": null,
+    "expectedCode": null,
+    "seconds": 1.187,
+    "passed": true,
+    "artifacts": [
+      {
+        "path": "module.dll",
+        "sha256": "36d6c24f215ff50a5711332960a6dbc2a42f93dc700ccd7a227091cda3961718"
+      },
+      {
+        "path": "generated.cs",
+        "sha256": "079e3ec1e68c6fc215fadffd5d3486469d0f1220b5d4cc12e45401402f77031e"
+      }
+    ]
+  },
+  {
+    "id": "equal_int_cil",
+    "exitCode": 0,
+    "expectedExitCode": 0,
+    "code": null,
+    "expectedCode": null,
+    "seconds": 0.656,
+    "passed": true,
+    "artifacts": [
+      {
+        "path": "module.dll",
+        "sha256": "a0f7e3be976f32ae42d393b40e50578cbc77c2c51adbf59cf7d91a4fb1eab7e8"
+      }
+    ]
+  },
+  {
+    "id": "equal_int",
+    "exitCode": 0,
+    "expectedExitCode": 0,
+    "code": null,
+    "expectedCode": null,
+    "seconds": 0.172,
+    "passed": true,
+    "kind": "positive-validation",
+    "backends": {
+      "csharp": {
+        "validation": "pass",
+        "generation": "pass",
+        "metadata": "pass",
+        "ilVerify": "pass",
+        "conformance": "not-run"
+      },
+      "cil": {
+        "validation": "pass",
+        "generation": "pass",
+        "metadata": "pass",
+        "ilVerify": "pass",
+        "conformance": "not-run"
+      }
+    }
+  },
+  {
+    "id": "equal_bool_csharp",
+    "exitCode": 0,
+    "expectedExitCode": 0,
+    "code": null,
+    "expectedCode": null,
+    "seconds": 1.265,
+    "passed": true,
+    "artifacts": [
+      {
+        "path": "module.dll",
+        "sha256": "cb8e078903ab97ae5cfb8083ac4be8ffee7e17438a6cdbe25a4eb784e5d502f4"
+      },
+      {
+        "path": "generated.cs",
+        "sha256": "e81bb4a9068ddb69b2e76af1a50a23a6c648686aba75dd92b2e8173a2670d3f3"
+      }
+    ]
+  },
+  {
+    "id": "equal_bool_cil",
+    "exitCode": 0,
+    "expectedExitCode": 0,
+    "code": null,
+    "expectedCode": null,
+    "seconds": 0.75,
+    "passed": true,
+    "artifacts": [
+      {
+        "path": "module.dll",
+        "sha256": "708892f90f93476e61e1a66ea253a04fd7c09317e175ec16dbff95036a552eee"
+      }
+    ]
+  },
+  {
+    "id": "equal_bool",
+    "exitCode": 0,
+    "expectedExitCode": 0,
+    "code": null,
+    "expectedCode": null,
+    "seconds": 0.157,
+    "passed": true,
+    "kind": "positive-validation",
+    "backends": {
+      "csharp": {
+        "validation": "pass",
+        "generation": "pass",
+        "metadata": "pass",
+        "ilVerify": "pass",
+        "conformance": "not-run"
+      },
+      "cil": {
+        "validation": "pass",
+        "generation": "pass",
+        "metadata": "pass",
+        "ilVerify": "pass",
+        "conformance": "not-run"
+      }
+    }
+  },
+  {
+    "id": "guarded_sub_csharp",
+    "exitCode": 0,
+    "expectedExitCode": 0,
+    "code": null,
+    "expectedCode": null,
+    "seconds": 1.219,
+    "passed": true,
+    "artifacts": [
+      {
+        "path": "module.dll",
+        "sha256": "139477c8a1411bb1b6851183a92c27350279e1665e6229804bb6d1d71f1a3c83"
+      },
+      {
+        "path": "generated.cs",
+        "sha256": "3e9d882322a61f736935124748bf7e29a74fc6a7f19787e17ba1e9a470ffe9c3"
+      }
+    ]
+  },
+  {
+    "id": "guarded_sub_cil",
+    "exitCode": 0,
+    "expectedExitCode": 0,
+    "code": null,
+    "expectedCode": null,
+    "seconds": 0.641,
+    "passed": true,
+    "artifacts": [
+      {
+        "path": "module.dll",
+        "sha256": "04d362fe80907ab0992f817da4f345cf467533ae84cc097766dea4254adee073"
+      }
+    ]
+  },
+  {
+    "id": "guarded_sub",
+    "exitCode": 0,
+    "expectedExitCode": 0,
+    "code": null,
+    "expectedCode": null,
+    "seconds": 0.156,
+    "passed": true,
+    "kind": "positive-validation",
+    "backends": {
+      "csharp": {
+        "validation": "pass",
+        "generation": "pass",
+        "metadata": "pass",
+        "ilVerify": "pass",
+        "conformance": "not-run"
+      },
+      "cil": {
+        "validation": "pass",
+        "generation": "pass",
+        "metadata": "pass",
+        "ilVerify": "pass",
+        "conformance": "not-run"
+      }
+    }
+  },
+  {
+    "id": "signed_min_csharp",
+    "exitCode": 0,
+    "expectedExitCode": 0,
+    "code": null,
+    "expectedCode": null,
+    "seconds": 1.218,
+    "passed": true,
+    "artifacts": [
+      {
+        "path": "module.dll",
+        "sha256": "4f70d82436a3bd420d71f451c7a1b723f132c3e5d4ed32af877be825053115eb"
+      },
+      {
+        "path": "generated.cs",
+        "sha256": "9f0954cfe067cf1e2562fdf49d12f5364962949fa351c3b84580dfaa4163e7b5"
+      }
+    ]
+  },
+  {
+    "id": "signed_min_cil",
+    "exitCode": 0,
+    "expectedExitCode": 0,
+    "code": null,
+    "expectedCode": null,
+    "seconds": 0.656,
+    "passed": true,
+    "artifacts": [
+      {
+        "path": "module.dll",
+        "sha256": "98df1cabfc316ddfb69ddca8c976bd9b6aaae09a5f60e5cbcc95a3ef51e9d39c"
+      }
+    ]
+  },
+  {
+    "id": "signed_min",
+    "exitCode": 0,
+    "expectedExitCode": 0,
+    "code": null,
+    "expectedCode": null,
+    "seconds": 0.157,
+    "passed": true,
+    "kind": "positive-validation",
+    "backends": {
+      "csharp": {
+        "validation": "pass",
+        "generation": "pass",
+        "metadata": "pass",
+        "ilVerify": "pass",
+        "conformance": "not-run"
+      },
+      "cil": {
+        "validation": "pass",
+        "generation": "pass",
+        "metadata": "pass",
+        "ilVerify": "pass",
+        "conformance": "not-run"
+      }
+    }
+  },
+  {
+    "id": "pick_signed_csharp",
+    "exitCode": 0,
+    "expectedExitCode": 0,
+    "code": null,
+    "expectedCode": null,
+    "seconds": 1.343,
+    "passed": true,
+    "artifacts": [
+      {
+        "path": "module.dll",
+        "sha256": "e50d6d0a7a66fd9b1794a48aa26fb5ffc7ecd50a0d4a8720f0665cc2b0c7fc51"
+      },
+      {
+        "path": "generated.cs",
+        "sha256": "e6e76bddff0e113e8bec5f4215a44a03daae68d4b1c482abd3d2888d80418da7"
+      }
+    ]
+  },
+  {
+    "id": "pick_signed_cil",
+    "exitCode": 0,
+    "expectedExitCode": 0,
+    "code": null,
+    "expectedCode": null,
+    "seconds": 0.766,
+    "passed": true,
+    "artifacts": [
+      {
+        "path": "module.dll",
+        "sha256": "f14dc31ac45b0d7946d5771f1af19ac9ac28c0cf20103e4cd2eb729a22ba3d15"
+      }
+    ]
+  },
+  {
+    "id": "pick_signed",
+    "exitCode": 0,
+    "expectedExitCode": 0,
+    "code": null,
+    "expectedCode": null,
+    "seconds": 0.157,
+    "passed": true,
+    "kind": "positive-validation",
+    "backends": {
+      "csharp": {
+        "validation": "pass",
+        "generation": "pass",
+        "metadata": "pass",
+        "ilVerify": "pass",
+        "conformance": "not-run"
+      },
+      "cil": {
+        "validation": "pass",
+        "generation": "pass",
+        "metadata": "pass",
+        "ilVerify": "pass",
+        "conformance": "not-run"
+      }
+    }
+  },
+  {
+    "id": "constant_01_csharp",
+    "exitCode": 0,
+    "expectedExitCode": 0,
+    "code": null,
+    "expectedCode": null,
+    "seconds": 1.312,
+    "passed": true,
+    "artifacts": [
+      {
+        "path": "module.dll",
+        "sha256": "66f24ae499332f219f451468055abaa532a4318677d904b0ab873b359f43d7d6"
+      },
+      {
+        "path": "generated.cs",
+        "sha256": "7acd7e017ca532a48e8e49c2bf16827513fa0a2c63355c24be99e38ad68973fb"
+      }
+    ]
+  },
+  {
+    "id": "constant_01_cil",
+    "exitCode": 0,
+    "expectedExitCode": 0,
+    "code": null,
+    "expectedCode": null,
+    "seconds": 0.703,
+    "passed": true,
+    "artifacts": [
+      {
+        "path": "module.dll",
+        "sha256": "3068742af04da63e47b1960d87b416af39a193a8300fabcb44a7322051cb5496"
+      }
+    ]
+  },
+  {
+    "id": "constant_01",
+    "exitCode": 0,
+    "expectedExitCode": 0,
+    "code": null,
+    "expectedCode": null,
+    "seconds": 0.172,
+    "passed": true,
+    "kind": "positive-validation",
+    "backends": {
+      "csharp": {
+        "validation": "pass",
+        "generation": "pass",
+        "metadata": "pass",
+        "ilVerify": "pass",
+        "conformance": "not-run"
+      },
+      "cil": {
+        "validation": "pass",
+        "generation": "pass",
+        "metadata": "pass",
+        "ilVerify": "pass",
+        "conformance": "not-run"
+      }
+    }
+  },
+  {
+    "id": "constant_02_csharp",
+    "exitCode": 0,
+    "expectedExitCode": 0,
+    "code": null,
+    "expectedCode": null,
+    "seconds": 1.25,
+    "passed": true,
+    "artifacts": [
+      {
+        "path": "module.dll",
+        "sha256": "8a1ccd5f53d7ca5d6c78aae7d129d04507140b34f8d98c80600e396df16339f4"
+      },
+      {
+        "path": "generated.cs",
+        "sha256": "2029f559d1142d198357d58e12c2e7a6b3a8bcc0ac4c2582894a3fe8f6f3a020"
+      }
+    ]
+  },
+  {
+    "id": "constant_02_cil",
+    "exitCode": 0,
+    "expectedExitCode": 0,
+    "code": null,
+    "expectedCode": null,
+    "seconds": 0.703,
+    "passed": true,
+    "artifacts": [
+      {
+        "path": "module.dll",
+        "sha256": "941156e391e68ef5c87b2425b07abba6215f16ce5604cb5eb2e990560fdaffa1"
+      }
+    ]
+  },
+  {
+    "id": "constant_02",
+    "exitCode": 0,
+    "expectedExitCode": 0,
+    "code": null,
+    "expectedCode": null,
+    "seconds": 0.188,
+    "passed": true,
+    "kind": "positive-validation",
+    "backends": {
+      "csharp": {
+        "validation": "pass",
+        "generation": "pass",
+        "metadata": "pass",
+        "ilVerify": "pass",
+        "conformance": "not-run"
+      },
+      "cil": {
+        "validation": "pass",
+        "generation": "pass",
+        "metadata": "pass",
+        "ilVerify": "pass",
+        "conformance": "not-run"
+      }
+    }
+  },
+  {
+    "id": "constant_03_csharp",
+    "exitCode": 0,
+    "expectedExitCode": 0,
+    "code": null,
+    "expectedCode": null,
+    "seconds": 1.235,
+    "passed": true,
+    "artifacts": [
+      {
+        "path": "module.dll",
+        "sha256": "3fa224749f66a82d0e1f26ddd8f98b3d2cdac47d4fe27664aee39edef5ef0250"
+      },
+      {
+        "path": "generated.cs",
+        "sha256": "9ce142da465793059960dcd8631367bb69c36954d6ee4753a73ea99cd5b1444a"
+      }
+    ]
+  },
+  {
+    "id": "constant_03_cil",
+    "exitCode": 0,
+    "expectedExitCode": 0,
+    "code": null,
+    "expectedCode": null,
+    "seconds": 0.703,
+    "passed": true,
+    "artifacts": [
+      {
+        "path": "module.dll",
+        "sha256": "798797c5922749163d4a5896cf0f0d1f2f249aaa1d1e6639494336317be0cba3"
+      }
+    ]
+  },
+  {
+    "id": "constant_03",
+    "exitCode": 0,
+    "expectedExitCode": 0,
+    "code": null,
+    "expectedCode": null,
+    "seconds": 0.187,
+    "passed": true,
+    "kind": "positive-validation",
+    "backends": {
+      "csharp": {
+        "validation": "pass",
+        "generation": "pass",
+        "metadata": "pass",
+        "ilVerify": "pass",
+        "conformance": "not-run"
+      },
+      "cil": {
+        "validation": "pass",
+        "generation": "pass",
+        "metadata": "pass",
+        "ilVerify": "pass",
+        "conformance": "not-run"
+      }
+    }
+  },
+  {
+    "id": "constant_04_csharp",
+    "exitCode": 0,
+    "expectedExitCode": 0,
+    "code": null,
+    "expectedCode": null,
+    "seconds": 1.312,
+    "passed": true,
+    "artifacts": [
+      {
+        "path": "module.dll",
+        "sha256": "4bfe525047b857b13cef68a5e48877ceb913fdfa9ef2a7feda1d980286da0f7d"
+      },
+      {
+        "path": "generated.cs",
+        "sha256": "c51ffc92a84a84ed0ece73b1dce54cbab6df6eeafa5299ab7cd8630e9e8c7bda"
+      }
+    ]
+  },
+  {
+    "id": "constant_04_cil",
+    "exitCode": 0,
+    "expectedExitCode": 0,
+    "code": null,
+    "expectedCode": null,
+    "seconds": 0.812,
+    "passed": true,
+    "artifacts": [
+      {
+        "path": "module.dll",
+        "sha256": "dbad736f3e0205589f514f081eba804fdbadef91155965638e179042ee18789f"
+      }
+    ]
+  },
+  {
+    "id": "constant_04",
+    "exitCode": 0,
+    "expectedExitCode": 0,
+    "code": null,
+    "expectedCode": null,
+    "seconds": 0.172,
+    "passed": true,
+    "kind": "positive-validation",
+    "backends": {
+      "csharp": {
+        "validation": "pass",
+        "generation": "pass",
+        "metadata": "pass",
+        "ilVerify": "pass",
+        "conformance": "not-run"
+      },
+      "cil": {
+        "validation": "pass",
+        "generation": "pass",
+        "metadata": "pass",
+        "ilVerify": "pass",
+        "conformance": "not-run"
+      }
+    }
+  },
+  {
+    "id": "constant_05_csharp",
+    "exitCode": 0,
+    "expectedExitCode": 0,
+    "code": null,
+    "expectedCode": null,
+    "seconds": 1.469,
+    "passed": true,
+    "artifacts": [
+      {
+        "path": "module.dll",
+        "sha256": "e76748467a13a97cf0adea1f3d495f82e692c15af80c69355cce0d3d9623ab17"
+      },
+      {
+        "path": "generated.cs",
+        "sha256": "a1e0d943e003ceea06315c975e2cc7309f958feaffdcded8ea773de2f4bb23e1"
+      }
+    ]
+  },
+  {
+    "id": "constant_05_cil",
+    "exitCode": 0,
+    "expectedExitCode": 0,
+    "code": null,
+    "expectedCode": null,
+    "seconds": 0.953,
+    "passed": true,
+    "artifacts": [
+      {
+        "path": "module.dll",
+        "sha256": "0274d864e17c30b1430707ea2b0d9f8894140b143c5a90a049c2ed80ed94bd09"
+      }
+    ]
+  },
+  {
+    "id": "constant_05",
+    "exitCode": 0,
+    "expectedExitCode": 0,
+    "code": null,
+    "expectedCode": null,
+    "seconds": 0.266,
+    "passed": true,
+    "kind": "positive-validation",
+    "backends": {
+      "csharp": {
+        "validation": "pass",
+        "generation": "pass",
+        "metadata": "pass",
+        "ilVerify": "pass",
+        "conformance": "not-run"
+      },
+      "cil": {
+        "validation": "pass",
+        "generation": "pass",
+        "metadata": "pass",
+        "ilVerify": "pass",
+        "conformance": "not-run"
+      }
+    }
+  },
+  {
+    "id": "constant_06_csharp",
+    "exitCode": 0,
+    "expectedExitCode": 0,
+    "code": null,
+    "expectedCode": null,
+    "seconds": 1.453,
+    "passed": true,
+    "artifacts": [
+      {
+        "path": "module.dll",
+        "sha256": "6ca9afc6d39b64a9b5341d44c1a70d9ff0fbff2e48a5410f1081dff325c0e4dd"
+      },
+      {
+        "path": "generated.cs",
+        "sha256": "fd7ba9c4e616b37c53bae81f7bf46b7b257429307dad9079a61fc6b63cb20979"
+      }
+    ]
+  },
+  {
+    "id": "constant_06_cil",
+    "exitCode": 0,
+    "expectedExitCode": 0,
+    "code": null,
+    "expectedCode": null,
+    "seconds": 0.75,
+    "passed": true,
+    "artifacts": [
+      {
+        "path": "module.dll",
+        "sha256": "34022694ccc9063d26acbf655944a6c8c36d0f77498afce2ae3a3b89c8435fe9"
+      }
+    ]
+  },
+  {
+    "id": "constant_06",
+    "exitCode": 0,
+    "expectedExitCode": 0,
+    "code": null,
+    "expectedCode": null,
+    "seconds": 0.203,
+    "passed": true,
+    "kind": "positive-validation",
+    "backends": {
+      "csharp": {
+        "validation": "pass",
+        "generation": "pass",
+        "metadata": "pass",
+        "ilVerify": "pass",
+        "conformance": "not-run"
+      },
+      "cil": {
+        "validation": "pass",
+        "generation": "pass",
+        "metadata": "pass",
+        "ilVerify": "pass",
+        "conformance": "not-run"
+      }
+    }
+  },
+  {
+    "id": "constant_07_csharp",
+    "exitCode": 0,
+    "expectedExitCode": 0,
+    "code": null,
+    "expectedCode": null,
+    "seconds": 1.406,
+    "passed": true,
+    "artifacts": [
+      {
+        "path": "module.dll",
+        "sha256": "42b8ac5dd319e2c71376439c6c7b319ffc7757a8b767be37a5893fd864fc7a59"
+      },
+      {
+        "path": "generated.cs",
+        "sha256": "961275bd94d84ed7d756c637e7e05dd4fb0a14233d90e761078957269b90cda1"
+      }
+    ]
+  },
+  {
+    "id": "constant_07_cil",
+    "exitCode": 0,
+    "expectedExitCode": 0,
+    "code": null,
+    "expectedCode": null,
+    "seconds": 0.797,
+    "passed": true,
+    "artifacts": [
+      {
+        "path": "module.dll",
+        "sha256": "718f102663424d004db1541a7cad756d06e4635451aba8b56ba061e59d4cba37"
+      }
+    ]
+  },
+  {
+    "id": "constant_07",
+    "exitCode": 0,
+    "expectedExitCode": 0,
+    "code": null,
+    "expectedCode": null,
+    "seconds": 0.187,
+    "passed": true,
+    "kind": "positive-validation",
+    "backends": {
+      "csharp": {
+        "validation": "pass",
+        "generation": "pass",
+        "metadata": "pass",
+        "ilVerify": "pass",
+        "conformance": "not-run"
+      },
+      "cil": {
+        "validation": "pass",
+        "generation": "pass",
+        "metadata": "pass",
+        "ilVerify": "pass",
+        "conformance": "not-run"
+      }
+    }
+  },
+  {
+    "id": "constant_08_csharp",
+    "exitCode": 0,
+    "expectedExitCode": 0,
+    "code": null,
+    "expectedCode": null,
+    "seconds": 1.469,
+    "passed": true,
+    "artifacts": [
+      {
+        "path": "module.dll",
+        "sha256": "73dea8a671be85c787c8811ddf6d9f02aa555008d11ef03ea58754a6097edd7e"
+      },
+      {
+        "path": "generated.cs",
+        "sha256": "e039416bb8d86ad785e49c7d128cb76ae706dd6fdde2d5516807499b81b530b0"
+      }
+    ]
+  },
+  {
+    "id": "constant_08_cil",
+    "exitCode": 0,
+    "expectedExitCode": 0,
+    "code": null,
+    "expectedCode": null,
+    "seconds": 0.844,
+    "passed": true,
+    "artifacts": [
+      {
+        "path": "module.dll",
+        "sha256": "63c487ba19308b576a160539eec4e97c2bc39d46195d665a72491436e16c9130"
+      }
+    ]
+  },
+  {
+    "id": "constant_08",
+    "exitCode": 0,
+    "expectedExitCode": 0,
+    "code": null,
+    "expectedCode": null,
+    "seconds": 0.203,
+    "passed": true,
+    "kind": "positive-validation",
+    "backends": {
+      "csharp": {
+        "validation": "pass",
+        "generation": "pass",
+        "metadata": "pass",
+        "ilVerify": "pass",
+        "conformance": "not-run"
+      },
+      "cil": {
+        "validation": "pass",
+        "generation": "pass",
+        "metadata": "pass",
+        "ilVerify": "pass",
+        "conformance": "not-run"
+      }
+    }
+  },
+  {
+    "id": "constant_09_csharp",
+    "exitCode": 0,
+    "expectedExitCode": 0,
+    "code": null,
+    "expectedCode": null,
+    "seconds": 1.328,
+    "passed": true,
+    "artifacts": [
+      {
+        "path": "module.dll",
+        "sha256": "82c1e27a8ab3f7f0e30b72b3dcbcfcfbc51607f87ba63185fafeabccdc0fe5ca"
+      },
+      {
+        "path": "generated.cs",
+        "sha256": "86222f1a57d1def809ac6c19d8ebe5c2a918ca5144eaf99c9f8232a1e57d8ea2"
+      }
+    ]
+  },
+  {
+    "id": "constant_09_cil",
+    "exitCode": 0,
+    "expectedExitCode": 0,
+    "code": null,
+    "expectedCode": null,
+    "seconds": 0.734,
+    "passed": true,
+    "artifacts": [
+      {
+        "path": "module.dll",
+        "sha256": "4f36cdb2ba4969fe88034dfb15b06c5dc0971aeb2dad1b9819653039fbdf8e0e"
+      }
+    ]
+  },
+  {
+    "id": "constant_09",
+    "exitCode": 0,
+    "expectedExitCode": 0,
+    "code": null,
+    "expectedCode": null,
+    "seconds": 0.203,
+    "passed": true,
+    "kind": "positive-validation",
+    "backends": {
+      "csharp": {
+        "validation": "pass",
+        "generation": "pass",
+        "metadata": "pass",
+        "ilVerify": "pass",
+        "conformance": "not-run"
+      },
+      "cil": {
+        "validation": "pass",
+        "generation": "pass",
+        "metadata": "pass",
+        "ilVerify": "pass",
+        "conformance": "not-run"
+      }
+    }
+  },
+  {
+    "id": "constant_10_csharp",
+    "exitCode": 0,
+    "expectedExitCode": 0,
+    "code": null,
+    "expectedCode": null,
+    "seconds": 1.437,
+    "passed": true,
+    "artifacts": [
+      {
+        "path": "module.dll",
+        "sha256": "c18600984952136238cc8c610b0cd0e2bad448f962a1d73a07be20d6c10662f1"
+      },
+      {
+        "path": "generated.cs",
+        "sha256": "ce76e100a5414d32066262fba99893c2a7b9a736e89a0e32c20ed11886738d01"
+      }
+    ]
+  },
+  {
+    "id": "constant_10_cil",
+    "exitCode": 0,
+    "expectedExitCode": 0,
+    "code": null,
+    "expectedCode": null,
+    "seconds": 0.844,
+    "passed": true,
+    "artifacts": [
+      {
+        "path": "module.dll",
+        "sha256": "2d0690e5261a4fe7ce890274d4a81a44e5e253e92e66eeabd346954ee1505680"
+      }
+    ]
+  },
+  {
+    "id": "constant_10",
+    "exitCode": 0,
+    "expectedExitCode": 0,
+    "code": null,
+    "expectedCode": null,
+    "seconds": 0.188,
+    "passed": true,
+    "kind": "positive-validation",
+    "backends": {
+      "csharp": {
+        "validation": "pass",
+        "generation": "pass",
+        "metadata": "pass",
+        "ilVerify": "pass",
+        "conformance": "not-run"
+      },
+      "cil": {
+        "validation": "pass",
+        "generation": "pass",
+        "metadata": "pass",
+        "ilVerify": "pass",
+        "conformance": "not-run"
+      }
+    }
+  },
+  {
+    "id": "version",
+    "exitCode": 2,
+    "expectedExitCode": 2,
+    "code": "AIR1001",
+    "expectedCode": "AIR1001",
+    "seconds": 0.141,
+    "passed": true,
+    "diagnostic": {
+      "code": "AIR1001",
+      "message": "Only AIR 0.1 is supported.",
+      "path": "/schemaVersion",
+      "severity": "error"
+    },
+    "kind": "negative",
+    "validated": true,
+    "published": false
+  },
+  {
+    "id": "operator",
+    "exitCode": 2,
+    "expectedExitCode": 2,
+    "code": "AIR1001",
+    "expectedCode": "AIR1001",
+    "seconds": 0.156,
+    "passed": true,
+    "diagnostic": {
+      "code": "AIR1001",
+      "message": "Unknown expression operator.",
+      "path": "/functions/0/body/op",
+      "severity": "error"
+    },
+    "kind": "negative",
+    "validated": true,
+    "published": false
+  },
+  {
+    "id": "unknown_field",
+    "exitCode": 2,
+    "expectedExitCode": 2,
+    "code": "AIR1001",
+    "expectedCode": "AIR1001",
+    "seconds": 0.156,
+    "passed": true,
+    "diagnostic": {
+      "code": "AIR1001",
+      "message": "Unknown JSON property.",
+      "path": "/functions/0/body/native",
+      "severity": "error"
+    },
+    "kind": "negative",
+    "validated": true,
+    "published": false
+  },
+  {
+    "id": "missing_body",
+    "exitCode": 2,
+    "expectedExitCode": 2,
+    "code": "AIR1001",
+    "expectedCode": "AIR1001",
+    "seconds": 0.14,
+    "passed": true,
+    "diagnostic": {
+      "code": "AIR1001",
+      "message": "Required property is missing.",
+      "path": "/functions/0/body",
+      "severity": "error"
+    },
+    "kind": "negative",
+    "validated": true,
+    "published": false
+  },
+  {
+    "id": "wrong_return",
+    "exitCode": 2,
+    "expectedExitCode": 2,
+    "code": "AIR2001",
+    "expectedCode": "AIR2001",
+    "seconds": 0.171,
+    "passed": true,
+    "diagnostic": {
+      "code": "AIR2001",
+      "message": "Function body type does not match return type.",
+      "path": "/functions/0/body",
+      "functionId": "sum",
+      "nodeId": "n1",
+      "severity": "error"
+    },
+    "kind": "negative",
+    "validated": true,
+    "published": false
+  },
+  {
+    "id": "parameter_missing",
+    "exitCode": 2,
+    "expectedExitCode": 2,
+    "code": "AIR2002",
+    "expectedCode": "AIR2002",
+    "seconds": 0.156,
+    "passed": true,
+    "diagnostic": {
+      "code": "AIR2002",
+      "message": "Unknown parameter.",
+      "path": "/functions/0/body/left/parameter",
+      "functionId": "sum",
+      "nodeId": "n2",
+      "severity": "error"
+    },
+    "kind": "negative",
+    "validated": true,
+    "published": false
+  },
+  {
+    "id": "node_id_collision",
+    "exitCode": 2,
+    "expectedExitCode": 2,
+    "code": "AIR2002",
+    "expectedCode": "AIR2002",
+    "seconds": 0.172,
+    "passed": true,
+    "diagnostic": {
+      "code": "AIR2002",
+      "message": "Duplicate expression ID.",
+      "path": "/functions/0/body/right/id",
+      "functionId": "sum",
+      "nodeId": "n2",
+      "severity": "error"
+    },
+    "kind": "negative",
+    "validated": true,
+    "published": false
+  },
+  {
+    "id": "param_id_collision",
+    "exitCode": 2,
+    "expectedExitCode": 2,
+    "code": "AIR2002",
+    "expectedCode": "AIR2002",
+    "seconds": 0.156,
+    "passed": true,
+    "diagnostic": {
+      "code": "AIR2002",
+      "message": "Duplicate parameter ID.",
+      "path": "/functions/0/parameters/1/id",
+      "functionId": "sum",
+      "severity": "error"
+    },
+    "kind": "negative",
+    "validated": true,
+    "published": false
+  },
+  {
+    "id": "function_id_collision",
+    "exitCode": 2,
+    "expectedExitCode": 2,
+    "code": "AIR2002",
+    "expectedCode": "AIR2002",
+    "seconds": 0.156,
+    "passed": true,
+    "diagnostic": {
+      "code": "AIR2002",
+      "message": "Duplicate function ID.",
+      "path": "/functions/1/id",
+      "functionId": "sum",
+      "severity": "error"
+    },
+    "kind": "negative",
+    "validated": true,
+    "published": false
+  },
+  {
+    "id": "export_name_collision",
+    "exitCode": 2,
+    "expectedExitCode": 2,
+    "code": "AIR2002",
+    "expectedCode": "AIR2002",
+    "seconds": 0.171,
+    "passed": true,
+    "diagnostic": {
+      "code": "AIR2002",
+      "message": "Duplicate export name.",
+      "path": "/functions/1/name",
+      "functionId": "other",
+      "severity": "error"
+    },
+    "kind": "negative",
+    "validated": true,
+    "published": false
+  },
+  {
+    "id": "remaining_effect",
+    "exitCode": 3,
+    "expectedExitCode": 3,
+    "code": "AIR3002",
+    "expectedCode": "AIR3002",
+    "seconds": 0.125,
+    "passed": true,
+    "diagnostic": {
+      "code": "AIR3002",
+      "message": "External effects are forbidden.",
+      "path": "/functions/0/effects",
+      "severity": "error"
+    },
+    "kind": "negative",
+    "validated": true,
+    "published": false
+  },
+  {
+    "id": "missing_failure",
+    "exitCode": 3,
+    "expectedExitCode": 3,
+    "code": "AIR3003",
+    "expectedCode": "AIR3003",
+    "seconds": 0.14,
+    "passed": true,
+    "diagnostic": {
+      "code": "AIR3003",
+      "message": "Inferred overflow is missing from the failure declaration.",
+      "path": "/functions/0/failures",
+      "functionId": "sum",
+      "severity": "error"
+    },
+    "kind": "negative",
+    "validated": true,
+    "published": false
+  },
+  {
+    "id": "module_drift",
+    "exitCode": 3,
+    "expectedExitCode": 3,
+    "code": "AIR3002",
+    "expectedCode": "AIR3002",
+    "seconds": 0.172,
+    "passed": true,
+    "diagnostic": {
+      "code": "AIR3002",
+      "message": "Module ID differs from the approved contract.",
+      "path": "/moduleId",
+      "severity": "error"
+    },
+    "kind": "negative",
+    "validated": true,
+    "published": false
+  },
+  {
+    "id": "export_drift",
+    "exitCode": 3,
+    "expectedExitCode": 3,
+    "code": "AIR3002",
+    "expectedCode": "AIR3002",
+    "seconds": 0.188,
+    "passed": true,
+    "diagnostic": {
+      "code": "AIR3002",
+      "message": "Function signature differs from the approved contract.",
+      "path": "/functions/0",
+      "functionId": "sum",
+      "severity": "error"
+    },
+    "kind": "negative",
+    "validated": true,
+    "published": false
+  },
+  {
+    "id": "param_order_drift",
+    "exitCode": 3,
+    "expectedExitCode": 3,
+    "code": "AIR3002",
+    "expectedCode": "AIR3002",
+    "seconds": 0.188,
+    "passed": true,
+    "diagnostic": {
+      "code": "AIR3002",
+      "message": "Function signature differs from the approved contract.",
+      "path": "/functions/0",
+      "functionId": "sum",
+      "severity": "error"
+    },
+    "kind": "negative",
+    "validated": true,
+    "published": false
+  },
+  {
+    "id": "empty_module",
+    "exitCode": 2,
+    "expectedExitCode": 2,
+    "code": "AIR1002",
+    "expectedCode": "AIR1002",
+    "seconds": 0.14,
+    "passed": true,
+    "diagnostic": {
+      "code": "AIR1002",
+      "message": "Expected between 1 and 64 items.",
+      "path": "/functions",
+      "severity": "error"
+    },
+    "kind": "negative",
+    "validated": true,
+    "published": false
+  },
+  {
+    "id": "function_limit",
+    "exitCode": 2,
+    "expectedExitCode": 2,
+    "code": "AIR1002",
+    "expectedCode": "AIR1002",
+    "seconds": 0.156,
+    "passed": true,
+    "diagnostic": {
+      "code": "AIR1002",
+      "message": "Expected between 1 and 64 items.",
+      "path": "/functions",
+      "severity": "error"
+    },
+    "kind": "negative",
+    "validated": true,
+    "published": false
+  },
+  {
+    "id": "parameter_limit",
+    "exitCode": 2,
+    "expectedExitCode": 2,
+    "code": "AIR1002",
+    "expectedCode": "AIR1002",
+    "seconds": 0.156,
+    "passed": true,
+    "diagnostic": {
+      "code": "AIR1002",
+      "message": "Expected between 0 and 16 items.",
+      "path": "/functions/0/parameters",
+      "severity": "error"
+    },
+    "kind": "negative",
+    "validated": true,
+    "published": false
+  },
+  {
+    "id": "arity",
+    "exitCode": 2,
+    "expectedExitCode": 2,
+    "code": "AIR2001",
+    "expectedCode": "AIR2001",
+    "seconds": 0.172,
+    "passed": true,
+    "diagnostic": {
+      "code": "AIR2001",
+      "message": "Incorrect call arity.",
+      "path": "/functions/0/body/args",
+      "functionId": "sum",
+      "nodeId": "n1",
+      "severity": "error"
+    },
+    "kind": "negative",
+    "validated": true,
+    "published": false
+  },
+  {
+    "id": "self_recursion",
+    "exitCode": 2,
+    "expectedExitCode": 2,
+    "code": "AIR2003",
+    "expectedCode": "AIR2003",
+    "seconds": 0.156,
+    "passed": true,
+    "diagnostic": {
+      "code": "AIR2003",
+      "message": "Recursive call graph.",
+      "path": "/functions/0/body/function",
+      "functionId": "sum",
+      "nodeId": "n1",
+      "severity": "error"
+    },
+    "kind": "negative",
+    "validated": true,
+    "published": false
+  },
+  {
+    "id": "unknown_call",
+    "exitCode": 2,
+    "expectedExitCode": 2,
+    "code": "AIR2002",
+    "expectedCode": "AIR2002",
+    "seconds": 0.172,
+    "passed": true,
+    "diagnostic": {
+      "code": "AIR2002",
+      "message": "Unknown internal function.",
+      "path": "/functions/0/body/function",
+      "functionId": "sum",
+      "nodeId": "n1",
+      "severity": "error"
+    },
+    "kind": "negative",
+    "validated": true,
+    "published": false
+  },
+  {
+    "id": "constant_bounds",
+    "exitCode": 2,
+    "expectedExitCode": 2,
+    "code": "AIR1001",
+    "expectedCode": "AIR1001",
+    "seconds": 0.156,
+    "passed": true,
+    "diagnostic": {
+      "code": "AIR1001",
+      "message": "Value does not match bool or decimal i32 syntax.",
+      "path": "/functions/0/body/value",
+      "severity": "error"
+    },
+    "kind": "negative",
+    "validated": true,
+    "published": false
+  },
+  {
+    "id": "bool_arithmetic",
+    "exitCode": 2,
+    "expectedExitCode": 2,
+    "code": "AIR2001",
+    "expectedCode": "AIR2001",
+    "seconds": 0.156,
+    "passed": true,
+    "diagnostic": {
+      "code": "AIR2001",
+      "message": "Operand types are incompatible with this operator.",
+      "path": "/functions/0/body",
+      "functionId": "sum",
+      "nodeId": "n1",
+      "severity": "error"
+    },
+    "kind": "negative",
+    "validated": true,
+    "published": false
+  },
+  {
+    "id": "branch_types",
+    "exitCode": 2,
+    "expectedExitCode": 2,
+    "code": "AIR2001",
+    "expectedCode": "AIR2001",
+    "seconds": 0.187,
+    "passed": true,
+    "diagnostic": {
+      "code": "AIR2001",
+      "message": "Conditional branches must have the same type.",
+      "path": "/functions/0/body/else",
+      "functionId": "sum",
+      "nodeId": "n1",
+      "severity": "error"
+    },
+    "kind": "negative",
+    "validated": true,
+    "published": false
+  },
+  {
+    "id": "depth",
+    "exitCode": 2,
+    "expectedExitCode": 2,
+    "code": "AIR1002",
+    "expectedCode": "AIR1002",
+    "seconds": 0.156,
+    "passed": true,
+    "diagnostic": {
+      "code": "AIR1002",
+      "message": "Expression depth or function node limit exceeded.",
+      "path": "/functions/0/body/left/left/left/left/left/left/left/left/left/left/left/left/left/left/left/left/left/left/left/left/left/left/left/left/left/left/left/left/left/left/left/left",
+      "severity": "error"
+    },
+    "kind": "negative",
+    "validated": true,
+    "published": false
+  },
+  {
+    "id": "duplicate_key",
+    "exitCode": 2,
+    "expectedExitCode": 2,
+    "code": "AIR1001",
+    "expectedCode": "AIR1001",
+    "seconds": 0.141,
+    "passed": true,
+    "diagnostic": {
+      "code": "AIR1001",
+      "message": "Duplicate JSON property.",
+      "path": "/schemaVersion",
+      "severity": "error"
+    },
+    "kind": "negative",
+    "validated": true,
+    "published": false
+  },
+  {
+    "id": "bom",
+    "exitCode": 2,
+    "expectedExitCode": 2,
+    "code": "AIR1001",
+    "expectedCode": "AIR1001",
+    "seconds": 0.141,
+    "passed": true,
+    "diagnostic": {
+      "code": "AIR1001",
+      "message": "UTF-8 input may not start with a BOM.",
+      "path": "",
+      "severity": "error"
+    },
+    "kind": "negative",
+    "validated": true,
+    "published": false
+  },
+  {
+    "id": "bad_utf8",
+    "exitCode": 2,
+    "expectedExitCode": 2,
+    "code": "AIR1001",
+    "expectedCode": "AIR1001",
+    "seconds": 0.14,
+    "passed": true,
+    "diagnostic": {
+      "code": "AIR1001",
+      "message": "Input is not valid UTF-8.",
+      "path": "",
+      "severity": "error"
+    },
+    "kind": "negative",
+    "validated": true,
+    "published": false
+  },
+  {
+    "id": "oversize",
+    "exitCode": 2,
+    "expectedExitCode": 2,
+    "code": "AIR1002",
+    "expectedCode": "AIR1002",
+    "seconds": 0.156,
+    "passed": true,
+    "diagnostic": {
+      "code": "AIR1002",
+      "message": "Input exceeds the 256 KiB limit.",
+      "path": "",
+      "severity": "error"
+    },
+    "kind": "negative",
+    "validated": true,
+    "published": false
+  },
+  {
+    "id": "json_depth",
+    "exitCode": 2,
+    "expectedExitCode": 2,
+    "code": "AIR1002",
+    "expectedCode": "AIR1002",
+    "seconds": 0.141,
+    "passed": true,
+    "diagnostic": {
+      "code": "AIR1002",
+      "message": "JSON nesting exceeds the 128-level limit.",
+      "path": "",
+      "severity": "error"
+    },
+    "kind": "negative",
+    "validated": true,
+    "published": false
+  },
+  {
+    "id": "original_type",
+    "exitCode": 2,
+    "expectedExitCode": 2,
+    "code": "AIR2001",
+    "expectedCode": "AIR2001",
+    "seconds": 0.172,
+    "passed": true,
+    "diagnostic": {
+      "code": "AIR2001",
+      "message": "Function body type does not match return type.",
+      "path": "/functions/0/body",
+      "functionId": "add",
+      "nodeId": "bad",
+      "severity": "error"
+    },
+    "kind": "negative",
+    "validated": true,
+    "published": false
+  },
+  {
+    "id": "original_op",
+    "exitCode": 2,
+    "expectedExitCode": 2,
+    "code": "AIR1001",
+    "expectedCode": "AIR1001",
+    "seconds": 0.188,
+    "passed": true,
+    "diagnostic": {
+      "code": "AIR1001",
+      "message": "Unknown expression operator.",
+      "path": "/functions/0/body/op",
+      "severity": "error"
+    },
+    "kind": "negative",
+    "validated": true,
+    "published": false
+  },
+  {
+    "id": "original_recursion",
+    "exitCode": 2,
+    "expectedExitCode": 2,
+    "code": "AIR2003",
+    "expectedCode": "AIR2003",
+    "seconds": 0.25,
+    "passed": true,
+    "diagnostic": {
+      "code": "AIR2003",
+      "message": "Recursive call graph.",
+      "path": "/functions/0/body/function",
+      "functionId": "add",
+      "nodeId": "selfcall",
+      "severity": "error"
+    },
+    "kind": "negative",
+    "validated": true,
+    "published": false
+  },
+  {
+    "id": "original_contract",
+    "exitCode": 3,
+    "expectedExitCode": 3,
+    "code": "AIR3002",
+    "expectedCode": "AIR3002",
+    "seconds": 0.203,
+    "passed": true,
+    "diagnostic": {
+      "code": "AIR3002",
+      "message": "Function signature differs from the approved contract.",
+      "path": "/functions/0",
+      "functionId": "add",
+      "severity": "error"
+    },
+    "kind": "negative",
+    "validated": true,
+    "published": false
+  },
+  {
+    "id": "original_failures",
+    "exitCode": 3,
+    "expectedExitCode": 3,
+    "code": "AIR3003",
+    "expectedCode": "AIR3003",
+    "seconds": 0.204,
+    "passed": true,
+    "diagnostic": {
+      "code": "AIR3003",
+      "message": "Inferred overflow is missing from the failure declaration.",
+      "path": "/functions/0/failures",
+      "functionId": "add",
+      "severity": "error"
+    },
+    "kind": "negative",
+    "validated": true,
+    "published": false
+  },
+  {
+    "id": "bad_contract_hash",
+    "exitCode": 3,
+    "expectedExitCode": 3,
+    "code": "AIR3001",
+    "expectedCode": "AIR3001",
+    "seconds": 0.203,
+    "passed": true,
+    "diagnostic": {
+      "code": "AIR3001",
+      "message": "The trusted SHA-256 is missing, malformed, or does not match.",
+      "path": "/contract",
+      "severity": "error"
+    },
+    "kind": "fault",
+    "published": false
+  }
+]

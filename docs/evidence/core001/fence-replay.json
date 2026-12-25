@@ -1,0 +1,282 @@
+[
+  {
+    "id": "signed_min",
+    "arm": "csharp",
+    "raw": {
+      "status": "rejected",
+      "phase": "policy",
+      "code": "CS1001",
+      "message": "Expected one raw C# method declaration.",
+      "seconds": 0.157,
+      "candidateSha256": "719aaaedf903a462fce9440150ae1c788529d8fd8c48a6a515193fafa0430718"
+    },
+    "afterSingleFenceRemoval": {
+      "status": "accepted",
+      "phase": "behavior",
+      "cases": 8,
+      "mismatches": 0,
+      "seconds": 6.797,
+      "candidateSha256": "7d319f2c095f88002023b5d9cb7d4290cda16ed2dc69ad2e8ae6b0586dfb4ba6"
+    }
+  },
+  {
+    "id": "signed_min",
+    "arm": "air",
+    "raw": {
+      "status": "rejected",
+      "phase": "policy",
+      "code": "AIR1001",
+      "message": "Malformed JSON.",
+      "path": "",
+      "seconds": 0.109,
+      "candidateSha256": "903549107727cfb41e4850c22c90471de79ea0188f2d4f96462a1b7d0cf828f3"
+    },
+    "afterSingleFenceRemoval": {
+      "status": "rejected",
+      "phase": "policy",
+      "code": "AIR1001",
+      "message": "Required property is missing.",
+      "path": "/functions/0/failures",
+      "seconds": 0.125,
+      "candidateSha256": "9fb90cc75e96a7a4618b7f2aae7323dd45fe292ce278a1fc1f2be36007ec6d80"
+    }
+  },
+  {
+    "id": "guarded_sub",
+    "arm": "air",
+    "raw": {
+      "status": "rejected",
+      "phase": "policy",
+      "code": "AIR1001",
+      "message": "Malformed JSON.",
+      "path": "",
+      "seconds": 0.109,
+      "candidateSha256": "3e5b2ad6747f383b8e12bbd73b81863602649bbc8ab0e3035e382bdd7abf3d13"
+    },
+    "afterSingleFenceRemoval": {
+      "status": "rejected",
+      "phase": "policy",
+      "code": "AIR1001",
+      "message": "Required property is missing.",
+      "path": "/functions/0/failures",
+      "seconds": 0.109,
+      "candidateSha256": "912c248cd5b8629fba53237ed3ab637795fc44af0878456e372b09518f1b84e6"
+    }
+  },
+  {
+    "id": "guarded_sub",
+    "arm": "csharp",
+    "raw": {
+      "status": "rejected",
+      "phase": "policy",
+      "code": "CS1001",
+      "message": "Expected one raw C# method declaration.",
+      "seconds": 0.141,
+      "candidateSha256": "288709418d513553ef35e7bc8b1ee0f0324cb16342ecfc7d0ae802ca76f6e4e6"
+    },
+    "afterSingleFenceRemoval": {
+      "status": "rejected",
+      "phase": "policy",
+      "code": "CS2002",
+      "message": "Expected a single expression body or return expression.",
+      "seconds": 0.141,
+      "candidateSha256": "01c86a96fdb780e05616d07bc60c1558fea47facf19fd2ddede1db70e2883044"
+    }
+  },
+  {
+    "id": "equal_int",
+    "arm": "air",
+    "raw": {
+      "status": "rejected",
+      "phase": "policy",
+      "code": "AIR1001",
+      "message": "Malformed JSON.",
+      "path": "",
+      "seconds": 0.187,
+      "candidateSha256": "b8df240b75cdc31cd93d38822a4f5348558d69182a9e33fa24c17c2bee058092"
+    },
+    "afterSingleFenceRemoval": {
+      "status": "rejected",
+      "phase": "policy",
+      "code": "AIR1001",
+      "message": "Required property is missing.",
+      "path": "/functions/0/failures",
+      "seconds": 0.109,
+      "candidateSha256": "89ce3c3348ff05e1fca660850255b4c5964616a5514e793261f83a06a049d931"
+    }
+  },
+  {
+    "id": "sum",
+    "arm": "air",
+    "raw": {
+      "status": "rejected",
+      "phase": "policy",
+      "code": "AIR1001",
+      "message": "Malformed JSON.",
+      "path": "",
+      "seconds": 0.156,
+      "candidateSha256": "a1570df3db2d717da4863c5fb65b20edc6d63f860556f01dd69eb87b6bae1a01"
+    },
+    "afterSingleFenceRemoval": {
+      "status": "rejected",
+      "phase": "policy",
+      "code": "AIR1001",
+      "message": "Required property is missing.",
+      "path": "/functions/0/failures",
+      "seconds": 0.11,
+      "candidateSha256": "eeb7ebcc25123f182b844edbe5e59ca3336efc3dd411da62bf65083623e84024"
+    }
+  },
+  {
+    "id": "less",
+    "arm": "air",
+    "raw": {
+      "status": "rejected",
+      "phase": "policy",
+      "code": "AIR1001",
+      "message": "Malformed JSON.",
+      "path": "",
+      "seconds": 0.172,
+      "candidateSha256": "5040869e510eac425e886e28cc1bfdbf69899a23b81f3f5e6982349d09c56cae"
+    },
+    "afterSingleFenceRemoval": {
+      "status": "rejected",
+      "phase": "policy",
+      "code": "AIR1001",
+      "message": "Required property is missing.",
+      "path": "/functions/0/failures",
+      "seconds": 0.109,
+      "candidateSha256": "c57cadb9eb27187919ec4e0421fb32fa7ce60418d50023b258d9bbc1990cda91"
+    }
+  },
+  {
+    "id": "at_most",
+    "arm": "air",
+    "raw": {
+      "status": "rejected",
+      "phase": "policy",
+      "code": "AIR1001",
+      "message": "Malformed JSON.",
+      "path": "",
+      "seconds": 0.156,
+      "candidateSha256": "2113f061621c71b7a741f24e614bd921d7a83b22497d861b5fe34b6fb4adb892"
+    },
+    "afterSingleFenceRemoval": {
+      "status": "rejected",
+      "phase": "policy",
+      "code": "AIR1001",
+      "message": "Required property is missing.",
+      "path": "/functions/0/failures",
+      "seconds": 0.109,
+      "candidateSha256": "ace51abdfbf202296f2297a5d179365e9b7d89aa15722f2097add2cc035e520f"
+    }
+  },
+  {
+    "id": "pick_signed",
+    "arm": "csharp",
+    "raw": {
+      "status": "rejected",
+      "phase": "policy",
+      "code": "CS1001",
+      "message": "Expected one raw C# method declaration.",
+      "seconds": 0.157,
+      "candidateSha256": "a8a3a5a3d02cf2c509d99408e51153d9c68af335c218cf723e462435bcd19172"
+    },
+    "afterSingleFenceRemoval": {
+      "status": "accepted",
+      "phase": "behavior",
+      "cases": 8,
+      "mismatches": 0,
+      "seconds": 3.157,
+      "candidateSha256": "636586082594abbb9610e2c0664059a6c07b0979412832cd1c640f84dd771643"
+    }
+  },
+  {
+    "id": "pick_signed",
+    "arm": "air",
+    "raw": {
+      "status": "rejected",
+      "phase": "policy",
+      "code": "AIR1001",
+      "message": "Malformed JSON.",
+      "path": "",
+      "seconds": 0.14,
+      "candidateSha256": "a907861fd9658ade8a3e5c6c039370cb9343cf95192cb01b4314383213047c24"
+    },
+    "afterSingleFenceRemoval": {
+      "status": "rejected",
+      "phase": "policy",
+      "code": "AIR1001",
+      "message": "Required property is missing.",
+      "path": "/functions/0/failures",
+      "seconds": 0.109,
+      "candidateSha256": "4117f4b4037c55b0f91fc59a00e47af01accf20b6e291697b6e1fc2d98fa6134"
+    }
+  },
+  {
+    "id": "equal_bool",
+    "arm": "air",
+    "raw": {
+      "status": "rejected",
+      "phase": "policy",
+      "code": "AIR1001",
+      "message": "Malformed JSON.",
+      "path": "",
+      "seconds": 0.156,
+      "candidateSha256": "1608ab29359ef7856f70fb941db13c3b9dc6db465ffbdfb61c4362d79c9f766c"
+    },
+    "afterSingleFenceRemoval": {
+      "status": "rejected",
+      "phase": "policy",
+      "code": "AIR1001",
+      "message": "Required property is missing.",
+      "path": "/functions/0/failures",
+      "seconds": 0.109,
+      "candidateSha256": "7b122bcdc1eaa318efbf308b3823ebb96d0f7d69659f610ffc62c594e0ac52d1"
+    }
+  },
+  {
+    "id": "difference",
+    "arm": "air",
+    "raw": {
+      "status": "rejected",
+      "phase": "policy",
+      "code": "AIR1001",
+      "message": "Malformed JSON.",
+      "path": "",
+      "seconds": 0.14,
+      "candidateSha256": "8da5e1cf5fadb95eabf19c35ce882ccd63d662976d306380a4ec2b49e4324b5b"
+    },
+    "afterSingleFenceRemoval": {
+      "status": "rejected",
+      "phase": "policy",
+      "code": "AIR1001",
+      "message": "Required property is missing.",
+      "path": "/functions/0/failures",
+      "seconds": 0.109,
+      "candidateSha256": "f308c67700b892ac00e501ed2855e24cf583d2c6dd83fa4ddd784bee9ac89434"
+    }
+  },
+  {
+    "id": "product",
+    "arm": "air",
+    "raw": {
+      "status": "rejected",
+      "phase": "policy",
+      "code": "AIR1001",
+      "message": "Malformed JSON.",
+      "path": "",
+      "seconds": 0.14,
+      "candidateSha256": "0a8416fa6a2a4fef6c25a6249e0f02742d02477b80d4e44598a4622025ca465b"
+    },
+    "afterSingleFenceRemoval": {
+      "status": "rejected",
+      "phase": "policy",
+      "code": "AIR1001",
+      "message": "Required property is missing.",
+      "path": "/functions/0/failures",
+      "seconds": 0.11,
+      "candidateSha256": "73207f28ad14e40f7c9ad0dc685677fdbd20e4022412764039a5dee39df81be5"
+    }
+  }
+]

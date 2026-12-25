@@ -11,3 +11,4 @@
 /src/** text=auto eol=lf
 /tests/** text=auto eol=lf
 /scripts/*.sh text eol=lf
+/docs/evidence/core001/*.json whitespace=cr-at-eol

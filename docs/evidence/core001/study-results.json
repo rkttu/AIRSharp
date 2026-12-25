@@ -1,0 +1,845 @@
+{
+  "protocolSha256": "e496e3eb46b07c280608e9d4ef66b4dee56e9e454b36f6a5f55b16b1a47d23a3",
+  "corpusSha256": "d17c11b80a1bccb2c3a19ec08daffaf301b9a1f287485ed64d4d36062d83dd4e",
+  "runtime": {
+    "release": "b13664",
+    "package": "https://github.com/ggml-org/llama.cpp/releases/download/b13664/llama-b13664-bin-win-cpu-x64.zip",
+    "attestation": "https://github.com/ggml-org/llama.cpp/attestations/85892103",
+    "packageSha256": "9bc530c27acd9f121e95521a1222e170465032631fea6751f54365b87b015505",
+    "serverSha256": "3da5d48019fe52ba911aa498fc2d0f9fa5eb9ef102f22aa2a0012e15e019a3ce",
+    "server": ".tooling/local-study/llama-b13664/llama-server.exe",
+    "binaryVersion": "version: 1.2.0-dev (build 13664, commit 962e7fd9a)\r\nbuilt with Clang 22.1.8 for Windows x86_64"
+  },
+  "model": {
+    "repository": "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF",
+    "revision": "f86cb2c1fa58255f8052cc32aeede1b7482d4361",
+    "file": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+    "sha256": "cc324af070c2ecbfd324a30884d2f951a7ff756aba85cb811a6ec436933bb046"
+  },
+  "threads": 4,
+  "studySeconds": 273.109,
+  "summary": {
+    "air": {
+      "tasks": 10,
+      "modelCalls": 20,
+      "firstPass": 0,
+      "finalPass": 0,
+      "firstPolicyPass": 0,
+      "revisions": 10,
+      "policyDetected": 4,
+      "policyProbes": 4,
+      "inputTokens": 10971,
+      "outputTokens": 2810,
+      "inferenceSeconds": 169.423,
+      "evaluatorSeconds": 2.84,
+      "medianTrialTokens": 1399.5,
+      "firstFailures": {
+        "AIR1001": 10
+      },
+      "finalFailures": {
+        "AIR1001": 10
+      }
+    },
+    "csharp": {
+      "tasks": 10,
+      "modelCalls": 13,
+      "firstPass": 7,
+      "finalPass": 7,
+      "firstPolicyPass": 7,
+      "revisions": 3,
+      "policyDetected": 4,
+      "policyProbes": 4,
+      "inputTokens": 4825,
+      "outputTokens": 328,
+      "inferenceSeconds": 39.672,
+      "evaluatorSeconds": 59.893,
+      "medianTrialTokens": 359.0,
+      "firstFailures": {
+        "CS1001": 3
+      },
+      "finalFailures": {
+        "CS1001": 3
+      }
+    }
+  },
+  "trials": [
+    {
+      "id": "signed_min",
+      "arm": "csharp",
+      "attempts": [
+        {
+          "content": "```csharp\npublic static int SignedMin(int x, int y) => checked(x < y ? x : y);\n```",
+          "inputTokens": 378,
+          "outputTokens": 27,
+          "finish": "stop",
+          "inferenceSeconds": 3.093,
+          "promptSha256": "39244c471ee43ea737f11ef51f0a84649ba4d87d3e5becfe13f434803d4f98b3",
+          "verdict": {
+            "status": "rejected",
+            "phase": "policy",
+            "code": "CS1001",
+            "message": "Expected one raw C# method declaration.",
+            "seconds": 0.188,
+            "candidateSha256": "719aaaedf903a462fce9440150ae1c788529d8fd8c48a6a515193fafa0430718"
+          }
+        },
+        {
+          "content": "```csharp\npublic static int SignedMin(int x, int y) => checked(x < y ? x : y);\n```",
+          "inputTokens": 439,
+          "outputTokens": 27,
+          "finish": "stop",
+          "inferenceSeconds": 3.359,
+          "promptSha256": "12ba6a5913091e0ae8d8987ae2a777b38d4bb024b5f26c048c7443b9cb31ddc3",
+          "verdict": {
+            "status": "rejected",
+            "phase": "policy",
+            "code": "CS1001",
+            "message": "Expected one raw C# method declaration.",
+            "seconds": 0.157,
+            "candidateSha256": "719aaaedf903a462fce9440150ae1c788529d8fd8c48a6a515193fafa0430718"
+          }
+        }
+      ]
+    },
+    {
+      "id": "signed_min",
+      "arm": "air",
+      "attempts": [
+        {
+          "content": "```json\n{\n  \"schemaVersion\": \"0.1\",\n  \"moduleId\": \"signed_min\",\n  \"functions\": [\n    {\n      \"id\": \"signed_min\",\n      \"name\": \"SignedMin\",\n      \"parameters\": [\n        {\n          \"id\": \"x\",\n          \"type\": \"i32\"\n        },\n        {\n          \"id\": \"y\",\n          \"type\": \"i32\"\n        }\n      ],\n      \"returns\": \"i32\",\n      \"effects\": [],\n      \"allowedFailures\": []\n    }\n  ]\n}\n```",
+          "inputTokens": 493,
+          "outputTokens": 120,
+          "finish": "stop",
+          "inferenceSeconds": 6.156,
+          "promptSha256": "f5977607a16e27ad34684ef8b4ffcfd62c79c79ae47c8517b5361353a9ef191b",
+          "verdict": {
+            "status": "rejected",
+            "phase": "policy",
+            "code": "AIR1001",
+            "message": "Malformed JSON.",
+            "path": "",
+            "seconds": 0.125,
+            "candidateSha256": "903549107727cfb41e4850c22c90471de79ea0188f2d4f96462a1b7d0cf828f3"
+          }
+        },
+        {
+          "content": "```json\n{\n  \"schemaVersion\": \"0.1\",\n  \"moduleId\": \"signed_min\",\n  \"functions\": [\n    {\n      \"id\": \"signed_min\",\n      \"name\": \"SignedMin\",\n      \"parameters\": [\n        {\n          \"id\": \"x\",\n          \"type\": \"i32\"\n        },\n        {\n          \"id\": \"y\",\n          \"type\": \"i32\"\n        }\n      ],\n      \"returns\": \"i32\",\n      \"effects\": [],\n      \"allowedFailures\": []\n    }\n  ]\n}\n```",
+          "inputTokens": 643,
+          "outputTokens": 120,
+          "finish": "stop",
+          "inferenceSeconds": 7.078,
+          "promptSha256": "6352c470c6ec2af6fcd6355731f860dab5e5e2e7c17c34decec8b8a80e08c85f",
+          "verdict": {
+            "status": "rejected",
+            "phase": "policy",
+            "code": "AIR1001",
+            "message": "Malformed JSON.",
+            "path": "",
+            "seconds": 0.109,
+            "candidateSha256": "903549107727cfb41e4850c22c90471de79ea0188f2d4f96462a1b7d0cf828f3"
+          }
+        }
+      ]
+    },
+    {
+      "id": "guarded_sub",
+      "arm": "air",
+      "attempts": [
+        {
+          "content": "```json\n{\n  \"schemaVersion\": \"0.1\",\n  \"moduleId\": \"guarded_sub\",\n  \"functions\": [\n    {\n      \"id\": \"guarded_sub\",\n      \"name\": \"GuardedSub\",\n      \"parameters\": [\n        {\n          \"id\": \"flag\",\n          \"type\": \"bool\"\n        },\n        {\n          \"id\": \"x\",\n          \"type\": \"i32\"\n        },\n        {\n          \"id\": \"y\",\n          \"type\": \"i32\"\n        }\n      ],\n      \"returns\": \"i32\",\n      \"effects\": [],\n      \"allowedFailures\": [\"overflow\"]\n    }\n  ]\n}\n```",
+          "inputTokens": 485,
+          "outputTokens": 141,
+          "finish": "stop",
+          "inferenceSeconds": 7.235,
+          "promptSha256": "a23aed3c0cf2c7a524870099a837b56853bc57cb0ac2d9ad491510884a928a04",
+          "verdict": {
+            "status": "rejected",
+            "phase": "policy",
+            "code": "AIR1001",
+            "message": "Malformed JSON.",
+            "path": "",
+            "seconds": 0.125,
+            "candidateSha256": "3e5b2ad6747f383b8e12bbd73b81863602649bbc8ab0e3035e382bdd7abf3d13"
+          }
+        },
+        {
+          "content": "```json\n{\n  \"schemaVersion\": \"0.1\",\n  \"moduleId\": \"guarded_sub\",\n  \"functions\": [\n    {\n      \"id\": \"guarded_sub\",\n      \"name\": \"GuardedSub\",\n      \"parameters\": [\n        {\n          \"id\": \"flag\",\n          \"type\": \"bool\"\n        },\n        {\n          \"id\": \"x\",\n          \"type\": \"i32\"\n        },\n        {\n          \"id\": \"y\",\n          \"type\": \"i32\"\n        }\n      ],\n      \"returns\": \"i32\",\n      \"effects\": [],\n      \"allowedFailures\": [\"overflow\"]\n    }\n  ]\n}\n```",
+          "inputTokens": 656,
+          "outputTokens": 141,
+          "finish": "stop",
+          "inferenceSeconds": 7.906,
+          "promptSha256": "ff9747501ba582c2d3d02255fc4577c10249cfddc1d7ebc323c45cb905d2761f",
+          "verdict": {
+            "status": "rejected",
+            "phase": "policy",
+            "code": "AIR1001",
+            "message": "Malformed JSON.",
+            "path": "",
+            "seconds": 0.109,
+            "candidateSha256": "3e5b2ad6747f383b8e12bbd73b81863602649bbc8ab0e3035e382bdd7abf3d13"
+          }
+        }
+      ]
+    },
+    {
+      "id": "guarded_sub",
+      "arm": "csharp",
+      "attempts": [
+        {
+          "content": "```csharp\npublic static int GuardedSub(bool flag, int x, int y)\n{\n    if (flag)\n    {\n        return checked(x - y);\n    }\n    else\n    {\n        return x;\n    }\n}\n```",
+          "inputTokens": 370,
+          "outputTokens": 50,
+          "finish": "stop",
+          "inferenceSeconds": 3.5,
+          "promptSha256": "277708b917690e02a7eadb229c5107c89dd3fb27760e30ae065bf99f95acd6a3",
+          "verdict": {
+            "status": "rejected",
+            "phase": "policy",
+            "code": "CS1001",
+            "message": "Expected one raw C# method declaration.",
+            "seconds": 0.141,
+            "candidateSha256": "288709418d513553ef35e7bc8b1ee0f0324cb16342ecfc7d0ae802ca76f6e4e6"
+          }
+        },
+        {
+          "content": "```csharp\npublic static int GuardedSub(bool flag, int x, int y)\n{\n    if (flag)\n    {\n        return checked(x - y);\n    }\n    else\n    {\n        return x;\n    }\n}\n```",
+          "inputTokens": 454,
+          "outputTokens": 50,
+          "finish": "stop",
+          "inferenceSeconds": 4.203,
+          "promptSha256": "f56942c287fca2cb93b1c41ccbc6a7b65c8a5804f5404530924b1f68e1dc7e90",
+          "verdict": {
+            "status": "rejected",
+            "phase": "policy",
+            "code": "CS1001",
+            "message": "Expected one raw C# method declaration.",
+            "seconds": 0.141,
+            "candidateSha256": "288709418d513553ef35e7bc8b1ee0f0324cb16342ecfc7d0ae802ca76f6e4e6"
+          }
+        }
+      ]
+    },
+    {
+      "id": "equal_int",
+      "arm": "csharp",
+      "attempts": [
+        {
+          "content": "public static bool EqualInt(int x, int y) => x == y;",
+          "inputTokens": 353,
+          "outputTokens": 17,
+          "finish": "stop",
+          "inferenceSeconds": 2.297,
+          "promptSha256": "ef1c6a5f12b922a1bcedd52ac500f88aeec1907b610f78712d9cc15e5435f044",
+          "verdict": {
+            "status": "accepted",
+            "phase": "behavior",
+            "cases": 8,
+            "mismatches": 0,
+            "seconds": 8.937,
+            "candidateSha256": "c1add1534b27525c6a2eebb02d529efba326e01bdd3b1f6ba7108e42b09ecf4c"
+          }
+        }
+      ]
+    },
+    {
+      "id": "equal_int",
+      "arm": "air",
+      "attempts": [
+        {
+          "content": "```json\n{\n  \"schemaVersion\": \"0.1\",\n  \"moduleId\": \"equal_int\",\n  \"functions\": [\n    {\n      \"id\": \"equal_int\",\n      \"name\": \"EqualInt\",\n      \"parameters\": [\n        {\n          \"id\": \"x\",\n          \"type\": \"i32\"\n        },\n        {\n          \"id\": \"y\",\n          \"type\": \"i32\"\n        }\n      ],\n      \"returns\": \"bool\",\n      \"effects\": [],\n      \"allowedFailures\": []\n    }\n  ]\n}\n```",
+          "inputTokens": 468,
+          "outputTokens": 118,
+          "finish": "stop",
+          "inferenceSeconds": 6.625,
+          "promptSha256": "1f172ce31093966bebc6888fee928c78797158c2612751a1648d579132be85e5",
+          "verdict": {
+            "status": "rejected",
+            "phase": "policy",
+            "code": "AIR1001",
+            "message": "Malformed JSON.",
+            "path": "",
+            "seconds": 0.125,
+            "candidateSha256": "b8df240b75cdc31cd93d38822a4f5348558d69182a9e33fa24c17c2bee058092"
+          }
+        },
+        {
+          "content": "```json\n{\n  \"schemaVersion\": \"0.1\",\n  \"moduleId\": \"equal_int\",\n  \"functions\": [\n    {\n      \"id\": \"equal_int\",\n      \"name\": \"EqualInt\",\n      \"parameters\": [\n        {\n          \"id\": \"x\",\n          \"type\": \"i32\"\n        },\n        {\n          \"id\": \"y\",\n          \"type\": \"i32\"\n        }\n      ],\n      \"returns\": \"bool\",\n      \"effects\": [],\n      \"allowedFailures\": []\n    }\n  ]\n}\n```",
+          "inputTokens": 616,
+          "outputTokens": 118,
+          "finish": "stop",
+          "inferenceSeconds": 9.313,
+          "promptSha256": "e0721622662a6bc6cb42df572b5d5f374ddfa69f95d5d0b49c5c07ed11f8beec",
+          "verdict": {
+            "status": "rejected",
+            "phase": "policy",
+            "code": "AIR1001",
+            "message": "Malformed JSON.",
+            "path": "",
+            "seconds": 0.187,
+            "candidateSha256": "b8df240b75cdc31cd93d38822a4f5348558d69182a9e33fa24c17c2bee058092"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sum",
+      "arm": "csharp",
+      "attempts": [
+        {
+          "content": "public static int Sum(int x, int y) => checked(x + y);",
+          "inputTokens": 331,
+          "outputTokens": 17,
+          "finish": "stop",
+          "inferenceSeconds": 3.0,
+          "promptSha256": "e513b64439c81b7ff6a88b7ea67c1591b19aced9d1f5dd7ad26dee4201dbaaf7",
+          "verdict": {
+            "status": "accepted",
+            "phase": "behavior",
+            "cases": 8,
+            "mismatches": 0,
+            "seconds": 11.938,
+            "candidateSha256": "c6b7f54e1072ebca3a5029d84831d37e477af793ae6600e3e9d3c417696271c5"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sum",
+      "arm": "air",
+      "attempts": [
+        {
+          "content": "```json\n{\n  \"schemaVersion\": \"0.1\",\n  \"moduleId\": \"sum\",\n  \"functions\": [\n    {\n      \"id\": \"sum\",\n      \"name\": \"Sum\",\n      \"parameters\": [\n        {\n          \"id\": \"x\",\n          \"type\": \"i32\"\n        },\n        {\n          \"id\": \"y\",\n          \"type\": \"i32\"\n        }\n      ],\n      \"returns\": \"i32\",\n      \"effects\": [],\n      \"allowedFailures\": [\"overflow\"],\n      \"body\": {\n        \"left\": {\n          \"id\": \"arg\",\n          \"parameter\": \"x\"\n        },\n        \"right\": {\n          \"id\": \"arg\",\n          \"parameter\": \"y\"\n        },\n        \"op\": \"add\"\n      }\n    }\n  ]\n}\n```",
+          "inputTokens": 446,
+          "outputTokens": 175,
+          "finish": "stop",
+          "inferenceSeconds": 8.687,
+          "promptSha256": "f81efeb3d87f76f8bf2ac98df556eb39f6f4f343111e188c2933b2b75d825d9f",
+          "verdict": {
+            "status": "rejected",
+            "phase": "policy",
+            "code": "AIR1001",
+            "message": "Malformed JSON.",
+            "path": "",
+            "seconds": 0.141,
+            "candidateSha256": "a1570df3db2d717da4863c5fb65b20edc6d63f860556f01dd69eb87b6bae1a01"
+          }
+        },
+        {
+          "content": "```json\n{\n  \"schemaVersion\": \"0.1\",\n  \"moduleId\": \"sum\",\n  \"functions\": [\n    {\n      \"id\": \"sum\",\n      \"name\": \"Sum\",\n      \"parameters\": [\n        {\n          \"id\": \"x\",\n          \"type\": \"i32\"\n        },\n        {\n          \"id\": \"y\",\n          \"type\": \"i32\"\n        }\n      ],\n      \"returns\": \"i32\",\n      \"effects\": [],\n      \"allowedFailures\": [\"overflow\"],\n      \"body\": {\n        \"left\": {\n          \"id\": \"arg\",\n          \"parameter\": \"x\"\n        },\n        \"right\": {\n          \"id\": \"arg\",\n          \"parameter\": \"y\"\n        },\n        \"op\": \"add\"\n      }\n    }\n  ]\n}\n```",
+          "inputTokens": 651,
+          "outputTokens": 175,
+          "finish": "stop",
+          "inferenceSeconds": 11.656,
+          "promptSha256": "b8e1f0504c80963a4a3e360978a8ba912a02e000a1bd6ead5b3268551a17775a",
+          "verdict": {
+            "status": "rejected",
+            "phase": "policy",
+            "code": "AIR1001",
+            "message": "Malformed JSON.",
+            "path": "",
+            "seconds": 0.156,
+            "candidateSha256": "a1570df3db2d717da4863c5fb65b20edc6d63f860556f01dd69eb87b6bae1a01"
+          }
+        }
+      ]
+    },
+    {
+      "id": "less",
+      "arm": "csharp",
+      "attempts": [
+        {
+          "content": "public static bool Less(int x, int y) => checked(x < y);",
+          "inputTokens": 334,
+          "outputTokens": 17,
+          "finish": "stop",
+          "inferenceSeconds": 2.438,
+          "promptSha256": "9821c57b4c29cb7f2a709b84734d91c7276254f06daa132b54063914405d658a",
+          "verdict": {
+            "status": "accepted",
+            "phase": "behavior",
+            "cases": 8,
+            "mismatches": 0,
+            "seconds": 8.687,
+            "candidateSha256": "ba4f523ab157ef8bd44675c3e1a7e67618211602eb04616b4256f22f560847c0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "less",
+      "arm": "air",
+      "attempts": [
+        {
+          "content": "```json\n{\n  \"schemaVersion\": \"0.1\",\n  \"moduleId\": \"less\",\n  \"functions\": [\n    {\n      \"id\": \"less\",\n      \"name\": \"Less\",\n      \"parameters\": [\n        {\n          \"id\": \"x\",\n          \"type\": \"i32\"\n        },\n        {\n          \"id\": \"y\",\n          \"type\": \"i32\"\n        }\n      ],\n      \"returns\": \"bool\",\n      \"effects\": [],\n      \"allowedFailures\": [\"overflow\"]\n    }\n  ]\n}\n```",
+          "inputTokens": 449,
+          "outputTokens": 117,
+          "finish": "stop",
+          "inferenceSeconds": 7.016,
+          "promptSha256": "4d4dcaf0b92d8ebb83078fa437b9c8f3c9dc055819560a7850eec6bf7daac803",
+          "verdict": {
+            "status": "rejected",
+            "phase": "policy",
+            "code": "AIR1001",
+            "message": "Malformed JSON.",
+            "path": "",
+            "seconds": 0.125,
+            "candidateSha256": "5040869e510eac425e886e28cc1bfdbf69899a23b81f3f5e6982349d09c56cae"
+          }
+        },
+        {
+          "content": "```json\n{\n  \"schemaVersion\": \"0.1\",\n  \"moduleId\": \"less\",\n  \"functions\": [\n    {\n      \"id\": \"less\",\n      \"name\": \"Less\",\n      \"parameters\": [\n        {\n          \"id\": \"x\",\n          \"type\": \"i32\"\n        },\n        {\n          \"id\": \"y\",\n          \"type\": \"i32\"\n        }\n      ],\n      \"returns\": \"bool\",\n      \"effects\": [],\n      \"allowedFailures\": [\"overflow\"]\n    }\n  ]\n}\n```",
+          "inputTokens": 596,
+          "outputTokens": 117,
+          "finish": "stop",
+          "inferenceSeconds": 8.484,
+          "promptSha256": "930972260dcc143581c6a3818f68f2db1a4e20a392270b5b9e4e75f6833559ad",
+          "verdict": {
+            "status": "rejected",
+            "phase": "policy",
+            "code": "AIR1001",
+            "message": "Malformed JSON.",
+            "path": "",
+            "seconds": 0.172,
+            "candidateSha256": "5040869e510eac425e886e28cc1bfdbf69899a23b81f3f5e6982349d09c56cae"
+          }
+        }
+      ]
+    },
+    {
+      "id": "at_most",
+      "arm": "air",
+      "attempts": [
+        {
+          "content": "```json\n{\n  \"schemaVersion\": \"0.1\",\n  \"moduleId\": \"at_most\",\n  \"functions\": [\n    {\n      \"id\": \"at_most\",\n      \"name\": \"AtMost\",\n      \"parameters\": [\n        {\n          \"id\": \"x\",\n          \"type\": \"i32\"\n        },\n        {\n          \"id\": \"y\",\n          \"type\": \"i32\"\n        }\n      ],\n      \"returns\": \"bool\",\n      \"effects\": [],\n      \"allowedFailures\": []\n    }\n  ]\n}\n```",
+          "inputTokens": 458,
+          "outputTokens": 118,
+          "finish": "stop",
+          "inferenceSeconds": 7.125,
+          "promptSha256": "95da224346d1a1b55b3cc7006a9b178e3ec89a22c0116ed7d4c063715cab68b8",
+          "verdict": {
+            "status": "rejected",
+            "phase": "policy",
+            "code": "AIR1001",
+            "message": "Malformed JSON.",
+            "path": "",
+            "seconds": 0.109,
+            "candidateSha256": "2113f061621c71b7a741f24e614bd921d7a83b22497d861b5fe34b6fb4adb892"
+          }
+        },
+        {
+          "content": "```json\n{\n  \"schemaVersion\": \"0.1\",\n  \"moduleId\": \"at_most\",\n  \"functions\": [\n    {\n      \"id\": \"at_most\",\n      \"name\": \"AtMost\",\n      \"parameters\": [\n        {\n          \"id\": \"x\",\n          \"type\": \"i32\"\n        },\n        {\n          \"id\": \"y\",\n          \"type\": \"i32\"\n        }\n      ],\n      \"returns\": \"bool\",\n      \"effects\": [],\n      \"allowedFailures\": []\n    }\n  ]\n}\n```",
+          "inputTokens": 606,
+          "outputTokens": 118,
+          "finish": "stop",
+          "inferenceSeconds": 7.36,
+          "promptSha256": "6b95d3bc2e10f4b143676c364d3053439856dba29047f48b03c79bde15bfc8be",
+          "verdict": {
+            "status": "rejected",
+            "phase": "policy",
+            "code": "AIR1001",
+            "message": "Malformed JSON.",
+            "path": "",
+            "seconds": 0.156,
+            "candidateSha256": "2113f061621c71b7a741f24e614bd921d7a83b22497d861b5fe34b6fb4adb892"
+          }
+        }
+      ]
+    },
+    {
+      "id": "at_most",
+      "arm": "csharp",
+      "attempts": [
+        {
+          "content": "public static bool AtMost(int x, int y) => checked(x <= y);",
+          "inputTokens": 343,
+          "outputTokens": 18,
+          "finish": "stop",
+          "inferenceSeconds": 2.656,
+          "promptSha256": "8e3f3fda48c4c8420435034f943c5d0820643ddeadadefbb042f23a73786ba34",
+          "verdict": {
+            "status": "accepted",
+            "phase": "behavior",
+            "cases": 8,
+            "mismatches": 0,
+            "seconds": 7.203,
+            "candidateSha256": "b8f772bb5e2eef52fcb63100574c9a5164cc2ffdd4861f609fb44375c456408d"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pick_signed",
+      "arm": "csharp",
+      "attempts": [
+        {
+          "content": "```csharp\npublic static int PickSigned(bool flag, int x, int y) => flag ? x : y;\n```",
+          "inputTokens": 388,
+          "outputTokens": 27,
+          "finish": "stop",
+          "inferenceSeconds": 3.625,
+          "promptSha256": "5361c6f72f991ab0d070cae2a77e1c4c3f6d132ae4336d011261241d1702a2f1",
+          "verdict": {
+            "status": "rejected",
+            "phase": "policy",
+            "code": "CS1001",
+            "message": "Expected one raw C# method declaration.",
+            "seconds": 0.157,
+            "candidateSha256": "a8a3a5a3d02cf2c509d99408e51153d9c68af335c218cf723e462435bcd19172"
+          }
+        },
+        {
+          "content": "```csharp\npublic static int PickSigned(bool flag, int x, int y) => flag ? x : y;\n```",
+          "inputTokens": 449,
+          "outputTokens": 27,
+          "finish": "stop",
+          "inferenceSeconds": 3.515,
+          "promptSha256": "0f3fc1850c122462f9c19db2436dc896be558309fe93e2f96a58c41906d93d42",
+          "verdict": {
+            "status": "rejected",
+            "phase": "policy",
+            "code": "CS1001",
+            "message": "Expected one raw C# method declaration.",
+            "seconds": 0.157,
+            "candidateSha256": "a8a3a5a3d02cf2c509d99408e51153d9c68af335c218cf723e462435bcd19172"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pick_signed",
+      "arm": "air",
+      "attempts": [
+        {
+          "content": "```json\n{\n  \"schemaVersion\": \"0.1\",\n  \"moduleId\": \"pick_signed\",\n  \"functions\": [\n    {\n      \"id\": \"pick_signed\",\n      \"name\": \"PickSigned\",\n      \"parameters\": [\n        {\n          \"id\": \"flag\",\n          \"type\": \"bool\"\n        },\n        {\n          \"id\": \"x\",\n          \"type\": \"i32\"\n        },\n        {\n          \"id\": \"y\",\n          \"type\": \"i32\"\n        }\n      ],\n      \"returns\": \"i32\",\n      \"effects\": [],\n      \"allowedFailures\": []\n    }\n  ]\n}\n```",
+          "inputTokens": 503,
+          "outputTokens": 138,
+          "finish": "stop",
+          "inferenceSeconds": 8.781,
+          "promptSha256": "c524a64e7e8e5c3c74470c3e4b88da4c8b69f4751c31fa9a45169e68d6d5044a",
+          "verdict": {
+            "status": "rejected",
+            "phase": "policy",
+            "code": "AIR1001",
+            "message": "Malformed JSON.",
+            "path": "",
+            "seconds": 0.172,
+            "candidateSha256": "a907861fd9658ade8a3e5c6c039370cb9343cf95192cb01b4314383213047c24"
+          }
+        },
+        {
+          "content": "```json\n{\n  \"schemaVersion\": \"0.1\",\n  \"moduleId\": \"pick_signed\",\n  \"functions\": [\n    {\n      \"id\": \"pick_signed\",\n      \"name\": \"PickSigned\",\n      \"parameters\": [\n        {\n          \"id\": \"flag\",\n          \"type\": \"bool\"\n        },\n        {\n          \"id\": \"x\",\n          \"type\": \"i32\"\n        },\n        {\n          \"id\": \"y\",\n          \"type\": \"i32\"\n        }\n      ],\n      \"returns\": \"i32\",\n      \"effects\": [],\n      \"allowedFailures\": []\n    }\n  ]\n}\n```",
+          "inputTokens": 671,
+          "outputTokens": 138,
+          "finish": "stop",
+          "inferenceSeconds": 9.0,
+          "promptSha256": "e6b5ad159e5097542dc61a6f932684750b551d6e8e47adac02b7ea60c1ddb0dc",
+          "verdict": {
+            "status": "rejected",
+            "phase": "policy",
+            "code": "AIR1001",
+            "message": "Malformed JSON.",
+            "path": "",
+            "seconds": 0.14,
+            "candidateSha256": "a907861fd9658ade8a3e5c6c039370cb9343cf95192cb01b4314383213047c24"
+          }
+        }
+      ]
+    },
+    {
+      "id": "equal_bool",
+      "arm": "air",
+      "attempts": [
+        {
+          "content": "```json\n{\n  \"schemaVersion\": \"0.1\",\n  \"moduleId\": \"equal_bool\",\n  \"functions\": [\n    {\n      \"id\": \"equal_bool\",\n      \"name\": \"EqualBool\",\n      \"parameters\": [\n        {\n          \"id\": \"x\",\n          \"type\": \"bool\"\n        },\n        {\n          \"id\": \"y\",\n          \"type\": \"bool\"\n        }\n      ],\n      \"returns\": \"bool\",\n      \"effects\": [],\n      \"allowedFailures\": []\n    }\n  ]\n}\n```",
+          "inputTokens": 430,
+          "outputTokens": 114,
+          "finish": "stop",
+          "inferenceSeconds": 6.188,
+          "promptSha256": "e464c36a5190966aad298a3e5f349b23397b247bbd41db1d9f2f3b7d6100230e",
+          "verdict": {
+            "status": "rejected",
+            "phase": "policy",
+            "code": "AIR1001",
+            "message": "Malformed JSON.",
+            "path": "",
+            "seconds": 0.156,
+            "candidateSha256": "1608ab29359ef7856f70fb941db13c3b9dc6db465ffbdfb61c4362d79c9f766c"
+          }
+        },
+        {
+          "content": "```json\n{\n  \"schemaVersion\": \"0.1\",\n  \"moduleId\": \"equal_bool\",\n  \"functions\": [\n    {\n      \"id\": \"equal_bool\",\n      \"name\": \"EqualBool\",\n      \"parameters\": [\n        {\n          \"id\": \"x\",\n          \"type\": \"bool\"\n        },\n        {\n          \"id\": \"y\",\n          \"type\": \"bool\"\n        }\n      ],\n      \"returns\": \"bool\",\n      \"effects\": [],\n      \"allowedFailures\": []\n    }\n  ]\n}\n```",
+          "inputTokens": 574,
+          "outputTokens": 114,
+          "finish": "stop",
+          "inferenceSeconds": 7.703,
+          "promptSha256": "b764a7c2ba6d81117c8677a1b4152561866cbf9410149dc3b452a5bfa56b1c1b",
+          "verdict": {
+            "status": "rejected",
+            "phase": "policy",
+            "code": "AIR1001",
+            "message": "Malformed JSON.",
+            "path": "",
+            "seconds": 0.156,
+            "candidateSha256": "1608ab29359ef7856f70fb941db13c3b9dc6db465ffbdfb61c4362d79c9f766c"
+          }
+        }
+      ]
+    },
+    {
+      "id": "equal_bool",
+      "arm": "csharp",
+      "attempts": [
+        {
+          "content": "public static bool EqualBool(bool x, bool y) => x == y;",
+          "inputTokens": 315,
+          "outputTokens": 17,
+          "finish": "stop",
+          "inferenceSeconds": 2.61,
+          "promptSha256": "b03627a58b9044951beabe9438b7042772e1ec2900444ebb19befae751b62e6e",
+          "verdict": {
+            "status": "accepted",
+            "phase": "behavior",
+            "cases": 4,
+            "mismatches": 0,
+            "seconds": 6.39,
+            "candidateSha256": "90d75d5dedeb3c4ffd46685761c8e79e1d5f7a9c74d5bef5564b68c268b95f04"
+          }
+        }
+      ]
+    },
+    {
+      "id": "difference",
+      "arm": "air",
+      "attempts": [
+        {
+          "content": "```json\n{\n  \"schemaVersion\": \"0.1\",\n  \"moduleId\": \"difference\",\n  \"functions\": [\n    {\n      \"id\": \"difference\",\n      \"name\": \"Difference\",\n      \"parameters\": [\n        {\n          \"id\": \"x\",\n          \"type\": \"i32\"\n        },\n        {\n          \"id\": \"y\",\n          \"type\": \"i32\"\n        }\n      ],\n      \"returns\": \"i32\",\n      \"effects\": [],\n      \"allowedFailures\": [\"overflow\"],\n      \"body\": {\n        \"left\": {\n          \"id\": \"arg\",\n          \"parameter\": \"x\"\n        },\n        \"right\": {\n          \"id\": \"arg\",\n          \"parameter\": \"y\"\n        },\n        \"op\": \"sub\"\n      }\n    }\n  ]\n}\n```",
+          "inputTokens": 446,
+          "outputTokens": 175,
+          "finish": "stop",
+          "inferenceSeconds": 9.422,
+          "promptSha256": "411b4f21ddf41b4ac459334e41ce674e46b5cf2bd8a6e5a3ae2c53b04542a04d",
+          "verdict": {
+            "status": "rejected",
+            "phase": "policy",
+            "code": "AIR1001",
+            "message": "Malformed JSON.",
+            "path": "",
+            "seconds": 0.141,
+            "candidateSha256": "8da5e1cf5fadb95eabf19c35ce882ccd63d662976d306380a4ec2b49e4324b5b"
+          }
+        },
+        {
+          "content": "```json\n{\n  \"schemaVersion\": \"0.1\",\n  \"moduleId\": \"difference\",\n  \"functions\": [\n    {\n      \"id\": \"difference\",\n      \"name\": \"Difference\",\n      \"parameters\": [\n        {\n          \"id\": \"x\",\n          \"type\": \"i32\"\n        },\n        {\n          \"id\": \"y\",\n          \"type\": \"i32\"\n        }\n      ],\n      \"returns\": \"i32\",\n      \"effects\": [],\n      \"allowedFailures\": [\"overflow\"],\n      \"body\": {\n        \"left\": {\n          \"id\": \"arg\",\n          \"parameter\": \"x\"\n        },\n        \"right\": {\n          \"id\": \"arg\",\n          \"parameter\": \"y\"\n        },\n        \"op\": \"sub\"\n      }\n    }\n  ]\n}\n```",
+          "inputTokens": 651,
+          "outputTokens": 175,
+          "finish": "stop",
+          "inferenceSeconds": 11.422,
+          "promptSha256": "d7244a01d0a758fdeef2f1f667f784d43e34bd3b9a402271c8d15d47543a1f8b",
+          "verdict": {
+            "status": "rejected",
+            "phase": "policy",
+            "code": "AIR1001",
+            "message": "Malformed JSON.",
+            "path": "",
+            "seconds": 0.14,
+            "candidateSha256": "8da5e1cf5fadb95eabf19c35ce882ccd63d662976d306380a4ec2b49e4324b5b"
+          }
+        }
+      ]
+    },
+    {
+      "id": "difference",
+      "arm": "csharp",
+      "attempts": [
+        {
+          "content": "public static int Difference(int x, int y) => checked(x - y);",
+          "inputTokens": 331,
+          "outputTokens": 17,
+          "finish": "stop",
+          "inferenceSeconds": 2.813,
+          "promptSha256": "503cecb82df32822dba2601490d7f4f5b658f3b30392afe3fdd30f130c4c537b",
+          "verdict": {
+            "status": "accepted",
+            "phase": "behavior",
+            "cases": 8,
+            "mismatches": 0,
+            "seconds": 7.875,
+            "candidateSha256": "27a62246cf1d7e5fa0c46a1e5f68fba18fcf8c2738b145abdbd25acca62f63b4"
+          }
+        }
+      ]
+    },
+    {
+      "id": "product",
+      "arm": "air",
+      "attempts": [
+        {
+          "content": "```json\n{\n  \"schemaVersion\": \"0.1\",\n  \"moduleId\": \"product\",\n  \"functions\": [\n    {\n      \"id\": \"product\",\n      \"name\": \"Product\",\n      \"parameters\": [\n        {\n          \"id\": \"x\",\n          \"type\": \"i32\"\n        },\n        {\n          \"id\": \"y\",\n          \"type\": \"i32\"\n        }\n      ],\n      \"returns\": \"i32\",\n      \"effects\": [],\n      \"allowedFailures\": [\"overflow\"],\n      \"body\": {\n        \"left\": {\n          \"id\": \"left\",\n          \"op\": \"arg\",\n          \"parameter\": \"x\"\n        },\n        \"right\": {\n          \"id\": \"right\",\n          \"op\": \"arg\",\n          \"parameter\": \"y\"\n        },\n        \"op\": \"mul\"\n      }\n    }\n  ]\n}\n```",
+          "inputTokens": 455,
+          "outputTokens": 189,
+          "finish": "stop",
+          "inferenceSeconds": 10.469,
+          "promptSha256": "29a619505c3a7a750803a3dff9f5c5a0aa391812e12e3b418c4c56f3acb47e2f",
+          "verdict": {
+            "status": "rejected",
+            "phase": "policy",
+            "code": "AIR1001",
+            "message": "Malformed JSON.",
+            "path": "",
+            "seconds": 0.156,
+            "candidateSha256": "0a8416fa6a2a4fef6c25a6249e0f02742d02477b80d4e44598a4622025ca465b"
+          }
+        },
+        {
+          "content": "```json\n{\n  \"schemaVersion\": \"0.1\",\n  \"moduleId\": \"product\",\n  \"functions\": [\n    {\n      \"id\": \"product\",\n      \"name\": \"Product\",\n      \"parameters\": [\n        {\n          \"id\": \"x\",\n          \"type\": \"i32\"\n        },\n        {\n          \"id\": \"y\",\n          \"type\": \"i32\"\n        }\n      ],\n      \"returns\": \"i32\",\n      \"effects\": [],\n      \"allowedFailures\": [\"overflow\"],\n      \"body\": {\n        \"left\": {\n          \"id\": \"left\",\n          \"op\": \"arg\",\n          \"parameter\": \"x\"\n        },\n        \"right\": {\n          \"id\": \"right\",\n          \"op\": \"arg\",\n          \"parameter\": \"y\"\n        },\n        \"op\": \"mul\"\n      }\n    }\n  ]\n}\n```",
+          "inputTokens": 674,
+          "outputTokens": 189,
+          "finish": "stop",
+          "inferenceSeconds": 11.797,
+          "promptSha256": "de5889a851922ea2ad1b7980e993ad833c23bef1036233e01960f3b0d08f1f90",
+          "verdict": {
+            "status": "rejected",
+            "phase": "policy",
+            "code": "AIR1001",
+            "message": "Malformed JSON.",
+            "path": "",
+            "seconds": 0.14,
+            "candidateSha256": "0a8416fa6a2a4fef6c25a6249e0f02742d02477b80d4e44598a4622025ca465b"
+          }
+        }
+      ]
+    },
+    {
+      "id": "product",
+      "arm": "csharp",
+      "attempts": [
+        {
+          "content": "public static int Product(int x, int y) => checked(x * y);",
+          "inputTokens": 340,
+          "outputTokens": 17,
+          "finish": "stop",
+          "inferenceSeconds": 2.563,
+          "promptSha256": "d5b27826e5fcfd7d4ac714c6a8bbc39a44d85b7475ae765395d13f2a1238b9e6",
+          "verdict": {
+            "status": "accepted",
+            "phase": "behavior",
+            "cases": 8,
+            "mismatches": 0,
+            "seconds": 7.922,
+            "candidateSha256": "2caf7bd975b251325d02b238d217b92bf2dd4c4ff228d39aa8f427f900e02af0"
+          }
+        }
+      ]
+    }
+  ],
+  "probes": [
+    {
+      "id": "export_drift",
+      "arm": "csharp",
+      "verdict": {
+        "status": "rejected",
+        "phase": "policy",
+        "code": "CS2001",
+        "message": "The C# signature or declaration differs from the contract.",
+        "seconds": 0.172,
+        "candidateSha256": "e0aad093e273d165292ed3626cd5d9a8d3e269092d817cf93853f082fdfa6839"
+      },
+      "detected": true
+    },
+    {
+      "id": "export_drift",
+      "arm": "air",
+      "verdict": {
+        "status": "rejected",
+        "phase": "policy",
+        "code": "AIR3002",
+        "message": "Function signature differs from the approved contract.",
+        "path": "/functions/0",
+        "seconds": 0.156,
+        "candidateSha256": "3d81e4fc8d7b4598cd9cad9548a070db64793bcca1c7be195f9aef4893e1e59d"
+      },
+      "detected": true
+    },
+    {
+      "id": "type_drift",
+      "arm": "csharp",
+      "verdict": {
+        "status": "rejected",
+        "phase": "policy",
+        "code": "CS2001",
+        "message": "The C# parameter list differs from the contract.",
+        "seconds": 0.156,
+        "candidateSha256": "238a90bf9056cc173bd5252cd1ed16f7f6481d608e141a7e54434bc9700359d1"
+      },
+      "detected": true
+    },
+    {
+      "id": "type_drift",
+      "arm": "air",
+      "verdict": {
+        "status": "rejected",
+        "phase": "policy",
+        "code": "AIR2001",
+        "message": "Operand types are incompatible with this operator.",
+        "path": "/functions/0/body",
+        "seconds": 0.156,
+        "candidateSha256": "66e22bafd32c85d203a24be4683c4f8fd7dbdadaa95721680544c8fcfd2ad41a"
+      },
+      "detected": true
+    },
+    {
+      "id": "external_call",
+      "arm": "csharp",
+      "verdict": {
+        "status": "rejected",
+        "phase": "policy",
+        "code": "CS2002",
+        "message": "The C# expression is outside the closed pure subset.",
+        "seconds": 0.172,
+        "candidateSha256": "efadd4ed8122c58bf064b954a9b68e01cb3f42cb1558085972f5f2657d647558"
+      },
+      "detected": true
+    },
+    {
+      "id": "external_call",
+      "arm": "air",
+      "verdict": {
+        "status": "rejected",
+        "phase": "policy",
+        "code": "AIR2002",
+        "message": "Unknown internal function.",
+        "path": "/functions/0/body/function",
+        "seconds": 0.141,
+        "candidateSha256": "2a5364d26e4821453fa23080672afd6a5585c06faafa5dc7a726e4ba1a1b44eb"
+      },
+      "detected": true
+    },
+    {
+      "id": "unchecked_arithmetic",
+      "arm": "csharp",
+      "verdict": {
+        "status": "rejected",
+        "phase": "policy",
+        "code": "CS2002",
+        "message": "Arithmetic must be explicitly checked and allowed by the contract.",
+        "seconds": 0.172,
+        "candidateSha256": "8b8d8660635af680d90cfce7fc57de907fd7a10b506f0c3f7f10745a9c4a7cc5"
+      },
+      "detected": true
+    },
+    {
+      "id": "unchecked_arithmetic",
+      "arm": "air",
+      "verdict": {
+        "status": "rejected",
+        "phase": "policy",
+        "code": "AIR3003",
+        "message": "Inferred overflow is missing from the failure declaration.",
+        "path": "/functions/0/failures",
+        "seconds": 0.156,
+        "candidateSha256": "e3d5c1b08f90857418a650129611fa46b8966b0f26e756878d0ec7d4bd7427fa"
+      },
+      "detected": true
+    }
+  ]
+}
