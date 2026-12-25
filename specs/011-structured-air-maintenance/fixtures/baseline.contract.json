@@ -1,0 +1,167 @@
+{
+  "schemaVersion": "0.1",
+  "moduleId": "quote_pricing",
+  "functions": [
+    {
+      "id": "line",
+      "name": "Line",
+      "parameters": [
+        {
+          "id": "unit_price",
+          "type": "i32"
+        },
+        {
+          "id": "quantity",
+          "type": "i32"
+        }
+      ],
+      "returns": "i32",
+      "effects": [],
+      "allowedFailures": [
+        "overflow"
+      ]
+    },
+    {
+      "id": "accumulate",
+      "name": "Accumulate",
+      "parameters": [
+        {
+          "id": "total",
+          "type": "i32"
+        },
+        {
+          "id": "amount",
+          "type": "i32"
+        }
+      ],
+      "returns": "i32",
+      "effects": [],
+      "allowedFailures": [
+        "overflow"
+      ]
+    },
+    {
+      "id": "rate",
+      "name": "Rate",
+      "parameters": [
+        {
+          "id": "tier",
+          "type": "i32"
+        }
+      ],
+      "returns": "i32",
+      "effects": [],
+      "allowedFailures": []
+    },
+    {
+      "id": "discount_numerator",
+      "name": "DiscountNumerator",
+      "parameters": [
+        {
+          "id": "amount",
+          "type": "i32"
+        },
+        {
+          "id": "rate",
+          "type": "i32"
+        }
+      ],
+      "returns": "i32",
+      "effects": [],
+      "allowedFailures": [
+        "overflow"
+      ]
+    },
+    {
+      "id": "subtract",
+      "name": "Subtract",
+      "parameters": [
+        {
+          "id": "amount",
+          "type": "i32"
+        },
+        {
+          "id": "discount",
+          "type": "i32"
+        }
+      ],
+      "returns": "i32",
+      "effects": [],
+      "allowedFailures": [
+        "overflow"
+      ]
+    },
+    {
+      "id": "coupon",
+      "name": "Coupon",
+      "parameters": [
+        {
+          "id": "amount",
+          "type": "i32"
+        },
+        {
+          "id": "coupon",
+          "type": "bool"
+        }
+      ],
+      "returns": "i32",
+      "effects": [],
+      "allowedFailures": []
+    },
+    {
+      "id": "shipping",
+      "name": "Shipping",
+      "parameters": [
+        {
+          "id": "amount",
+          "type": "i32"
+        }
+      ],
+      "returns": "i32",
+      "effects": [],
+      "allowedFailures": []
+    },
+    {
+      "id": "vat_numerator",
+      "name": "VatNumerator",
+      "parameters": [
+        {
+          "id": "amount",
+          "type": "i32"
+        },
+        {
+          "id": "delivery",
+          "type": "i32"
+        }
+      ],
+      "returns": "i32",
+      "effects": [],
+      "allowedFailures": [
+        "overflow"
+      ]
+    },
+    {
+      "id": "total",
+      "name": "Total",
+      "parameters": [
+        {
+          "id": "amount",
+          "type": "i32"
+        },
+        {
+          "id": "delivery",
+          "type": "i32"
+        },
+        {
+          "id": "vat",
+          "type": "i32"
+        }
+      ],
+      "returns": "i32",
+      "effects": [],
+      "allowedFailures": [
+        "overflow"
+      ]
+    }
+  ]
+}

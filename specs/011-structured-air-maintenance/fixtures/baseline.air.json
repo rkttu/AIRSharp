@@ -1,0 +1,403 @@
+{
+  "schemaVersion": "0.1",
+  "moduleId": "quote_pricing",
+  "functions": [
+    {
+      "id": "line",
+      "name": "Line",
+      "parameters": [
+        {
+          "id": "unit_price",
+          "type": "i32"
+        },
+        {
+          "id": "quantity",
+          "type": "i32"
+        }
+      ],
+      "returns": "i32",
+      "effects": [],
+      "failures": [
+        "overflow"
+      ],
+      "body": {
+        "id": "n3",
+        "op": "mul",
+        "left": {
+          "id": "n1",
+          "op": "arg",
+          "parameter": "unit_price"
+        },
+        "right": {
+          "id": "n2",
+          "op": "arg",
+          "parameter": "quantity"
+        }
+      }
+    },
+    {
+      "id": "accumulate",
+      "name": "Accumulate",
+      "parameters": [
+        {
+          "id": "total",
+          "type": "i32"
+        },
+        {
+          "id": "amount",
+          "type": "i32"
+        }
+      ],
+      "returns": "i32",
+      "effects": [],
+      "failures": [
+        "overflow"
+      ],
+      "body": {
+        "id": "n6",
+        "op": "add",
+        "left": {
+          "id": "n4",
+          "op": "arg",
+          "parameter": "total"
+        },
+        "right": {
+          "id": "n5",
+          "op": "arg",
+          "parameter": "amount"
+        }
+      }
+    },
+    {
+      "id": "rate",
+      "name": "Rate",
+      "parameters": [
+        {
+          "id": "tier",
+          "type": "i32"
+        }
+      ],
+      "returns": "i32",
+      "effects": [],
+      "failures": [],
+      "body": {
+        "id": "n17",
+        "op": "if",
+        "condition": {
+          "id": "n9",
+          "op": "eq",
+          "left": {
+            "id": "n7",
+            "op": "arg",
+            "parameter": "tier"
+          },
+          "right": {
+            "id": "n8",
+            "op": "const",
+            "type": "i32",
+            "value": 2
+          }
+        },
+        "then": {
+          "id": "n10",
+          "op": "const",
+          "type": "i32",
+          "value": 15
+        },
+        "else": {
+          "id": "n16",
+          "op": "if",
+          "condition": {
+            "id": "n13",
+            "op": "eq",
+            "left": {
+              "id": "n11",
+              "op": "arg",
+              "parameter": "tier"
+            },
+            "right": {
+              "id": "n12",
+              "op": "const",
+              "type": "i32",
+              "value": 1
+            }
+          },
+          "then": {
+            "id": "n14",
+            "op": "const",
+            "type": "i32",
+            "value": 5
+          },
+          "else": {
+            "id": "n15",
+            "op": "const",
+            "type": "i32",
+            "value": 0
+          }
+        }
+      }
+    },
+    {
+      "id": "discount_numerator",
+      "name": "DiscountNumerator",
+      "parameters": [
+        {
+          "id": "amount",
+          "type": "i32"
+        },
+        {
+          "id": "rate",
+          "type": "i32"
+        }
+      ],
+      "returns": "i32",
+      "effects": [],
+      "failures": [
+        "overflow"
+      ],
+      "body": {
+        "id": "n20",
+        "op": "mul",
+        "left": {
+          "id": "n18",
+          "op": "arg",
+          "parameter": "amount"
+        },
+        "right": {
+          "id": "n19",
+          "op": "arg",
+          "parameter": "rate"
+        }
+      }
+    },
+    {
+      "id": "subtract",
+      "name": "Subtract",
+      "parameters": [
+        {
+          "id": "amount",
+          "type": "i32"
+        },
+        {
+          "id": "discount",
+          "type": "i32"
+        }
+      ],
+      "returns": "i32",
+      "effects": [],
+      "failures": [
+        "overflow"
+      ],
+      "body": {
+        "id": "n23",
+        "op": "sub",
+        "left": {
+          "id": "n21",
+          "op": "arg",
+          "parameter": "amount"
+        },
+        "right": {
+          "id": "n22",
+          "op": "arg",
+          "parameter": "discount"
+        }
+      }
+    },
+    {
+      "id": "coupon",
+      "name": "Coupon",
+      "parameters": [
+        {
+          "id": "amount",
+          "type": "i32"
+        },
+        {
+          "id": "coupon",
+          "type": "bool"
+        }
+      ],
+      "returns": "i32",
+      "effects": [],
+      "failures": [],
+      "body": {
+        "id": "n32",
+        "op": "if",
+        "condition": {
+          "id": "n24",
+          "op": "arg",
+          "parameter": "coupon"
+        },
+        "then": {
+          "id": "n30",
+          "op": "if",
+          "condition": {
+            "id": "n27",
+            "op": "lt",
+            "left": {
+              "id": "n25",
+              "op": "arg",
+              "parameter": "amount"
+            },
+            "right": {
+              "id": "n26",
+              "op": "const",
+              "type": "i32",
+              "value": 50000
+            }
+          },
+          "then": {
+            "id": "n28",
+            "op": "const",
+            "type": "i32",
+            "value": 0
+          },
+          "else": {
+            "id": "n29",
+            "op": "const",
+            "type": "i32",
+            "value": 3000
+          }
+        },
+        "else": {
+          "id": "n31",
+          "op": "const",
+          "type": "i32",
+          "value": 0
+        }
+      }
+    },
+    {
+      "id": "shipping",
+      "name": "Shipping",
+      "parameters": [
+        {
+          "id": "amount",
+          "type": "i32"
+        }
+      ],
+      "returns": "i32",
+      "effects": [],
+      "failures": [],
+      "body": {
+        "id": "n38",
+        "op": "if",
+        "condition": {
+          "id": "n35",
+          "op": "lt",
+          "left": {
+            "id": "n33",
+            "op": "arg",
+            "parameter": "amount"
+          },
+          "right": {
+            "id": "n34",
+            "op": "const",
+            "type": "i32",
+            "value": 100000
+          }
+        },
+        "then": {
+          "id": "n36",
+          "op": "const",
+          "type": "i32",
+          "value": 3000
+        },
+        "else": {
+          "id": "n37",
+          "op": "const",
+          "type": "i32",
+          "value": 0
+        }
+      }
+    },
+    {
+      "id": "vat_numerator",
+      "name": "VatNumerator",
+      "parameters": [
+        {
+          "id": "amount",
+          "type": "i32"
+        },
+        {
+          "id": "delivery",
+          "type": "i32"
+        }
+      ],
+      "returns": "i32",
+      "effects": [],
+      "failures": [
+        "overflow"
+      ],
+      "body": {
+        "id": "n43",
+        "op": "mul",
+        "left": {
+          "id": "n41",
+          "op": "add",
+          "left": {
+            "id": "n39",
+            "op": "arg",
+            "parameter": "amount"
+          },
+          "right": {
+            "id": "n40",
+            "op": "arg",
+            "parameter": "delivery"
+          }
+        },
+        "right": {
+          "id": "n42",
+          "op": "const",
+          "type": "i32",
+          "value": 10
+        }
+      }
+    },
+    {
+      "id": "total",
+      "name": "Total",
+      "parameters": [
+        {
+          "id": "amount",
+          "type": "i32"
+        },
+        {
+          "id": "delivery",
+          "type": "i32"
+        },
+        {
+          "id": "vat",
+          "type": "i32"
+        }
+      ],
+      "returns": "i32",
+      "effects": [],
+      "failures": [
+        "overflow"
+      ],
+      "body": {
+        "id": "n48",
+        "op": "add",
+        "left": {
+          "id": "n46",
+          "op": "add",
+          "left": {
+            "id": "n44",
+            "op": "arg",
+            "parameter": "amount"
+          },
+          "right": {
+            "id": "n45",
+            "op": "arg",
+            "parameter": "delivery"
+          }
+        },
+        "right": {
+          "id": "n47",
+          "op": "arg",
+          "parameter": "vat"
+        }
+      }
+    }
+  ]
+}
