@@ -2,3 +2,5 @@
 artifacts/
 **/bin/
 **/obj/
+**/__pycache__/
+/.specify/.workflow-install.lock

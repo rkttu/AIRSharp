@@ -1,0 +1,20 @@
+
+
+[[hooks.UserPromptSubmit]]
+matcher = "*"
+
+[[hooks.UserPromptSubmit.hooks]]
+type = "command"
+command = "python3 .specify/events.py speckit.companion.on-prompt user_prompt_submit 10"
+timeout = 15
+speckit_marker = true
+
+[[hooks.Stop]]
+matcher = "*"
+
+[[hooks.Stop.hooks]]
+type = "command"
+command = "python3 .specify/events.py speckit.companion.on-stop stop 10"
+timeout = 15
+speckit_marker = true
+

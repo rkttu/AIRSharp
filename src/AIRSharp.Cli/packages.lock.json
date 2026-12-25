@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "dependencies": {
+    "net10.0": {
+      "airsharp.backend.cil": {
+        "type": "Project",
+        "dependencies": {
+          "AIRSharp.Core": "[1.0.0, )",
+          "AIRSharp.Validation": "[1.0.0, )"
+        }
+      },
+      "airsharp.backend.csharp": {
+        "type": "Project",
+        "dependencies": {
+          "AIRSharp.Core": "[1.0.0, )",
+          "AIRSharp.Validation": "[1.0.0, )"
+        }
+      },
+      "airsharp.core": {
+        "type": "Project"
+      },
+      "airsharp.encoding.json": {
+        "type": "Project",
+        "dependencies": {
+          "AIRSharp.Core": "[1.0.0, )"
+        }
+      },
+      "airsharp.interpreter": {
+        "type": "Project",
+        "dependencies": {
+          "AIRSharp.Core": "[1.0.0, )",
+          "AIRSharp.Validation": "[1.0.0, )"
+        }
+      },
+      "airsharp.validation": {
+        "type": "Project",
+        "dependencies": {
+          "AIRSharp.Core": "[1.0.0, )"
+        }
+      },
+      "airsharp.verification": {
+        "type": "Project",
+        "dependencies": {
+          "AIRSharp.Core": "[1.0.0, )",
+          "AIRSharp.Validation": "[1.0.0, )"
+        }
+      }
+    }
+  }
+}

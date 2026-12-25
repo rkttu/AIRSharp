@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <AssemblyName>air</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../AIRSharp.Core/AIRSharp.Core.csproj" />
+    <ProjectReference Include="../AIRSharp.Encoding.Json/AIRSharp.Encoding.Json.csproj" />
+    <ProjectReference Include="../AIRSharp.Validation/AIRSharp.Validation.csproj" />
+    <ProjectReference Include="../AIRSharp.Interpreter/AIRSharp.Interpreter.csproj" />
+    <ProjectReference Include="../AIRSharp.Backend.CSharp/AIRSharp.Backend.CSharp.csproj" />
+    <ProjectReference Include="../AIRSharp.Backend.Cil/AIRSharp.Backend.Cil.csproj" />
+    <ProjectReference Include="../AIRSharp.Verification/AIRSharp.Verification.csproj" />
+    <ProjectReference Include="../AIRSharp.SandboxRunner/AIRSharp.SandboxRunner.csproj" ReferenceOutputAssembly="false" />
+  </ItemGroup>
+</Project>

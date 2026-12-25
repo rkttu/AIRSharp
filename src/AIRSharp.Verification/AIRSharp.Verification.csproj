@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="../AIRSharp.Core/AIRSharp.Core.csproj" />
+    <ProjectReference Include="../AIRSharp.Validation/AIRSharp.Validation.csproj" />
+  </ItemGroup>
+</Project>

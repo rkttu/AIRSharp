@@ -1,6 +1,13 @@
-/.specs/ -text
 /specs/** -text
 /.specify/memory/constitution.md -text
 /AGENTS.md -text
 /README.md -text
 /CHANGELOG.md -text
+/AIRSharp.sln text eol=lf
+/Directory.Build.props text eol=lf
+/NuGet.Config text eol=lf
+/dotnet-tools.json text eol=lf
+/global.json text eol=lf
+/src/** text=auto eol=lf
+/tests/** text=auto eol=lf
+/scripts/*.sh text eol=lf
