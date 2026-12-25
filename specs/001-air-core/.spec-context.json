@@ -36,6 +36,9 @@
     },
     {
       "note": "The official implement hook leaves the original task markers and owner approval open. This record captures the completed local evidence runs."
+    },
+    {
+      "note": "Current scope decision supersedes the earlier research scope note: SC-005/T030/G5 local model comparison is deferred and excluded from current acceptance and the default checks. SC-001 through SC-004 remain in scope. The historical comparison, original task markers and pending T001/T031 approval remain recorded."
     }
   ],
   "verified": [
@@ -58,6 +61,16 @@
       "result": "지정된 패턴과 일치한 총 테스트 파일 수는 1개입니다. · 통과!  - 실패:     0, 통과:    20, 건너뜀:     0, 전체:    20, 기간: 74 ms - AIRSharp.UnitTests.dll (net10.0) · 통과!  - 실패:     0, 통과:    12, 건너뜀:     0, 전체:    12, 기간: 5 s - AIRSharp.IntegrationTests.dll (net10.0)",
       "commit": "a78e037",
       "tree": "7e50b4c2d2c4fc6a0ac362119cb71ad7f8f9c3b4"
+    },
+    {
+      "what": "Current non-model acceptance evidence",
+      "command": "python -B tests/acceptance/audit_evidence.py",
+      "source": "derived",
+      "exitCode": 0,
+      "durationSeconds": 0.2,
+      "result": "{\"positive\": 22, \"negative\": 35, \"differential\": 148}",
+      "commit": "5fd662d",
+      "tree": "d3229abdcbae3f56c1255eeff272c385f89f8473"
     }
   ],
   "currentTask": "T001"
