@@ -127,9 +127,11 @@ internal sealed class QuoteStore(string directory, JsonSerializerOptions json)
 internal sealed class PriceEngine(string root)
 {
     private const int MaximumAmount = 100_000_000;
-    private readonly Exports[] policies = [new(root, 1), new(root, 2)];
+    private readonly Exports[] policies = Directory.Exists(Path.Combine(root, "pricing", "v3"))
+        ? [new(root, 1), new(root, 2), new(root, 3)]
+        : [new(root, 1), new(root, 2)];
 
-    private static void Validate(QuoteInput input)
+    private void Validate(QuoteInput input)
     {
         static bool Name(string? text, int limit) => !string.IsNullOrWhiteSpace(text) && text.Length <= limit;
         if (!Name(input.Supplier, 100) || !Name(input.Customer, 100) || !Name(input.Number, 64))
@@ -138,7 +140,7 @@ internal sealed class PriceEngine(string root)
             || !DateOnly.TryParseExact(input.ValidUntil, "yyyy-MM-dd", CultureInfo.InvariantCulture, DateTimeStyles.None, out var valid)
             || valid < issued)
             throw new QuoteProblem("유효기간은 발행일 이후 날짜로 입력해 주세요.");
-        if (input.Tier is < 0 or > 2 || input.Policy is < 1 or > 2)
+        if (input.Tier is < 0 or > 2 || input.Policy < 1 || input.Policy > policies.Length)
             throw new QuoteProblem("할인 등급 또는 가격 정책을 확인해 주세요.");
         if (input.Items is not { Length: >= 1 and <= 50 } || input.Items.Any(item => item is null ||
             !Name(item.Description, 140) || item.Quantity is < 1 or > 1000 || item.UnitPrice is < 1 or > MaximumAmount))
