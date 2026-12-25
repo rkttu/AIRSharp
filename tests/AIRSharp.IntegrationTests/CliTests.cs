@@ -146,6 +146,34 @@ public sealed class CliTests : IDisposable
         Assert.Empty(Directory.EnumerateFileSystemEntries(workspace));
     }
 
+    [Fact]
+    public async Task WasmBuildRequiresVerifiedIsolationAndPublishesNothingOnFailure()
+    {
+        string output = Path.Combine(workspace, "wasm");
+        var result = await Run(Approved("build", "sample.air.json", "--backend", "wasm", "--out", output));
+        AssertError(result, 5, "AIR5002");
+        Assert.Empty(Directory.EnumerateFileSystemEntries(workspace));
+    }
+
+    [Fact]
+    public async Task WasmBuildRejectsUnapprovedOperandsBeforeLaunchingAnEngine()
+    {
+        string output = Path.Combine(workspace, "wasm");
+        var result = await Run(Approved("build", "invalid-type.air.json", "--backend", "wasm", "--out", output));
+        AssertError(result, 2, "AIR2001");
+        Assert.Empty(Directory.EnumerateFileSystemEntries(workspace));
+    }
+
+    [Fact]
+    public void WasmEmissionIsDeterministicAndUsesTheCommonApprovedModule()
+    {
+        var input = Input.WithContract(Fixture("sample.air.json"), Fixture("sample.contract.json"), ContractHash);
+        byte[] first = WasmBackend.Generate(input.Approved);
+        byte[] second = WasmBackend.Generate(input.Approved);
+        Assert.Equal(new byte[] { 0, 0x61, 0x73, 0x6d, 1, 0, 0, 0 }, first[..8]);
+        Assert.Equal(first, second);
+    }
+
     private async Task<(int ExitCode, string Json)> Run(params string[] arguments)
     {
         string configuration = new DirectoryInfo(AppContext.BaseDirectory).Parent!.Name;

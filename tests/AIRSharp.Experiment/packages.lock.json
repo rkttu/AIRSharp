@@ -7,6 +7,7 @@
         "dependencies": {
           "AIRSharp.Backend.CSharp": "[1.0.0, )",
           "AIRSharp.Backend.Cil": "[1.0.0, )",
+          "AIRSharp.Backend.Wasm": "[1.0.0, )",
           "AIRSharp.Core": "[1.0.0, )",
           "AIRSharp.Encoding.Json": "[1.0.0, )",
           "AIRSharp.Interpreter": "[1.0.0, )",
@@ -25,6 +26,12 @@
         "type": "Project",
         "dependencies": {
           "AIRSharp.Core": "[1.0.0, )",
+          "AIRSharp.Validation": "[1.0.0, )"
+        }
+      },
+      "airsharp.backend.wasm": {
+        "type": "Project",
+        "dependencies": {
           "AIRSharp.Validation": "[1.0.0, )"
         }
       },

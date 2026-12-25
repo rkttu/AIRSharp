@@ -19,10 +19,11 @@ internal static class Program
 
     private const string Help = """
         air validate <candidate> --contract <file> --approved-sha256 <hash> [--json]
-        air build <candidate> --contract <file> --approved-sha256 <hash> --backend <csharp|cil> --out <new-dir> [--json]
+        air build <candidate> --contract <file> --approved-sha256 <hash> --backend <csharp|cil|wasm> --out <new-dir> [--json]
         air compare --before <candidate> --after <candidate> [--before-contract <file> --after-contract <file>] [--json]
         air conformance <candidate> --contract <file> --approved-sha256 <hash> --cases <file> --approved-cases-sha256 <hash> --out <new-dir> [--json]
         air conformance-external <candidate> --contract <file> --approved-sha256 <hash> --external-contract <file> --approved-external-sha256 <hash> --assets <dir> --cases <file> --approved-cases-sha256 <hash> --out <new-dir> [--json]
+        air conformance-wasm <candidate> --contract <file> --approved-sha256 <hash> --cases <file> --approved-cases-sha256 <hash> --out <new-dir> [--compare-with <cil|reference>] [--json]
         """;
 
     public static int Main(string[] args)
@@ -47,9 +48,11 @@ internal static class Program
                     break;
                 case "build":
                     string backend = command.Required("--backend");
-                    if (backend is not ("csharp" or "cil"))
-                        throw Usage("Backend must be csharp or cil.");
-                    result = BuildCommand.Run(command.CheckedInput(), backend, command.Required("--out"));
+                    if (backend is not ("csharp" or "cil" or "wasm"))
+                        throw Usage("Backend must be csharp, cil, or wasm.");
+                    var input = command.CheckedInput();
+                    string output = command.Required("--out");
+                    result = backend == "wasm" ? WasmCommand.Build(input, output) : BuildCommand.Run(input, backend, output);
                     break;
                 case "conformance":
                     result = ConformanceCommand.Run(command.CheckedInput(), command.Required("--cases"),
@@ -60,6 +63,13 @@ internal static class Program
                         command.Required("--approved-external-sha256"), command.Required("--assets"));
                     result = ExternalConformance.Run(command.CheckedInput(external), external, command.Required("--cases"),
                         command.Required("--approved-cases-sha256"), command.Required("--out"));
+                    break;
+                case "conformance-wasm":
+                    string comparison = command.Optional("--compare-with") ?? "cil";
+                    if (comparison is not ("cil" or "reference"))
+                        throw Usage("Wasm comparison must be cil or reference.");
+                    result = WasmCommand.Conformance(command.CheckedInput(), command.Required("--cases"),
+                        command.Required("--approved-cases-sha256"), command.Required("--out"), comparison == "cil");
                     break;
                 default:
                     throw Usage("Unknown command. See air --help.");
@@ -165,6 +175,7 @@ internal static class Program
                 "build" => [.. ApprovalOptions, "--backend", "--out"],
                 "compare" => ["--before", "--after", "--before-contract", "--after-contract"],
                 "conformance" => [.. ApprovalOptions, "--cases", "--approved-cases-sha256", "--out"],
+                "conformance-wasm" => [.. ApprovalOptions, "--cases", "--approved-cases-sha256", "--out", "--compare-with"],
                 "conformance-external" => [.. ApprovalOptions, "--cases", "--approved-cases-sha256", "--out",
                     "--external-contract", "--approved-external-sha256", "--assets"],
                 _ => throw Usage("Unknown command. See air --help.")

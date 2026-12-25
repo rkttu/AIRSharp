@@ -16,6 +16,12 @@
           "AIRSharp.Validation": "[1.0.0, )"
         }
       },
+      "airsharp.backend.wasm": {
+        "type": "Project",
+        "dependencies": {
+          "AIRSharp.Validation": "[1.0.0, )"
+        }
+      },
       "airsharp.core": {
         "type": "Project"
       },

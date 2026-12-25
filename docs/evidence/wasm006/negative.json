@@ -1,0 +1,25 @@
+{
+  "air02": {
+    "status": "error",
+    "diagnostics": [
+      {
+        "code": "AIR1001",
+        "message": "Unknown JSON property.",
+        "path": "/references",
+        "severity": "error"
+      }
+    ]
+  },
+  "oracle": {
+    "status": "error",
+    "diagnostics": [
+      {
+        "code": "AIR5001",
+        "message": "WebAssembly conformance differed from the supplied expectation.",
+        "path": "/0/expected",
+        "functionId": "add",
+        "severity": "error"
+      }
+    ]
+  }
+}

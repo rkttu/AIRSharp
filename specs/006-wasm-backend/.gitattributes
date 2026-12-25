@@ -1,0 +1,4 @@
+.spec-context*.json text eol=lf
+.spec-context*.jsonl text eol=lf
+.gitignore text eol=lf
+tasks.md text eol=lf

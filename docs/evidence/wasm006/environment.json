@@ -1,0 +1,11 @@
+{
+  "sdk": "10.0.405",
+  "runtime": "Wasmtime 50.0.1",
+  "runtimeTarget": "linux-x64",
+  "guestDotnet": "10.0.15",
+  "package": "https://www.nuget.org/packages/Wasmtime/50.0.1",
+  "packageSha256": "661228005770c4a0e1435e1a606a52557f3fd1fda3993927559b40a900867208",
+  "nativeSha256": "8b7c1d00e223f291a4b581077dff384466d97e3e7882a569edfeece15a0177b4",
+  "platform": "Microsoft Windows 10.0.26300",
+  "sandbox": "WSL2 systemd cgroup and bubblewrap"
+}

@@ -1,0 +1,9 @@
+{
+  "unit": 20,
+  "integration": 19,
+  "wasmSmoke": 10,
+  "wasmExpanded": 148,
+  "wasmExpandedOverflow": 23,
+  "externalPositiveResults": 30,
+  "externalNegative": 20
+}

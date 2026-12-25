@@ -1,0 +1,197 @@
+{
+  "workflow": "companion",
+  "specName": "기능 006. 격리된 Wasmtime 실행과 결정적 WebAssembly",
+  "branch": "006-wasm-backend",
+  "currentStep": "implement",
+  "status": "implemented",
+  "history": [
+    {
+      "step": "specify",
+      "substep": null,
+      "kind": "start",
+      "by": "extension",
+      "at": "2026-12-25T11:59:10.498Z"
+    },
+    {
+      "step": "specify",
+      "substep": null,
+      "kind": "complete",
+      "by": "extension",
+      "at": "2026-12-25T11:59:47.253Z"
+    },
+    {
+      "step": "plan",
+      "substep": null,
+      "kind": "start",
+      "by": "extension",
+      "at": "2026-12-25T11:59:47.569Z"
+    },
+    {
+      "step": "plan",
+      "substep": null,
+      "kind": "complete",
+      "by": "extension",
+      "at": "2026-12-25T11:59:48.827Z"
+    },
+    {
+      "step": "tasks",
+      "substep": null,
+      "kind": "start",
+      "by": "extension",
+      "at": "2026-12-25T11:59:49.242Z"
+    },
+    {
+      "step": "tasks",
+      "substep": null,
+      "kind": "complete",
+      "by": "extension",
+      "at": "2026-12-25T11:59:49.607Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "kind": "start",
+      "by": "extension",
+      "at": "2026-12-25T11:59:49.919Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T001",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-25T12:10:17.637Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T002",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-25T12:10:17.638Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T003",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-25T12:10:17.993Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T004",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-25T12:10:17.993Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-25T12:10:18.069Z"
+    }
+  ],
+  "telemetryInstanceId": "671200be-eed8-420f-8eef-1e928391e67f",
+  "currentTask": "T004",
+  "task_summaries": {
+    "T001": {
+      "status": "DONE",
+      "did": "WebAssembly code generation and verified Wasmtime isolation completed.",
+      "files": [
+        "src/AIRSharp.Backend.Wasm",
+        "src/AIRSharp.WasmRunner",
+        "scripts/run-wasm-isolated.sh"
+      ],
+      "wave": "T001-T002"
+    },
+    "T002": {
+      "status": "DONE",
+      "did": "WebAssembly code generation and verified Wasmtime isolation completed.",
+      "files": [
+        "src/AIRSharp.Backend.Wasm",
+        "src/AIRSharp.WasmRunner",
+        "scripts/run-wasm-isolated.sh"
+      ],
+      "wave": "T001-T002"
+    },
+    "T003": {
+      "status": "DONE",
+      "did": "Frozen order and fee replays and regression evidence completed.",
+      "files": [
+        "scripts/replay-wasm-study.py",
+        "docs/evidence/wasm006"
+      ],
+      "wave": "T003-T004"
+    },
+    "T004": {
+      "status": "DONE",
+      "did": "Frozen order and fee replays and regression evidence completed.",
+      "files": [
+        "scripts/replay-wasm-study.py",
+        "docs/evidence/wasm006"
+      ],
+      "wave": "T003-T004"
+    }
+  },
+  "verified": [
+    {
+      "exitCode": 0,
+      "result": "3200/3200 order cases, 320/320 fee cases, 20 deterministic rebuilds per cohort",
+      "what": "Wasmtime replay"
+    },
+    {
+      "exitCode": 0,
+      "result": "10 seed and 148 extended cases matched reference, CIL and Wasmtime",
+      "what": "Core differential"
+    },
+    {
+      "exitCode": 0,
+      "result": "39 Release tests, 30 external positive and 20 negative checks passed",
+      "what": "Release and external regression"
+    }
+  ],
+  "concerns": [
+    {
+      "note": "Verified Windows x64/WSL Linux x64 and import-free AIR 0.1 only; no independent security review.",
+      "step": "implement"
+    }
+  ],
+  "coverage": {
+    "FR-601": {
+      "tests": [
+        "CliTests",
+        "wasm/receipt.json"
+      ]
+    },
+    "FR-602": {
+      "tests": [
+        "wasm-006-core-148/conformance.json"
+      ]
+    },
+    "FR-603": {
+      "tests": [
+        "negative.json",
+        "CliTests"
+      ]
+    },
+    "FR-604": {
+      "tests": [
+        "regression.json"
+      ]
+    },
+    "FR-605": {
+      "tests": [
+        "original-lock.json",
+        "summary.json"
+      ]
+    }
+  },
+  "step_summaries": {
+    "implement": {
+      "summary": "Pinned Wasmtime 50.0.1 and 80 original AIR replays recorded"
+    }
+  }
+}

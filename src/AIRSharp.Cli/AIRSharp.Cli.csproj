@@ -16,6 +16,8 @@
     <ProjectReference Include="../AIRSharp.Interpreter/AIRSharp.Interpreter.csproj" />
     <ProjectReference Include="../AIRSharp.Backend.CSharp/AIRSharp.Backend.CSharp.csproj" />
     <ProjectReference Include="../AIRSharp.Backend.Cil/AIRSharp.Backend.Cil.csproj" />
+    <ProjectReference Include="../AIRSharp.Backend.Wasm/AIRSharp.Backend.Wasm.csproj" />
+    <ProjectReference Include="../AIRSharp.WasmRunner/AIRSharp.WasmRunner.csproj" ReferenceOutputAssembly="false" />
     <ProjectReference Include="../AIRSharp.Verification/AIRSharp.Verification.csproj" />
     <ProjectReference Include="../AIRSharp.SandboxRunner/AIRSharp.SandboxRunner.csproj" ReferenceOutputAssembly="false" />
   </ItemGroup>
