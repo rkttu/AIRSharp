@@ -1,9 +1,9 @@
 {
-  "workflow": "speckit",
+  "workflow": "companion",
   "specName": "기능 010. AIR 정책 상수의 승인된 구조 편집과 비용 재평가",
   "branch": "010-air-policy-edit",
   "currentStep": "implement",
-  "status": "implementing",
+  "status": "implemented",
   "history": [
     {
       "step": "specify",
@@ -53,7 +53,77 @@
       "kind": "start",
       "by": "extension",
       "at": "2026-12-25T14:13:49.954Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T001",
+      "kind": "complete",
+      "by": "extension",
+      "at": "2026-12-25T14:26:46.304Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T002",
+      "kind": "complete",
+      "by": "extension",
+      "at": "2026-12-25T14:26:46.685Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T003",
+      "kind": "complete",
+      "by": "extension",
+      "at": "2026-12-25T14:26:47.062Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T004",
+      "kind": "complete",
+      "by": "extension",
+      "at": "2026-12-25T14:26:47.385Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T005",
+      "kind": "complete",
+      "by": "extension",
+      "at": "2026-12-25T14:26:47.677Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "kind": "complete",
+      "by": "extension",
+      "at": "2026-12-25T14:26:47.749Z"
     }
   ],
-  "telemetryInstanceId": "a27b74d2-98bb-488f-8f4d-60ea318a04ab"
+  "telemetryInstanceId": "a27b74d2-98bb-488f-8f4d-60ea318a04ab",
+  "currentTask": "T005",
+  "task_summaries": {
+    "T001": {
+      "status": "DONE"
+    },
+    "T002": {
+      "status": "DONE"
+    },
+    "T003": {
+      "status": "DONE"
+    },
+    "T004": {
+      "status": "DONE"
+    },
+    "T005": {
+      "status": "DONE"
+    }
+  },
+  "verified": [
+    {
+      "what": "Reconciled 51 historical events; 36 new independent threads and 1908 cases; six holdout threads and 459 cases; Release build, 46 regression tests and 14 policy checks including eight CIL/Wasmtime/reference observations"
+    }
+  ]
 }

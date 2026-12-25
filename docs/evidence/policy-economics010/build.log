@@ -1,0 +1,20 @@
+AIRSharp.SandboxRunner -> D:\Projects\AIRSharp\src\AIRSharp.SandboxRunner\bin\Release\net10.0\AIRSharp.SandboxRunner.dll
+  AIRSharp.Core -> D:\Projects\AIRSharp\src\AIRSharp.Core\bin\Release\net10.0\AIRSharp.Core.dll
+  AIRSharp.WasmRunner -> D:\Projects\AIRSharp\src\AIRSharp.WasmRunner\bin\Release\net10.0\AIRSharp.WasmRunner.dll
+  AIRSharp.Validation -> D:\Projects\AIRSharp\src\AIRSharp.Validation\bin\Release\net10.0\AIRSharp.Validation.dll
+  AIRSharp.Encoding.Json -> D:\Projects\AIRSharp\src\AIRSharp.Encoding.Json\bin\Release\net10.0\AIRSharp.Encoding.Json.dll
+  AIRSharp.Interpreter -> D:\Projects\AIRSharp\src\AIRSharp.Interpreter\bin\Release\net10.0\AIRSharp.Interpreter.dll
+  AIRSharp.Backend.Wasm -> D:\Projects\AIRSharp\src\AIRSharp.Backend.Wasm\bin\Release\net10.0\AIRSharp.Backend.Wasm.dll
+  AIRSharp.Verification -> D:\Projects\AIRSharp\src\AIRSharp.Verification\bin\Release\net10.0\AIRSharp.Verification.dll
+  AIRSharp.Backend.CSharp -> D:\Projects\AIRSharp\src\AIRSharp.Backend.CSharp\bin\Release\net10.0\AIRSharp.Backend.CSharp.dll
+  AIRSharp.Backend.Cil -> D:\Projects\AIRSharp\src\AIRSharp.Backend.Cil\bin\Release\net10.0\AIRSharp.Backend.Cil.dll
+  AIRSharp.UnitTests -> D:\Projects\AIRSharp\tests\AIRSharp.UnitTests\bin\Release\net10.0\AIRSharp.UnitTests.dll
+  AIRSharp.Cli -> D:\Projects\AIRSharp\src\AIRSharp.Cli\bin\Release\net10.0\air.dll
+  AIRSharp.Experiment -> D:\Projects\AIRSharp\tests\AIRSharp.Experiment\bin\Release\net10.0\AIRSharp.Experiment.dll
+  AIRSharp.IntegrationTests -> D:\Projects\AIRSharp\tests\AIRSharp.IntegrationTests\bin\Release\net10.0\AIRSharp.IntegrationTests.dll
+
+빌드했습니다.
+    경고 0개
+    오류 0개
+
+경과 시간: 00:00:04.53

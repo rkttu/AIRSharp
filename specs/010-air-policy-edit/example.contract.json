@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "0.1",
+  "moduleId": "policy_sample",
+  "functions": [
+    {
+      "id": "evaluate",
+      "name": "Evaluate",
+      "parameters": [{"id": "amount", "type": "i32"}],
+      "returns": "i32",
+      "effects": [],
+      "allowedFailures": ["overflow"]
+    }
+  ]
+}

@@ -1,0 +1,1106 @@
+{
+  "originalLedgerSha256": "b6acba606f32677a1223dfd4851ed224b1919afb4fe5d2924fcfe12700a68f37",
+  "eventsReconciled": 51,
+  "originalPricing": {
+    "api-standard": [
+      2.0,
+      0.1,
+      2.5,
+      10.0
+    ],
+    "no-cache-discount": [
+      2.0,
+      2.0,
+      2.0,
+      10.0
+    ],
+    "double-output-rate": [
+      2.0,
+      0.1,
+      2.5,
+      20.0
+    ]
+  },
+  "edit": {
+    "B": {
+      "usage": {
+        "input_tokens": 119552,
+        "cached_input_tokens": 115200,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 629,
+        "reasoning_output_tokens": 0
+      },
+      "uncached": 4352,
+      "inputAndOutput": 120181,
+      "promptMean": 2156,
+      "responseMean": 464.6,
+      "inferenceMean": 7.1383113399904685,
+      "verificationMean": 26.487856560002548,
+      "observed": 0.0053028,
+      "noCache": 0.0490788,
+      "sameCache": 0.0053028,
+      "doubleOutput": 0.0065608,
+      "pairedWithoutBlock5": 0.005284,
+      "perAttemptRange": [
+        0.00519,
+        0.005378
+      ],
+      "perAttemptStdev": 0.00010026564715793732
+    },
+    "E": {
+      "usage": {
+        "input_tokens": 119725,
+        "cached_input_tokens": 92160,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 520,
+        "reasoning_output_tokens": 0
+      },
+      "uncached": 27565,
+      "inputAndOutput": 120245,
+      "promptMean": 2192.8,
+      "responseMean": 315.4,
+      "inferenceMean": 6.92857657999848,
+      "verificationMean": 21.69480198000674,
+      "observed": 0.0139092,
+      "noCache": 0.04893,
+      "sameCache": 0.005154,
+      "doubleOutput": 0.0149492,
+      "pairedWithoutBlock5": 0.0051515,
+      "perAttemptRange": [
+        0.005104,
+        0.04894
+      ],
+      "perAttemptStdev": 0.019582831746200548
+    }
+  },
+  "ratios": {
+    "observed": 2.622991627064947,
+    "noCache": 0.996968141030343,
+    "sameCache": 0.97193935279475,
+    "doubleOutput": 2.278563589806121,
+    "pairedWithoutBlock5": 0.9749242997728994
+  },
+  "cacheGapUsdPerEAcceptance": 0.008755200000000001,
+  "records": [
+    {
+      "id": "01-A",
+      "arm": "A",
+      "task": "order",
+      "stage": "new",
+      "passed": true,
+      "usage": {
+        "input_tokens": 23649,
+        "cached_input_tokens": 23040,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 145,
+        "reasoning_output_tokens": 0
+      },
+      "toolCalls": 0,
+      "inferenceSeconds": 7.926675700000487,
+      "verificationSeconds": 21.739269700017758,
+      "observedUsd": 0.004972,
+      "promptBytes": 1136,
+      "responseBytes": 552
+    },
+    {
+      "id": "01-A",
+      "arm": "A",
+      "task": "order",
+      "stage": "edit",
+      "passed": true,
+      "usage": {
+        "input_tokens": 23841,
+        "cached_input_tokens": 23040,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 145,
+        "reasoning_output_tokens": 0
+      },
+      "toolCalls": 0,
+      "inferenceSeconds": 7.820494999992661,
+      "verificationSeconds": 26.189019199984614,
+      "observedUsd": 0.005356,
+      "promptBytes": 1880,
+      "responseBytes": 552
+    },
+    {
+      "id": "01-B",
+      "arm": "B",
+      "task": "order",
+      "stage": "new",
+      "passed": true,
+      "usage": {
+        "input_tokens": 23746,
+        "cached_input_tokens": 23040,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 116,
+        "reasoning_output_tokens": 0
+      },
+      "toolCalls": 0,
+      "inferenceSeconds": 7.324568599986378,
+      "verificationSeconds": 24.65599949998432,
+      "observedUsd": 0.004876,
+      "promptBytes": 1501,
+      "responseBytes": 431
+    },
+    {
+      "id": "01-B",
+      "arm": "B",
+      "task": "order",
+      "stage": "edit",
+      "passed": true,
+      "usage": {
+        "input_tokens": 23903,
+        "cached_input_tokens": 23040,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 116,
+        "reasoning_output_tokens": 0
+      },
+      "toolCalls": 0,
+      "inferenceSeconds": 7.063924499991117,
+      "verificationSeconds": 29.23716190000414,
+      "observedUsd": 0.00519,
+      "promptBytes": 2124,
+      "responseBytes": 431
+    },
+    {
+      "id": "01-C",
+      "arm": "C",
+      "task": "order",
+      "stage": "new",
+      "passed": true,
+      "usage": {
+        "input_tokens": 23829,
+        "cached_input_tokens": 23040,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2236,
+        "reasoning_output_tokens": 95
+      },
+      "toolCalls": 0,
+      "inferenceSeconds": 49.92087129998254,
+      "verificationSeconds": 20.25992949999636,
+      "observedUsd": 0.026242,
+      "promptBytes": 1701,
+      "responseBytes": 8861
+    },
+    {
+      "id": "01-C",
+      "arm": "C",
+      "task": "order",
+      "stage": "edit",
+      "passed": true,
+      "usage": {
+        "input_tokens": 26013,
+        "cached_input_tokens": 23040,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2139,
+        "reasoning_output_tokens": 0
+      },
+      "toolCalls": 0,
+      "inferenceSeconds": 47.306297899980564,
+      "verificationSeconds": 18.534182000003057,
+      "observedUsd": 0.02964,
+      "promptBytes": 10754,
+      "responseBytes": 8861
+    },
+    {
+      "id": "01-D",
+      "arm": "D",
+      "task": "order",
+      "stage": "new",
+      "passed": true,
+      "usage": {
+        "input_tokens": 23930,
+        "cached_input_tokens": 23040,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1452,
+        "reasoning_output_tokens": 60
+      },
+      "toolCalls": 0,
+      "inferenceSeconds": 34.79765469999984,
+      "verificationSeconds": 18.632925599988084,
+      "observedUsd": 0.018604,
+      "promptBytes": 2137,
+      "responseBytes": 5739
+    },
+    {
+      "id": "01-D",
+      "arm": "D",
+      "task": "order",
+      "stage": "edit",
+      "passed": true,
+      "usage": {
+        "input_tokens": 25359,
+        "cached_input_tokens": 23040,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1390,
+        "reasoning_output_tokens": 0
+      },
+      "toolCalls": 0,
+      "inferenceSeconds": 34.37837059999583,
+      "verificationSeconds": 20.449045599991223,
+      "observedUsd": 0.020842,
+      "promptBytes": 8068,
+      "responseBytes": 5739
+    },
+    {
+      "id": "01-E",
+      "arm": "E",
+      "task": "order",
+      "stage": "new",
+      "passed": true,
+      "usage": {
+        "input_tokens": 23797,
+        "cached_input_tokens": 23040,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 121,
+        "reasoning_output_tokens": 14
+      },
+      "toolCalls": 0,
+      "inferenceSeconds": 7.104505700001027,
+      "verificationSeconds": 19.36694959999295,
+      "observedUsd": 0.005028,
+      "promptBytes": 1687,
+      "responseBytes": 323
+    },
+    {
+      "id": "01-E",
+      "arm": "E",
+      "task": "order",
+      "stage": "edit",
+      "passed": true,
+      "usage": {
+        "input_tokens": 23947,
+        "cached_input_tokens": 23040,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 105,
+        "reasoning_output_tokens": 0
+      },
+      "toolCalls": 0,
+      "inferenceSeconds": 7.1159565999987535,
+      "verificationSeconds": 23.82327969998005,
+      "observedUsd": 0.005168,
+      "promptBytes": 2202,
+      "responseBytes": 323
+    },
+    {
+      "id": "02-B",
+      "arm": "B",
+      "task": "service",
+      "stage": "new",
+      "passed": true,
+      "usage": {
+        "input_tokens": 23743,
+        "cached_input_tokens": 23040,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 132,
+        "reasoning_output_tokens": 0
+      },
+      "toolCalls": 0,
+      "inferenceSeconds": 7.254980500001693,
+      "verificationSeconds": 21.547403100004885,
+      "observedUsd": 0.00503,
+      "promptBytes": 1501,
+      "responseBytes": 504
+    },
+    {
+      "id": "02-B",
+      "arm": "B",
+      "task": "service",
+      "stage": "edit",
+      "passed": true,
+      "usage": {
+        "input_tokens": 23916,
+        "cached_input_tokens": 23040,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 132,
+        "reasoning_output_tokens": 0
+      },
+      "toolCalls": 0,
+      "inferenceSeconds": 6.965304299985291,
+      "verificationSeconds": 23.274472300021444,
+      "observedUsd": 0.005376,
+      "promptBytes": 2193,
+      "responseBytes": 504
+    },
+    {
+      "id": "02-C",
+      "arm": "C",
+      "task": "service",
+      "stage": "new",
+      "passed": true,
+      "usage": {
+        "input_tokens": 23828,
+        "cached_input_tokens": 23040,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1830,
+        "reasoning_output_tokens": 111
+      },
+      "toolCalls": 0,
+      "inferenceSeconds": 40.9478757000179,
+      "verificationSeconds": 22.99815589998616,
+      "observedUsd": 0.02218,
+      "promptBytes": 1701,
+      "responseBytes": 6956
+    },
+    {
+      "id": "02-C",
+      "arm": "C",
+      "task": "service",
+      "stage": "edit",
+      "passed": true,
+      "usage": {
+        "input_tokens": 25586,
+        "cached_input_tokens": 23040,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1751,
+        "reasoning_output_tokens": 32
+      },
+      "toolCalls": 0,
+      "inferenceSeconds": 39.55455010000151,
+      "verificationSeconds": 22.0055546000076,
+      "observedUsd": 0.024906,
+      "promptBytes": 8845,
+      "responseBytes": 6956
+    },
+    {
+      "id": "02-D",
+      "arm": "D",
+      "task": "service",
+      "stage": "new",
+      "passed": true,
+      "usage": {
+        "input_tokens": 23929,
+        "cached_input_tokens": 23040,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1503,
+        "reasoning_output_tokens": 67
+      },
+      "toolCalls": 0,
+      "inferenceSeconds": 34.149124999996275,
+      "verificationSeconds": 25.296361699991394,
+      "observedUsd": 0.019112,
+      "promptBytes": 2137,
+      "responseBytes": 5693
+    },
+    {
+      "id": "02-D",
+      "arm": "D",
+      "task": "service",
+      "stage": "edit",
+      "passed": true,
+      "usage": {
+        "input_tokens": 25406,
+        "cached_input_tokens": 23040,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1434,
+        "reasoning_output_tokens": 0
+      },
+      "toolCalls": 0,
+      "inferenceSeconds": 32.80731060000835,
+      "verificationSeconds": 22.977382300014142,
+      "observedUsd": 0.021376,
+      "promptBytes": 8018,
+      "responseBytes": 5693
+    },
+    {
+      "id": "02-E",
+      "arm": "E",
+      "task": "service",
+      "stage": "new",
+      "passed": true,
+      "usage": {
+        "input_tokens": 23796,
+        "cached_input_tokens": 23040,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 153,
+        "reasoning_output_tokens": 51
+      },
+      "toolCalls": 0,
+      "inferenceSeconds": 7.177003899996635,
+      "verificationSeconds": 25.356232500023907,
+      "observedUsd": 0.005346,
+      "promptBytes": 1687,
+      "responseBytes": 285
+    },
+    {
+      "id": "02-E",
+      "arm": "E",
+      "task": "service",
+      "stage": "edit",
+      "passed": true,
+      "usage": {
+        "input_tokens": 23940,
+        "cached_input_tokens": 23040,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 100,
+        "reasoning_output_tokens": 0
+      },
+      "toolCalls": 0,
+      "inferenceSeconds": 7.051397400005953,
+      "verificationSeconds": 22.016168700007256,
+      "observedUsd": 0.005104,
+      "promptBytes": 2160,
+      "responseBytes": 285
+    },
+    {
+      "id": "02-A",
+      "arm": "A",
+      "task": "service",
+      "stage": "new",
+      "passed": true,
+      "usage": {
+        "input_tokens": 23652,
+        "cached_input_tokens": 23040,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 177,
+        "reasoning_output_tokens": 0
+      },
+      "toolCalls": 0,
+      "inferenceSeconds": 7.293168300006073,
+      "verificationSeconds": 28.22042169998167,
+      "observedUsd": 0.005298,
+      "promptBytes": 1136,
+      "responseBytes": 642
+    },
+    {
+      "id": "02-A",
+      "arm": "A",
+      "task": "service",
+      "stage": "edit",
+      "passed": true,
+      "usage": {
+        "input_tokens": 23872,
+        "cached_input_tokens": 23040,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 177,
+        "reasoning_output_tokens": 0
+      },
+      "toolCalls": 0,
+      "inferenceSeconds": 7.583199599990621,
+      "verificationSeconds": 25.26969350001309,
+      "observedUsd": 0.005738,
+      "promptBytes": 1966,
+      "responseBytes": 642
+    },
+    {
+      "id": "03-C",
+      "arm": "C",
+      "task": "order",
+      "stage": "new",
+      "passed": true,
+      "usage": {
+        "input_tokens": 23829,
+        "cached_input_tokens": 23040,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3312,
+        "reasoning_output_tokens": 28
+      },
+      "toolCalls": 0,
+      "inferenceSeconds": 70.21112140000332,
+      "verificationSeconds": 21.855618700006744,
+      "observedUsd": 0.037002,
+      "promptBytes": 1701,
+      "responseBytes": 14160
+    },
+    {
+      "id": "03-C",
+      "arm": "C",
+      "task": "order",
+      "stage": "edit",
+      "passed": true,
+      "usage": {
+        "input_tokens": 27152,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3282,
+        "reasoning_output_tokens": 0
+      },
+      "toolCalls": 0,
+      "inferenceSeconds": 69.90673439999227,
+      "verificationSeconds": 25.307356800010893,
+      "observedUsd": 0.087124,
+      "promptBytes": 16053,
+      "responseBytes": 14160
+    },
+    {
+      "id": "03-D",
+      "arm": "D",
+      "task": "order",
+      "stage": "new",
+      "passed": true,
+      "usage": {
+        "input_tokens": 23926,
+        "cached_input_tokens": 23040,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1502,
+        "reasoning_output_tokens": 82
+      },
+      "toolCalls": 0,
+      "inferenceSeconds": 34.39253660000395,
+      "verificationSeconds": 18.647647800011327,
+      "observedUsd": 0.019096,
+      "promptBytes": 2137,
+      "responseBytes": 5883
+    },
+    {
+      "id": "03-D",
+      "arm": "D",
+      "task": "order",
+      "stage": "edit",
+      "passed": true,
+      "usage": {
+        "input_tokens": 25391,
+        "cached_input_tokens": 23040,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1431,
+        "reasoning_output_tokens": 11
+      },
+      "toolCalls": 0,
+      "inferenceSeconds": 32.343725999991875,
+      "verificationSeconds": 18.24849389999872,
+      "observedUsd": 0.021316,
+      "promptBytes": 8212,
+      "responseBytes": 5883
+    },
+    {
+      "id": "03-E",
+      "arm": "E",
+      "task": "order",
+      "stage": "new",
+      "passed": true,
+      "usage": {
+        "input_tokens": 23801,
+        "cached_input_tokens": 23040,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 129,
+        "reasoning_output_tokens": 22
+      },
+      "toolCalls": 0,
+      "inferenceSeconds": 6.125311999989208,
+      "verificationSeconds": 19.09304959999281,
+      "observedUsd": 0.005116,
+      "promptBytes": 1687,
+      "responseBytes": 323
+    },
+    {
+      "id": "03-E",
+      "arm": "E",
+      "task": "order",
+      "stage": "edit",
+      "passed": true,
+      "usage": {
+        "input_tokens": 23947,
+        "cached_input_tokens": 23040,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 105,
+        "reasoning_output_tokens": 0
+      },
+      "toolCalls": 0,
+      "inferenceSeconds": 6.583843000000343,
+      "verificationSeconds": 18.70685020001838,
+      "observedUsd": 0.005168,
+      "promptBytes": 2202,
+      "responseBytes": 323
+    },
+    {
+      "id": "03-A",
+      "arm": "A",
+      "task": "order",
+      "stage": "new",
+      "passed": true,
+      "usage": {
+        "input_tokens": 23655,
+        "cached_input_tokens": 23040,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 147,
+        "reasoning_output_tokens": 0
+      },
+      "toolCalls": 0,
+      "inferenceSeconds": 6.610102699982235,
+      "verificationSeconds": 21.711895400017966,
+      "observedUsd": 0.005004,
+      "promptBytes": 1136,
+      "responseBytes": 508
+    },
+    {
+      "id": "03-A",
+      "arm": "A",
+      "task": "order",
+      "stage": "edit",
+      "passed": true,
+      "usage": {
+        "input_tokens": 23839,
+        "cached_input_tokens": 23040,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 147,
+        "reasoning_output_tokens": 0
+      },
+      "toolCalls": 0,
+      "inferenceSeconds": 7.006590300006792,
+      "verificationSeconds": 21.88732660000096,
+      "observedUsd": 0.005372,
+      "promptBytes": 1836,
+      "responseBytes": 508
+    },
+    {
+      "id": "03-B",
+      "arm": "B",
+      "task": "order",
+      "stage": "new",
+      "passed": true,
+      "usage": {
+        "input_tokens": 23742,
+        "cached_input_tokens": 23040,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 132,
+        "reasoning_output_tokens": 0
+      },
+      "toolCalls": 0,
+      "inferenceSeconds": 7.381723799975589,
+      "verificationSeconds": 24.271050999988802,
+      "observedUsd": 0.005028,
+      "promptBytes": 1501,
+      "responseBytes": 503
+    },
+    {
+      "id": "03-B",
+      "arm": "B",
+      "task": "order",
+      "stage": "edit",
+      "passed": true,
+      "usage": {
+        "input_tokens": 23915,
+        "cached_input_tokens": 23040,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 132,
+        "reasoning_output_tokens": 0
+      },
+      "toolCalls": 0,
+      "inferenceSeconds": 6.707494299975224,
+      "verificationSeconds": 24.75557779998053,
+      "observedUsd": 0.005374,
+      "promptBytes": 2196,
+      "responseBytes": 503
+    },
+    {
+      "id": "04-D",
+      "arm": "D",
+      "task": "service",
+      "stage": "new",
+      "passed": true,
+      "usage": {
+        "input_tokens": 23929,
+        "cached_input_tokens": 23040,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1326,
+        "reasoning_output_tokens": 27
+      },
+      "toolCalls": 0,
+      "inferenceSeconds": 31.446058000001358,
+      "verificationSeconds": 20.816578400001163,
+      "observedUsd": 0.017342,
+      "promptBytes": 2137,
+      "responseBytes": 5135
+    },
+    {
+      "id": "04-D",
+      "arm": "D",
+      "task": "service",
+      "stage": "edit",
+      "passed": true,
+      "usage": {
+        "input_tokens": 25267,
+        "cached_input_tokens": 23040,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1297,
+        "reasoning_output_tokens": 0
+      },
+      "toolCalls": 0,
+      "inferenceSeconds": 29.97315289999824,
+      "verificationSeconds": 23.179236399999354,
+      "observedUsd": 0.019728,
+      "promptBytes": 7460,
+      "responseBytes": 5135
+    },
+    {
+      "id": "04-E",
+      "arm": "E",
+      "task": "service",
+      "stage": "new",
+      "passed": true,
+      "usage": {
+        "input_tokens": 23798,
+        "cached_input_tokens": 23040,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 105,
+        "reasoning_output_tokens": 0
+      },
+      "toolCalls": 0,
+      "inferenceSeconds": 5.973333399975672,
+      "verificationSeconds": 19.26102749997517,
+      "observedUsd": 0.00487,
+      "promptBytes": 1687,
+      "responseBytes": 323
+    },
+    {
+      "id": "04-E",
+      "arm": "E",
+      "task": "service",
+      "stage": "edit",
+      "passed": true,
+      "usage": {
+        "input_tokens": 23946,
+        "cached_input_tokens": 23040,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 105,
+        "reasoning_output_tokens": 0
+      },
+      "toolCalls": 0,
+      "inferenceSeconds": 6.382407600001898,
+      "verificationSeconds": 22.718055900011677,
+      "observedUsd": 0.005166,
+      "promptBytes": 2198,
+      "responseBytes": 323
+    },
+    {
+      "id": "04-A",
+      "arm": "A",
+      "task": "service",
+      "stage": "new",
+      "passed": true,
+      "usage": {
+        "input_tokens": 23650,
+        "cached_input_tokens": 23040,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 145,
+        "reasoning_output_tokens": 0
+      },
+      "toolCalls": 0,
+      "inferenceSeconds": 7.15551549999509,
+      "verificationSeconds": 24.206276999990223,
+      "observedUsd": 0.004974,
+      "promptBytes": 1136,
+      "responseBytes": 553
+    },
+    {
+      "id": "04-A",
+      "arm": "A",
+      "task": "service",
+      "stage": "edit",
+      "passed": true,
+      "usage": {
+        "input_tokens": 23840,
+        "cached_input_tokens": 23040,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 145,
+        "reasoning_output_tokens": 0
+      },
+      "toolCalls": 0,
+      "inferenceSeconds": 7.059301100001903,
+      "verificationSeconds": 28.06720249998034,
+      "observedUsd": 0.005354,
+      "promptBytes": 1877,
+      "responseBytes": 553
+    },
+    {
+      "id": "04-B",
+      "arm": "B",
+      "task": "service",
+      "stage": "new",
+      "passed": true,
+      "usage": {
+        "input_tokens": 23741,
+        "cached_input_tokens": 23040,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 117,
+        "reasoning_output_tokens": 0
+      },
+      "toolCalls": 0,
+      "inferenceSeconds": 5.839573400007794,
+      "verificationSeconds": 27.04268659997615,
+      "observedUsd": 0.004876,
+      "promptBytes": 1501,
+      "responseBytes": 426
+    },
+    {
+      "id": "04-B",
+      "arm": "B",
+      "task": "service",
+      "stage": "edit",
+      "passed": true,
+      "usage": {
+        "input_tokens": 23901,
+        "cached_input_tokens": 23040,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 117,
+        "reasoning_output_tokens": 0
+      },
+      "toolCalls": 0,
+      "inferenceSeconds": 7.090842000005068,
+      "verificationSeconds": 29.84784650002257,
+      "observedUsd": 0.005196,
+      "promptBytes": 2115,
+      "responseBytes": 426
+    },
+    {
+      "id": "04-C",
+      "arm": "C",
+      "task": "service",
+      "stage": "new",
+      "passed": false,
+      "usage": {
+        "input_tokens": 23826,
+        "cached_input_tokens": 23040,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3892,
+        "reasoning_output_tokens": 61
+      },
+      "toolCalls": 0,
+      "inferenceSeconds": 81.73253769997973,
+      "verificationSeconds": 0.2063198999967426,
+      "observedUsd": 0.042796,
+      "promptBytes": 1701,
+      "responseBytes": 15789
+    },
+    {
+      "id": "04-C",
+      "arm": "C",
+      "task": "service",
+      "stage": "new",
+      "passed": true,
+      "usage": {
+        "input_tokens": 27675,
+        "cached_input_tokens": 23040,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1324,
+        "reasoning_output_tokens": 48
+      },
+      "toolCalls": 0,
+      "inferenceSeconds": 31.158835699985502,
+      "verificationSeconds": 18.596354000008432,
+      "observedUsd": 0.024814,
+      "promptBytes": 17569,
+      "responseBytes": 4757
+    },
+    {
+      "id": "04-C",
+      "arm": "C",
+      "task": "service",
+      "stage": "edit",
+      "passed": true,
+      "usage": {
+        "input_tokens": 25145,
+        "cached_input_tokens": 23040,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1300,
+        "reasoning_output_tokens": 24
+      },
+      "toolCalls": 0,
+      "inferenceSeconds": 31.061163100006524,
+      "verificationSeconds": 20.813686399982544,
+      "observedUsd": 0.019514,
+      "promptBytes": 6646,
+      "responseBytes": 4757
+    },
+    {
+      "id": "05-E",
+      "arm": "E",
+      "task": "order",
+      "stage": "new",
+      "passed": true,
+      "usage": {
+        "input_tokens": 23797,
+        "cached_input_tokens": 23040,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 134,
+        "reasoning_output_tokens": 27
+      },
+      "toolCalls": 0,
+      "inferenceSeconds": 7.296166000014637,
+      "verificationSeconds": 20.985160200012615,
+      "observedUsd": 0.005158,
+      "promptBytes": 1687,
+      "responseBytes": 323
+    },
+    {
+      "id": "05-E",
+      "arm": "E",
+      "task": "order",
+      "stage": "edit",
+      "passed": true,
+      "usage": {
+        "input_tokens": 23945,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 105,
+        "reasoning_output_tokens": 0
+      },
+      "toolCalls": 0,
+      "inferenceSeconds": 7.5092782999854535,
+      "verificationSeconds": 21.209655400016345,
+      "observedUsd": 0.04894,
+      "promptBytes": 2202,
+      "responseBytes": 323
+    },
+    {
+      "id": "05-A",
+      "arm": "A",
+      "task": "order",
+      "stage": "new",
+      "passed": true,
+      "usage": {
+        "input_tokens": 23651,
+        "cached_input_tokens": 23040,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 167,
+        "reasoning_output_tokens": 0
+      },
+      "toolCalls": 0,
+      "inferenceSeconds": 8.003083799994783,
+      "verificationSeconds": 22.90461910000886,
+      "observedUsd": 0.005196,
+      "promptBytes": 1136,
+      "responseBytes": 561
+    },
+    {
+      "id": "05-A",
+      "arm": "A",
+      "task": "order",
+      "stage": "edit",
+      "passed": true,
+      "usage": {
+        "input_tokens": 23861,
+        "cached_input_tokens": 23040,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 167,
+        "reasoning_output_tokens": 0
+      },
+      "toolCalls": 0,
+      "inferenceSeconds": 10.3586471999879,
+      "verificationSeconds": 24.162291499989806,
+      "observedUsd": 0.005616,
+      "promptBytes": 1889,
+      "responseBytes": 561
+    },
+    {
+      "id": "05-B",
+      "arm": "B",
+      "task": "order",
+      "stage": "new",
+      "passed": true,
+      "usage": {
+        "input_tokens": 23746,
+        "cached_input_tokens": 23040,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 132,
+        "reasoning_output_tokens": 0
+      },
+      "toolCalls": 0,
+      "inferenceSeconds": 7.083028599998215,
+      "verificationSeconds": 22.523253199993633,
+      "observedUsd": 0.005036,
+      "promptBytes": 1501,
+      "responseBytes": 459
+    },
+    {
+      "id": "05-B",
+      "arm": "B",
+      "task": "order",
+      "stage": "edit",
+      "passed": true,
+      "usage": {
+        "input_tokens": 23917,
+        "cached_input_tokens": 23040,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 132,
+        "reasoning_output_tokens": 0
+      },
+      "toolCalls": 0,
+      "inferenceSeconds": 7.863991599995643,
+      "verificationSeconds": 25.324224299984053,
+      "observedUsd": 0.005378,
+      "promptBytes": 2152,
+      "responseBytes": 459
+    },
+    {
+      "id": "05-C",
+      "arm": "C",
+      "task": "order",
+      "stage": "new",
+      "passed": true,
+      "usage": {
+        "input_tokens": 23829,
+        "cached_input_tokens": 23040,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2879,
+        "reasoning_output_tokens": 78
+      },
+      "toolCalls": 0,
+      "inferenceSeconds": 61.15449499999522,
+      "verificationSeconds": 17.315407100017183,
+      "observedUsd": 0.032672,
+      "promptBytes": 1701,
+      "responseBytes": 11581
+    },
+    {
+      "id": "05-C",
+      "arm": "C",
+      "task": "order",
+      "stage": "edit",
+      "passed": true,
+      "usage": {
+        "input_tokens": 26669,
+        "cached_input_tokens": 23040,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2799,
+        "reasoning_output_tokens": 0
+      },
+      "toolCalls": 0,
+      "inferenceSeconds": 60.15232870000182,
+      "verificationSeconds": 19.146755199995823,
+      "observedUsd": 0.037552,
+      "promptBytes": 13474,
+      "responseBytes": 11581
+    },
+    {
+      "id": "05-D",
+      "arm": "D",
+      "task": "order",
+      "stage": "new",
+      "passed": true,
+      "usage": {
+        "input_tokens": 23928,
+        "cached_input_tokens": 23040,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1749,
+        "reasoning_output_tokens": 172
+      },
+      "toolCalls": 0,
+      "inferenceSeconds": 39.7692230999819,
+      "verificationSeconds": 21.63059929999872,
+      "observedUsd": 0.02157,
+      "promptBytes": 2137,
+      "responseBytes": 6649
+    },
+    {
+      "id": "05-D",
+      "arm": "D",
+      "task": "order",
+      "stage": "edit",
+      "passed": true,
+      "usage": {
+        "input_tokens": 25552,
+        "cached_input_tokens": 23040,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1575,
+        "reasoning_output_tokens": 0
+      },
+      "toolCalls": 0,
+      "inferenceSeconds": 35.22975899997982,
+      "verificationSeconds": 25.734959699999308,
+      "observedUsd": 0.023078,
+      "promptBytes": 8978,
+      "responseBytes": 6649
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "version": 1,
+  "literals": {"enabled": true, "handling": 25},
+  "body": "(if $enabled (if (lt amount 0) amount (add amount $handling)) amount)"
+}
