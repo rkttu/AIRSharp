@@ -1,0 +1,10 @@
+module 0.1 sample;
+
+fn add Add(a: i32, b: i32) -> i32 effects [] fails [overflow] =
+  add#sum(left=arg#left(a), right=arg#right(b));
+
+fn choose Choose(enabled: bool, x: i32) -> i32 effects [] fails [overflow] =
+  if#select(condition=arg#cond(enabled), then=call#calladd(function=add, args=[arg#val(x), const#one(i32, 1)]), else=const#zero(i32, 0));
+
+fn less Less(a: i32, b: i32) -> bool effects [] fails [] =
+  lt#compare(left=arg#left(a), right=arg#right(b))

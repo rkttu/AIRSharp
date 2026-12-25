@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "0.1",
+  "moduleId": "sample",
+  "functions": [
+    {
+      "id": "add",
+      "name": "Add",
+      "parameters": [
+        {
+          "id": "a",
+          "type": "i32"
+        },
+        {
+          "id": "b",
+          "type": "i32"
+        }
+      ],
+      "returns": "i32",
+      "effects": [],
+      "allowedFailures": [
+        "overflow"
+      ]
+    },
+    {
+      "id": "choose",
+      "name": "Choose",
+      "parameters": [
+        {
+          "id": "enabled",
+          "type": "bool"
+        },
+        {
+          "id": "x",
+          "type": "i32"
+        }
+      ],
+      "returns": "i32",
+      "effects": [],
+      "allowedFailures": [
+        "overflow"
+      ]
+    },
+    {
+      "id": "less",
+      "name": "Less",
+      "parameters": [
+        {
+          "id": "a",
+          "type": "i32"
+        },
+        {
+          "id": "b",
+          "type": "i32"
+        }
+      ],
+      "returns": "bool",
+      "effects": [],
+      "allowedFailures": []
+    }
+  ]
+}

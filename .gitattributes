@@ -1,0 +1,6 @@
+/.specs/ -text
+/specs/** -text
+/.specify/memory/constitution.md -text
+/AGENTS.md -text
+/README.md -text
+/CHANGELOG.md -text

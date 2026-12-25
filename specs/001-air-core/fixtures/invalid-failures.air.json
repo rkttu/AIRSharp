@@ -1,0 +1,120 @@
+{
+  "schemaVersion": "0.1",
+  "moduleId": "sample",
+  "functions": [
+    {
+      "id": "add",
+      "name": "Add",
+      "parameters": [
+        {
+          "id": "a",
+          "type": "i32"
+        },
+        {
+          "id": "b",
+          "type": "i32"
+        }
+      ],
+      "returns": "i32",
+      "effects": [],
+      "failures": [],
+      "body": {
+        "id": "sum",
+        "op": "add",
+        "left": {
+          "id": "left",
+          "op": "arg",
+          "parameter": "a"
+        },
+        "right": {
+          "id": "right",
+          "op": "arg",
+          "parameter": "b"
+        }
+      }
+    },
+    {
+      "id": "choose",
+      "name": "Choose",
+      "parameters": [
+        {
+          "id": "enabled",
+          "type": "bool"
+        },
+        {
+          "id": "x",
+          "type": "i32"
+        }
+      ],
+      "returns": "i32",
+      "effects": [],
+      "failures": [
+        "overflow"
+      ],
+      "body": {
+        "id": "select",
+        "op": "if",
+        "condition": {
+          "id": "cond",
+          "op": "arg",
+          "parameter": "enabled"
+        },
+        "then": {
+          "id": "calladd",
+          "op": "call",
+          "function": "add",
+          "args": [
+            {
+              "id": "val",
+              "op": "arg",
+              "parameter": "x"
+            },
+            {
+              "id": "one",
+              "op": "const",
+              "type": "i32",
+              "value": 1
+            }
+          ]
+        },
+        "else": {
+          "id": "zero",
+          "op": "const",
+          "type": "i32",
+          "value": 0
+        }
+      }
+    },
+    {
+      "id": "less",
+      "name": "Less",
+      "parameters": [
+        {
+          "id": "a",
+          "type": "i32"
+        },
+        {
+          "id": "b",
+          "type": "i32"
+        }
+      ],
+      "returns": "bool",
+      "effects": [],
+      "failures": [],
+      "body": {
+        "id": "compare",
+        "op": "lt",
+        "left": {
+          "id": "left",
+          "op": "arg",
+          "parameter": "a"
+        },
+        "right": {
+          "id": "right",
+          "op": "arg",
+          "parameter": "b"
+        }
+      }
+    }
+  ]
+}

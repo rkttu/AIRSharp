@@ -1,0 +1,4 @@
+.tooling/
+artifacts/
+**/bin/
+**/obj/

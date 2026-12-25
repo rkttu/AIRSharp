@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AIR# semantic patch v1",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "patchVersion": {
+      "const": "1"
+    },
+    "operation": {
+      "const": "replace-node"
+    },
+    "moduleId": {
+      "$ref": "#/$defs/id"
+    },
+    "baseHash": {
+      "$ref": "#/$defs/hash"
+    },
+    "functionId": {
+      "$ref": "#/$defs/id"
+    },
+    "targetNodeId": {
+      "$ref": "#/$defs/id"
+    },
+    "expectedSubtreeHash": {
+      "$ref": "#/$defs/hash"
+    },
+    "replacement": {
+      "$ref": "../../001-air-core/contracts/air-core.schema.json#/$defs/expression"
+    }
+  },
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_]{0,63}$(?![\\s\\S])"
+    },
+    "hash": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$(?![\\s\\S])"
+    }
+  },
+  "required": [
+    "patchVersion",
+    "operation",
+    "moduleId",
+    "baseHash",
+    "functionId",
+    "targetNodeId",
+    "expectedSubtreeHash",
+    "replacement"
+  ]
+}

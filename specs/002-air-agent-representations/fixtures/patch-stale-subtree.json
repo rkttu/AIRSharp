@@ -1,0 +1,23 @@
+{
+  "patchVersion": "1",
+  "operation": "replace-node",
+  "moduleId": "sample",
+  "baseHash": "59ccda12a84c4f1337e299ec1be903cffc35cd4e25f3f1853476e2c8067a3752",
+  "functionId": "add",
+  "targetNodeId": "sum",
+  "expectedSubtreeHash": "0000000000000000000000000000000000000000000000000000000000000000",
+  "replacement": {
+    "id": "sum",
+    "op": "add",
+    "left": {
+      "id": "left",
+      "op": "arg",
+      "parameter": "b"
+    },
+    "right": {
+      "id": "right",
+      "op": "arg",
+      "parameter": "a"
+    }
+  }
+}

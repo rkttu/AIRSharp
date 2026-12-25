@@ -1,0 +1,74 @@
+{
+  "schemaVersion": "1",
+  "semanticVersion": "0.1",
+  "canonicalSha256": "59ccda12a84c4f1337e299ec1be903cffc35cd4e25f3f1853476e2c8067a3752",
+  "subtreeSha256": "0a989dec6d0acd78baa3b7cfd5b42ec361172c71fc356a385df00e42020ee205",
+  "profiles": {
+    "json-object-v1": {
+      "file": "sample.air.json",
+      "utf8BytesExcludingFinalLf": 1050,
+      "rawSha256": "1dedaf7f7a9071c28a88cebfa298a4ab91fe9322a5b4ffa4b1203cdb824dc001",
+      "expectedCanonicalSha256": "59ccda12a84c4f1337e299ec1be903cffc35cd4e25f3f1853476e2c8067a3752"
+    },
+    "json-tuple-v1": {
+      "file": "sample.tuple.json",
+      "utf8BytesExcludingFinalLf": 478,
+      "rawSha256": "78b856c32bfd7ac61d6566da5606c18cc8b619cc6aed9cb60baef81a17a082ba",
+      "expectedCanonicalSha256": "59ccda12a84c4f1337e299ec1be903cffc35cd4e25f3f1853476e2c8067a3752"
+    },
+    "yaml-restricted-v1": {
+      "file": "sample.air.yaml",
+      "utf8BytesExcludingFinalLf": 1341,
+      "rawSha256": "46a03f112ad1f695bfba8438813eb0a707cda7589726f5d38dcc3a62dc21ab21",
+      "expectedCanonicalSha256": "59ccda12a84c4f1337e299ec1be903cffc35cd4e25f3f1853476e2c8067a3752"
+    },
+    "sexpr-positional-v1": {
+      "file": "sample.air.sexp",
+      "utf8BytesExcludingFinalLf": 354,
+      "rawSha256": "bde978193bd2ae4971c55b56e3ee735d932ab4e3cb3f1d260aa61476ef479cf6",
+      "expectedCanonicalSha256": "59ccda12a84c4f1337e299ec1be903cffc35cd4e25f3f1853476e2c8067a3752"
+    },
+    "sexpr-role-v1": {
+      "file": "sample.role.sexp",
+      "utf8BytesExcludingFinalLf": 549,
+      "rawSha256": "765f837b33d4040e2db0fd9c8303aee7525d808baa84bf9ab4c9685134646711",
+      "expectedCanonicalSha256": "59ccda12a84c4f1337e299ec1be903cffc35cd4e25f3f1853476e2c8067a3752"
+    },
+    "air-dsl-v1": {
+      "file": "sample.air",
+      "utf8BytesExcludingFinalLf": 460,
+      "rawSha256": "11030b06686e88a2e97dec2205efd224379571c50ab2c89e2ee35735f925b0f3",
+      "expectedCanonicalSha256": "59ccda12a84c4f1337e299ec1be903cffc35cd4e25f3f1853476e2c8067a3752"
+    }
+  },
+  "patchExpected": {
+    "patch-swap-add.json": {
+      "validation": "pass",
+      "acceptance": "pass"
+    },
+    "patch-drift.json": {
+      "validation": "pass",
+      "acceptance": "fail"
+    },
+    "patch-stale.json": {
+      "validation": "fail",
+      "code": "AIR2201"
+    },
+    "patch-stale-subtree.json": {
+      "validation": "fail",
+      "code": "AIR2201"
+    },
+    "patch-forbidden.json": {
+      "validation": "fail",
+      "code": "AIR2202"
+    },
+    "patch-wrong-node.json": {
+      "validation": "fail",
+      "code": "AIR2202"
+    },
+    "patch-invalid-type.json": {
+      "validation": "fail",
+      "code": "AIR2001"
+    }
+  }
+}

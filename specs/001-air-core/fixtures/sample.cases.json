@@ -1,0 +1,112 @@
+[
+  {
+    "caseId": "sum_normal",
+    "function": "add",
+    "arguments": [
+      3,
+      4
+    ],
+    "expected": {
+      "value": 7
+    }
+  },
+  {
+    "caseId": "sum_negative",
+    "function": "add",
+    "arguments": [
+      -3,
+      4
+    ],
+    "expected": {
+      "value": 1
+    }
+  },
+  {
+    "caseId": "sum_max",
+    "function": "add",
+    "arguments": [
+      2147483647,
+      0
+    ],
+    "expected": {
+      "value": 2147483647
+    }
+  },
+  {
+    "caseId": "sum_high_overflow",
+    "function": "add",
+    "arguments": [
+      2147483647,
+      1
+    ],
+    "expected": {
+      "failure": "overflow"
+    }
+  },
+  {
+    "caseId": "sum_low_overflow",
+    "function": "add",
+    "arguments": [
+      -2147483648,
+      -1
+    ],
+    "expected": {
+      "failure": "overflow"
+    }
+  },
+  {
+    "caseId": "choose_true",
+    "function": "choose",
+    "arguments": [
+      true,
+      8
+    ],
+    "expected": {
+      "value": 9
+    }
+  },
+  {
+    "caseId": "choose_lazy",
+    "function": "choose",
+    "arguments": [
+      false,
+      2147483647
+    ],
+    "expected": {
+      "value": 0
+    }
+  },
+  {
+    "caseId": "choose_overflow",
+    "function": "choose",
+    "arguments": [
+      true,
+      2147483647
+    ],
+    "expected": {
+      "failure": "overflow"
+    }
+  },
+  {
+    "caseId": "less_signed",
+    "function": "less",
+    "arguments": [
+      -1,
+      0
+    ],
+    "expected": {
+      "value": true
+    }
+  },
+  {
+    "caseId": "less_equal",
+    "function": "less",
+    "arguments": [
+      2,
+      2
+    ],
+    "expected": {
+      "value": false
+    }
+  }
+]
