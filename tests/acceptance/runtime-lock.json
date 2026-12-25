@@ -1,0 +1,9 @@
+{
+  "release": "b13664",
+  "package": "https://github.com/ggml-org/llama.cpp/releases/download/b13664/llama-b13664-bin-win-cpu-x64.zip",
+  "attestation": "https://github.com/ggml-org/llama.cpp/attestations/85892103",
+  "packageSha256": "9bc530c27acd9f121e95521a1222e170465032631fea6751f54365b87b015505",
+  "serverSha256": "3da5d48019fe52ba911aa498fc2d0f9fa5eb9ef102f22aa2a0012e15e019a3ce",
+  "server": ".tooling/local-study/llama-b13664/llama-server.exe",
+  "binaryVersion": "version: 1.2.0-dev (build 13664, commit 962e7fd9a)\r\nbuilt with Clang 22.1.8 for Windows x86_64"
+}

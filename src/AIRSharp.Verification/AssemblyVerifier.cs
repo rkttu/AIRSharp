@@ -36,7 +36,10 @@ public static class AssemblyVerifier
         ("", "DebuggingModes")
     ];
 
-    public static void Verify(ApprovedModule approved, string assemblyPath, string frameworkAssemblyPath)
+    public static void Verify(ApprovedModule approved, string assemblyPath, string frameworkAssemblyPath) =>
+        Verify(approved.Contract, assemblyPath, frameworkAssemblyPath);
+
+    public static void Verify(ApprovedContract contract, string assemblyPath, string frameworkAssemblyPath)
     {
         try
         {
@@ -71,7 +74,7 @@ public static class AssemblyVerifier
                     exports.GetGenericParameters().Count == 0,
                 "Unexpected exported type.");
 
-            var signatures = approved.Contract.Functions.ToDictionary(f => f.Signature.Name, f => f.Signature, StringComparer.Ordinal);
+            var signatures = contract.Functions.ToDictionary(f => f.Signature.Name, f => f.Signature, StringComparer.Ordinal);
             var handles = exports.GetMethods().ToHashSet();
             Require(handles.Count == signatures.Count && reader.MethodDefinitions.Count == signatures.Count,
                 "Unexpected number of methods.");
