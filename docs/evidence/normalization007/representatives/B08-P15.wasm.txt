@@ -1,0 +1,184 @@
+function 0
+0000: i32.const 0
+0002: local.get 0
+0004: i32.lt_s
+0005: if i32
+0007: local.get 0
+0009: i64.extend_i32_s
+000a: local.get 0
+000c: i32.const 100000
+0010: i32.lt_s
+0011: if i32
+0013: local.get 0
+0015: i32.const 60000
+0019: i32.lt_s
+001a: if i32
+001c: i32.const 0
+001e: else
+001f: local.get 1
+0021: if i32
+0023: i32.const 6000
+0026: else
+0027: i32.const 0
+0029: end
+002a: end
+002b: else
+002c: local.get 1
+002e: if i32
+0030: i32.const 12000
+0034: else
+0035: i32.const 4000
+0038: end
+0039: end
+003a: i64.extend_i32_s
+003b: i64.sub
+003c: local.set 3
+003e: local.get 3
+0040: i64.const -2147483648
+0046: i64.lt_s
+0047: local.get 3
+0049: i64.const 2147483647
+004f: i64.gt_s
+0050: i32.or
+0051: if void
+0053: unreachable
+0054: end
+0055: local.get 3
+0057: i32.wrap_i64
+0058: i64.extend_i32_s
+0059: local.get 2
+005b: if i32
+005d: local.get 1
+005f: if i32
+0061: i32.const 100000
+0065: else
+0066: i32.const 75000
+006a: end
+006b: local.get 0
+006d: i32.le_s
+006e: else
+006f: i32.const 0
+0071: end
+0072: if i32
+0074: i32.const 3000
+0077: else
+0078: i32.const 0
+007a: end
+007b: i64.extend_i32_s
+007c: i64.sub
+007d: local.set 3
+007f: local.get 3
+0081: i64.const -2147483648
+0087: i64.lt_s
+0088: local.get 3
+008a: i64.const 2147483647
+0090: i64.gt_s
+0091: i32.or
+0092: if void
+0094: unreachable
+0095: end
+0096: local.get 3
+0098: i32.wrap_i64
+0099: i64.extend_i32_s
+009a: i32.const 55000
+009e: local.get 0
+00a0: i64.extend_i32_s
+00a1: local.get 0
+00a3: i32.const 100000
+00a7: i32.lt_s
+00a8: if i32
+00aa: local.get 0
+00ac: i32.const 60000
+00b0: i32.lt_s
+00b1: if i32
+00b3: i32.const 0
+00b5: else
+00b6: local.get 1
+00b8: if i32
+00ba: i32.const 6000
+00bd: else
+00be: i32.const 0
+00c0: end
+00c1: end
+00c2: else
+00c3: local.get 1
+00c5: if i32
+00c7: i32.const 12000
+00cb: else
+00cc: i32.const 4000
+00cf: end
+00d0: end
+00d1: i64.extend_i32_s
+00d2: i64.sub
+00d3: local.set 3
+00d5: local.get 3
+00d7: i64.const -2147483648
+00dd: i64.lt_s
+00de: local.get 3
+00e0: i64.const 2147483647
+00e6: i64.gt_s
+00e7: i32.or
+00e8: if void
+00ea: unreachable
+00eb: end
+00ec: local.get 3
+00ee: i32.wrap_i64
+00ef: i64.extend_i32_s
+00f0: local.get 2
+00f2: if i32
+00f4: local.get 1
+00f6: if i32
+00f8: i32.const 100000
+00fc: else
+00fd: i32.const 75000
+0101: end
+0102: local.get 0
+0104: i32.le_s
+0105: else
+0106: i32.const 0
+0108: end
+0109: if i32
+010b: i32.const 3000
+010e: else
+010f: i32.const 0
+0111: end
+0112: i64.extend_i32_s
+0113: i64.sub
+0114: local.set 3
+0116: local.get 3
+0118: i64.const -2147483648
+011e: i64.lt_s
+011f: local.get 3
+0121: i64.const 2147483647
+0127: i64.gt_s
+0128: i32.or
+0129: if void
+012b: unreachable
+012c: end
+012d: local.get 3
+012f: i32.wrap_i64
+0130: i32.gt_s
+0131: if i32
+0133: i32.const 2500
+0136: else
+0137: i32.const 0
+0139: end
+013a: i64.extend_i32_s
+013b: i64.add
+013c: local.set 3
+013e: local.get 3
+0140: i64.const -2147483648
+0146: i64.lt_s
+0147: local.get 3
+0149: i64.const 2147483647
+014f: i64.gt_s
+0150: i32.or
+0151: if void
+0153: unreachable
+0154: end
+0155: local.get 3
+0157: i32.wrap_i64
+0158: else
+0159: i32.const 0
+015b: end
+015c: end

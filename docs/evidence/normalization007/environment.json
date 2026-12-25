@@ -1,0 +1,47 @@
+{
+  "host": "Microsoft Windows NT 10.0.26300.0",
+  "sdk": "10.0.405",
+  "python": "Python 3.15.3",
+  "cilVerifier": "10.0.16",
+  "managedIsolation": "WSL Ubuntu / bwrap / systemd user cgroup / .NET 10.0.15",
+  "kernel": "6.18.58.1-microsoft-standard-WSL2",
+  "wasmRuntime": "Wasmtime 50.0.1",
+  "isolationMode": "wsl-ubuntu",
+  "releaseBuild": {
+    "warnings": 0,
+    "errors": 0,
+    "revision": "3e63d91eaed1149f502759509cd0f59f073f575c"
+  },
+  "regression": {
+    "externalObserved": 30,
+    "coreGates": 102,
+    "newRuntimeBoundaryCases": 9,
+    "unit": 27,
+    "integration": 19,
+    "externalRejections": 20,
+    "coreExpanded": 148,
+    "coreReproducibility": 3,
+    "coreFaults": 2,
+    "finalExit": {
+      "fee": 0,
+      "external": 0,
+      "core": 0
+    }
+  },
+  "preexistingModified": [
+    ".specify/extensions.yml",
+    ".specify/extensions/.registry"
+  ],
+  "retry": {
+    "diagnostic": [
+      {
+        "code": "AIR5002",
+        "message": "The isolated runner failed its checks or execution (exit 1).",
+        "path": "/executionEnvironment",
+        "severity": "error"
+      }
+    ],
+    "path": "artifacts\\normalization-007-verified\\affine\\trials\\P18\\conformance-cli.json"
+  },
+  "modelInference": false
+}

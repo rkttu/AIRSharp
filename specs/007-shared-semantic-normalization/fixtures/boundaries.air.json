@@ -1,0 +1,191 @@
+{
+  "schemaVersion": "0.1",
+  "moduleId": "rewrite_boundaries",
+  "functions": [
+    {
+      "id": "guarded",
+      "name": "Guarded",
+      "parameters": [
+        {
+          "id": "x",
+          "type": "i32"
+        },
+        {
+          "id": "p",
+          "type": "bool"
+        }
+      ],
+      "returns": "i32",
+      "effects": [],
+      "failures": [
+        "overflow"
+      ],
+      "body": {
+        "id": "n13",
+        "op": "if",
+        "condition": {
+          "id": "n10",
+          "op": "if",
+          "condition": {
+            "id": "n8",
+            "op": "arg",
+            "parameter": "p"
+          },
+          "then": {
+            "id": "n7",
+            "op": "eq",
+            "left": {
+              "id": "n5",
+              "op": "sub",
+              "left": {
+                "id": "n3",
+                "op": "add",
+                "left": {
+                  "id": "n1",
+                  "op": "arg",
+                  "parameter": "x"
+                },
+                "right": {
+                  "id": "n2",
+                  "op": "const",
+                  "type": "i32",
+                  "value": 1
+                }
+              },
+              "right": {
+                "id": "n4",
+                "op": "const",
+                "type": "i32",
+                "value": 1
+              }
+            },
+            "right": {
+              "id": "n6",
+              "op": "arg",
+              "parameter": "x"
+            }
+          },
+          "else": {
+            "id": "n9",
+            "op": "const",
+            "type": "bool",
+            "value": false
+          }
+        },
+        "then": {
+          "id": "n11",
+          "op": "const",
+          "type": "i32",
+          "value": 9
+        },
+        "else": {
+          "id": "n12",
+          "op": "const",
+          "type": "i32",
+          "value": 9
+        }
+      }
+    },
+    {
+      "id": "range",
+      "name": "Range",
+      "parameters": [
+        {
+          "id": "x",
+          "type": "i32"
+        }
+      ],
+      "returns": "i32",
+      "effects": [],
+      "failures": [
+        "overflow"
+      ],
+      "body": {
+        "id": "n21",
+        "op": "if",
+        "condition": {
+          "id": "n16",
+          "op": "le",
+          "left": {
+            "id": "n14",
+            "op": "const",
+            "type": "i32",
+            "value": 0
+          },
+          "right": {
+            "id": "n15",
+            "op": "arg",
+            "parameter": "x"
+          }
+        },
+        "then": {
+          "id": "n17",
+          "op": "const",
+          "type": "i32",
+          "value": 7
+        },
+        "else": {
+          "id": "n20",
+          "op": "add",
+          "left": {
+            "id": "n18",
+            "op": "arg",
+            "parameter": "x"
+          },
+          "right": {
+            "id": "n19",
+            "op": "const",
+            "type": "i32",
+            "value": 1
+          }
+        }
+      }
+    },
+    {
+      "id": "chain",
+      "name": "Chain",
+      "parameters": [
+        {
+          "id": "x",
+          "type": "i32"
+        },
+        {
+          "id": "p",
+          "type": "bool"
+        }
+      ],
+      "returns": "i32",
+      "effects": [],
+      "failures": [
+        "overflow"
+      ],
+      "body": {
+        "id": "n26",
+        "op": "if",
+        "condition": {
+          "id": "n22",
+          "op": "arg",
+          "parameter": "p"
+        },
+        "then": {
+          "id": "n24",
+          "op": "call",
+          "function": "range",
+          "args": [
+            {
+              "id": "n23",
+              "op": "arg",
+              "parameter": "x"
+            }
+          ]
+        },
+        "else": {
+          "id": "n25",
+          "op": "const",
+          "type": "i32",
+          "value": 4
+        }
+      }
+    }
+  ]
+}

@@ -136,6 +136,31 @@ def trial_run(specification, trial, source, base, check):
     return dict(row, **actual(path_cil, path_wasm, name, base))
 
 
+def restore_infrastructure_failures(output, rows, specification, sources):
+    """Retry each explicit runner-environment rejection once, after the first wave."""
+    recovered = []
+    for row in rows:
+        record = output / "trials" / row["id"] / "conformance-cli.json"
+        if row.get("failure") != 5 or not record.is_file():
+            recovered.append(row)
+            continue
+        import json
+        errors = json.loads(read(record)["stdout"])["diagnostics"]
+        if not any(error["code"] == "AIR5002" and error["path"] == "/executionEnvironment" for error in errors):
+            recovered.append(row)
+            continue
+        retry = output / "retries" / row["id"]
+        if (retry / "retry-row.json").is_file():
+            second = read(retry / "retry-row.json")
+        else:
+            candidate = sources / "trials" / row["id"] / "response.air.json"
+            second = trial_run(specification, row["id"], candidate, retry, True)
+            second["firstFailure"] = dict(diagnostic=errors, path=str(record.relative_to(ROOT)))
+            write(retry / "retry-row.json", second)
+        recovered.append(second)
+    return recovered
+
+
 def replay(output, cohort, check, control, workers):
     order = cohort == "order"
     sources = wasm.ORDER if order else wasm.FEE
@@ -160,6 +185,8 @@ def replay(output, cohort, check, control, workers):
         controls = list(pool.map(
             lambda n: trial_run(specification, f"C{n:02}", fixtures / "control.air.json",
                                 output / "control" / f"C{n:02}", False), range(1, 21))) if control else []
+    if check:
+        rows = restore_infrastructure_failures(output, rows, specification, sources)
     comparison = group_lines(rows, output, method)
     write(output / "summary.json", dict(revision=require(execute(["git", "rev-parse", "HEAD"])).strip(),
         rows=rows, metrics=metrics(rows), comparison=comparison, controlRows=controls,

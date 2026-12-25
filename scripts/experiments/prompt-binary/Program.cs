@@ -23,6 +23,20 @@ if (args is ["pe", var assemblyPath, ..] && args.Length <= 3)
     return 0;
 }
 
+if (args is ["lower", var path, var contractFile])
+{
+    var original = JsonInput.ReadModule(File.ReadAllBytes(path));
+    var contractData = JsonInput.ReadContract(File.ReadAllBytes(contractFile));
+    var inputModule = Validator.Approve(Validator.Validate(original), contractData);
+    var lowered = original with { Functions = CanonicalLowering.Lower(inputModule) };
+    var approvedLowered = Validator.Approve(Validator.Validate(lowered), contractData);
+    var reapplied = lowered with { Functions = CanonicalLowering.Lower(approvedLowered) };
+    byte[] first = CanonicalJson.Module(lowered);
+    bool idempotent = first.AsSpan().SequenceEqual(CanonicalJson.Module(reapplied));
+    Console.WriteLine(JsonSerializer.Serialize(new { loweredSha256 = AirFormat.Hash(first), idempotent }));
+    return idempotent ? 0 : 1;
+}
+
 if (args is not ["interpret", var candidate, var contract, var cases, var canonicalPath])
     return 2;
 

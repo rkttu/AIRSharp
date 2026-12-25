@@ -1,9 +1,9 @@
 {
-  "workflow": "speckit",
+  "workflow": "companion",
   "specName": "기능 007. 안전한 공통 조건 정준화와 복합 주문 분할 재검증",
   "branch": "007-shared-semantic-normalization",
   "currentStep": "implement",
-  "status": "implementing",
+  "status": "implemented",
   "history": [
     {
       "step": "specify",
@@ -53,7 +53,88 @@
       "kind": "start",
       "by": "extension",
       "at": "2026-12-25T12:16:32.806Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T001",
+      "kind": "complete",
+      "by": "extension",
+      "at": "2026-12-25T12:33:36.694Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T002",
+      "kind": "complete",
+      "by": "extension",
+      "at": "2026-12-25T12:33:37.098Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T003",
+      "kind": "complete",
+      "by": "extension",
+      "at": "2026-12-25T12:33:37.499Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T004",
+      "kind": "complete",
+      "by": "extension",
+      "at": "2026-12-25T12:33:37.891Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T005",
+      "kind": "complete",
+      "by": "extension",
+      "at": "2026-12-25T12:33:38.232Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T006",
+      "kind": "complete",
+      "by": "extension",
+      "at": "2026-12-25T12:33:38.559Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "kind": "complete",
+      "by": "extension",
+      "at": "2026-12-25T12:33:38.636Z"
     }
   ],
-  "telemetryInstanceId": "8dda4f89-7cee-4424-869c-d2b310ee5ea9"
+  "telemetryInstanceId": "8dda4f89-7cee-4424-869c-d2b310ee5ea9",
+  "currentTask": "T006",
+  "task_summaries": {
+    "T001": {
+      "status": "DONE"
+    },
+    "T002": {
+      "status": "DONE"
+    },
+    "T003": {
+      "status": "DONE"
+    },
+    "T004": {
+      "status": "DONE"
+    },
+    "T005": {
+      "status": "DONE"
+    },
+    "T006": {
+      "status": "DONE"
+    }
+  },
+  "verified": [
+    {
+      "what": "Release build; xUnit 46; 001 expanded 148 and gates 102; 003 external 30 positive and 20 negative; order 3200 and fee 320 across original reference, CIL and Wasmtime; 9 boundary cases; 20 independent repeat builds; 40 idempotence checks"
+    }
+  ]
 }

@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "0.1",
+  "moduleId": "rewrite_boundaries",
+  "functions": [
+    {
+      "id": "guarded",
+      "name": "Guarded",
+      "parameters": [
+        {
+          "id": "x",
+          "type": "i32"
+        },
+        {
+          "id": "p",
+          "type": "bool"
+        }
+      ],
+      "returns": "i32",
+      "effects": [],
+      "allowedFailures": [
+        "overflow"
+      ]
+    },
+    {
+      "id": "range",
+      "name": "Range",
+      "parameters": [
+        {
+          "id": "x",
+          "type": "i32"
+        }
+      ],
+      "returns": "i32",
+      "effects": [],
+      "allowedFailures": [
+        "overflow"
+      ]
+    },
+    {
+      "id": "chain",
+      "name": "Chain",
+      "parameters": [
+        {
+          "id": "x",
+          "type": "i32"
+        },
+        {
+          "id": "p",
+          "type": "bool"
+        }
+      ],
+      "returns": "i32",
+      "effects": [],
+      "allowedFailures": [
+        "overflow"
+      ]
+    }
+  ]
+}

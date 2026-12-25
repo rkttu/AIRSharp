@@ -1,0 +1,147 @@
+{
+  "receiptVersion": "0.1",
+  "status": "pass",
+  "backend": "wasm",
+  "runtime": "Wasmtime 50.0.1",
+  "corpusSha256": "14820c3f83b44dce9f782d4cc4f7a7039a87434b68225f1a7a1d2c7e9146194d",
+  "candidateSha256": "b03ac32b7a6147e0cbfca2f4245e08691a6f979e75a22401c29ce1114d7e7bb6",
+  "comparison": "cil",
+  "caseCount": 9,
+  "cases": [
+    {
+      "caseId": "case_1",
+      "expected": {
+        "failure": "overflow"
+      },
+      "reference": {
+        "failure": "overflow"
+      },
+      "wasm": {
+        "failure": "overflow"
+      },
+      "cil": {
+        "failure": "overflow"
+      }
+    },
+    {
+      "caseId": "case_2",
+      "expected": {
+        "value": 9
+      },
+      "reference": {
+        "value": 9
+      },
+      "wasm": {
+        "value": 9
+      },
+      "cil": {
+        "value": 9
+      }
+    },
+    {
+      "caseId": "case_3",
+      "expected": {
+        "value": 9
+      },
+      "reference": {
+        "value": 9
+      },
+      "wasm": {
+        "value": 9
+      },
+      "cil": {
+        "value": 9
+      }
+    },
+    {
+      "caseId": "case_4",
+      "expected": {
+        "value": -2147483647
+      },
+      "reference": {
+        "value": -2147483647
+      },
+      "wasm": {
+        "value": -2147483647
+      },
+      "cil": {
+        "value": -2147483647
+      }
+    },
+    {
+      "caseId": "case_5",
+      "expected": {
+        "value": 0
+      },
+      "reference": {
+        "value": 0
+      },
+      "wasm": {
+        "value": 0
+      },
+      "cil": {
+        "value": 0
+      }
+    },
+    {
+      "caseId": "case_6",
+      "expected": {
+        "value": 7
+      },
+      "reference": {
+        "value": 7
+      },
+      "wasm": {
+        "value": 7
+      },
+      "cil": {
+        "value": 7
+      }
+    },
+    {
+      "caseId": "case_7",
+      "expected": {
+        "value": 7
+      },
+      "reference": {
+        "value": 7
+      },
+      "wasm": {
+        "value": 7
+      },
+      "cil": {
+        "value": 7
+      }
+    },
+    {
+      "caseId": "case_8",
+      "expected": {
+        "value": -2147483647
+      },
+      "reference": {
+        "value": -2147483647
+      },
+      "wasm": {
+        "value": -2147483647
+      },
+      "cil": {
+        "value": -2147483647
+      }
+    },
+    {
+      "caseId": "case_9",
+      "expected": {
+        "value": 4
+      },
+      "reference": {
+        "value": 4
+      },
+      "wasm": {
+        "value": 4
+      },
+      "cil": {
+        "value": 4
+      }
+    }
+  ]
+}

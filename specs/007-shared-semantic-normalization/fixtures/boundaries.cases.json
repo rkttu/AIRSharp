@@ -1,0 +1,97 @@
+[
+  {
+    "caseId": "case_1",
+    "function": "guarded",
+    "arguments": [
+      2147483647,
+      true
+    ],
+    "expected": {
+      "failure": "overflow"
+    }
+  },
+  {
+    "caseId": "case_2",
+    "function": "guarded",
+    "arguments": [
+      2147483647,
+      false
+    ],
+    "expected": {
+      "value": 9
+    }
+  },
+  {
+    "caseId": "case_3",
+    "function": "guarded",
+    "arguments": [
+      -2147483648,
+      true
+    ],
+    "expected": {
+      "value": 9
+    }
+  },
+  {
+    "caseId": "case_4",
+    "function": "range",
+    "arguments": [
+      -2147483648
+    ],
+    "expected": {
+      "value": -2147483647
+    }
+  },
+  {
+    "caseId": "case_5",
+    "function": "range",
+    "arguments": [
+      -1
+    ],
+    "expected": {
+      "value": 0
+    }
+  },
+  {
+    "caseId": "case_6",
+    "function": "range",
+    "arguments": [
+      0
+    ],
+    "expected": {
+      "value": 7
+    }
+  },
+  {
+    "caseId": "case_7",
+    "function": "range",
+    "arguments": [
+      2147483647
+    ],
+    "expected": {
+      "value": 7
+    }
+  },
+  {
+    "caseId": "case_8",
+    "function": "chain",
+    "arguments": [
+      -2147483648,
+      true
+    ],
+    "expected": {
+      "value": -2147483647
+    }
+  },
+  {
+    "caseId": "case_9",
+    "function": "chain",
+    "arguments": [
+      -2147483648,
+      false
+    ],
+    "expected": {
+      "value": 4
+    }
+  }
+]
