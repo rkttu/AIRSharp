@@ -1,0 +1,20 @@
+{
+  "startedAt": "2026-12-26T05:56:14.249225+00:00",
+  "ratesUSDPerMillion": {
+    "input": "2.00",
+    "read": "0.10",
+    "write30m": "2.50",
+    "output": "10.00"
+  },
+  "source": "https://developers.openai.com/api/docs/models/gpt-6.2-sol",
+  "minimum": 6,
+  "work": 12,
+  "maxRetries": 12,
+  "maxResponses": 30,
+  "maxCounters": 30,
+  "approvedUSD": "15",
+  "generationCeilingUSD": "0.90720",
+  "counterContingencyUSD": "0.60",
+  "combinedReserveUSD": "1.50720",
+  "planSha256": "060b3d2f1753daf8856f051b5cb709051f7f6011cdc419339de40eec88b5e1e6"
+}

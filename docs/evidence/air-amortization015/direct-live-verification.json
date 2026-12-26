@@ -1,0 +1,93 @@
+{
+  "originalInputs": 1091,
+  "newFrozenFiles": 114,
+  "baselineImages": 240,
+  "counters": 21,
+  "responses": 21,
+  "totals": {
+    "bundles": 434,
+    "intermediate": 34286,
+    "final": 41230,
+    "issued": 2604,
+    "unaffected": 5214
+  },
+  "byTrial": {
+    "n1-r1-cacheFalse": {
+      "bundles": 1,
+      "intermediate": 79,
+      "final": 95,
+      "issued": 6,
+      "unaffected": 474
+    },
+    "n1-r1-cacheTrue": {
+      "bundles": 1,
+      "intermediate": 79,
+      "final": 95,
+      "issued": 6,
+      "unaffected": 474
+    },
+    "n1-r2-cacheTrue": {
+      "bundles": 1,
+      "intermediate": 79,
+      "final": 95,
+      "issued": 6,
+      "unaffected": 474
+    },
+    "n1-r2-cacheFalse": {
+      "bundles": 1,
+      "intermediate": 79,
+      "final": 95,
+      "issued": 6,
+      "unaffected": 474
+    },
+    "n10-r1-cacheFalse": {
+      "bundles": 10,
+      "intermediate": 790,
+      "final": 950,
+      "issued": 60,
+      "unaffected": 474
+    },
+    "n10-r1-cacheTrue": {
+      "bundles": 10,
+      "intermediate": 790,
+      "final": 950,
+      "issued": 60,
+      "unaffected": 474
+    },
+    "n10-r2-cacheTrue": {
+      "bundles": 10,
+      "intermediate": 790,
+      "final": 950,
+      "issued": 60,
+      "unaffected": 474
+    },
+    "n100-r1-cacheFalse": {
+      "bundles": 100,
+      "intermediate": 7900,
+      "final": 9500,
+      "issued": 600,
+      "unaffected": 474
+    },
+    "n100-r1-cacheTrue": {
+      "bundles": 100,
+      "intermediate": 7900,
+      "final": 9500,
+      "issued": 600,
+      "unaffected": 474
+    },
+    "n100-r2-cacheTrue": {
+      "bundles": 100,
+      "intermediate": 7900,
+      "final": 9500,
+      "issued": 600,
+      "unaffected": 474
+    },
+    "n100-r2-cacheFalse": {
+      "bundles": 100,
+      "intermediate": 7900,
+      "final": 9500,
+      "issued": 600,
+      "unaffected": 474
+    }
+  }
+}

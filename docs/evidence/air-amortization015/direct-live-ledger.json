@@ -1,0 +1,1369 @@
+{
+  "rows": [
+    {
+      "job": {
+        "id": "minimal-1-False",
+        "treatment": "minimum"
+      },
+      "attempts": [
+        {
+          "api": {
+            "id": "minimal-1-False",
+            "attempt": 1,
+            "media": "responses-api",
+            "startedAt": "2026-12-26T05:56:14.250715+00:00",
+            "responseSent": true,
+            "countSeconds": 1.9790410000132397,
+            "preflightInput": 34,
+            "plannedResponseMaxUSD": "0.010325",
+            "generationSeconds": 2.4760642999899574,
+            "responseId": "resp_063c0ab292751d6a016b2f57008eb887d0ac9143848167eca2",
+            "model": "gpt-6.2-sol",
+            "serviceTier": "default",
+            "status": "completed",
+            "reason": null,
+            "usage": {
+              "input_tokens": 34,
+              "cached_input_tokens": 0,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 8,
+              "reasoning_output_tokens": 0
+            },
+            "estimatedUSD": "0.000148",
+            "apiSeconds": 4.464505699987058
+          },
+          "validation": {
+            "id": "minimal-1-False",
+            "attempt": 1,
+            "ok": true,
+            "stages": [],
+            "seconds": 0.000357700017048046,
+            "queueSeconds": 0
+          }
+        }
+      ]
+    },
+    {
+      "job": {
+        "id": "minimal-1-True",
+        "treatment": "minimum"
+      },
+      "attempts": [
+        {
+          "api": {
+            "id": "minimal-1-True",
+            "attempt": 1,
+            "media": "responses-api",
+            "startedAt": "2026-12-26T05:56:18.719628+00:00",
+            "responseSent": true,
+            "countSeconds": 0.2575612000073306,
+            "preflightInput": 165,
+            "plannedResponseMaxUSD": "0.0106525",
+            "generationSeconds": 1.5166934999870136,
+            "responseId": "resp_06977ba97a0aea55016b2f570245d087d0b21ba3515d473a25",
+            "model": "gpt-6.2-sol",
+            "serviceTier": "default",
+            "status": "completed",
+            "reason": null,
+            "usage": {
+              "input_tokens": 165,
+              "cached_input_tokens": 0,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 14,
+              "reasoning_output_tokens": 0
+            },
+            "estimatedUSD": "0.00047",
+            "apiSeconds": 1.7787496999953873
+          },
+          "validation": {
+            "id": "minimal-1-True",
+            "attempt": 1,
+            "ok": true,
+            "stages": [],
+            "seconds": 0.00020020001102238894,
+            "queueSeconds": 0
+          }
+        }
+      ]
+    },
+    {
+      "job": {
+        "id": "minimal-2-False",
+        "treatment": "minimum"
+      },
+      "attempts": [
+        {
+          "api": {
+            "id": "minimal-2-False",
+            "attempt": 1,
+            "media": "responses-api",
+            "startedAt": "2026-12-26T05:56:20.500905+00:00",
+            "responseSent": true,
+            "countSeconds": 0.26233939998201095,
+            "preflightInput": 34,
+            "plannedResponseMaxUSD": "0.010325",
+            "generationSeconds": 0.8896664999774657,
+            "responseId": "resp_043aa359f7e517f9016b2f5704047487d0a8a2cdece23fa5d8",
+            "model": "gpt-6.2-sol",
+            "serviceTier": "default",
+            "status": "completed",
+            "reason": null,
+            "usage": {
+              "input_tokens": 34,
+              "cached_input_tokens": 0,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 8,
+              "reasoning_output_tokens": 0
+            },
+            "estimatedUSD": "0.000148",
+            "apiSeconds": 1.15727669998887
+          },
+          "validation": {
+            "id": "minimal-2-False",
+            "attempt": 1,
+            "ok": true,
+            "stages": [],
+            "seconds": 0.00030429998878389597,
+            "queueSeconds": 0
+          }
+        }
+      ]
+    },
+    {
+      "job": {
+        "id": "minimal-2-True",
+        "treatment": "minimum"
+      },
+      "attempts": [
+        {
+          "api": {
+            "id": "minimal-2-True",
+            "attempt": 1,
+            "media": "responses-api",
+            "startedAt": "2026-12-26T05:56:21.662046+00:00",
+            "responseSent": true,
+            "countSeconds": 0.2474936000071466,
+            "preflightInput": 165,
+            "plannedResponseMaxUSD": "0.0106525",
+            "generationSeconds": 0.8187606999999844,
+            "responseId": "resp_03a219e52c5d9bb1016b2f57052ad887d09c10535485a8570f",
+            "model": "gpt-6.2-sol",
+            "serviceTier": "default",
+            "status": "completed",
+            "reason": null,
+            "usage": {
+              "input_tokens": 165,
+              "cached_input_tokens": 0,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 14,
+              "reasoning_output_tokens": 0
+            },
+            "estimatedUSD": "0.00047",
+            "apiSeconds": 1.0712836000020616
+          },
+          "validation": {
+            "id": "minimal-2-True",
+            "attempt": 1,
+            "ok": true,
+            "stages": [],
+            "seconds": 0.00034539998159743845,
+            "queueSeconds": 0
+          }
+        }
+      ]
+    },
+    {
+      "job": {
+        "id": "minimal-3-False",
+        "treatment": "minimum"
+      },
+      "attempts": [
+        {
+          "api": {
+            "id": "minimal-3-False",
+            "attempt": 1,
+            "media": "responses-api",
+            "startedAt": "2026-12-26T05:56:22.737240+00:00",
+            "responseSent": true,
+            "countSeconds": 0.20645640001748689,
+            "preflightInput": 34,
+            "plannedResponseMaxUSD": "0.010325",
+            "generationSeconds": 0.7043163999915123,
+            "responseId": "resp_0df2f93fc7def5ec016b2f57062a7887d0ad17fb8cf3da016e",
+            "model": "gpt-6.2-sol",
+            "serviceTier": "default",
+            "status": "completed",
+            "reason": null,
+            "usage": {
+              "input_tokens": 34,
+              "cached_input_tokens": 0,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 8,
+              "reasoning_output_tokens": 0
+            },
+            "estimatedUSD": "0.000148",
+            "apiSeconds": 0.9153409999853466
+          },
+          "validation": {
+            "id": "minimal-3-False",
+            "attempt": 1,
+            "ok": true,
+            "stages": [],
+            "seconds": 0.00018859998090192676,
+            "queueSeconds": 0
+          }
+        }
+      ]
+    },
+    {
+      "job": {
+        "id": "minimal-3-True",
+        "treatment": "minimum"
+      },
+      "attempts": [
+        {
+          "api": {
+            "id": "minimal-3-True",
+            "attempt": 1,
+            "media": "responses-api",
+            "startedAt": "2026-12-26T05:56:23.654968+00:00",
+            "responseSent": true,
+            "countSeconds": 0.23746219999156892,
+            "preflightInput": 165,
+            "plannedResponseMaxUSD": "0.0106525",
+            "generationSeconds": 1.0359506999957375,
+            "responseId": "resp_09d999b6dc7ad570016b2f5707254087d0853da764b4f451a0",
+            "model": "gpt-6.2-sol",
+            "serviceTier": "default",
+            "status": "completed",
+            "reason": null,
+            "usage": {
+              "input_tokens": 165,
+              "cached_input_tokens": 0,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 14,
+              "reasoning_output_tokens": 0
+            },
+            "estimatedUSD": "0.00047",
+            "apiSeconds": 1.2776578999764752
+          },
+          "validation": {
+            "id": "minimal-3-True",
+            "attempt": 1,
+            "ok": true,
+            "stages": [],
+            "seconds": 0.00032580000697635114,
+            "queueSeconds": 0
+          }
+        }
+      ]
+    },
+    {
+      "job": {
+        "id": "n1-r1-cacheFalse",
+        "treatment": "batched-work",
+        "size": 1,
+        "cacheRequested": false
+      },
+      "attempts": [
+        {
+          "api": {
+            "id": "n1-r1-cacheFalse",
+            "attempt": 1,
+            "media": "responses-api",
+            "startedAt": "2026-12-26T05:56:24.937513+00:00",
+            "responseSent": true,
+            "countSeconds": 0.21212899999227375,
+            "preflightInput": 1252,
+            "plannedResponseMaxUSD": "0.01337",
+            "generationSeconds": 3.177292900014436,
+            "responseId": "resp_01e34a7816f8d1d7016b2f5708601c87d0aa5c1b15064fafc0",
+            "model": "gpt-6.2-sol",
+            "serviceTier": "default",
+            "status": "completed",
+            "reason": null,
+            "usage": {
+              "input_tokens": 1252,
+              "cached_input_tokens": 0,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 219,
+              "reasoning_output_tokens": 0
+            },
+            "estimatedUSD": "0.004694",
+            "apiSeconds": 3.3940992999996524
+          },
+          "validation": {
+            "id": "n1-r1-cacheFalse",
+            "attempt": 1,
+            "ok": true,
+            "stages": [
+              {
+                "requestedDirect": 1,
+                "missing": [],
+                "overEdited": [],
+                "queueSeconds": 9.999785106629133e-07,
+                "verificationWallSeconds": 5.93534080000245,
+                "compiled": 1,
+                "approved": 1,
+                "changedMatched": 79,
+                "compileSeconds": 0.17517360000056215,
+                "linkSeconds": 0.0022293000074569136,
+                "isolationSeconds": 5.75487050000811,
+                "archived": 3,
+                "step": "regression",
+                "regressionMatched": 237,
+                "regressionSeconds": 0.9968217000132427,
+                "policyEdits": 1,
+                "directChanged": 1,
+                "indirectAffected": 1,
+                "stage": "cash-rounding",
+                "ok": true
+              },
+              {
+                "queueSeconds": 1.300009898841381e-06,
+                "verificationWallSeconds": 0.5611436999752186,
+                "compiled": 1,
+                "approved": 1,
+                "changedMatched": 95,
+                "archived": 3,
+                "compileSeconds": 0.22053300001425669,
+                "isolationSeconds": 0.33313869999255985,
+                "regressionMatched": 237,
+                "directChanged": 1,
+                "indirectAffected": 1,
+                "stage": "floor-guard",
+                "ok": true
+              }
+            ],
+            "seconds": 7.347225700010313,
+            "queueSeconds": 2.2999884095042944e-06
+          }
+        }
+      ]
+    },
+    {
+      "job": {
+        "id": "n1-r1-cacheTrue",
+        "treatment": "batched-work",
+        "size": 1,
+        "cacheRequested": true
+      },
+      "attempts": [
+        {
+          "api": {
+            "id": "n1-r1-cacheTrue",
+            "attempt": 1,
+            "media": "responses-api",
+            "startedAt": "2026-12-26T05:56:28.336552+00:00",
+            "responseSent": true,
+            "countSeconds": 0.26080350001575425,
+            "preflightInput": 1252,
+            "plannedResponseMaxUSD": "0.01337",
+            "generationSeconds": 2.9609914000029676,
+            "responseId": "resp_09ff642463951d0d016b2f570bd7dc87d094a23b39323c585e",
+            "model": "gpt-6.2-sol",
+            "serviceTier": "default",
+            "status": "completed",
+            "reason": null,
+            "usage": {
+              "input_tokens": 1252,
+              "cached_input_tokens": 0,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 172,
+              "reasoning_output_tokens": 0
+            },
+            "estimatedUSD": "0.004224",
+            "apiSeconds": 3.2259269999922253
+          },
+          "validation": {
+            "id": "n1-r1-cacheTrue",
+            "attempt": 1,
+            "ok": false,
+            "stages": [],
+            "missing": [
+              "q_4ec9599"
+            ],
+            "extra": [],
+            "reason": "scope",
+            "seconds": 0.0021225000091362745,
+            "queueSeconds": 0
+          }
+        },
+        {
+          "api": {
+            "id": "n1-r1-cacheTrue",
+            "attempt": 2,
+            "media": "responses-api",
+            "startedAt": "2026-12-26T05:57:01.615615+00:00",
+            "responseSent": true,
+            "countSeconds": 0.2533144000044558,
+            "preflightInput": 1252,
+            "plannedResponseMaxUSD": "0.01337",
+            "generationSeconds": 2.7228103000088595,
+            "responseId": "resp_01315cfbae970053016b2f572d284087d09e899656f853188b",
+            "model": "gpt-6.2-sol",
+            "serviceTier": "default",
+            "status": "completed",
+            "reason": null,
+            "usage": {
+              "input_tokens": 1252,
+              "cached_input_tokens": 0,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 175,
+              "reasoning_output_tokens": 0
+            },
+            "estimatedUSD": "0.004254",
+            "apiSeconds": 2.9974950999894645
+          },
+          "validation": {
+            "id": "n1-r1-cacheTrue",
+            "attempt": 2,
+            "ok": true,
+            "stages": [
+              {
+                "requestedDirect": 1,
+                "missing": [],
+                "overEdited": [],
+                "queueSeconds": 28.61651069999789,
+                "verificationWallSeconds": 0.6330607999989297,
+                "compiled": 1,
+                "approved": 1,
+                "changedMatched": 79,
+                "compileSeconds": 0.26861970001482405,
+                "linkSeconds": 0.003030400024726987,
+                "isolationSeconds": 0.357920100010233,
+                "archived": 3,
+                "step": "regression",
+                "regressionMatched": 237,
+                "regressionSeconds": 1.453460200020345,
+                "policyEdits": 1,
+                "directChanged": 1,
+                "indirectAffected": 1,
+                "stage": "cash-rounding",
+                "ok": true
+              },
+              {
+                "queueSeconds": 42.33632460000808,
+                "verificationWallSeconds": 0.6711387999821454,
+                "compiled": 1,
+                "approved": 1,
+                "changedMatched": 95,
+                "archived": 3,
+                "compileSeconds": 0.2781367000134196,
+                "isolationSeconds": 0.38611809999565594,
+                "regressionMatched": 237,
+                "directChanged": 1,
+                "indirectAffected": 1,
+                "stage": "floor-guard",
+                "ok": true
+              }
+            ],
+            "seconds": 73.20426309999311,
+            "queueSeconds": 70.95283530000597
+          }
+        }
+      ]
+    },
+    {
+      "job": {
+        "id": "n1-r2-cacheTrue",
+        "treatment": "batched-work",
+        "size": 1,
+        "cacheRequested": true
+      },
+      "attempts": [
+        {
+          "api": {
+            "id": "n1-r2-cacheTrue",
+            "attempt": 1,
+            "media": "responses-api",
+            "startedAt": "2026-12-26T05:56:31.566864+00:00",
+            "responseSent": true,
+            "countSeconds": 0.23062600000412203,
+            "preflightInput": 1252,
+            "plannedResponseMaxUSD": "0.01337",
+            "generationSeconds": 2.8422330000030342,
+            "responseId": "resp_04418844d1d72ee6016b2f570f0cac87d0895631b9dfbeb824",
+            "model": "gpt-6.2-sol",
+            "serviceTier": "default",
+            "status": "completed",
+            "reason": null,
+            "usage": {
+              "input_tokens": 1252,
+              "cached_input_tokens": 0,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 175,
+              "reasoning_output_tokens": 0
+            },
+            "estimatedUSD": "0.004254",
+            "apiSeconds": 3.0793418000102974
+          },
+          "validation": {
+            "id": "n1-r2-cacheTrue",
+            "attempt": 1,
+            "ok": true,
+            "stages": [
+              {
+                "requestedDirect": 1,
+                "missing": [],
+                "overEdited": [],
+                "queueSeconds": 1.0312543000036385,
+                "verificationWallSeconds": 0.5955367999849841,
+                "compiled": 1,
+                "approved": 1,
+                "changedMatched": 79,
+                "compileSeconds": 0.248751999984961,
+                "linkSeconds": 0.0026923999830614775,
+                "isolationSeconds": 0.3412423999980092,
+                "archived": 3,
+                "step": "regression",
+                "regressionMatched": 237,
+                "regressionSeconds": 1.0627278999891132,
+                "policyEdits": 1,
+                "directChanged": 1,
+                "indirectAffected": 1,
+                "stage": "cash-rounding",
+                "ok": true
+              },
+              {
+                "queueSeconds": 1.1999800335615873e-06,
+                "verificationWallSeconds": 0.5202072999964003,
+                "compiled": 1,
+                "approved": 1,
+                "changedMatched": 95,
+                "archived": 3,
+                "compileSeconds": 0.19898340001236647,
+                "isolationSeconds": 0.3154508000006899,
+                "regressionMatched": 237,
+                "directChanged": 1,
+                "indirectAffected": 1,
+                "stage": "floor-guard",
+                "ok": true
+              }
+            ],
+            "seconds": 2.865643800003454,
+            "queueSeconds": 1.031255499983672
+          }
+        }
+      ]
+    },
+    {
+      "job": {
+        "id": "n1-r2-cacheFalse",
+        "treatment": "batched-work",
+        "size": 1,
+        "cacheRequested": false
+      },
+      "attempts": [
+        {
+          "api": {
+            "id": "n1-r2-cacheFalse",
+            "attempt": 1,
+            "media": "responses-api",
+            "startedAt": "2026-12-26T05:56:34.649669+00:00",
+            "responseSent": true,
+            "countSeconds": 0.2014015000022482,
+            "preflightInput": 1252,
+            "plannedResponseMaxUSD": "0.01337",
+            "generationSeconds": 2.6813070000207517,
+            "responseId": "resp_06ffbf0c49050c40016b2f571215c087d08958e0e9a5701e7b",
+            "model": "gpt-6.2-sol",
+            "serviceTier": "default",
+            "status": "completed",
+            "reason": null,
+            "usage": {
+              "input_tokens": 1252,
+              "cached_input_tokens": 0,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 172,
+              "reasoning_output_tokens": 0
+            },
+            "estimatedUSD": "0.004224",
+            "apiSeconds": 2.8866660999774467
+          },
+          "validation": {
+            "id": "n1-r2-cacheFalse",
+            "attempt": 1,
+            "ok": false,
+            "stages": [],
+            "missing": [
+              "q_4ec9599"
+            ],
+            "extra": [],
+            "reason": "scope",
+            "seconds": 0.001651700004003942,
+            "queueSeconds": 0
+          }
+        },
+        {
+          "api": {
+            "id": "n1-r2-cacheFalse",
+            "attempt": 2,
+            "media": "responses-api",
+            "startedAt": "2026-12-26T05:58:17.918581+00:00",
+            "responseSent": true,
+            "countSeconds": 0.6051358999975491,
+            "preflightInput": 1252,
+            "plannedResponseMaxUSD": "0.01337",
+            "generationSeconds": 2.5723686999990605,
+            "responseId": "resp_0a536dfdeb20ddb6016b2f5779c1a487d0b17e745132084bee",
+            "model": "gpt-6.2-sol",
+            "serviceTier": "default",
+            "status": "completed",
+            "reason": null,
+            "usage": {
+              "input_tokens": 1252,
+              "cached_input_tokens": 0,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 175,
+              "reasoning_output_tokens": 0
+            },
+            "estimatedUSD": "0.004254",
+            "apiSeconds": 3.1836633999773767
+          },
+          "validation": {
+            "id": "n1-r2-cacheFalse",
+            "attempt": 2,
+            "ok": true,
+            "stages": [
+              {
+                "requestedDirect": 1,
+                "missing": [],
+                "overEdited": [],
+                "queueSeconds": 39.91747059999034,
+                "verificationWallSeconds": 0.7147412000049371,
+                "compiled": 1,
+                "approved": 1,
+                "changedMatched": 79,
+                "compileSeconds": 0.3012602999806404,
+                "linkSeconds": 0.0031196999771054834,
+                "isolationSeconds": 0.40622100001201034,
+                "archived": 3,
+                "step": "regression",
+                "regressionMatched": 237,
+                "regressionSeconds": 1.6204895000264514,
+                "policyEdits": 1,
+                "directChanged": 1,
+                "indirectAffected": 1,
+                "stage": "cash-rounding",
+                "ok": true
+              },
+              {
+                "queueSeconds": 43.71389669997734,
+                "verificationWallSeconds": 0.7756515000073705,
+                "compiled": 1,
+                "approved": 1,
+                "changedMatched": 95,
+                "archived": 3,
+                "compileSeconds": 0.2826185000012629,
+                "isolationSeconds": 0.48559499997645617,
+                "regressionMatched": 237,
+                "directChanged": 1,
+                "indirectAffected": 1,
+                "stage": "floor-guard",
+                "ok": true
+              }
+            ],
+            "seconds": 86.20918999999412,
+            "queueSeconds": 83.63136729996768
+          }
+        }
+      ]
+    },
+    {
+      "job": {
+        "id": "n10-r1-cacheFalse",
+        "treatment": "batched-work",
+        "size": 10,
+        "cacheRequested": false
+      },
+      "attempts": [
+        {
+          "api": {
+            "id": "n10-r1-cacheFalse",
+            "attempt": 1,
+            "media": "responses-api",
+            "startedAt": "2026-12-26T05:56:37.538961+00:00",
+            "responseSent": true,
+            "countSeconds": 0.23646270000608638,
+            "preflightInput": 1253,
+            "plannedResponseMaxUSD": "0.0133725",
+            "generationSeconds": 2.576343299995642,
+            "responseId": "resp_0b24794285d9d78b016b2f571508dc87d0bc436a2778ead1d5",
+            "model": "gpt-6.2-sol",
+            "serviceTier": "default",
+            "status": "completed",
+            "reason": null,
+            "usage": {
+              "input_tokens": 1253,
+              "cached_input_tokens": 0,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 175,
+              "reasoning_output_tokens": 0
+            },
+            "estimatedUSD": "0.004256",
+            "apiSeconds": 2.819680899992818
+          },
+          "validation": {
+            "id": "n10-r1-cacheFalse",
+            "attempt": 1,
+            "ok": true,
+            "stages": [
+              {
+                "requestedDirect": 10,
+                "missing": [],
+                "overEdited": [],
+                "queueSeconds": 1.200009137392044e-06,
+                "verificationWallSeconds": 1.6205594000057317,
+                "compiled": 10,
+                "approved": 10,
+                "changedMatched": 790,
+                "compileSeconds": 3.419719800062012,
+                "linkSeconds": 0.09911969999666326,
+                "isolationSeconds": 6.246517599996878,
+                "archived": 30,
+                "step": "regression",
+                "regressionMatched": 237,
+                "regressionSeconds": 1.0429278000083286,
+                "policyEdits": 1,
+                "directChanged": 10,
+                "indirectAffected": 10,
+                "stage": "cash-rounding",
+                "ok": true
+              },
+              {
+                "queueSeconds": 1.4999823179095984e-06,
+                "verificationWallSeconds": 1.6576296999992337,
+                "compiled": 10,
+                "approved": 10,
+                "changedMatched": 950,
+                "archived": 30,
+                "compileSeconds": 3.823377100023208,
+                "isolationSeconds": 6.134193200035952,
+                "regressionMatched": 237,
+                "directChanged": 10,
+                "indirectAffected": 10,
+                "stage": "floor-guard",
+                "ok": true
+              }
+            ],
+            "seconds": 4.000905499997316,
+            "queueSeconds": 2.6999914553016424e-06
+          }
+        }
+      ]
+    },
+    {
+      "job": {
+        "id": "n10-r1-cacheTrue",
+        "treatment": "batched-work",
+        "size": 10,
+        "cacheRequested": true
+      },
+      "attempts": [
+        {
+          "api": {
+            "id": "n10-r1-cacheTrue",
+            "attempt": 1,
+            "media": "responses-api",
+            "startedAt": "2026-12-26T05:56:40.361621+00:00",
+            "responseSent": true,
+            "countSeconds": 0.23769369997899048,
+            "preflightInput": 1253,
+            "plannedResponseMaxUSD": "0.0133725",
+            "generationSeconds": 2.832844999997178,
+            "responseId": "resp_0543087c98e3c0d5016b2f5717de8887d08d43a056b4e45df3",
+            "model": "gpt-6.2-sol",
+            "serviceTier": "default",
+            "status": "completed",
+            "reason": null,
+            "usage": {
+              "input_tokens": 1253,
+              "cached_input_tokens": 0,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 175,
+              "reasoning_output_tokens": 0
+            },
+            "estimatedUSD": "0.004256",
+            "apiSeconds": 3.0755634999950416
+          },
+          "validation": {
+            "id": "n10-r1-cacheTrue",
+            "attempt": 1,
+            "ok": true,
+            "stages": [
+              {
+                "requestedDirect": 10,
+                "missing": [],
+                "overEdited": [],
+                "queueSeconds": 0.9095313999860082,
+                "verificationWallSeconds": 1.70611130000907,
+                "compiled": 10,
+                "approved": 10,
+                "changedMatched": 790,
+                "compileSeconds": 3.7668955999833997,
+                "linkSeconds": 0.08929790000547655,
+                "isolationSeconds": 6.702717100008158,
+                "archived": 30,
+                "step": "regression",
+                "regressionMatched": 237,
+                "regressionSeconds": 1.1725924999918789,
+                "policyEdits": 1,
+                "directChanged": 10,
+                "indirectAffected": 10,
+                "stage": "cash-rounding",
+                "ok": true
+              },
+              {
+                "queueSeconds": 1.2999807950109243e-06,
+                "verificationWallSeconds": 1.7370967000024393,
+                "compiled": 10,
+                "approved": 10,
+                "changedMatched": 950,
+                "archived": 30,
+                "compileSeconds": 3.8114938000799157,
+                "isolationSeconds": 6.456567899993388,
+                "regressionMatched": 237,
+                "directChanged": 10,
+                "indirectAffected": 10,
+                "stage": "floor-guard",
+                "ok": true
+              }
+            ],
+            "seconds": 5.269704599981196,
+            "queueSeconds": 0.9095326999668032
+          }
+        }
+      ]
+    },
+    {
+      "job": {
+        "id": "n10-r2-cacheTrue",
+        "treatment": "batched-work",
+        "size": 10,
+        "cacheRequested": true
+      },
+      "attempts": [
+        {
+          "api": {
+            "id": "n10-r2-cacheTrue",
+            "attempt": 1,
+            "media": "responses-api",
+            "startedAt": "2026-12-26T05:56:43.451152+00:00",
+            "responseSent": true,
+            "countSeconds": 0.2232159999839496,
+            "preflightInput": 1253,
+            "plannedResponseMaxUSD": "0.0133725",
+            "generationSeconds": 3.2211738000041805,
+            "responseId": "resp_0079098ca87dc514016b2f571af27087d0907b7f638460fcce",
+            "model": "gpt-6.2-sol",
+            "serviceTier": "default",
+            "status": "completed",
+            "reason": null,
+            "usage": {
+              "input_tokens": 1253,
+              "cached_input_tokens": 0,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 218,
+              "reasoning_output_tokens": 0
+            },
+            "estimatedUSD": "0.004686",
+            "apiSeconds": 3.464662699989276
+          },
+          "validation": {
+            "id": "n10-r2-cacheTrue",
+            "attempt": 1,
+            "ok": true,
+            "stages": [
+              {
+                "requestedDirect": 10,
+                "missing": [],
+                "overEdited": [],
+                "queueSeconds": 1.7917185999976937,
+                "verificationWallSeconds": 2.00610699999379,
+                "compiled": 10,
+                "approved": 10,
+                "changedMatched": 790,
+                "compileSeconds": 5.283289900020463,
+                "linkSeconds": 0.13423059997148812,
+                "isolationSeconds": 7.459962600056315,
+                "archived": 30,
+                "step": "regression",
+                "regressionMatched": 237,
+                "regressionSeconds": 1.0903304000385106,
+                "policyEdits": 1,
+                "directChanged": 10,
+                "indirectAffected": 10,
+                "stage": "cash-rounding",
+                "ok": true
+              },
+              {
+                "queueSeconds": 1.0999792721122503e-06,
+                "verificationWallSeconds": 1.8081406000128482,
+                "compiled": 10,
+                "approved": 10,
+                "changedMatched": 950,
+                "archived": 30,
+                "compileSeconds": 4.086319099966204,
+                "isolationSeconds": 6.792374500015285,
+                "regressionMatched": 237,
+                "directChanged": 10,
+                "indirectAffected": 10,
+                "stage": "floor-guard",
+                "ok": true
+              }
+            ],
+            "seconds": 6.37413809998543,
+            "queueSeconds": 1.7917196999769658
+          }
+        }
+      ]
+    },
+    {
+      "job": {
+        "id": "n10-r2-cacheFalse",
+        "treatment": "batched-work",
+        "size": 10,
+        "cacheRequested": false
+      },
+      "attempts": [
+        {
+          "api": {
+            "id": "n10-r2-cacheFalse",
+            "attempt": 1,
+            "media": "responses-api",
+            "startedAt": "2026-12-26T05:56:46.924652+00:00",
+            "responseSent": true,
+            "countSeconds": 0.24848800001200289,
+            "preflightInput": 1253,
+            "plannedResponseMaxUSD": "0.0133725",
+            "generationSeconds": 2.5449259000015445,
+            "responseId": "resp_09f41bfea97a0ffe016b2f571e672887d0a591223478535422",
+            "model": "gpt-6.2-sol",
+            "serviceTier": "default",
+            "status": "completed",
+            "reason": null,
+            "usage": {
+              "input_tokens": 1253,
+              "cached_input_tokens": 0,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 172,
+              "reasoning_output_tokens": 0
+            },
+            "estimatedUSD": "0.004226",
+            "apiSeconds": 2.8043073999870103
+          },
+          "validation": {
+            "id": "n10-r2-cacheFalse",
+            "attempt": 1,
+            "ok": false,
+            "stages": [],
+            "missing": [
+              "q_108c995",
+              "q_28dae7c",
+              "q_41cfc0d",
+              "q_670671c",
+              "q_7688b6e",
+              "q_81b8a03",
+              "q_8527a89",
+              "q_96061e9",
+              "q_9bdb2af",
+              "q_d029fa3"
+            ],
+            "extra": [],
+            "reason": "scope",
+            "seconds": 0.0018312000029254705,
+            "queueSeconds": 0
+          }
+        },
+        {
+          "api": {
+            "id": "n10-r2-cacheFalse",
+            "attempt": 2,
+            "media": "responses-api",
+            "startedAt": "2026-12-26T05:59:47.321563+00:00",
+            "responseSent": true,
+            "countSeconds": 0.5846376999979839,
+            "preflightInput": 1253,
+            "plannedResponseMaxUSD": "0.0133725",
+            "generationSeconds": 2.711104799993336,
+            "responseId": "resp_07843733b97b8af0016b2f57d3276487d080a2bcf9698b8010",
+            "model": "gpt-6.2-sol",
+            "serviceTier": "default",
+            "status": "completed",
+            "reason": null,
+            "usage": {
+              "input_tokens": 1253,
+              "cached_input_tokens": 0,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 172,
+              "reasoning_output_tokens": 0
+            },
+            "estimatedUSD": "0.004226",
+            "apiSeconds": 3.3015153000014834
+          },
+          "validation": {
+            "id": "n10-r2-cacheFalse",
+            "attempt": 2,
+            "ok": false,
+            "stages": [],
+            "missing": [
+              "q_108c995",
+              "q_28dae7c",
+              "q_41cfc0d",
+              "q_670671c",
+              "q_7688b6e",
+              "q_81b8a03",
+              "q_8527a89",
+              "q_96061e9",
+              "q_9bdb2af",
+              "q_d029fa3"
+            ],
+            "extra": [],
+            "reason": "scope",
+            "seconds": 0.00394549997872673,
+            "queueSeconds": 0
+          }
+        }
+      ]
+    },
+    {
+      "job": {
+        "id": "n100-r1-cacheFalse",
+        "treatment": "batched-work",
+        "size": 100,
+        "cacheRequested": false
+      },
+      "attempts": [
+        {
+          "api": {
+            "id": "n100-r1-cacheFalse",
+            "attempt": 1,
+            "media": "responses-api",
+            "startedAt": "2026-12-26T05:56:49.735414+00:00",
+            "responseSent": true,
+            "countSeconds": 0.21257939998758957,
+            "preflightInput": 1254,
+            "plannedResponseMaxUSD": "0.013375",
+            "generationSeconds": 2.8686952000134625,
+            "responseId": "resp_0dee7abd461034d9016b2f5721385887d0a7826f79f83d9ba7",
+            "model": "gpt-6.2-sol",
+            "serviceTier": "default",
+            "status": "completed",
+            "reason": null,
+            "usage": {
+              "input_tokens": 1254,
+              "cached_input_tokens": 0,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 186,
+              "reasoning_output_tokens": 0
+            },
+            "estimatedUSD": "0.004368",
+            "apiSeconds": 3.089789399993606
+          },
+          "validation": {
+            "id": "n100-r1-cacheFalse",
+            "attempt": 1,
+            "ok": true,
+            "stages": [
+              {
+                "requestedDirect": 100,
+                "missing": [],
+                "overEdited": [],
+                "queueSeconds": 0.4648589999997057,
+                "verificationWallSeconds": 19.13828069998999,
+                "compiled": 100,
+                "approved": 100,
+                "changedMatched": 7900,
+                "compileSeconds": 53.58826790025341,
+                "linkSeconds": 0.6343521001108456,
+                "isolationSeconds": 95.14974019996589,
+                "archived": 300,
+                "step": "regression",
+                "regressionMatched": 237,
+                "regressionSeconds": 1.3496218000364024,
+                "policyEdits": 1,
+                "directChanged": 100,
+                "indirectAffected": 100,
+                "stage": "cash-rounding",
+                "ok": true
+              },
+              {
+                "queueSeconds": 21.56593270000303,
+                "verificationWallSeconds": 19.1607922000112,
+                "compiled": 100,
+                "approved": 100,
+                "changedMatched": 9500,
+                "archived": 300,
+                "compileSeconds": 56.33040320011787,
+                "isolationSeconds": 93.25207700015744,
+                "regressionMatched": 237,
+                "directChanged": 100,
+                "indirectAffected": 100,
+                "stage": "floor-guard",
+                "ok": true
+              }
+            ],
+            "seconds": 61.31013959998381,
+            "queueSeconds": 22.030791700002737
+          }
+        }
+      ]
+    },
+    {
+      "job": {
+        "id": "n100-r1-cacheTrue",
+        "treatment": "batched-work",
+        "size": 100,
+        "cacheRequested": true
+      },
+      "attempts": [
+        {
+          "api": {
+            "id": "n100-r1-cacheTrue",
+            "attempt": 1,
+            "media": "responses-api",
+            "startedAt": "2026-12-26T05:56:52.831411+00:00",
+            "responseSent": true,
+            "countSeconds": 0.36493239999981597,
+            "preflightInput": 1254,
+            "plannedResponseMaxUSD": "0.013375",
+            "generationSeconds": 2.7092472999938764,
+            "responseId": "resp_0c7c14d392ca5733016b2f57246cc487d086d8ada16a3fdbc5",
+            "model": "gpt-6.2-sol",
+            "serviceTier": "default",
+            "status": "completed",
+            "reason": null,
+            "usage": {
+              "input_tokens": 1254,
+              "cached_input_tokens": 0,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 175,
+              "reasoning_output_tokens": 0
+            },
+            "estimatedUSD": "0.004258",
+            "apiSeconds": 3.081563299987465
+          },
+          "validation": {
+            "id": "n100-r1-cacheTrue",
+            "attempt": 1,
+            "ok": true,
+            "stages": [
+              {
+                "requestedDirect": 100,
+                "missing": [],
+                "overEdited": [],
+                "queueSeconds": 16.989850000012666,
+                "verificationWallSeconds": 19.996142100018915,
+                "compiled": 100,
+                "approved": 100,
+                "changedMatched": 7900,
+                "compileSeconds": 55.72805719994358,
+                "linkSeconds": 0.633751499990467,
+                "isolationSeconds": 99.99859169998672,
+                "archived": 300,
+                "step": "regression",
+                "regressionMatched": 237,
+                "regressionSeconds": 1.1855959999957122,
+                "policyEdits": 1,
+                "directChanged": 100,
+                "indirectAffected": 100,
+                "stage": "cash-rounding",
+                "ok": true
+              },
+              {
+                "queueSeconds": 20.80528860000777,
+                "verificationWallSeconds": 22.26167800000985,
+                "compiled": 100,
+                "approved": 100,
+                "changedMatched": 9500,
+                "archived": 300,
+                "compileSeconds": 62.186124300031224,
+                "isolationSeconds": 111.92190879990812,
+                "regressionMatched": 237,
+                "directChanged": 100,
+                "indirectAffected": 100,
+                "stage": "floor-guard",
+                "ok": true
+              }
+            ],
+            "seconds": 80.89514740000595,
+            "queueSeconds": 37.79513860002044
+          }
+        }
+      ]
+    },
+    {
+      "job": {
+        "id": "n100-r2-cacheTrue",
+        "treatment": "batched-work",
+        "size": 100,
+        "cacheRequested": true
+      },
+      "attempts": [
+        {
+          "api": {
+            "id": "n100-r2-cacheTrue",
+            "attempt": 1,
+            "media": "responses-api",
+            "startedAt": "2026-12-26T05:56:55.916865+00:00",
+            "responseSent": true,
+            "countSeconds": 0.2529101000109222,
+            "preflightInput": 1254,
+            "plannedResponseMaxUSD": "0.013375",
+            "generationSeconds": 2.439434700005222,
+            "responseId": "resp_0105893eb5e6d523016b2f57276d0487d0bf486a67e72dcb85",
+            "model": "gpt-6.2-sol",
+            "serviceTier": "default",
+            "status": "completed",
+            "reason": null,
+            "usage": {
+              "input_tokens": 1254,
+              "cached_input_tokens": 0,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 142,
+              "reasoning_output_tokens": 0
+            },
+            "estimatedUSD": "0.003928",
+            "apiSeconds": 2.7018230999819934
+          },
+          "validation": {
+            "id": "n100-r2-cacheTrue",
+            "attempt": 1,
+            "ok": true,
+            "stages": [
+              {
+                "requestedDirect": 100,
+                "missing": [],
+                "overEdited": [],
+                "queueSeconds": 23.755604899983155,
+                "verificationWallSeconds": 20.031606200005626,
+                "compiled": 100,
+                "approved": 100,
+                "changedMatched": 7900,
+                "compileSeconds": 55.31117210004595,
+                "linkSeconds": 0.7531295999942813,
+                "isolationSeconds": 101.02244460006477,
+                "archived": 300,
+                "step": "regression",
+                "regressionMatched": 237,
+                "regressionSeconds": 1.8505238999787252,
+                "policyEdits": 1,
+                "directChanged": 100,
+                "indirectAffected": 100,
+                "stage": "cash-rounding",
+                "ok": true
+              },
+              {
+                "queueSeconds": 23.71152750001056,
+                "verificationWallSeconds": 21.128198500024155,
+                "compiled": 100,
+                "approved": 100,
+                "changedMatched": 9500,
+                "archived": 300,
+                "compileSeconds": 55.16117889992893,
+                "isolationSeconds": 109.78874050002196,
+                "regressionMatched": 237,
+                "directChanged": 100,
+                "indirectAffected": 100,
+                "stage": "floor-guard",
+                "ok": true
+              }
+            ],
+            "seconds": 89.99450599998818,
+            "queueSeconds": 47.467132399993716
+          }
+        }
+      ]
+    },
+    {
+      "job": {
+        "id": "n100-r2-cacheFalse",
+        "treatment": "batched-work",
+        "size": 100,
+        "cacheRequested": false
+      },
+      "attempts": [
+        {
+          "api": {
+            "id": "n100-r2-cacheFalse",
+            "attempt": 1,
+            "media": "responses-api",
+            "startedAt": "2026-12-26T05:56:58.621398+00:00",
+            "responseSent": true,
+            "countSeconds": 0.23499019999871962,
+            "preflightInput": 1254,
+            "plannedResponseMaxUSD": "0.013375",
+            "generationSeconds": 2.746317100012675,
+            "responseId": "resp_086d9d6e1e92921b016b2f572a152c87d087b998bfd9e22506",
+            "model": "gpt-6.2-sol",
+            "serviceTier": "default",
+            "status": "completed",
+            "reason": null,
+            "usage": {
+              "input_tokens": 1254,
+              "cached_input_tokens": 0,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 175,
+              "reasoning_output_tokens": 0
+            },
+            "estimatedUSD": "0.004258",
+            "apiSeconds": 2.985478700022213
+          },
+          "validation": {
+            "id": "n100-r2-cacheFalse",
+            "attempt": 1,
+            "ok": true,
+            "stages": [
+              {
+                "requestedDirect": 100,
+                "missing": [],
+                "overEdited": [],
+                "queueSeconds": 21.781100599997444,
+                "verificationWallSeconds": 21.76810660000774,
+                "compiled": 100,
+                "approved": 100,
+                "changedMatched": 7900,
+                "compileSeconds": 61.167295399995055,
+                "linkSeconds": 0.6854066000960302,
+                "isolationSeconds": 108.42635279992828,
+                "archived": 300,
+                "step": "regression",
+                "regressionMatched": 237,
+                "regressionSeconds": 1.8781685999711044,
+                "policyEdits": 1,
+                "directChanged": 100,
+                "indirectAffected": 100,
+                "stage": "cash-rounding",
+                "ok": true
+              },
+              {
+                "queueSeconds": 23.103483299986692,
+                "verificationWallSeconds": 21.354964400001336,
+                "compiled": 100,
+                "approved": 100,
+                "changedMatched": 9500,
+                "archived": 300,
+                "compileSeconds": 60.56975660007447,
+                "isolationSeconds": 105.67045519995736,
+                "regressionMatched": 237,
+                "directChanged": 100,
+                "indirectAffected": 100,
+                "stage": "floor-guard",
+                "ok": true
+              }
+            ],
+            "seconds": 89.21015310002258,
+            "queueSeconds": 44.884583899984136
+          }
+        }
+      ]
+    }
+  ],
+  "halt": null,
+  "countRequests": 21,
+  "responseRequests": 21,
+  "observedEstimateUSD": "0.066220",
+  "reservedUSD": "1.05504",
+  "seconds": 216.46921770001063
+}

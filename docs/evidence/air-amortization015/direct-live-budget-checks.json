@@ -1,0 +1,10 @@
+{
+  "offlineOnly": true,
+  "approvedUSD": "15",
+  "reservedCohortUSD": "1.50720",
+  "checks": {
+    "inputCapBeforeResponse": true,
+    "workRetryCap": true,
+    "duplicateRequest": true
+  }
+}
