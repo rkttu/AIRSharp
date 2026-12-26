@@ -1,0 +1,611 @@
+{
+  "before": {
+    "assigned": 12,
+    "executed": 12,
+    "first": 9,
+    "passed": 11,
+    "requests": 15,
+    "retries": 3,
+    "missingUsage": 0,
+    "tokens": {
+      "input_tokens": 18793,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 2678,
+      "reasoning_output_tokens": 0
+    },
+    "reportedResponseIds": 15,
+    "responseServiceTiers": [
+      "default"
+    ],
+    "estimateObservedTotalUSD": "0.064366",
+    "estimatesPerAcceptedUSD": {
+      "observed": 0.005851454545454546,
+      "cold": 0.005851454545454546,
+      "uniform90": 0.002929997272727273
+    },
+    "tokensPerAccepted": 1951.909090909091,
+    "seconds": {
+      "api": 4.190143363627033,
+      "active": 22.02616206363415,
+      "withVerificationQueue": 50.252922254532514,
+      "generationSample": {
+        "n": 15,
+        "mean": 2.773806026671082,
+        "sampleSD": 0.22021420115968487,
+        "min": 2.439434700005222,
+        "max": 3.2211738000041805
+      },
+      "countedInput": {
+        "n": 15,
+        "mean": 1252.8666666666666,
+        "sampleSD": 0.8338093878327919,
+        "min": 1252,
+        "max": 1254
+      }
+    },
+    "failureReasons": {
+      "scope": 4
+    },
+    "omittedScope": 22,
+    "extraScope": 0
+  },
+  "main": {
+    "assigned": 12,
+    "executed": 12,
+    "first": 12,
+    "passed": 12,
+    "requests": 12,
+    "retries": 0,
+    "missingUsage": 0,
+    "tokens": {
+      "input_tokens": 16428,
+      "cached_input_tokens": 5140,
+      "cache_write_input_tokens": 1028,
+      "output_tokens": 2232,
+      "reasoning_output_tokens": 0
+    },
+    "reportedResponseIds": 12,
+    "responseServiceTiers": [
+      "default"
+    ],
+    "estimateObservedTotalUSD": "0.0459240",
+    "estimatesPerAcceptedUSD": {
+      "observed": 0.003827,
+      "cold": 0.0045980000000000005,
+      "uniform90": 0.00225701
+    },
+    "tokensPerAccepted": 1555.0,
+    "seconds": {
+      "api": 3.312872733329035,
+      "active": 20.203865016660227,
+      "withVerificationQueue": 33.01108311665545,
+      "generationSample": {
+        "n": 12,
+        "mean": 2.976316816668259,
+        "sampleSD": 0.33109486325566206,
+        "min": 2.622199900011765,
+        "max": 3.4307697000040207
+      },
+      "countedInput": {
+        "n": 12,
+        "mean": 1369,
+        "sampleSD": 0.8528028654224418,
+        "min": 1368,
+        "max": 1370
+      }
+    },
+    "failureReasons": {},
+    "omittedScope": 0,
+    "extraScope": 0
+  },
+  "bySize": {
+    "1": {
+      "old": {
+        "assigned": 4,
+        "executed": 4,
+        "first": 2,
+        "passed": 4,
+        "requests": 6,
+        "retries": 2,
+        "missingUsage": 0,
+        "tokens": {
+          "input_tokens": 7512,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 1088,
+          "reasoning_output_tokens": 0
+        },
+        "reportedResponseIds": 6,
+        "responseServiceTiers": [
+          "default"
+        ],
+        "estimateObservedTotalUSD": "0.025904",
+        "estimatesPerAcceptedUSD": {
+          "observed": 0.006476,
+          "cold": 0.006476,
+          "uniform90": 0.0032646199999999998
+        },
+        "tokensPerAccepted": 2150.0,
+        "seconds": {
+          "api": 4.691798174986616,
+          "active": 8.195457275003719,
+          "withVerificationQueue": 47.09932237499015,
+          "generationSample": {
+            "n": 6,
+            "mean": 2.8261672166748517,
+            "sampleSD": 0.2180851837990545,
+            "min": 2.5723686999990605,
+            "max": 3.177292900014436
+          },
+          "countedInput": {
+            "n": 6,
+            "mean": 1252,
+            "sampleSD": 0.0,
+            "min": 1252,
+            "max": 1252
+          }
+        },
+        "failureReasons": {
+          "scope": 2
+        },
+        "omittedScope": 2,
+        "extraScope": 0
+      },
+      "new": {
+        "assigned": 4,
+        "executed": 4,
+        "first": 4,
+        "passed": 4,
+        "requests": 4,
+        "retries": 0,
+        "missingUsage": 0,
+        "tokens": {
+          "input_tokens": 5472,
+          "cached_input_tokens": 1028,
+          "cache_write_input_tokens": 1028,
+          "output_tokens": 744,
+          "reasoning_output_tokens": 0
+        },
+        "reportedResponseIds": 4,
+        "responseServiceTiers": [
+          "default"
+        ],
+        "estimateObservedTotalUSD": "0.0169448",
+        "estimatesPerAcceptedUSD": {
+          "observed": 0.0042362,
+          "cold": 0.004596,
+          "uniform90": 0.00225672
+        },
+        "tokensPerAccepted": 1554.0,
+        "seconds": {
+          "api": 3.570083449994854,
+          "active": 6.951665949985909,
+          "withVerificationQueue": 9.320900974991673,
+          "generationSample": {
+            "n": 4,
+            "mean": 3.0613961999988533,
+            "sampleSD": 0.4132132780666982,
+            "min": 2.622199900011765,
+            "max": 3.4262160999933258
+          },
+          "countedInput": {
+            "n": 4,
+            "mean": 1368,
+            "sampleSD": 0.0,
+            "min": 1368,
+            "max": 1368
+          }
+        },
+        "failureReasons": {},
+        "omittedScope": 0,
+        "extraScope": 0
+      }
+    },
+    "10": {
+      "old": {
+        "assigned": 4,
+        "executed": 4,
+        "first": 3,
+        "passed": 3,
+        "requests": 5,
+        "retries": 1,
+        "missingUsage": 0,
+        "tokens": {
+          "input_tokens": 6265,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 912,
+          "reasoning_output_tokens": 0
+        },
+        "reportedResponseIds": 5,
+        "responseServiceTiers": [
+          "default"
+        ],
+        "estimateObservedTotalUSD": "0.021650",
+        "estimatesPerAcceptedUSD": {
+          "observed": 0.007216666666666666,
+          "cold": 0.007216666666666666,
+          "uniform90": 0.0036456166666666667
+        },
+        "tokensPerAccepted": 2392.3333333333335,
+        "seconds": {
+          "api": 5.1552432666552095,
+          "active": 9.471666533325333,
+          "withVerificationQueue": 10.372084899970409,
+          "generationSample": {
+            "n": 5,
+            "mean": 2.7772785599983765,
+            "sampleSD": 0.2733460797172356,
+            "min": 2.5449259000015445,
+            "max": 3.2211738000041805
+          },
+          "countedInput": {
+            "n": 5,
+            "mean": 1253,
+            "sampleSD": 0.0,
+            "min": 1253,
+            "max": 1253
+          }
+        },
+        "failureReasons": {
+          "scope": 2
+        },
+        "omittedScope": 20,
+        "extraScope": 0
+      },
+      "new": {
+        "assigned": 4,
+        "executed": 4,
+        "first": 4,
+        "passed": 4,
+        "requests": 4,
+        "retries": 0,
+        "missingUsage": 0,
+        "tokens": {
+          "input_tokens": 5476,
+          "cached_input_tokens": 2056,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 744,
+          "reasoning_output_tokens": 0
+        },
+        "reportedResponseIds": 4,
+        "responseServiceTiers": [
+          "default"
+        ],
+        "estimateObservedTotalUSD": "0.0144856",
+        "estimatesPerAcceptedUSD": {
+          "observed": 0.0036214,
+          "cold": 0.004598,
+          "uniform90": 0.0022570100000000003
+        },
+        "tokensPerAccepted": 1555.0,
+        "seconds": {
+          "api": 3.2212275249912636,
+          "active": 7.456521249994694,
+          "withVerificationQueue": 14.701502074989548,
+          "generationSample": {
+            "n": 4,
+            "mean": 2.9780043750070035,
+            "sampleSD": 0.28330393225849126,
+            "min": 2.6869500000029802,
+            "max": 3.2474992999923415
+          },
+          "countedInput": {
+            "n": 4,
+            "mean": 1369,
+            "sampleSD": 0.0,
+            "min": 1369,
+            "max": 1369
+          }
+        },
+        "failureReasons": {},
+        "omittedScope": 0,
+        "extraScope": 0
+      }
+    },
+    "100": {
+      "old": {
+        "assigned": 4,
+        "executed": 4,
+        "first": 4,
+        "passed": 4,
+        "requests": 4,
+        "retries": 0,
+        "missingUsage": 0,
+        "tokens": {
+          "input_tokens": 5016,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 678,
+          "reasoning_output_tokens": 0
+        },
+        "reportedResponseIds": 4,
+        "responseServiceTiers": [
+          "default"
+        ],
+        "estimateObservedTotalUSD": "0.016812",
+        "estimatesPerAcceptedUSD": {
+          "observed": 0.004203,
+          "cold": 0.004203,
+          "uniform90": 0.00205866
+        },
+        "tokensPerAccepted": 1423.5,
+        "seconds": {
+          "api": 2.9646636249963194,
+          "active": 45.272738499996194,
+          "withVerificationQueue": 83.31715014999645,
+          "generationSample": {
+            "n": 4,
+            "mean": 2.690923575006309,
+            "sampleSD": 0.18097293206171947,
+            "min": 2.439434700005222,
+            "max": 2.8686952000134625
+          },
+          "countedInput": {
+            "n": 4,
+            "mean": 1254,
+            "sampleSD": 0.0,
+            "min": 1254,
+            "max": 1254
+          }
+        },
+        "failureReasons": {},
+        "omittedScope": 0,
+        "extraScope": 0
+      },
+      "new": {
+        "assigned": 4,
+        "executed": 4,
+        "first": 4,
+        "passed": 4,
+        "requests": 4,
+        "retries": 0,
+        "missingUsage": 0,
+        "tokens": {
+          "input_tokens": 5480,
+          "cached_input_tokens": 2056,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 744,
+          "reasoning_output_tokens": 0
+        },
+        "reportedResponseIds": 4,
+        "responseServiceTiers": [
+          "default"
+        ],
+        "estimateObservedTotalUSD": "0.0144936",
+        "estimatesPerAcceptedUSD": {
+          "observed": 0.0036234,
+          "cold": 0.0046,
+          "uniform90": 0.0022573000000000003
+        },
+        "tokensPerAccepted": 1556.0,
+        "seconds": {
+          "api": 3.1473072250009864,
+          "active": 46.203407850000076,
+          "withVerificationQueue": 75.01084629998513,
+          "generationSample": {
+            "n": 4,
+            "mean": 2.88954987499892,
+            "sampleSD": 0.3622906262726308,
+            "min": 2.6651857999968342,
+            "max": 3.4307697000040207
+          },
+          "countedInput": {
+            "n": 4,
+            "mean": 1370,
+            "sampleSD": 0.0,
+            "min": 1370,
+            "max": 1370
+          }
+        },
+        "failureReasons": {},
+        "omittedScope": 0,
+        "extraScope": 0
+      }
+    }
+  },
+  "probes": {
+    "probe-old": {
+      "assigned": 2,
+      "executed": 2,
+      "first": 2,
+      "passed": 2,
+      "requests": 2,
+      "retries": 0,
+      "missingUsage": 0,
+      "tokens": {
+        "input_tokens": 2506,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 393,
+        "reasoning_output_tokens": 0
+      },
+      "reportedResponseIds": 2,
+      "responseServiceTiers": [
+        "default"
+      ],
+      "estimateObservedTotalUSD": "0.008942",
+      "estimatesPerAcceptedUSD": {
+        "observed": 0.004471,
+        "cold": 0.004471,
+        "uniform90": 0.0023283699999999997
+      },
+      "tokensPerAccepted": 1449.5,
+      "seconds": {
+        "api": 3.150723699989612,
+        "active": 8.07737884997914,
+        "withVerificationQueue": 31.312918549985625,
+        "generationSample": {
+          "n": 2,
+          "mean": 2.90174105000915,
+          "sampleSD": 0.20012302776367438,
+          "min": 2.760232700005872,
+          "max": 3.043249400012428
+        },
+        "countedInput": {
+          "n": 2,
+          "mean": 1253,
+          "sampleSD": 0.0,
+          "min": 1253,
+          "max": 1253
+        }
+      },
+      "failureReasons": {},
+      "omittedScope": 0,
+      "extraScope": 0
+    },
+    "probe-fixed": {
+      "assigned": 2,
+      "executed": 2,
+      "first": 2,
+      "passed": 2,
+      "requests": 2,
+      "retries": 0,
+      "missingUsage": 0,
+      "tokens": {
+        "input_tokens": 2738,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 394,
+        "reasoning_output_tokens": 0
+      },
+      "reportedResponseIds": 2,
+      "responseServiceTiers": [
+        "default"
+      ],
+      "estimateObservedTotalUSD": "0.009416",
+      "estimatesPerAcceptedUSD": {
+        "observed": 0.004708,
+        "cold": 0.004708,
+        "uniform90": 0.00236701
+      },
+      "tokensPerAccepted": 1566.0,
+      "seconds": {
+        "api": 3.165951649993076,
+        "active": 7.734652749961242,
+        "withVerificationQueue": 12.63891289998719,
+        "generationSample": {
+          "n": 2,
+          "mean": 2.922115349996602,
+          "sampleSD": 0.21742607212452136,
+          "min": 2.7683718999905977,
+          "max": 3.0758588000026066
+        },
+        "countedInput": {
+          "n": 2,
+          "mean": 1369,
+          "sampleSD": 0.0,
+          "min": 1369,
+          "max": 1369
+        }
+      },
+      "failureReasons": {},
+      "omittedScope": 0,
+      "extraScope": 0
+    },
+    "probe-variant": {
+      "assigned": 2,
+      "executed": 2,
+      "first": 2,
+      "passed": 2,
+      "requests": 2,
+      "retries": 0,
+      "missingUsage": 0,
+      "tokens": {
+        "input_tokens": 2718,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 350,
+        "reasoning_output_tokens": 0
+      },
+      "reportedResponseIds": 2,
+      "responseServiceTiers": [
+        "default"
+      ],
+      "estimateObservedTotalUSD": "0.008936",
+      "estimatesPerAcceptedUSD": {
+        "observed": 0.004468,
+        "cold": 0.004468,
+        "uniform90": 0.0021441100000000003
+      },
+      "tokensPerAccepted": 1534.0,
+      "seconds": {
+        "api": 2.872128999995766,
+        "active": 8.025301499990746,
+        "withVerificationQueue": 12.867448299992247,
+        "generationSample": {
+          "n": 2,
+          "mean": 2.6180053499992937,
+          "sampleSD": 0.09178931914143523,
+          "min": 2.5531004999938887,
+          "max": 2.6829102000046987
+        },
+        "countedInput": {
+          "n": 2,
+          "mean": 1359,
+          "sampleSD": 7.0710678118654755,
+          "min": 1354,
+          "max": 1364
+        }
+      },
+      "failureReasons": {},
+      "omittedScope": 0,
+      "extraScope": 0
+    }
+  },
+  "all": {
+    "assigned": 18,
+    "executed": 18,
+    "first": 18,
+    "passed": 18,
+    "requests": 18,
+    "retries": 0,
+    "missingUsage": 0,
+    "tokens": {
+      "input_tokens": 24390,
+      "cached_input_tokens": 5140,
+      "cache_write_input_tokens": 1028,
+      "output_tokens": 3369,
+      "reasoning_output_tokens": 0
+    },
+    "reportedResponseIds": 18,
+    "responseServiceTiers": [
+      "default"
+    ],
+    "estimateObservedTotalUSD": "0.0732180",
+    "estimatesPerAcceptedUSD": {
+      "observed": 0.004067666666666667,
+      "cold": 0.004581666666666667,
+      "uniform90": 0.0022646166666666664
+    },
+    "tokensPerAccepted": 1542.1666666666667,
+    "seconds": {
+      "api": 3.2295600833280735,
+      "active": 16.117835911099164,
+      "withVerificationQueue": 28.320642049988642,
+      "generationSample": {
+        "n": 18,
+        "mean": 2.9221958500016223,
+        "sampleSD": 0.2992795245674932,
+        "min": 2.5531004999938887,
+        "max": 3.4307697000040207
+      },
+      "countedInput": {
+        "n": 18,
+        "mean": 1355,
+        "sampleSD": 37.29216918272442,
+        "min": 1253,
+        "max": 1370
+      }
+    },
+    "failureReasons": {},
+    "omittedScope": 0,
+    "extraScope": 0
+  },
+  "responseRequests": 18,
+  "counterRequests": 18,
+  "wallSeconds": 236.5581000999955,
+  "cumulativeEstimateUSD": "0.1394380",
+  "combinedCeilingUSD": "2.56224"
+}

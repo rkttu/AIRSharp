@@ -1,0 +1,59 @@
+{
+  "startedAt": "2026-12-26T06:16:47.235767+00:00",
+  "source": "https://developers.openai.com/api/docs/models/gpt-6.2-sol",
+  "ratesUSDPerMillion": {
+    "input": "2.00",
+    "read": "0.10",
+    "write30m": "2.50",
+    "output": "10.00"
+  },
+  "approvedUSD": "15",
+  "previousEstimateUSD": "0.066220",
+  "previousReservedUSD": "1.05504",
+  "newReserveUSD": "1.50720",
+  "combinedCeilingUSD": "2.56224",
+  "preregistrationSha256": "527fc0fd2f98e8b1c829d7b2dd69a8ec95101c203d929e964daed320d9e20802",
+  "historicalPlanSha256": "060b3d2f1753daf8856f051b5cb709051f7f6011cdc419339de40eec88b5e1e6",
+  "replay": {
+    "request": "n10-r2-cacheFalse",
+    "policy": "cedar",
+    "evidence": [
+      {
+        "attempt": 1,
+        "sha256": "b61d4082f8003a3c718ac8a09bb4c8571a0e3158e85c8f0868e47ea2524101f6",
+        "gate": "scope",
+        "missing": [
+          "q_108c995",
+          "q_28dae7c",
+          "q_41cfc0d",
+          "q_670671c",
+          "q_7688b6e",
+          "q_81b8a03",
+          "q_8527a89",
+          "q_96061e9",
+          "q_9bdb2af",
+          "q_d029fa3"
+        ],
+        "extra": []
+      },
+      {
+        "attempt": 2,
+        "sha256": "b61d4082f8003a3c718ac8a09bb4c8571a0e3158e85c8f0868e47ea2524101f6",
+        "gate": "scope",
+        "missing": [
+          "q_108c995",
+          "q_28dae7c",
+          "q_41cfc0d",
+          "q_670671c",
+          "q_7688b6e",
+          "q_81b8a03",
+          "q_8527a89",
+          "q_96061e9",
+          "q_9bdb2af",
+          "q_d029fa3"
+        ],
+        "extra": []
+      }
+    ]
+  }
+}
