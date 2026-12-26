@@ -1,0 +1,446 @@
+{
+  "batchReplaySourceSHA256": "fbefb633e7273e25de2e85535cc483f99bfd39ba70c1677d8a6837829beae231",
+  "batchReplay": [
+    {
+      "id": "inventory-1-n100-r1",
+      "arm": "api",
+      "attempt": "api/inventory/r1/trials/inventory-1-n100-r1/attempt-1",
+      "shard": "inventory/n100/s0",
+      "stage": 2,
+      "start": 90,
+      "sha256": "bbd373017d9b7b671731ef56bbe0a790ba82feb4f6ce34eb66f86a5120288581",
+      "originalExit": 1,
+      "ok": true,
+      "replayExit": 0,
+      "matched": 30,
+      "cases": 30
+    },
+    {
+      "id": "inventory-1-n100-r1",
+      "arm": "api",
+      "attempt": "api/inventory/r1/trials/inventory-1-n100-r1/attempt-2",
+      "shard": "inventory/n100/s0",
+      "stage": 1,
+      "start": 90,
+      "sha256": "aad8df27efe8580494c722eeb6d30af60f445787dbbdf6808530a29c72ea3772",
+      "originalExit": 1,
+      "ok": true,
+      "replayExit": 0,
+      "matched": 30,
+      "cases": 30
+    },
+    {
+      "id": "sla-2-n1-r1",
+      "arm": "api",
+      "attempt": "api/sla/r1/trials/sla-2-n1-r1/attempt-1",
+      "shard": "sla/n1/s0",
+      "stage": 1,
+      "start": 0,
+      "sha256": "8119e90ff2a53def0c71adedec8db30e5096c9057d4b6c582ad55748feaa5e91",
+      "originalExit": 1,
+      "ok": true,
+      "replayExit": 0,
+      "matched": 90,
+      "cases": 90
+    },
+    {
+      "id": "sla-2-n1-r1",
+      "arm": "api",
+      "attempt": "api/sla/r1/trials/sla-2-n1-r1/attempt-2",
+      "shard": "sla/n1/s0",
+      "stage": 2,
+      "start": 90,
+      "sha256": "b062180e9980063746af9acabb5cbcbad54e6a1a18545851585bccbc9b555250",
+      "originalExit": 1,
+      "ok": true,
+      "replayExit": 0,
+      "matched": 41,
+      "cases": 41
+    },
+    {
+      "id": "sla-2-n100-r1",
+      "arm": "api",
+      "attempt": "api/sla/r1/trials/sla-2-n100-r1/attempt-1",
+      "shard": "sla/n100/s0",
+      "stage": 1,
+      "start": 90,
+      "sha256": "ac0eb7ea53f3f039ca5e3695ccbd13ede2e1dfb2ece61e366ae653fb950047ed",
+      "originalExit": 1,
+      "ok": true,
+      "replayExit": 0,
+      "matched": 90,
+      "cases": 90
+    },
+    {
+      "id": "sla-2-n100-r1",
+      "arm": "api",
+      "attempt": "api/sla/r1/trials/sla-2-n100-r1/attempt-1",
+      "shard": "sla/n100/s0",
+      "stage": 1,
+      "start": 180,
+      "sha256": "ac0eb7ea53f3f039ca5e3695ccbd13ede2e1dfb2ece61e366ae653fb950047ed",
+      "originalExit": 1,
+      "ok": true,
+      "replayExit": 0,
+      "matched": 20,
+      "cases": 20
+    },
+    {
+      "id": "sla-2-n100-r1",
+      "arm": "api",
+      "attempt": "api/sla/r1/trials/sla-2-n100-r1/attempt-2",
+      "shard": "sla/n100/s2",
+      "stage": 2,
+      "start": 0,
+      "sha256": "ed1076ac7cdba692ff07151062ea667460792a167421d226de3d24564aaa3475",
+      "originalExit": 1,
+      "ok": true,
+      "replayExit": 0,
+      "matched": 76,
+      "cases": 76
+    },
+    {
+      "id": "approval-2-n100-r1",
+      "arm": "codex",
+      "attempt": "codex/approval-2-n100-r1/attempt-1",
+      "shard": "approval/n100/s4",
+      "stage": 1,
+      "start": 0,
+      "sha256": "802ed3f2adb597f0f8273ffb0c137bd57f8f5abc0f4c4cc3f14c157ffe089223",
+      "originalExit": 1,
+      "ok": true,
+      "replayExit": 0,
+      "matched": 16,
+      "cases": 16
+    },
+    {
+      "id": "approval-2-n100-r1",
+      "arm": "codex",
+      "attempt": "codex/approval-2-n100-r1/attempt-2",
+      "shard": "approval/n100/s0",
+      "stage": 1,
+      "start": 90,
+      "sha256": "807a81c08a71149e7fd7cc4ee62eff5ca1da26108899d0608decd76a08ffc662",
+      "originalExit": 1,
+      "ok": true,
+      "replayExit": 0,
+      "matched": 50,
+      "cases": 50
+    },
+    {
+      "id": "inventory-3-n10-r1",
+      "arm": "api",
+      "attempt": "api/inventory/r1/trials/inventory-3-n10-r1/attempt-1",
+      "shard": "inventory/n10/s0",
+      "stage": 1,
+      "start": 0,
+      "sha256": "17117cd06409040c6916e429efc30ddcdff39186b1fa62c9b1c15f7742a294ed",
+      "originalExit": 1,
+      "ok": true,
+      "replayExit": 0,
+      "matched": 90,
+      "cases": 90
+    },
+    {
+      "id": "inventory-4-n100-r2",
+      "arm": "api",
+      "attempt": "api/inventory/r2/trials/inventory-4-n100-r2/attempt-1",
+      "shard": "inventory/n100/s3",
+      "stage": 2,
+      "start": 0,
+      "sha256": "5cd59125fa1a03e20bd1227d58cdf75c8ae11d3dadace5b4326622bc52d05133",
+      "originalExit": 1,
+      "ok": true,
+      "replayExit": 0,
+      "matched": 76,
+      "cases": 76
+    },
+    {
+      "id": "approval-4-n100-r2",
+      "arm": "codex",
+      "attempt": "codex/approval-4-n100-r2/attempt-1",
+      "shard": "approval/n100/s1",
+      "stage": 2,
+      "start": 0,
+      "sha256": "d8e7cc289c19b94ffb6410fca945135b4940f5f9ac86a1d73d571d5ac8148ec7",
+      "originalExit": 1,
+      "ok": true,
+      "replayExit": 0,
+      "matched": 76,
+      "cases": 76
+    },
+    {
+      "id": "sla-4-n10-r2",
+      "arm": "api",
+      "attempt": "api/sla/r2/trials/sla-4-n10-r2/attempt-1",
+      "shard": "sla/n10/s0",
+      "stage": 2,
+      "start": 0,
+      "sha256": "ffb17c880d2a8c86f491c3f8312b86068be0c2de410868fec151a9ddc8e5f040",
+      "originalExit": 1,
+      "ok": true,
+      "replayExit": 0,
+      "matched": 90,
+      "cases": 90
+    },
+    {
+      "id": "approval-4-n1-r2",
+      "arm": "api",
+      "attempt": "api/approval/r2/trials/approval-4-n1-r2/attempt-1",
+      "shard": "approval/n1/s0",
+      "stage": 1,
+      "start": 0,
+      "sha256": "bc166da2b803289546c7ef32c83bc7f99171bf7597b32189f9bcc719cd546cc8",
+      "originalExit": 1,
+      "ok": true,
+      "replayExit": 0,
+      "matched": 79,
+      "cases": 79
+    }
+  ],
+  "fullReplay": {
+    "approval-2-n100-r1": {
+      "ok": false,
+      "stages": [
+        {
+          "stage": 1,
+          "ok": false,
+          "reason": "isolation",
+          "matched": 334,
+          "cases": 384,
+          "built": 5,
+          "checkProcessSeconds": 24.73002630000701,
+          "mismatchCategories": [
+            "changed",
+            "issued",
+            "non-target",
+            "propagated"
+          ]
+        }
+      ],
+      "reason": "isolation",
+      "seconds": 25.048535600013565
+    },
+    "inventory-1-n100-r1": {
+      "ok": true,
+      "stages": [
+        {
+          "stage": 1,
+          "ok": true,
+          "reason": null,
+          "matched": 364,
+          "cases": 364,
+          "built": 5,
+          "checkProcessSeconds": 9.828087599977152,
+          "mismatchCategories": []
+        },
+        {
+          "stage": 2,
+          "ok": true,
+          "reason": null,
+          "matched": 364,
+          "cases": 364,
+          "built": 5,
+          "checkProcessSeconds": 3.733433499990497,
+          "mismatchCategories": []
+        }
+      ],
+      "seconds": 13.680066700006137
+    },
+    "sla-2-n1-r1": {
+      "ok": true,
+      "stages": [
+        {
+          "stage": 1,
+          "ok": true,
+          "reason": null,
+          "matched": 131,
+          "cases": 131,
+          "built": 1,
+          "checkProcessSeconds": 2.811393300013151,
+          "mismatchCategories": []
+        },
+        {
+          "stage": 2,
+          "ok": true,
+          "reason": null,
+          "matched": 131,
+          "cases": 131,
+          "built": 1,
+          "checkProcessSeconds": 1.8196907000092324,
+          "mismatchCategories": []
+        }
+      ],
+      "seconds": 4.664637399982894
+    },
+    "sla-2-n100-r1": {
+      "ok": true,
+      "stages": [
+        {
+          "stage": 1,
+          "ok": true,
+          "reason": null,
+          "matched": 444,
+          "cases": 444,
+          "built": 5,
+          "checkProcessSeconds": 4.237303200003225,
+          "mismatchCategories": []
+        },
+        {
+          "stage": 2,
+          "ok": true,
+          "reason": null,
+          "matched": 444,
+          "cases": 444,
+          "built": 5,
+          "checkProcessSeconds": 4.794342199951643,
+          "mismatchCategories": []
+        }
+      ],
+      "seconds": 9.156001199997263
+    }
+  },
+  "systemdRuntimeTimeouts": 17,
+  "journalWindowLocal": [
+    "2026-12-26 15:36:04",
+    "2026-12-26 15:46:00"
+  ],
+  "systemd": [
+    {
+      "utc": "2026-12-26T06:37:04.985909+00:00",
+      "message": "run-p4892-i5128.service: Service reached runtime time limit. Stopping."
+    },
+    {
+      "utc": "2026-12-26T06:37:05.037280+00:00",
+      "message": "run-p4892-i5128.service: Failed with result 'timeout'."
+    },
+    {
+      "utc": "2026-12-26T06:37:05.520388+00:00",
+      "message": "run-p4902-i5138.service: Service reached runtime time limit. Stopping."
+    },
+    {
+      "utc": "2026-12-26T06:37:05.562247+00:00",
+      "message": "run-p4902-i5138.service: Failed with result 'timeout'."
+    },
+    {
+      "utc": "2026-12-26T06:37:21.020406+00:00",
+      "message": "run-p5437-i5674.service: Service reached runtime time limit. Stopping."
+    },
+    {
+      "utc": "2026-12-26T06:37:21.843583+00:00",
+      "message": "run-p5437-i5674.service: Failed with result 'timeout'."
+    },
+    {
+      "utc": "2026-12-26T06:37:24.613796+00:00",
+      "message": "run-p5552-i5789.service: Service reached runtime time limit. Stopping."
+    },
+    {
+      "utc": "2026-12-26T06:37:24.707569+00:00",
+      "message": "run-p5552-i5789.service: Failed with result 'timeout'."
+    },
+    {
+      "utc": "2026-12-26T06:37:27.520400+00:00",
+      "message": "run-p5683-i5920.service: Service reached runtime time limit. Stopping."
+    },
+    {
+      "utc": "2026-12-26T06:37:27.556847+00:00",
+      "message": "run-p5683-i5920.service: Failed with result 'timeout'."
+    },
+    {
+      "utc": "2026-12-26T06:37:31.401353+00:00",
+      "message": "run-p5818-i6055.service: Service reached runtime time limit. Stopping."
+    },
+    {
+      "utc": "2026-12-26T06:37:31.513623+00:00",
+      "message": "run-p5818-i6055.service: Failed with result 'timeout'."
+    },
+    {
+      "utc": "2026-12-26T06:37:36.270387+00:00",
+      "message": "run-p6014-i6251.service: Service reached runtime time limit. Stopping."
+    },
+    {
+      "utc": "2026-12-26T06:37:36.298052+00:00",
+      "message": "run-p6014-i6251.service: Failed with result 'timeout'."
+    },
+    {
+      "utc": "2026-12-26T06:37:51.418373+00:00",
+      "message": "run-p6637-i6874.service: Service reached runtime time limit. Stopping."
+    },
+    {
+      "utc": "2026-12-26T06:37:51.477035+00:00",
+      "message": "run-p6637-i6874.service: Failed with result 'timeout'."
+    },
+    {
+      "utc": "2026-12-26T06:37:53.527235+00:00",
+      "message": "run-p6681-i6918.service: Service reached runtime time limit. Stopping."
+    },
+    {
+      "utc": "2026-12-26T06:37:53.537032+00:00",
+      "message": "run-p6681-i6918.service: Failed with result 'timeout'."
+    },
+    {
+      "utc": "2026-12-26T06:38:11.758276+00:00",
+      "message": "run-p7608-i7845.service: Service reached runtime time limit. Stopping."
+    },
+    {
+      "utc": "2026-12-26T06:38:11.813120+00:00",
+      "message": "run-p7608-i7845.service: Failed with result 'timeout'."
+    },
+    {
+      "utc": "2026-12-26T06:39:59.770372+00:00",
+      "message": "run-p13176-i13413.service: Service reached runtime time limit. Stopping."
+    },
+    {
+      "utc": "2026-12-26T06:40:00.182429+00:00",
+      "message": "run-p13176-i13413.service: Failed with result 'timeout'."
+    },
+    {
+      "utc": "2026-12-26T06:40:13.770346+00:00",
+      "message": "run-p13675-i13912.service: Service reached runtime time limit. Stopping."
+    },
+    {
+      "utc": "2026-12-26T06:40:13.867562+00:00",
+      "message": "run-p13675-i13912.service: Failed with result 'timeout'."
+    },
+    {
+      "utc": "2026-12-26T06:40:17.196726+00:00",
+      "message": "run-p13776-i14013.service: Service reached runtime time limit. Stopping."
+    },
+    {
+      "utc": "2026-12-26T06:40:17.237634+00:00",
+      "message": "run-p13776-i14013.service: Failed with result 'timeout'."
+    },
+    {
+      "utc": "2026-12-26T06:40:20.020443+00:00",
+      "message": "run-p13865-i14102.service: Service reached runtime time limit. Stopping."
+    },
+    {
+      "utc": "2026-12-26T06:40:20.632575+00:00",
+      "message": "run-p13865-i14102.service: Failed with result 'timeout'."
+    },
+    {
+      "utc": "2026-12-26T06:44:12.270417+00:00",
+      "message": "run-p2798-i27903.service: Service reached runtime time limit. Stopping."
+    },
+    {
+      "utc": "2026-12-26T06:44:12.302781+00:00",
+      "message": "run-p2798-i27903.service: Failed with result 'timeout'."
+    },
+    {
+      "utc": "2026-12-26T06:44:17.020554+00:00",
+      "message": "run-p2873-i27978.service: Service reached runtime time limit. Stopping."
+    },
+    {
+      "utc": "2026-12-26T06:44:18.396564+00:00",
+      "message": "run-p2873-i27978.service: Failed with result 'timeout'."
+    },
+    {
+      "utc": "2026-12-26T06:44:23.520531+00:00",
+      "message": "run-p2936-i28041.service: Service reached runtime time limit. Stopping."
+    },
+    {
+      "utc": "2026-12-26T06:44:25.478704+00:00",
+      "message": "run-p2936-i28041.service: Failed with result 'timeout'."
+    }
+  ]
+}

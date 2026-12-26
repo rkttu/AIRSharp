@@ -1,0 +1,131 @@
+{
+  "workflow": "companion",
+  "specName": "기능 016 다중 도메인 AIR 변경 검증",
+  "branch": "016-cross-domain-air-validation",
+  "currentStep": "implement",
+  "status": "implemented",
+  "history": [
+    {
+      "step": "specify",
+      "substep": null,
+      "kind": "start",
+      "by": "extension",
+      "at": "2026-12-26T06:29:44.798Z"
+    },
+    {
+      "step": "specify",
+      "substep": null,
+      "kind": "complete",
+      "by": "extension",
+      "at": "2026-12-26T06:32:28.194Z"
+    },
+    {
+      "step": "plan",
+      "substep": null,
+      "kind": "complete",
+      "by": "extension",
+      "at": "2026-12-26T06:35:53.331Z"
+    },
+    {
+      "step": "tasks",
+      "substep": null,
+      "kind": "complete",
+      "by": "extension",
+      "at": "2026-12-26T06:35:53.859Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "kind": "start",
+      "by": "extension",
+      "at": "2026-12-26T06:40:30.750Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T002",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-26T06:40:32.160Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T003",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-26T06:40:32.161Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T004",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-26T06:47:43.745Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T005",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-26T06:47:43.746Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T001",
+      "kind": "complete",
+      "by": "extension",
+      "at": "2026-12-26T06:48:00.251Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "kind": "complete",
+      "by": "extension",
+      "at": "2026-12-26T06:48:00.251Z"
+    }
+  ],
+  "telemetryInstanceId": "8ba27136-4128-4752-9ae6-28a74d24693b",
+  "currentTask": "T005",
+  "task_summaries": {
+    "T002": {
+      "status": "DONE",
+      "did": "동결 SHA-256 및 기준선, 두 상태 CIL 격리와 음성 대조 검증",
+      "files": [
+        "scripts/experiments/cross-domain; scripts/experiments/verify_cross_domain016.py; docs/evidence/cross-domain016/preregister.json"
+      ],
+      "wave": "T002-T003"
+    },
+    "T003": {
+      "status": "DONE",
+      "did": "동결 SHA-256 및 기준선, 두 상태 CIL 격리와 음성 대조 검증",
+      "files": [
+        "scripts/experiments/cross-domain; scripts/experiments/verify_cross_domain016.py; docs/evidence/cross-domain016/preregister.json"
+      ],
+      "wave": "T002-T003"
+    },
+    "T004": {
+      "status": "DONE",
+      "did": "72쌍 실측과 실패 원장, 사후 격리 대조 및 .NET 회귀를 로컬 증거로 기록",
+      "wave": "T004-T005"
+    },
+    "T005": {
+      "status": "DONE",
+      "did": "72쌍 실측과 실패 원장, 사후 격리 대조 및 .NET 회귀를 로컬 증거로 기록",
+      "wave": "T004-T005"
+    }
+  },
+  "verified": [
+    {
+      "what": "72쌍 실측, 후보 CIL 샤드 708개, 기준선 1815건, 대조 12건과 .NET 회귀 46개"
+    }
+  ],
+  "concerns": [
+    {
+      "note": "4개 최종 실패의 공식 판정을 유지하고 격리 재검증은 사후 기록으로 분리했습니다."
+    }
+  ]
+}
