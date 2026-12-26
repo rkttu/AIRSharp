@@ -1,0 +1,238 @@
+{
+  "contractSha256": "17860fb4608cbeeb280544b385bc9b3809cde7243229d2c5bbebc06737cf9654",
+  "rows": [
+    {
+      "arm": "K",
+      "repeat": 1,
+      "ordinal": 1,
+      "ok": true,
+      "turn": {
+        "model": "gpt-6.2-sol",
+        "reasoningEffort": "low",
+        "seconds": 5.860677000018768,
+        "startedAt": "2026-12-26T01:28:37.623656+00:00",
+        "usage": {
+          "input_tokens": 24312,
+          "cached_input_tokens": 17408,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 73,
+          "reasoning_output_tokens": 34
+        },
+        "exit": 0,
+        "threadId": "01a2aff6-d104-7482-9c75-49c06adfb38f",
+        "requestedResume": null,
+        "completedTurns": 1,
+        "tools": [],
+        "structured": true,
+        "persistent": false,
+        "accountStop": false,
+        "inputBytes": 3421,
+        "visibleBytes": 107
+      }
+    },
+    {
+      "arm": "K",
+      "repeat": 1,
+      "ordinal": 2,
+      "ok": true,
+      "turn": {
+        "model": "gpt-6.2-sol",
+        "reasoningEffort": "low",
+        "seconds": 4.589723700017203,
+        "startedAt": "2026-12-26T01:28:43.488480+00:00",
+        "usage": {
+          "input_tokens": 24312,
+          "cached_input_tokens": 17408,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 37,
+          "reasoning_output_tokens": 0
+        },
+        "exit": 0,
+        "threadId": "01a2aff6-e809-7463-bb3e-bdac067cc473",
+        "requestedResume": null,
+        "completedTurns": 1,
+        "tools": [],
+        "structured": true,
+        "persistent": false,
+        "accountStop": false,
+        "inputBytes": 3421,
+        "visibleBytes": 107
+      }
+    },
+    {
+      "arm": "S",
+      "repeat": 1,
+      "ordinal": 1,
+      "ok": true,
+      "turn": {
+        "model": "gpt-6.2-sol",
+        "reasoningEffort": "low",
+        "seconds": 5.063410699978704,
+        "startedAt": "2026-12-26T01:28:48.082362+00:00",
+        "usage": {
+          "input_tokens": 24311,
+          "cached_input_tokens": 17408,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 55,
+          "reasoning_output_tokens": 16
+        },
+        "exit": 0,
+        "threadId": "01a2aff6-f9cb-7762-8c8c-e8fd04439147",
+        "requestedResume": null,
+        "completedTurns": 1,
+        "tools": [],
+        "structured": true,
+        "persistent": false,
+        "accountStop": false,
+        "inputBytes": 3421,
+        "visibleBytes": 107
+      }
+    },
+    {
+      "arm": "S",
+      "repeat": 1,
+      "ordinal": 2,
+      "ok": true,
+      "turn": {
+        "model": "gpt-6.2-sol",
+        "reasoningEffort": "low",
+        "seconds": 5.337657299998682,
+        "startedAt": "2026-12-26T01:28:53.149621+00:00",
+        "usage": {
+          "input_tokens": 24313,
+          "cached_input_tokens": 17408,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 57,
+          "reasoning_output_tokens": 0
+        },
+        "exit": 0,
+        "threadId": "01a2aff7-0d72-7bd3-8447-5f8577f619f2",
+        "requestedResume": null,
+        "completedTurns": 1,
+        "tools": [],
+        "structured": true,
+        "persistent": false,
+        "accountStop": false,
+        "inputBytes": 3421,
+        "visibleBytes": 158
+      }
+    },
+    {
+      "arm": "S",
+      "repeat": 2,
+      "ordinal": 1,
+      "ok": true,
+      "turn": {
+        "model": "gpt-6.2-sol",
+        "reasoningEffort": "low",
+        "seconds": 5.047199299995555,
+        "startedAt": "2026-12-26T01:28:58.491031+00:00",
+        "usage": {
+          "input_tokens": 24315,
+          "cached_input_tokens": 17408,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 37,
+          "reasoning_output_tokens": 0
+        },
+        "exit": 0,
+        "threadId": "01a2aff7-2264-71c1-b9fd-90cd8bd222cc",
+        "requestedResume": null,
+        "completedTurns": 1,
+        "tools": [],
+        "structured": true,
+        "persistent": false,
+        "accountStop": false,
+        "inputBytes": 3421,
+        "visibleBytes": 107
+      }
+    },
+    {
+      "arm": "S",
+      "repeat": 2,
+      "ordinal": 2,
+      "ok": true,
+      "turn": {
+        "model": "gpt-6.2-sol",
+        "reasoningEffort": "low",
+        "seconds": 4.3601655999955256,
+        "startedAt": "2026-12-26T01:29:03.542186+00:00",
+        "usage": {
+          "input_tokens": 24315,
+          "cached_input_tokens": 17408,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 37,
+          "reasoning_output_tokens": 0
+        },
+        "exit": 0,
+        "threadId": "01a2aff7-35fe-7d32-a47e-869a66395cc5",
+        "requestedResume": null,
+        "completedTurns": 1,
+        "tools": [],
+        "structured": true,
+        "persistent": false,
+        "accountStop": false,
+        "inputBytes": 3421,
+        "visibleBytes": 107
+      }
+    },
+    {
+      "arm": "K",
+      "repeat": 2,
+      "ordinal": 1,
+      "ok": true,
+      "turn": {
+        "model": "gpt-6.2-sol",
+        "reasoningEffort": "low",
+        "seconds": 4.530500300024869,
+        "startedAt": "2026-12-26T01:29:07.906122+00:00",
+        "usage": {
+          "input_tokens": 24312,
+          "cached_input_tokens": 17408,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 37,
+          "reasoning_output_tokens": 0
+        },
+        "exit": 0,
+        "threadId": "01a2aff7-4717-7362-b9f0-382b6cf53708",
+        "requestedResume": null,
+        "completedTurns": 1,
+        "tools": [],
+        "structured": true,
+        "persistent": false,
+        "accountStop": false,
+        "inputBytes": 3421,
+        "visibleBytes": 107
+      }
+    },
+    {
+      "arm": "K",
+      "repeat": 2,
+      "ordinal": 2,
+      "ok": true,
+      "turn": {
+        "model": "gpt-6.2-sol",
+        "reasoningEffort": "low",
+        "seconds": 5.421376199985389,
+        "startedAt": "2026-12-26T01:29:12.440321+00:00",
+        "usage": {
+          "input_tokens": 24312,
+          "cached_input_tokens": 17408,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 78,
+          "reasoning_output_tokens": 39
+        },
+        "exit": 0,
+        "threadId": "01a2aff7-58da-7892-9a91-abd0ba228114",
+        "requestedResume": null,
+        "completedTurns": 1,
+        "tools": [],
+        "structured": true,
+        "persistent": false,
+        "accountStop": false,
+        "inputBytes": 3421,
+        "visibleBytes": 107
+      }
+    }
+  ],
+  "accountStop": false
+}

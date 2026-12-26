@@ -13,7 +13,7 @@ def summarize(rows):
     first=sum(r["status"]=="passed" and all(a["attempt"]==1 for a in r["attempts"]) for r in rows)
     started=[r for r in rows if r["attempts"]]
     attempts=[a for r in rows for a in r["attempts"]]
-    states=[s for a in attempts for s in a["states"]]
+    states=[dict(s,declaredStage=a["commands"][pos]) for a in attempts for pos,s in enumerate(a["states"])]
     turns=[t for r in rows for t in r["turns"]]
     usage=[t["usage"] for t in turns if t["usage"] is not None]
     data_complete=len(turns)==len(usage)
@@ -46,11 +46,11 @@ def summarize(rows):
       payloadBytes=dict(contract=sum(a["contractBytes"] for a in attempts),tasks=sum(a["taskBytes"] for a in attempts),
                         diagnostics=sum(a["diagnosticBytes"] for a in attempts),
                         returned=sum(t.get("visibleBytes") or 0 for t in turns)),
-      verifiedStates=[dict(id=stage,n=sum(s["step"]==stage and s["status"]=="passed" for s in states),
-                           compiled=sum(s.get("compiled",0) for s in states if s["step"]==stage),
-                           changed=sum(s.get("changedMatched",0) for s in states if s["step"]==stage and s["status"]=="passed"),
-                           regression=sum(s.get("regressionMatched",0) for s in states if s["step"]==stage and s["status"]=="passed"),
-                           archived=sum(s.get("archived",0) for s in states if s["step"]==stage and s["status"]=="passed"))
+      verifiedStates=[dict(id=stage,n=sum(s["declaredStage"]==stage and s["status"]=="passed" for s in states),
+                           compiled=sum(s.get("compiled",0) for s in states if s["declaredStage"]==stage),
+                           changed=sum(s.get("changedMatched",0) for s in states if s["declaredStage"]==stage and s["status"]=="passed"),
+                           regression=sum(s.get("regressionMatched",0) for s in states if s["declaredStage"]==stage and s["status"]=="passed"),
+                           archived=sum(s.get("archived",0) for s in states if s["declaredStage"]==stage and s["status"]=="passed"))
                       for stage in ("cash-rounding","floor-guard")],
       usageByGroup=by_turn,perf=perf,
       tokensPerAccepted=divide(tokens["input_tokens"]+tokens["output_tokens"],passed) if data_complete else None,
@@ -103,8 +103,10 @@ def measure(base,original):
     supplemental=None
     if bound.is_file():
         extra=read(bound)
+        by_size={str(size):summarize([r for r in extra["rows"] if r["scale"]==size]) for size in SCALES}
         supplemental=dict(total=summarize(extra["rows"]),elapsedSeconds=extra["seconds"],accountStop=extra["accountStop"],
-            cells={str(size):summarize([r for r in extra["rows"] if r["scale"]==size]) for size in SCALES})
+            cells=by_size,contrasts={f"{size}/{arm}->B-prime":
+                compare(cells[f"{size}/{arm}"],by_size[str(size)],prep) for size in SCALES for arm in ("P","K")})
     cache=base/"cache-probe"/"observations.json"
     return dict(rates=RATES,accountStop=ledger["accountStop"],elapsedSeconds=ledger["seconds"],indexPrepSeconds=prep,
       controls=dict(**controls(base),resumeUsage=verified["control"]),all=summarize(rows),cells=cells,

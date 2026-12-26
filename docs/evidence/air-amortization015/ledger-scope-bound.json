@@ -1,0 +1,648 @@
+{
+  "rows": [
+    {
+      "id": "n1-r1-B",
+      "scale": 1,
+      "repeat": 1,
+      "arm": "B",
+      "position": 4,
+      "label": "Alpine",
+      "boundScope": true,
+      "status": "passed",
+      "startedAt": "2026-12-26T01:29:18.382746+00:00",
+      "seconds": 11.21904359999462,
+      "secondsWithQueue": 67.45719800001825,
+      "queueSeconds": 56.23815440002363,
+      "turns": [
+        {
+          "model": "gpt-6.2-sol",
+          "reasoningEffort": "low",
+          "seconds": 8.562898300006054,
+          "startedAt": "2026-12-26T01:29:18.389799+00:00",
+          "usage": {
+            "input_tokens": 24635,
+            "cached_input_tokens": 0,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 224,
+            "reasoning_output_tokens": 41
+          },
+          "exit": 0,
+          "threadId": "01a2aff7-7074-7831-94d9-38d63c9959bb",
+          "requestedResume": null,
+          "completedTurns": 1,
+          "tools": [],
+          "structured": true,
+          "persistent": false,
+          "accountStop": false,
+          "inputBytes": 4738,
+          "visibleBytes": 483
+        }
+      ],
+      "attempts": [
+        {
+          "group": 1,
+          "attempt": 1,
+          "commands": [
+            "cash-rounding",
+            "floor-guard"
+          ],
+          "states": [
+            {
+              "step": "regression",
+              "status": "passed",
+              "queueSeconds": 26.8528626000043,
+              "requestedDirect": 1,
+              "missing": [],
+              "overEdited": [],
+              "verificationWallSeconds": 0.7786077999917325,
+              "compiled": 1,
+              "approved": 1,
+              "changedMatched": 79,
+              "compileSeconds": 0.34196560000418685,
+              "linkSeconds": 0.004825800016988069,
+              "isolationSeconds": 0.42802629998186603,
+              "archived": 3,
+              "regressionMatched": 237,
+              "regressionSeconds": 1.5137510999920778,
+              "policyEdits": 1,
+              "directChanged": 1,
+              "indirectAffected": 1,
+              "seconds": 28.152823299984448
+            },
+            {
+              "step": "floor-guard",
+              "status": "passed",
+              "queueSeconds": 29.38529180001933,
+              "verificationWallSeconds": 0.8772609000152443,
+              "compiled": 1,
+              "approved": 1,
+              "changedMatched": 95,
+              "archived": 3,
+              "compileSeconds": 0.42023909999988973,
+              "isolationSeconds": 0.4493670000229031,
+              "regressionMatched": 237,
+              "directChanged": 1,
+              "indirectAffected": 1,
+              "seconds": 30.72757940000156
+            }
+          ],
+          "status": "passed",
+          "failure": null,
+          "missing": [],
+          "extra": [],
+          "contractBytes": 3239,
+          "taskBytes": 1497,
+          "diagnosticBytes": 0,
+          "context": {
+            "seconds": 0.002838399988831952,
+            "indexBytes": 30295,
+            "sourceBytes": 1714,
+            "readPaths": [
+              "source/air/policies/sable.json",
+              "source/air/consumers/q_4ec9599.json"
+            ]
+          },
+          "turn": 1,
+          "seconds": 67.450625700003
+        }
+      ]
+    },
+    {
+      "id": "n10-r1-B",
+      "scale": 10,
+      "repeat": 1,
+      "arm": "B",
+      "position": 2,
+      "label": "Rhone",
+      "boundScope": true,
+      "status": "passed",
+      "startedAt": "2026-12-26T01:29:18.382394+00:00",
+      "seconds": 15.470656299963593,
+      "secondsWithQueue": 66.11688909999793,
+      "queueSeconds": 50.64623280003434,
+      "turns": [
+        {
+          "model": "gpt-6.2-sol",
+          "reasoningEffort": "low",
+          "seconds": 7.336729500006186,
+          "startedAt": "2026-12-26T01:29:18.390004+00:00",
+          "usage": {
+            "input_tokens": 24632,
+            "cached_input_tokens": 0,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 159,
+            "reasoning_output_tokens": 0
+          },
+          "exit": 0,
+          "threadId": "01a2aff7-707a-7fd0-82ff-a764bd573a57",
+          "requestedResume": null,
+          "completedTurns": 1,
+          "tools": [],
+          "structured": true,
+          "persistent": false,
+          "accountStop": false,
+          "inputBytes": 4738,
+          "visibleBytes": 432
+        }
+      ],
+      "attempts": [
+        {
+          "group": 1,
+          "attempt": 1,
+          "commands": [
+            "cash-rounding",
+            "floor-guard"
+          ],
+          "states": [
+            {
+              "step": "regression",
+              "status": "passed",
+              "queueSeconds": 23.455664600012824,
+              "requestedDirect": 10,
+              "missing": [],
+              "overEdited": [],
+              "verificationWallSeconds": 3.85784889999195,
+              "compiled": 10,
+              "approved": 10,
+              "changedMatched": 790,
+              "compileSeconds": 9.719398700020975,
+              "linkSeconds": 0.16564260006998666,
+              "isolationSeconds": 13.504901700012852,
+              "archived": 30,
+              "regressionMatched": 237,
+              "regressionSeconds": 2.2110465000150725,
+              "policyEdits": 1,
+              "directChanged": 10,
+              "indirectAffected": 10,
+              "seconds": 28.079206299997168
+            },
+            {
+              "step": "floor-guard",
+              "status": "passed",
+              "queueSeconds": 27.190568200021517,
+              "verificationWallSeconds": 2.781699400016805,
+              "compiled": 10,
+              "approved": 10,
+              "changedMatched": 950,
+              "archived": 30,
+              "compileSeconds": 5.616957399994135,
+              "isolationSeconds": 11.5376438999956,
+              "regressionMatched": 237,
+              "directChanged": 10,
+              "indirectAffected": 10,
+              "seconds": 30.688135300006252
+            }
+          ],
+          "status": "passed",
+          "failure": null,
+          "missing": [],
+          "extra": [],
+          "contractBytes": 3239,
+          "taskBytes": 1497,
+          "diagnosticBytes": 0,
+          "context": {
+            "seconds": 0.0024704000097699463,
+            "indexBytes": 30295,
+            "sourceBytes": 1714,
+            "readPaths": [
+              "source/air/policies/cedar.json",
+              "source/air/consumers/q_108c995.json"
+            ]
+          },
+          "turn": 1,
+          "seconds": 66.10894560001907
+        }
+      ]
+    },
+    {
+      "id": "n100-r1-B",
+      "scale": 100,
+      "repeat": 1,
+      "arm": "B",
+      "position": 5,
+      "label": "Helvetia",
+      "boundScope": true,
+      "status": "passed",
+      "startedAt": "2026-12-26T01:29:18.382804+00:00",
+      "seconds": 56.70032890001312,
+      "secondsWithQueue": 62.6206502999994,
+      "queueSeconds": 5.920321399986278,
+      "turns": [
+        {
+          "model": "gpt-6.2-sol",
+          "reasoningEffort": "low",
+          "seconds": 6.732000399992103,
+          "startedAt": "2026-12-26T01:29:18.390148+00:00",
+          "usage": {
+            "input_tokens": 24635,
+            "cached_input_tokens": 0,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 132,
+            "reasoning_output_tokens": 0
+          },
+          "exit": 0,
+          "threadId": "01a2aff7-7079-7eb2-985a-b89c1b72cedc",
+          "requestedResume": null,
+          "completedTurns": 1,
+          "tools": [],
+          "structured": true,
+          "persistent": false,
+          "accountStop": false,
+          "inputBytes": 4742,
+          "visibleBytes": 355
+        }
+      ],
+      "attempts": [
+        {
+          "group": 1,
+          "attempt": 1,
+          "commands": [
+            "cash-rounding",
+            "floor-guard"
+          ],
+          "states": [
+            {
+              "step": "regression",
+              "status": "passed",
+              "queueSeconds": 1.100008375942707e-06,
+              "requestedDirect": 100,
+              "missing": [],
+              "overEdited": [],
+              "verificationWallSeconds": 23.25509480002802,
+              "compiled": 100,
+              "approved": 100,
+              "changedMatched": 7900,
+              "compileSeconds": 53.508486099977745,
+              "linkSeconds": 0.7360361999017186,
+              "isolationSeconds": 125.5161192001251,
+              "archived": 300,
+              "regressionMatched": 237,
+              "regressionSeconds": 2.3310401999915484,
+              "policyEdits": 1,
+              "directChanged": 100,
+              "indirectAffected": 100,
+              "seconds": 24.060335499991197
+            },
+            {
+              "step": "floor-guard",
+              "status": "passed",
+              "queueSeconds": 5.920320299977902,
+              "verificationWallSeconds": 25.37309649999952,
+              "compiled": 100,
+              "approved": 100,
+              "changedMatched": 9500,
+              "archived": 300,
+              "compileSeconds": 69.95292940005311,
+              "isolationSeconds": 128.0135046999785,
+              "regressionMatched": 237,
+              "directChanged": 100,
+              "indirectAffected": 100,
+              "seconds": 31.81130810000468
+            }
+          ],
+          "status": "passed",
+          "failure": null,
+          "missing": [],
+          "extra": [],
+          "contractBytes": 3239,
+          "taskBytes": 1501,
+          "diagnosticBytes": 0,
+          "context": {
+            "seconds": 0.003184600005624816,
+            "indexBytes": 30295,
+            "sourceBytes": 1716,
+            "readPaths": [
+              "source/air/policies/pearl.json",
+              "source/air/consumers/q_02d20bb.json"
+            ]
+          },
+          "turn": 1,
+          "seconds": 62.611235799995484
+        }
+      ]
+    },
+    {
+      "id": "n100-r2-B",
+      "scale": 100,
+      "repeat": 2,
+      "arm": "B",
+      "position": 2,
+      "label": "Helvetia",
+      "boundScope": true,
+      "status": "passed",
+      "startedAt": "2026-12-26T01:30:21.012245+00:00",
+      "seconds": 59.35709920001682,
+      "secondsWithQueue": 63.48796220001532,
+      "queueSeconds": 4.130862999998499,
+      "turns": [
+        {
+          "model": "gpt-6.2-sol",
+          "reasoningEffort": "low",
+          "seconds": 8.107890199986286,
+          "startedAt": "2026-12-26T01:30:21.023449+00:00",
+          "usage": {
+            "input_tokens": 24635,
+            "cached_input_tokens": 0,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 159,
+            "reasoning_output_tokens": 0
+          },
+          "exit": 0,
+          "threadId": "01a2aff8-6688-71b3-bc22-97e5c5236c06",
+          "requestedResume": null,
+          "completedTurns": 1,
+          "tools": [],
+          "structured": true,
+          "persistent": false,
+          "accountStop": false,
+          "inputBytes": 4742,
+          "visibleBytes": 432
+        }
+      ],
+      "attempts": [
+        {
+          "group": 1,
+          "attempt": 1,
+          "commands": [
+            "cash-rounding",
+            "floor-guard"
+          ],
+          "states": [
+            {
+              "step": "regression",
+              "status": "passed",
+              "queueSeconds": 1.200009137392044e-06,
+              "requestedDirect": 100,
+              "missing": [],
+              "overEdited": [],
+              "verificationWallSeconds": 24.875138700008392,
+              "compiled": 100,
+              "approved": 100,
+              "changedMatched": 7900,
+              "compileSeconds": 70.89203419996193,
+              "linkSeconds": 0.8237645001208875,
+              "isolationSeconds": 121.46815599995898,
+              "archived": 300,
+              "regressionMatched": 237,
+              "regressionSeconds": 1.4794483999721706,
+              "policyEdits": 1,
+              "directChanged": 100,
+              "indirectAffected": 100,
+              "seconds": 25.3981172000058
+            },
+            {
+              "step": "floor-guard",
+              "status": "passed",
+              "queueSeconds": 4.130861799989361,
+              "verificationWallSeconds": 25.154674699995667,
+              "compiled": 100,
+              "approved": 100,
+              "changedMatched": 9500,
+              "archived": 300,
+              "compileSeconds": 75.23797480019857,
+              "isolationSeconds": 120.01188079998246,
+              "regressionMatched": 237,
+              "directChanged": 100,
+              "indirectAffected": 100,
+              "seconds": 29.964707800012548
+            }
+          ],
+          "status": "passed",
+          "failure": null,
+          "missing": [],
+          "extra": [],
+          "contractBytes": 3239,
+          "taskBytes": 1501,
+          "diagnosticBytes": 0,
+          "context": {
+            "seconds": 0.00784359997487627,
+            "indexBytes": 30295,
+            "sourceBytes": 1716,
+            "readPaths": [
+              "source/air/policies/pearl.json",
+              "source/air/consumers/q_02d20bb.json"
+            ]
+          },
+          "turn": 1,
+          "seconds": 63.47638380000717
+        }
+      ]
+    },
+    {
+      "id": "n10-r2-B",
+      "scale": 10,
+      "repeat": 2,
+      "arm": "B",
+      "position": 4,
+      "label": "Rhone",
+      "boundScope": true,
+      "status": "passed",
+      "startedAt": "2026-12-26T01:30:24.501015+00:00",
+      "seconds": 15.57088890002342,
+      "secondsWithQueue": 64.94578870001715,
+      "queueSeconds": 49.37489979999373,
+      "turns": [
+        {
+          "model": "gpt-6.2-sol",
+          "reasoningEffort": "low",
+          "seconds": 9.126983599999221,
+          "startedAt": "2026-12-26T01:30:24.505887+00:00",
+          "usage": {
+            "input_tokens": 24634,
+            "cached_input_tokens": 0,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 232,
+            "reasoning_output_tokens": 54
+          },
+          "exit": 0,
+          "threadId": "01a2aff8-72bb-7e73-9520-4bd26d0d4ca2",
+          "requestedResume": null,
+          "completedTurns": 1,
+          "tools": [],
+          "structured": true,
+          "persistent": false,
+          "accountStop": false,
+          "inputBytes": 4738,
+          "visibleBytes": 472
+        }
+      ],
+      "attempts": [
+        {
+          "group": 1,
+          "attempt": 1,
+          "commands": [
+            "cash-rounding",
+            "floor-guard"
+          ],
+          "states": [
+            {
+              "step": "regression",
+              "status": "passed",
+              "queueSeconds": 22.052705500012962,
+              "requestedDirect": 10,
+              "missing": [],
+              "overEdited": [],
+              "verificationWallSeconds": 2.430626899993513,
+              "compiled": 10,
+              "approved": 10,
+              "changedMatched": 790,
+              "compileSeconds": 5.211033599945949,
+              "linkSeconds": 0.11143580000498332,
+              "isolationSeconds": 9.43814980002935,
+              "archived": 30,
+              "regressionMatched": 237,
+              "regressionSeconds": 1.5128571000241209,
+              "policyEdits": 1,
+              "directChanged": 10,
+              "indirectAffected": 10,
+              "seconds": 25.0238304999948
+            },
+            {
+              "step": "floor-guard",
+              "status": "passed",
+              "queueSeconds": 27.322194299980765,
+              "verificationWallSeconds": 2.789869300002465,
+              "compiled": 10,
+              "approved": 10,
+              "changedMatched": 950,
+              "archived": 30,
+              "compileSeconds": 5.596312399982708,
+              "isolationSeconds": 10.7677485999302,
+              "regressionMatched": 237,
+              "directChanged": 10,
+              "indirectAffected": 10,
+              "seconds": 30.780165200005285
+            }
+          ],
+          "status": "passed",
+          "failure": null,
+          "missing": [],
+          "extra": [],
+          "contractBytes": 3239,
+          "taskBytes": 1497,
+          "diagnosticBytes": 0,
+          "context": {
+            "seconds": 0.0017146000172942877,
+            "indexBytes": 30295,
+            "sourceBytes": 1714,
+            "readPaths": [
+              "source/air/policies/cedar.json",
+              "source/air/consumers/q_108c995.json"
+            ]
+          },
+          "turn": 1,
+          "seconds": 64.94183280001744
+        }
+      ]
+    },
+    {
+      "id": "n1-r2-B",
+      "scale": 1,
+      "repeat": 2,
+      "arm": "B",
+      "position": 1,
+      "label": "Alpine",
+      "boundScope": true,
+      "status": "passed",
+      "startedAt": "2026-12-26T01:30:25.841024+00:00",
+      "seconds": 10.136957200011238,
+      "secondsWithQueue": 60.160597699985374,
+      "queueSeconds": 50.023640499974135,
+      "turns": [
+        {
+          "model": "gpt-6.2-sol",
+          "reasoningEffort": "low",
+          "seconds": 7.45151350001106,
+          "startedAt": "2026-12-26T01:30:25.844897+00:00",
+          "usage": {
+            "input_tokens": 24633,
+            "cached_input_tokens": 0,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 159,
+            "reasoning_output_tokens": 0
+          },
+          "exit": 0,
+          "threadId": "01a2aff8-77b9-73c2-a936-69cf28cd159d",
+          "requestedResume": null,
+          "completedTurns": 1,
+          "tools": [],
+          "structured": true,
+          "persistent": false,
+          "accountStop": false,
+          "inputBytes": 4738,
+          "visibleBytes": 432
+        }
+      ],
+      "attempts": [
+        {
+          "group": 1,
+          "attempt": 1,
+          "commands": [
+            "cash-rounding",
+            "floor-guard"
+          ],
+          "states": [
+            {
+              "step": "regression",
+              "status": "passed",
+              "queueSeconds": 21.226579899986973,
+              "requestedDirect": 1,
+              "missing": [],
+              "overEdited": [],
+              "verificationWallSeconds": 0.6593785999866668,
+              "compiled": 1,
+              "approved": 1,
+              "changedMatched": 79,
+              "compileSeconds": 0.28639510000357404,
+              "linkSeconds": 0.00350989997969009,
+              "isolationSeconds": 0.3658002999727614,
+              "archived": 3,
+              "regressionMatched": 237,
+              "regressionSeconds": 1.4763201999885496,
+              "policyEdits": 1,
+              "directChanged": 1,
+              "indirectAffected": 1,
+              "seconds": 22.39305450001848
+            },
+            {
+              "step": "floor-guard",
+              "status": "passed",
+              "queueSeconds": 28.797060599987162,
+              "verificationWallSeconds": 0.9031864000135101,
+              "compiled": 1,
+              "approved": 1,
+              "changedMatched": 95,
+              "archived": 3,
+              "compileSeconds": 0.34496430002036504,
+              "isolationSeconds": 0.5459288000129163,
+              "regressionMatched": 237,
+              "directChanged": 1,
+              "indirectAffected": 1,
+              "seconds": 30.287178999977186
+            }
+          ],
+          "status": "passed",
+          "failure": null,
+          "missing": [],
+          "extra": [],
+          "contractBytes": 3239,
+          "taskBytes": 1497,
+          "diagnosticBytes": 0,
+          "context": {
+            "seconds": 0.0013072000001557171,
+            "indexBytes": 30295,
+            "sourceBytes": 1714,
+            "readPaths": [
+              "source/air/policies/sable.json",
+              "source/air/consumers/q_4ec9599.json"
+            ]
+          },
+          "turn": 1,
+          "seconds": 60.14472340000793
+        }
+      ]
+    }
+  ],
+  "seconds": 131.24833800000488,
+  "accountStop": false
+}

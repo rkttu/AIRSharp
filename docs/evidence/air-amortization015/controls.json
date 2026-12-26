@@ -1,0 +1,221 @@
+{
+  "minimal.json": [
+    {
+      "repeat": 1,
+      "structured": true,
+      "ok": true,
+      "turn": {
+        "model": "gpt-6.2-sol",
+        "reasoningEffort": "low",
+        "seconds": 4.214005000016186,
+        "startedAt": "2026-12-26T01:19:42.201238+00:00",
+        "usage": {
+          "input_tokens": 23527,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 37,
+          "reasoning_output_tokens": 0
+        },
+        "exit": 0,
+        "threadId": "01a2afee-a577-7ab2-8f5d-8b64a2c7d655",
+        "requestedResume": null,
+        "completedTurns": 1,
+        "tools": [],
+        "structured": true,
+        "persistent": false,
+        "accountStop": false,
+        "inputBytes": 138,
+        "visibleBytes": 107
+      }
+    },
+    {
+      "repeat": 1,
+      "structured": false,
+      "ok": true,
+      "turn": {
+        "model": "gpt-6.2-sol",
+        "reasoningEffort": "low",
+        "seconds": 4.7205962000007275,
+        "startedAt": "2026-12-26T01:19:46.418939+00:00",
+        "usage": {
+          "input_tokens": 23400,
+          "cached_input_tokens": 3840,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 31,
+          "reasoning_output_tokens": 0
+        },
+        "exit": 0,
+        "threadId": "01a2afee-b604-77a1-9b27-bfe9618567d3",
+        "requestedResume": null,
+        "completedTurns": 1,
+        "tools": [],
+        "structured": false,
+        "persistent": false,
+        "accountStop": false,
+        "inputBytes": 138,
+        "visibleBytes": 107
+      }
+    },
+    {
+      "repeat": 2,
+      "structured": false,
+      "ok": true,
+      "turn": {
+        "model": "gpt-6.2-sol",
+        "reasoningEffort": "low",
+        "seconds": 4.718998099997407,
+        "startedAt": "2026-12-26T01:19:51.143314+00:00",
+        "usage": {
+          "input_tokens": 23398,
+          "cached_input_tokens": 3840,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 31,
+          "reasoning_output_tokens": 0
+        },
+        "exit": 0,
+        "threadId": "01a2afee-c852-7dd1-83a8-678e6e35c91e",
+        "requestedResume": null,
+        "completedTurns": 1,
+        "tools": [],
+        "structured": false,
+        "persistent": false,
+        "accountStop": false,
+        "inputBytes": 138,
+        "visibleBytes": 107
+      }
+    },
+    {
+      "repeat": 2,
+      "structured": true,
+      "ok": true,
+      "turn": {
+        "model": "gpt-6.2-sol",
+        "reasoningEffort": "low",
+        "seconds": 4.430790699989302,
+        "startedAt": "2026-12-26T01:19:55.866274+00:00",
+        "usage": {
+          "input_tokens": 23531,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 37,
+          "reasoning_output_tokens": 0
+        },
+        "exit": 0,
+        "threadId": "01a2afee-daae-7f80-998b-e9fda2507621",
+        "requestedResume": null,
+        "completedTurns": 1,
+        "tools": [],
+        "structured": true,
+        "persistent": false,
+        "accountStop": false,
+        "inputBytes": 138,
+        "visibleBytes": 107
+      }
+    },
+    {
+      "repeat": 3,
+      "structured": true,
+      "ok": true,
+      "turn": {
+        "model": "gpt-6.2-sol",
+        "reasoningEffort": "low",
+        "seconds": 5.262140599981649,
+        "startedAt": "2026-12-26T01:20:00.300396+00:00",
+        "usage": {
+          "input_tokens": 23533,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 37,
+          "reasoning_output_tokens": 0
+        },
+        "exit": 0,
+        "threadId": "01a2afee-ec2e-71e0-b894-a518123d4981",
+        "requestedResume": null,
+        "completedTurns": 1,
+        "tools": [],
+        "structured": true,
+        "persistent": false,
+        "accountStop": false,
+        "inputBytes": 138,
+        "visibleBytes": 107
+      }
+    },
+    {
+      "repeat": 3,
+      "structured": false,
+      "ok": true,
+      "turn": {
+        "model": "gpt-6.2-sol",
+        "reasoningEffort": "low",
+        "seconds": 5.170894300012151,
+        "startedAt": "2026-12-26T01:20:05.565928+00:00",
+        "usage": {
+          "input_tokens": 23398,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 31,
+          "reasoning_output_tokens": 0
+        },
+        "exit": 0,
+        "threadId": "01a2afef-00d6-79e3-90df-4484afb435e3",
+        "requestedResume": null,
+        "completedTurns": 1,
+        "tools": [],
+        "structured": false,
+        "persistent": false,
+        "accountStop": false,
+        "inputBytes": 138,
+        "visibleBytes": 107
+      }
+    }
+  ],
+  "resume.json": {
+    "ok": true,
+    "first": {
+      "model": "gpt-6.2-sol",
+      "reasoningEffort": "low",
+      "seconds": 4.613602600002196,
+      "startedAt": "2026-12-26T01:20:10.740855+00:00",
+      "usage": {
+        "input_tokens": 23531,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 37,
+        "reasoning_output_tokens": 0
+      },
+      "exit": 0,
+      "threadId": "01a2afef-14d6-76c3-897a-feb50ff243fa",
+      "requestedResume": null,
+      "completedTurns": 1,
+      "tools": [],
+      "structured": true,
+      "persistent": true,
+      "accountStop": false,
+      "inputBytes": 138,
+      "visibleBytes": 107
+    },
+    "second": {
+      "model": "gpt-6.2-sol",
+      "reasoningEffort": "low",
+      "seconds": 4.272379800007911,
+      "startedAt": "2026-12-26T01:20:15.356976+00:00",
+      "usage": {
+        "input_tokens": 47115,
+        "cached_input_tokens": 23528,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 74,
+        "reasoning_output_tokens": 0
+      },
+      "exit": 0,
+      "threadId": "01a2afef-14d6-76c3-897a-feb50ff243fa",
+      "requestedResume": "01a2afef-14d6-76c3-897a-feb50ff243fa",
+      "completedTurns": 1,
+      "tools": [],
+      "structured": true,
+      "persistent": true,
+      "accountStop": false,
+      "inputBytes": 105,
+      "visibleBytes": 107
+    }
+  }
+}

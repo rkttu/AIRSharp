@@ -1,9 +1,9 @@
 {
-  "workflow": "speckit",
+  "workflow": "companion",
   "specName": "기능 015. AIR 변경의 추론 고정비와 반복 비용",
   "branch": "015-air-inference-amortization",
   "currentStep": "implement",
-  "status": "implementing",
+  "status": "implemented",
   "history": [
     {
       "step": "specify",
@@ -53,7 +53,77 @@
       "kind": "start",
       "by": "extension",
       "at": "2026-12-26T01:15:29.497Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T001",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-26T01:29:48.241Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T002",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-26T01:29:49.062Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T003",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-26T01:29:50.857Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T004",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-26T01:33:19.959Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T005",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-26T01:33:20.293Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-26T01:33:20.382Z"
     }
   ],
-  "telemetryInstanceId": "72f72289-ff87-49f4-ab86-d75b1ddb8d83"
+  "telemetryInstanceId": "72f72289-ff87-49f4-ab86-d75b1ddb8d83",
+  "currentTask": "T005",
+  "task_summaries": {
+    "T001": {
+      "status": "DONE"
+    },
+    "T002": {
+      "status": "DONE"
+    },
+    "T003": {
+      "status": "DONE"
+    },
+    "T004": {
+      "status": "DONE"
+    },
+    "T005": {
+      "status": "DONE"
+    }
+  },
+  "verified": [
+    {
+      "what": "30 primary trials, 26 passed, 6/6 scope-bound, 8/8 cache controls, 11 resume counters verified, 2224 stage DLLs, 193488 staged expectations, 15168 regression checks, 6672 issued replays, 11 gate checks and 46 .NET tests; direct endpoint offline only"
+    }
+  ]
 }

@@ -1,0 +1,33 @@
+{
+  "mode": "offline transport fixture",
+  "passed": true,
+  "responseRequestsSent": 0,
+  "inputCountersSent": 0,
+  "checked": [
+    "stable prefix",
+    "explicit cache breakpoint",
+    "strict schema",
+    "no tools or storage",
+    "official counter projection",
+    "request cap",
+    "input cap",
+    "usage inclusion"
+  ],
+  "plannedRequests": 18,
+  "maxRequests": 30,
+  "plannedInferenceCeilingUSD": "0.9072",
+  "sampleMockUsage": {
+    "id": "offline-only",
+    "status": "completed",
+    "text": "{\"commands\":[]}",
+    "usage": {
+      "input_tokens": 1900,
+      "cached_input_tokens": 100,
+      "cache_write_input_tokens": 200,
+      "output_tokens": 100,
+      "reasoning_output_tokens": 65
+    },
+    "estimatedUSD": "0.00471",
+    "preflightInput": 1800
+  }
+}
