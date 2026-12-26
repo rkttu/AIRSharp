@@ -1,0 +1,30 @@
+{
+  "inputLockSHA256": "a8e866efb37c78767a5352d56b7b255a9278db065969581abe978e65db734856",
+  "source016": "5fd101c1ca12c33882a980b0dd9c83d2cd18d55caf3f8a1612cc42220f4e06e1",
+  "codeSHA256": {
+    "scripts/experiments/responses-language/design017.py": "2aaf9cdf261e28bb7251872e6e7080ce864ff3e2bb46aba3e343e162f6252a78",
+    "scripts/experiments/responses-language/gate017.py": "c351b94485c403c78e2f6f1dddab0620ea3bed9d3a575637dc61fd8bc32c1a4c",
+    "scripts/experiments/responses-language/study017.py": "7cb3b09bb9e19b8d6cba73e578ec44fa659110f38442cae56c2d3a7ce8da9dc8",
+    "scripts/experiments/responses-language/controls017.py": "e963998229e30a2accd191e77f0dce8e040afe844cfca9bca5e4037f6e76dd16",
+    "scripts/experiments/responses-language/Guard/Program.cs": "1d8d767485963661166be26397a78d31ba8e011f4e9d4e1ecc0b53c7f8fa42e4",
+    "scripts/experiments/responses-language/Guard/Guard.csproj": "1f293525f1c438d65539fcc0e726f43d71a624da229f58213576c688783471c9",
+    "scripts/run-isolated.sh": "f8bcfe0f38121f0d0981a5c695e599d4594d3ab359f298e50df2bbe341c561ae"
+  },
+  "model": "gpt-6.2-sol",
+  "pricesPerMillionUSD": {
+    "input": "2.00",
+    "read": "0.10",
+    "write30m": "2.50",
+    "output": "10.00"
+  },
+  "assignedPairs": 72,
+  "attemptsPerArm": 2,
+  "responseCap": 288,
+  "counterCap": 288,
+  "inputCap": 2500,
+  "outputCap": 1024,
+  "counterReserveInput": 4500,
+  "previousEstimateUSD": "0.395968",
+  "previousReserveUSD": "6.63168",
+  "totalWorstUSD": "14.62080"
+}

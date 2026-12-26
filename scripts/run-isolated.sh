@@ -7,6 +7,10 @@ if [[ "${1:-}" != "--in-unit" ]]; then
     IFS= read -r nonce < /proc/sys/kernel/random/uuid
     options=()
     if [[ "$#" == 4 ]]; then options+=(--quiet); fi
+    if [[ -n "${AIRSHARP_ISOLATION_UNIT:-}" ]]; then
+        [[ "$AIRSHARP_ISOLATION_UNIT" =~ ^airsharp-study-[a-f0-9]{32}\.service$ ]] || exit 125
+        options+=("--unit=$AIRSHARP_ISOLATION_UNIT")
+    fi
     export LC_ALL=C
     exec /usr/bin/systemd-run --user --wait --pipe --collect "${options[@]}" \
         --property=MemoryMax=256M --property=MemorySwapMax=0 --property=TasksMax=32 \
