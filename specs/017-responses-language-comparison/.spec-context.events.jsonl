@@ -1,0 +1,4 @@
+{"step": "implement", "substep": null, "task": "T002", "kind": "complete", "by": "ai", "at": "2026-12-26T07:08:10.231Z", "did": "범위 고정과 실제 두 타깃 빌드, 승인 음성 대조 18건과 양성 대조 2건, 요청 상한을 검증했습니다.", "wave": "T002-T003"}
+{"step": "implement", "substep": null, "task": "T003", "kind": "complete", "by": "ai", "at": "2026-12-26T07:08:10.232Z", "did": "범위 고정과 실제 두 타깃 빌드, 승인 음성 대조 18건과 양성 대조 2건, 요청 상한을 검증했습니다.", "wave": "T002-T003"}
+{"step": "implement", "substep": null, "task": "T004", "kind": "complete", "by": "ai", "at": "2026-12-26T07:16:28.186Z", "did": "72쌍 실측과 전체 증거, 통계 보고서와 .NET 회귀를 확인했습니다.", "wave": "T004-T005"}
+{"step": "implement", "substep": null, "task": "T005", "kind": "complete", "by": "ai", "at": "2026-12-26T07:16:28.187Z", "did": "72쌍 실측과 전체 증거, 통계 보고서와 .NET 회귀를 확인했습니다.", "wave": "T004-T005"}

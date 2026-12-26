@@ -1,0 +1,125 @@
+{
+  "workflow": "companion",
+  "specName": "기능 017 동일 Responses API의 C#과 AIR 비교",
+  "branch": "017-responses-language-comparison",
+  "currentStep": "implement",
+  "status": "implemented",
+  "history": [
+    {
+      "step": "specify",
+      "substep": null,
+      "kind": "start",
+      "by": "extension",
+      "at": "2026-12-26T06:56:13.868Z"
+    },
+    {
+      "step": "specify",
+      "substep": null,
+      "kind": "complete",
+      "by": "extension",
+      "at": "2026-12-26T06:56:58.131Z"
+    },
+    {
+      "step": "plan",
+      "substep": null,
+      "kind": "complete",
+      "by": "extension",
+      "at": "2026-12-26T06:56:58.670Z"
+    },
+    {
+      "step": "tasks",
+      "substep": null,
+      "kind": "complete",
+      "by": "extension",
+      "at": "2026-12-26T06:56:59.360Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "kind": "start",
+      "by": "extension",
+      "at": "2026-12-26T06:56:59.845Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T002",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-26T07:08:10.231Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T003",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-26T07:08:10.232Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T004",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-26T07:16:28.186Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T005",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-26T07:16:28.187Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T001",
+      "kind": "complete",
+      "by": "extension",
+      "at": "2026-12-26T07:16:30.171Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "kind": "complete",
+      "by": "extension",
+      "at": "2026-12-26T07:16:30.171Z"
+    }
+  ],
+  "telemetryInstanceId": "56d34b99-e219-4f89-9194-231b3550a1c3",
+  "currentTask": "T005",
+  "task_summaries": {
+    "T002": {
+      "status": "DONE",
+      "did": "범위 고정과 실제 두 타깃 빌드, 승인 음성 대조 18건과 양성 대조 2건, 요청 상한을 검증했습니다.",
+      "wave": "T002-T003"
+    },
+    "T003": {
+      "status": "DONE",
+      "did": "범위 고정과 실제 두 타깃 빌드, 승인 음성 대조 18건과 양성 대조 2건, 요청 상한을 검증했습니다.",
+      "wave": "T002-T003"
+    },
+    "T004": {
+      "status": "DONE",
+      "did": "72쌍 실측과 전체 증거, 통계 보고서와 .NET 회귀를 확인했습니다.",
+      "wave": "T004-T005"
+    },
+    "T005": {
+      "status": "DONE",
+      "did": "72쌍 실측과 전체 증거, 통계 보고서와 .NET 회귀를 확인했습니다.",
+      "wave": "T004-T005"
+    }
+  },
+  "verified": [
+    {
+      "what": "72쌍과 응답 168개, 해시 4727개, 양성 대조 2건과 음성 대조 18건, .NET 회귀 46개"
+    }
+  ],
+  "concerns": [
+    {
+      "note": "격리 실패를 의미 오류와 분리했고 Roslyn and 거부는 사후 Debug에서도 재현했습니다."
+    }
+  ]
+}

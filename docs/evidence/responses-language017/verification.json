@@ -1,0 +1,148 @@
+{
+  "tests": [
+    {
+      "path": "artifacts/responses-language017-regression/017_net10.0_20261226161412.trx",
+      "sha256": "d4eba32d69bb50e1b1b0872f3d32332380fce76beebe6add4af5a3651383c5fd",
+      "total": 27,
+      "passed": 27,
+      "failed": 0
+    },
+    {
+      "path": "artifacts/responses-language017-regression/017_net10.0_20261226161432.trx",
+      "sha256": "11cf622da4aab6f8c8d05756bc0ec861b72bb5cb49d9d20fa3e15c99362a7b8e",
+      "total": 19,
+      "passed": 19,
+      "failed": 0
+    }
+  ],
+  "diagnosticSHA256": "e9efc37a62b93a5c6f2d37d62d7f624a456566009485c3f02a47df513e870083",
+  "debugReplay": [
+    {
+      "id": "inventory-1-n1-r1",
+      "attempt": "attempt-1",
+      "sourceResponseSHA256": "d046a9e02796d2a971ae41fe13cd25e2c35923e431c988c217e8c5a9a4124769",
+      "registeredErrors": [
+        "IL opcode 0x005f is not allowed."
+      ],
+      "debugReplay": {
+        "ok": false,
+        "stages": [
+          {
+            "stage": 1,
+            "reason": null,
+            "matched": 51,
+            "checks": 51,
+            "compiled": 1,
+            "units": 1,
+            "retryUnits": 0,
+            "waitSeconds": 1.09999964479357e-05,
+            "timeoutUnits": 0
+          },
+          {
+            "stage": 2,
+            "reason": "build",
+            "matched": 0,
+            "checks": 51,
+            "compiled": 0,
+            "units": 0,
+            "retryUnits": 0,
+            "waitSeconds": 0,
+            "timeoutUnits": 0
+          }
+        ],
+        "syntaxGuard": {
+          "exit": 0,
+          "stdout": "",
+          "stderr": "",
+          "seconds": 0.23992059999727644
+        },
+        "reason": "build",
+        "seconds": 8.95767549998709
+      },
+      "debugObservedErrors": [
+        "IL opcode 0x005f is not allowed."
+      ]
+    },
+    {
+      "id": "approval-4-n1-r2",
+      "attempt": "attempt-1",
+      "sourceResponseSHA256": "b679b25bd752339da6cbb6d3be926407da7cce471d8d1fa5b3a51cf655b225bd",
+      "registeredErrors": [
+        "IL opcode 0x005f is not allowed."
+      ],
+      "debugReplay": {
+        "ok": false,
+        "stages": [
+          {
+            "stage": 1,
+            "reason": "build",
+            "matched": 0,
+            "checks": 79,
+            "compiled": 0,
+            "units": 0,
+            "retryUnits": 0,
+            "waitSeconds": 0,
+            "timeoutUnits": 0
+          }
+        ],
+        "syntaxGuard": {
+          "exit": 0,
+          "stdout": "",
+          "stderr": "",
+          "seconds": 0.14425240000127815
+        },
+        "reason": "build",
+        "seconds": 1.4375296000216622
+      },
+      "debugObservedErrors": [
+        "IL opcode 0x005f is not allowed."
+      ]
+    },
+    {
+      "id": "inventory-1-n1-r2",
+      "attempt": "attempt-1",
+      "sourceResponseSHA256": "d046a9e02796d2a971ae41fe13cd25e2c35923e431c988c217e8c5a9a4124769",
+      "registeredErrors": [
+        "IL opcode 0x005f is not allowed."
+      ],
+      "debugReplay": {
+        "ok": false,
+        "stages": [
+          {
+            "stage": 1,
+            "reason": null,
+            "matched": 51,
+            "checks": 51,
+            "compiled": 1,
+            "units": 1,
+            "retryUnits": 0,
+            "waitSeconds": 6.199989002197981e-06,
+            "timeoutUnits": 0
+          },
+          {
+            "stage": 2,
+            "reason": "build",
+            "matched": 0,
+            "checks": 51,
+            "compiled": 0,
+            "units": 0,
+            "retryUnits": 0,
+            "waitSeconds": 0,
+            "timeoutUnits": 0
+          }
+        ],
+        "syntaxGuard": {
+          "exit": 0,
+          "stdout": "",
+          "stderr": "",
+          "seconds": 0.21648450000793673
+        },
+        "reason": "build",
+        "seconds": 2.4224708000256214
+      },
+      "debugObservedErrors": [
+        "IL opcode 0x005f is not allowed."
+      ]
+    }
+  ]
+}
