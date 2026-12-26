@@ -1,0 +1,25 @@
+{
+  "frozenSHA256": "5fd101c1ca12c33882a980b0dd9c83d2cd18d55caf3f8a1612cc42220f4e06e1",
+  "scriptSHA256": {
+    "design016.py": "983171eca5ae1a961f4d9b0f6031b29a007a05aa409852bd7ddcc967a13b04f8",
+    "gate016.py": "0b862187d25846463dcd8486726e4502a322d3f1d6eaa1143535c4a86d3f963b",
+    "oracle016.py": "3789da9dd6ca7f9bcc44a3b81092544f3137419f1d5e86f93b845e4abf300fc4",
+    "study016.py": "47838037ac28afa250426829bff918bebcbec29c91db8352391ac37ed702d29f"
+  },
+  "model": "gpt-6.2-sol",
+  "reasoning": "low",
+  "pairs": 72,
+  "attemptsPerArm": 2,
+  "requestCap": 144,
+  "counterCap": 144,
+  "priorEstimateUSD": "0.139438",
+  "priorReserveUSD": "2.56224",
+  "rateUSDPerMillion": {
+    "input": "2.00",
+    "read": "0.10",
+    "write30m": "2.50",
+    "output": "10.00"
+  },
+  "newReserveUSD": "7.23456",
+  "cumulativeReserveUSD": "9.79680"
+}
