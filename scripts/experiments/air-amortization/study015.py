@@ -8,7 +8,7 @@ from pathlib import Path
 import subprocess
 import time
 
-from protocol015 import ARMS, BLOCKED, FIELDS, FLAGS, HERE, MODEL, ROOT, STEPS, now, prompt, read, sha, task, write
+from protocol015 import ARMS, BLOCKED, BOUND_SCHEMA, FIELDS, FLAGS, HERE, MODEL, ROOT, SCHEMA, STEPS, now, prompt, read, sha, task, write
 from air_policy import parse_json
 from baseline import verify_locks
 from client015 import evidence, invoke
@@ -22,7 +22,7 @@ class ProposalError(ValueError):
         self.category=category
 
 
-def decode(raw,expected,scope,receipt):
+def decode(raw,expected,scope,receipt,bound=False):
     try:
         value=parse_json(raw.strip().encode())
     except (ValueError,AttributeError) as e:
@@ -30,7 +30,8 @@ def decode(raw,expected,scope,receipt):
     if type(value) is not dict or set(value)!={"commands"} or type(value["commands"]) is not list:
         raise ProposalError("format")
     commands=value["commands"]
-    if any(type(c) is not dict or set(c)!=set(FIELDS) for c in commands):
+    fields=set(FIELDS)-({"select"} if bound else set())
+    if any(type(c) is not dict or set(c)!=fields for c in commands):
         raise ProposalError("format")
     if [c["id"] for c in commands]!=list(expected):
         raise ProposalError("identifier-or-order")
@@ -38,6 +39,8 @@ def decode(raw,expected,scope,receipt):
         if (type(c["implementation"]) is not str or not 0<len(c["implementation"])<=2200
                 or c["forward"] != (["cash","issued"] if c["id"]==STEPS[0] else [])):
             raise ProposalError("operation")
+        if bound:
+            c["select"]="callers"
         given=c["select"]
         if given=="callers":
             continue
@@ -57,6 +60,7 @@ def run_trial(original,out,row,profiles,locked,pool,contract):
     wall=time.perf_counter()
     started=now()
     arm=row["arm"]
+    bound=row.get("boundScope",False)
     context,scope,reads=prepare(original,row["label"],locked["index"])
     public={k:v for k,v in context.items() if k!="policy"}
     scenario=dict(row,mode="index")
@@ -90,14 +94,15 @@ def run_trial(original,out,row,profiles,locked,pool,contract):
                 receipt.update(contractBytes=0 if resume else len(contract.encode()),
                     taskBytes=len(work.encode()),diagnosticBytes=len(note.encode()),context=reads)
                 try:
-                    raw,meta=invoke(attempt/"codex",workspace,instruction,arm!="P",persist=arm=="R",resume=resume)
+                    raw,meta=invoke(attempt/"codex",workspace,instruction,arm!="P",persist=arm=="R",resume=resume,
+                                    schema=BOUND_SCHEMA if bound else SCHEMA)
                     turns.append(meta)
                     receipt["turn"]=len(turns)
                     if not evidence(meta):
                         raise ProposalError("turn-or-resume")
                     if arm=="R":
                         thread=meta["threadId"]
-                    commands=decode(raw,group,scope,receipt)
+                    commands=decode(raw,group,scope,receipt,bound)
                     write(attempt/"commands.json",commands)
                     first_dir,first_expr=staged_path,previous
                     for command in commands:
@@ -139,17 +144,19 @@ def run_trial(original,out,row,profiles,locked,pool,contract):
     return result
 
 
-def run(original,out,workers,slots):
-    if not read(out/"control-final"/"resume.json")["ok"]:
+def run(original,out,workers,slots,bound=False):
+    if bound and read(out.parent/"ledger.json")["accountStop"]:
+        raise ValueError("The primary workload stopped for account access")
+    if not bound and not read(out/"control-final"/"resume.json")["ok"]:
         raise ValueError("Require the supported Codex resume probe to pass")
-    profiles=freeze(original,out)
+    profiles=freeze(original,out,bound)
     locked=read(out/"inputs.json")
     frozen=out/"frozen"
     contract=(frozen/"contract.txt").read_text(encoding="utf8")
     docket=read(frozen/"schedule.json")
     protocol=dict(startedAt=now(),revision=subprocess.check_output(["git","rev-parse","HEAD"],cwd=ROOT,text=True).strip(),
         model=MODEL,effort="low",flags=FLAGS,codexVersion=subprocess.check_output(["codex","--version"],text=True).strip(),
-        arms=ARMS,modelWorkers=workers,verificationSlots=slots,original=original.relative_to(ROOT).as_posix(),
+        arms=("B-prime",) if bound else ARMS,modelWorkers=workers,verificationSlots=slots,original=original.relative_to(ROOT).as_posix(),
         scripts={p.relative_to(ROOT).as_posix():sha(p) for p in HERE.glob("*.py")})
     write(out/"protocol.json",protocol)
     start=time.perf_counter()
@@ -168,5 +175,6 @@ if __name__=="__main__":
     args.add_argument("output",type=Path)
     args.add_argument("--workers",type=int,default=6)
     args.add_argument("--slots",type=int,default=8)
+    args.add_argument("--bound",action="store_true")
     cfg=args.parse_args()
-    run(cfg.original.resolve(),cfg.output.resolve(),cfg.workers,cfg.slots)
+    run(cfg.original.resolve(),cfg.output.resolve(),cfg.workers,cfg.slots,cfg.bound)

@@ -14,16 +14,16 @@ from protocol015 import BLOCKED, FLAGS, MODEL, SCHEMA, clean, now, write
 PRIVATE_ENV=("OPENAI_API_KEY","CODEX_API_KEY","AZURE_OPENAI_API_KEY","OPENAI_BASE_URL","OPENAI_API_BASE")
 
 
-def invoke(path,workspace,text,structured,persist=False,resume=None):
+def invoke(path,workspace,text,structured,persist=False,resume=None,schema=SCHEMA):
     path.mkdir(parents=True)
     (path/"prompt.txt").write_text(text,encoding="utf8",newline="\n")
     names=list(FLAGS)
     if persist or resume:
         names.remove("--ephemeral")
     if structured:
-        schema=path/"schema.json"
-        write(schema,SCHEMA)
-        names.extend(["--output-schema",str(schema.resolve())])
+        shape=path/"schema.json"
+        write(shape,schema)
+        names.extend(["--output-schema",str(shape.resolve())])
     names.extend(["--cd",str(workspace)])
     if resume:
         names.extend(["resume",resume])

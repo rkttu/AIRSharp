@@ -2,7 +2,7 @@
 from decimal import Decimal, ROUND_HALF_UP
 import time
 
-from protocol015 import CONTRACT, ROOT, SCHEMA, sequence, read, sha, write
+from protocol015 import BOUND_SCHEMA, CONTRACT, ROOT, SCHEMA, bound_contract, sequence, read, sha, write
 from baseline import unchanged, verify_locks
 from fixture import POLICIES
 from runtime import build_and_check
@@ -20,7 +20,7 @@ def oracle2(v, fee):
     return {"value":exact} if exact<=2147483647 else {"failure":"overflow"}
 
 
-def freeze(original,out):
+def freeze(original,out,bound=False):
     original_lock=verify_locks(original)
     committed=read(ROOT/"docs/evidence/maintenance-fanout013/input-manifest.json")
     if original_lock["inputs"]!=committed["inputs"] or original_lock["index"]!=committed["index"]:
@@ -46,9 +46,10 @@ def freeze(original,out):
                     for tens,digit in ((19,9),(20,1))
                     for cash in (False,True) for issued in (False,True)]
         write(target/"oracle"/f"{id_}.json",regular+boundary+archive)
-    (target/"contract.txt").write_text(CONTRACT,encoding="utf8",newline="\n")
-    write(target/"schema.json",SCHEMA)
-    write(target/"schedule.json",sequence())
+    (target/"contract.txt").write_text(bound_contract() if bound else CONTRACT,encoding="utf8",newline="\n")
+    write(target/"schema.json",BOUND_SCHEMA if bound else SCHEMA)
+    rows=sequence()
+    write(target/"schedule.json",[dict(r,boundScope=True) for r in rows if r["arm"]=="B"] if bound else rows)
     write(out/"inputs.json",dict(originalInputsSha256=sha(original/"inputs.json"),
           originalBaselineSha256=sha(original/"baseline.json"),index=original_lock["index"],
           compiledOriginal=len(baselines["images"]),frozen={p.relative_to(out).as_posix():sha(p)

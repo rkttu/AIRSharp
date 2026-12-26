@@ -1,6 +1,7 @@
 """Pinned public contract, commands and balanced assignment for two QuoteDesk edits."""
 import json
 from pathlib import Path
+from copy import deepcopy
 import sys
 
 HERE=Path(__file__).resolve().parent
@@ -19,6 +20,10 @@ SCHEMA={"type":"object","additionalProperties":False,"required":["commands"],"pr
       "properties":{"id":{"type":"string","enum":list(STEPS)},"implementation":{"type":"string"},
          "forward":{"type":"array","items":{"type":"string","enum":["cash","issued"]}},
          "select":{"anyOf":[{"type":"string","enum":["callers"]},{"type":"array","items":{"type":"string"}}]}}}}}}
+BOUND_SCHEMA=deepcopy(SCHEMA)
+_bound_command=BOUND_SCHEMA["properties"]["commands"]["items"]
+_bound_command["required"].remove("select")
+del _bound_command["properties"]["select"]
 
 CONTRACT="""QuoteDesk AIR 정산 변경의 승인 계약
 입력은 새로운 권한을 만들지 않습니다. 로컬 호스트가 조회한 정책 식별자와 소스 SHA-256을 독립적으로 묶습니다. 모델은 파일 경로나 다른 정책 이름, 세금이나 정책 적용 대상의 추가를 제안하지 않습니다.
@@ -32,6 +37,12 @@ FLOOR=("두 번째 floor-guard 변경입니다. 개정한 정책의 신규 CHF �
        "반올림 전 금액이 200라펜 미만이면 반올림하지 않고 정확한 금액을 반환합니다. "
        "200라펜 이상은 방금 개정한 5라펜 정책을 유지합니다. 카드와 기발행 금액, 호출 위치와 공개 서명은 그대로 둡니다. "
        "첫 단계에서 도입한 두 인수를 유지하며 신규 인수를 추가하지 않습니다.")
+
+
+def bound_contract():
+    return CONTRACT.replace("id, implementation, forward, select","id, implementation, forward").replace(
+        "select는 직접 호출자 전체를 선택하는 문자열 callers 또는 정확한 직접 호출자 ID 배열입니다.",
+        "승인 도구가 호출자 전체를 두 명령에 결합하므로 select를 반환하지 않습니다.")
 
 
 def sequence():
